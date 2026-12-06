@@ -1,0 +1,187 @@
+/* The agency-grid style: the page frame, panels, type, labels and buttons every page shares.
+   Design: docs/superpowers/specs/2026-12-06-agency-grid-restyle-design.md. Tokens: src/styles/tokens.css.
+   Logical properties throughout, so Arabic (dir=rtl) mirrors without extra rules. */
+
+body {
+  color: var(--body);
+}
+
+/* ---------- frame: a centred column with two full-height hairlines ---------- */
+.ag-frame {
+  --ag-max: 1320px;
+  --ag-pad: clamp(1rem, 3.2vw, 2.5rem);
+  position: relative;
+  max-width: calc(var(--ag-max) + 2px);
+  margin-inline: auto;
+  border-inline: 1px solid var(--line);
+  background: var(--bg);
+}
+.ag-wrap {
+  padding-inline: var(--ag-pad, clamp(1rem, 3.2vw, 2.5rem));
+}
+
+/* ---------- panels: white blocks separated by hairlines, with small ink squares on their corners ---------- */
+.ag-panel {
+  position: relative;
+  background: var(--panel);
+  border-block: 1px solid var(--line);
+  padding: clamp(3rem, 7vw, 6.5rem) var(--ag-pad, clamp(1rem, 3.2vw, 2.5rem));
+}
+.ag-panel + .ag-panel,
+.ag-gap + .ag-panel {
+  margin-block-start: clamp(0.75rem, 1.6vw, 1.25rem);
+}
+.ag-gap {
+  height: clamp(0.75rem, 1.6vw, 1.25rem);
+}
+.ag-panel::before,
+.ag-panel::after {
+  content: '';
+  position: absolute;
+  inset-block-start: -4px;
+  width: 7px;
+  height: 7px;
+  background: var(--ink);
+  z-index: 2;
+}
+.ag-panel::before { inset-inline-start: -4px; }
+.ag-panel::after { inset-inline-end: -4px; }
+.ag-panel--flush { padding: 0; }
+.ag-panel--dark {
+  background: var(--ink);
+  color: rgba(255, 255, 255, 0.72);
+  border-color: var(--ink);
+}
+.ag-panel--dark::before,
+.ag-panel--dark::after { background: var(--lime); }
+.ag-panel--dark :is(h1, h2, h3, .ag-h1, .ag-h2, .ag-h3) { color: #fff; }
+
+/* ---------- type ---------- */
+.ag-h1,
+.ag-h2,
+.ag-h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--ink);
+  text-transform: uppercase;
+  letter-spacing: -0.03em;
+  line-height: 0.92;
+  overflow-wrap: break-word;
+}
+.ag-h1 { font-size: clamp(3rem, 9vw, 9rem); }
+.ag-h2 { font-size: clamp(2.2rem, 5.6vw, 5.4rem); }
+.ag-h3 { font-size: clamp(1.25rem, 1.6vw, 1.6rem); line-height: 1.05; letter-spacing: -0.02em; }
+.ag-h2 .is-soft,
+.ag-h1 .is-soft { color: #b3b8c2; }
+html[lang='ar'] :is(.ag-h1, .ag-h2, .ag-h3) { line-height: 1.25; font-weight: 700; }
+
+.ag-lead {
+  max-width: 38rem;
+  margin: 0;
+  font-size: clamp(1.02rem, 0.95rem + 0.35vw, 1.2rem);
+  line-height: 1.6;
+}
+
+/* the small mono label above a section title: "//" then the words, with a lime square in front */
+.ag-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  margin: 0 0 1.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.ag-label::before {
+  content: '';
+  width: 0.7em;
+  height: 0.7em;
+  background: var(--lime);
+  flex: none;
+}
+.ag-panel--dark .ag-label { color: #fff; }
+
+/* a section's head: label + title on one side, a lead or button on the other */
+.ag-head {
+  display: grid;
+  gap: 1.5rem 3rem;
+  margin-block-end: clamp(2.5rem, 5vw, 4.5rem);
+}
+@media (min-width: 900px) {
+  .ag-head--split {
+    grid-template-columns: 1.4fr 1fr;
+    align-items: end;
+  }
+}
+.ag-head--center {
+  justify-items: center;
+  text-align: center;
+}
+.ag-head--center .ag-lead { margin-inline: auto; }
+
+/* ---------- buttons: pills; the dark one carries a lime square with an arrow ---------- */
+.ag-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  min-height: 3.4rem;
+  padding: 0.45rem 1.6rem 0.45rem 0.45rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.98rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out), background var(--dur-fast);
+  box-shadow: 0 1px 0 rgba(11, 15, 23, 0.04), 0 8px 24px -14px rgba(11, 15, 23, 0.35);
+}
+.ag-btn:not(:has(.ag-btn__chip)) { padding-inline: 1.6rem; }
+.ag-btn:hover { transform: translateY(-2px); }
+.ag-btn--dark {
+  background: linear-gradient(180deg, #232833, var(--ink));
+  border-color: var(--ink);
+  color: #fff;
+}
+.ag-btn__chip {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 10px;
+  background: var(--lime);
+  color: var(--ink);
+  flex: none;
+}
+.ag-btn__chip svg { width: 1rem; height: 1rem; transition: transform var(--dur-fast) var(--ease-out); }
+.ag-btn:hover .ag-btn__chip svg { transform: translateX(calc(3px * var(--dir))); }
+[dir='rtl'] .ag-btn__chip svg { transform: scaleX(-1); }
+[dir='rtl'] .ag-btn:hover .ag-btn__chip svg { transform: scaleX(-1) translateX(3px); }
+.ag-btn--sm { min-height: 2.75rem; font-size: 0.9rem; }
+.ag-btn--sm .ag-btn__chip { width: 2rem; height: 2rem; border-radius: 8px; }
+.ag-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* focus rings readable on both the light and the dark panels */
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+.ag-panel--dark :focus-visible,
+.ftr :focus-visible {
+  outline-color: var(--lime);
+}
+
+/* ---------- reveal: start states only while motion runs (no JS / reduced motion = final state) ---------- */
+html.motion .ag-reveal {
+  opacity: 0;
+  transform: translateY(28px);
+}

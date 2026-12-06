@@ -1,34 +1,39 @@
 
 :root {
-  /* Colour: light theme. Lime is a fill, never text or thin lines on paper. */
-  /* light theme: off-white ground, navy line art, lime accent */
-  /* 2026-11-20: the light style sitewide (docs/superpowers/specs/2026-11-20-light-style-sitewide-design.md):
-     cream paper and warm sepia ink; nothing dark. --navy and --deep now mean the sepia ink. */
-  --navy: #4a3b2c;
-  --deep: #4a3b2c;
-  --paper: #efe6cf;
-  --paper-2: #e6dabd;
-  --white: #fbf6ea;
-  --ink: #4a3b2c;
-  --grey: #8a7860;
-  --hairline: rgba(74, 59, 44, 0.18);
-  --cream: #efe6cf;
-  --cream-2: #e6dabd;
-  --ochre: #ecd49b;
-  --sea: #d6e6ee;
-  --peach: #f3d1b2;
-  --sepia: #4a3b2c;
-  --sepia-2: #8a7860;
-  --font-script: 'Yellowtail', 'Brush Script MT', cursive;
+  /* 2026-12-06: the agency-grid style (docs/superpowers/specs/2026-12-06-agency-grid-restyle-design.md):
+     cool grey ground, white panels, near-black ink; lime is a fill, never text or thin lines on the light ground. */
+  --bg: #f3f4f6;
+  --panel: #ffffff;
+  --ink: #0b0f17;
+  --body: #5b6270;
+  --line: rgba(11, 15, 23, 0.1);
   --lime: #bbd440;  /* logo lime */
-  --bp: #4a3b2c; /* line ink for the line-art scenes (logo navy on cool grey, lime as the accent) */
-  --signal: #bbd440; /* accent = lime; the client's logo has no red */
+  --lime-deep: #a6bf2c;
 
-  --font-display: 'Unbounded Variable', 'Arial Black', system-ui, sans-serif;
+  /* old light-style names, pointed at the new palette until the old style is retired (plan Task 8) */
+  --navy: var(--ink);
+  --deep: var(--ink);
+  --paper: var(--bg);
+  --paper-2: #e9ebef;
+  --white: var(--panel);
+  --grey: var(--body);
+  --hairline: var(--line);
+  --cream: var(--bg);
+  --cream-2: #e9ebef;
+  --ochre: var(--panel);
+  --sea: var(--panel);
+  --peach: var(--panel);
+  --sepia: var(--ink);
+  --sepia-2: var(--body);
+  --bp: var(--ink);
+  --signal: var(--lime);
+
+  --font-display: 'Space Grotesk Variable', 'Arial Narrow', system-ui, sans-serif;
   --font-body: 'Manrope Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono: 'DM Mono', ui-monospace, 'SF Mono', Menlo, monospace;
-  --font-num: 'Anton', 'Arial Narrow', Impact, sans-serif;   /* condensed numerals */
-  --font-serif: 'Instrument Serif', 'Times New Roman', Georgia, serif; /* editorial titles and quotes (What we make) */
+  --font-num: var(--font-display);
+  --font-serif: var(--font-display);
+  --font-script: var(--font-display);
   --lh-body: 1.55;
   --lh-display: 1.08;
 

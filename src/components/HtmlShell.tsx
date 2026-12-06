@@ -1,6 +1,7 @@
 import type { Viewport } from 'next';
 import type { ReactNode } from 'react';
 import '@fontsource-variable/unbounded/wght.css';
+import '@fontsource-variable/space-grotesk/wght.css';
 import '@fontsource-variable/manrope/wght.css';
 import '@fontsource/dm-mono/400.css';
 import '@fontsource/anton/latin-400.css';
@@ -14,13 +15,14 @@ import '@fontsource/aref-ruqaa/400.css';
 import '@/styles/tokens.css';
 import '@/styles/base.css';
 import '@/styles/light.css';
+import '@/styles/agency/base.css';
 import { dirOf, type Locale } from '@/i18n';
 
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
-  themeColor: '#ededed',
+  themeColor: '#f3f4f6',
 };
 
 /* Motion is allowed only when JS runs and the visitor has not asked to reduce it.
