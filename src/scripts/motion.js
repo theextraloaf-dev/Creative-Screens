@@ -131,12 +131,9 @@ function init() {
     import('./warehouse.js').then((m) => m.initWarehouse({ gsap, ScrollTrigger })).catch((e) => console.warn('Warehouse unavailable', e));
   }
 
-  /* ---------- Light preview: loader, postcard hero, pinned services and jobs gallery (lazy) ---------- */
   /* ---------- Agency homepage: loader, hero tile, counters, ticker, road (lazy) ---------- */
   if (document.querySelector('[data-agency]')) {
     import('./agency/index.js').then((m) => m.initAgency({ gsap, ScrollTrigger, lenis })).catch((e) => console.warn('Agency motion unavailable', e));
-  } else if (document.querySelector('[data-light]')) {
-    import('./light/index.js').then((m) => m.initLight({ gsap, ScrollTrigger })).catch((e) => console.warn('Light preview motion unavailable', e));
   }
 
   if (!document.querySelector('[data-light]')) initCursor();

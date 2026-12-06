@@ -6,7 +6,7 @@
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: auto;
-  background: var(--paper);
+  background: var(--bg);
 }
 html.lenis,
 html.lenis body {
@@ -20,7 +20,7 @@ html.lenis body {
 }
 body {
   margin: 0;
-  background: var(--paper);
+  background: var(--bg);
   color: var(--ink);
   font-family: var(--font-body);
   font-size: var(--step-0);
@@ -74,7 +74,7 @@ html[lang='ar'] h3 {
   font-size: var(--step--1);
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--grey);
+  color: var(--body);
 }
 .sr-only {
   position: absolute;
@@ -94,7 +94,7 @@ html[lang='ar'] h3 {
   z-index: 100;
   padding: 0.6rem 1rem;
   background: var(--lime);
-  color: var(--sepia);
+  color: var(--ink);
   border-radius: var(--pill);
   transform: translateY(-200%);
 }
@@ -113,13 +113,13 @@ html[lang='ar'] h3 {
   position: relative;
   background:
     repeating-linear-gradient(135deg, transparent 0 14px, rgba(17, 17, 17, 0.045) 14px 15px),
-    var(--paper-2);
-  border: 1px solid var(--hairline);
+    #e9ebef;
+  border: 1px solid var(--line);
   border-radius: var(--radius);
   display: grid;
   place-items: end start;
   padding: var(--space-2);
-  color: var(--grey);
+  color: var(--body);
   font-family: var(--font-mono);
   font-size: var(--step--1);
   min-height: 12rem;
@@ -129,7 +129,7 @@ html[lang='ar'] h3 {
 /* ---------- Button: ink wipe. Lime fill with ink text; ink sweeps in on hover. ---------- */
 .btn {
   --btn-bg: var(--lime);
-  --btn-fg: var(--navy);
+  --btn-fg: var(--ink);
   position: relative;
   isolation: isolate;
   display: inline-flex;
@@ -139,7 +139,7 @@ html[lang='ar'] h3 {
   min-height: 48px;
   padding: 0.75rem 1.5rem;
   border-radius: var(--pill);
-  border: 1.5px solid var(--navy);
+  border: 1.5px solid var(--ink);
   background: var(--btn-bg);
   color: var(--btn-fg);
   font-family: var(--font-body);
@@ -155,14 +155,14 @@ html[lang='ar'] h3 {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: var(--ochre);
+  background: var(--panel);
   transform: scaleX(0);
   transform-origin: var(--origin-start);
   transition: transform var(--dur-ink) var(--ease-out);
 }
 .btn:hover,
 .btn:focus-visible {
-  color: var(--sepia);
+  color: var(--ink);
 }
 .btn:hover::before,
 .btn:focus-visible::before {
@@ -173,7 +173,7 @@ html[lang='ar'] h3 {
 }
 .btn--ghost:hover,
 .btn--ghost:focus-visible {
-  color: var(--paper);
+  color: var(--bg);
 }
 .btn .arrow {
   transition: transform var(--dur-ink) var(--ease-out);
@@ -223,7 +223,7 @@ html[lang='ar'] h3 {
 
 /* Marker highlight: warm ochre behind ink text (one phrase per headline) */
 mark {
-  background: linear-gradient(transparent 58%, var(--ochre) 58% 94%, transparent 94%);
+  background: linear-gradient(transparent 58%, var(--panel) 58% 94%, transparent 94%);
   color: inherit;
   padding-inline: 0.08em;
   box-decoration-break: clone;
@@ -235,7 +235,7 @@ mark {
 html.loader-on { overflow: hidden; }
 html.loader-on .loader {
   position: fixed; inset: 0; z-index: 300; display: grid; align-items: end;
-  background: var(--navy); color: #fff; cursor: pointer;
+  background: var(--ink); color: #fff; cursor: pointer;
   clip-path: inset(0 0 0 0); transition: clip-path 0.75s var(--ease-inout);
 }
 .loader.is-out { clip-path: inset(0 0 100% 0); }

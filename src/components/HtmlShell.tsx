@@ -1,20 +1,13 @@
 import type { Viewport } from 'next';
 import type { ReactNode } from 'react';
-import '@fontsource-variable/unbounded/wght.css';
 import '@fontsource-variable/space-grotesk/wght.css';
 import '@fontsource-variable/manrope/wght.css';
 import '@fontsource/dm-mono/400.css';
-import '@fontsource/anton/latin-400.css';
-import '@fontsource/instrument-serif/latin-400.css';
-import '@fontsource/instrument-serif/latin-400-italic.css';
 import '@fontsource/ibm-plex-sans-arabic/400.css';
 import '@fontsource/ibm-plex-sans-arabic/500.css';
 import '@fontsource/ibm-plex-sans-arabic/700.css';
-import '@fontsource/yellowtail/400.css';
-import '@fontsource/aref-ruqaa/400.css';
 import '@/styles/tokens.css';
 import '@/styles/base.css';
-// the old light style (src/styles/light.css) is no longer loaded: every page is in the agency style
 import '@/styles/agency/base.css';
 import '@/styles/agency/chrome.css';
 import '@/styles/agency/home.css';

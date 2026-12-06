@@ -491,8 +491,8 @@ html[lang='ar'] .lsvc-nav b { line-height: 1.35; }
   inset: 0;
   z-index: 80;
   display: grid;
-  align-content: center;
-  padding: clamp(4rem, 8vw, 6rem) clamp(1.25rem, 6vw, 6rem);
+  align-content: safe center;   /* centred when it fits; from the top (scrolling) when it doesn't */
+  padding: clamp(4.5rem, 8vw, 6rem) clamp(1.25rem, 6vw, 6rem) 2rem;
   background: var(--panel);
   overflow-y: auto;
   background-image: linear-gradient(90deg, rgb(11 15 23 / 0.045) 1px, transparent 1px), linear-gradient(rgb(11 15 23 / 0.045) 1px, transparent 1px);
@@ -520,7 +520,7 @@ html[lang='ar'] .lsvc-nav b { line-height: 1.35; }
   padding-block: 0.35em;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(1.8rem, 5.2vw, 4.4rem);
+  font-size: clamp(1.6rem, min(4.6vw, 6.2vh), 4rem);
   line-height: 1;
   letter-spacing: -0.03em;
   text-transform: uppercase;
