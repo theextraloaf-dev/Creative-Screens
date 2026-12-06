@@ -26,8 +26,8 @@ export function Hero({ locale }: { locale: Locale }) {
         </span>
         <span className="ag-hero__word" data-hero-word>{H.after}</span>
       </h1>
-      <p className="ag-lead ag-hero__sub">{H.sub}</p>
-      <div className="ag-btns ag-hero__btns">
+      <p className="ag-lead ag-hero__sub" data-reveal="up" data-delay="0.6">{H.sub}</p>
+      <div className="ag-btns ag-hero__btns" data-reveal="up" data-delay="0.7">
         <a className="ag-btn ag-btn--dark" href={`${home}#quote`}><BtnChip />{H.quote}</a>
         <a className="ag-btn" href={hrefFor('services', locale)}>{H.services}</a>
       </div>

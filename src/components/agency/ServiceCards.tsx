@@ -18,7 +18,7 @@ export function ServiceCards({ locale, head = true, id = 'services' }: { locale:
         {m.services.items.map((s, i) => {
           const cover = serviceCover[s.slug];
           return (
-            <li key={s.slug} className="ag-card">
+            <li key={s.slug} className="ag-card" data-reveal="up" data-delay={(i % 3) * 0.1}>
               <a href={`${base}${s.slug}/`} className="ag-card__link">
                 <span className="ag-card__n ltr" aria-hidden="true">{pad(i + 1)}</span>
                 {cover && (

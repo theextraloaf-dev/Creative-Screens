@@ -19,7 +19,7 @@ export function SectionHead({ id, label, title, lead, split = false, center = fa
   id: string; label: string; title: ReactNode; lead?: string; split?: boolean; center?: boolean; as?: 'h1' | 'h2'; children?: ReactNode;
 }) {
   return (
-    <div className={`ag-head${split ? ' ag-head--split' : ''}${center ? ' ag-head--center' : ''}`}>
+    <div className={`ag-head${split ? ' ag-head--split' : ''}${center ? ' ag-head--center' : ''}`} data-reveal="up">
       <div>
         <p className="ag-label">{label}</p>
         <T id={id} className="ag-h2">{title}</T>

@@ -9,11 +9,11 @@ export function Compare({ locale, id = 'why' }: { locale: Locale; id?: string })
     <section className="ag-compare ag-panel" aria-labelledby={`${id}-t`}>
       <SectionHead id={`${id}-t`} label={C.label} title={C.title} center />
       <div className="ag-compare__cols">
-        <div className="ag-compare__col">
+        <div className="ag-compare__col" data-reveal="up">
           <h3 className="ag-compare__h">{C.them}</h3>
           <ul>{C.rows.map((r) => <li key={r.them}><span className="ag-compare__x" aria-hidden="true">×</span>{r.them}</li>)}</ul>
         </div>
-        <div className="ag-compare__col is-us">
+        <div className="ag-compare__col is-us" data-reveal="up" data-delay="0.12">
           <h3 className="ag-compare__h">{C.us}</h3>
           <ul>{C.rows.map((r) => <li key={r.us}><span className="ag-compare__ok" aria-hidden="true">✓</span>{r.us}</li>)}</ul>
         </div>

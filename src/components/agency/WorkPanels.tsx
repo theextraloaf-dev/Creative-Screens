@@ -16,7 +16,7 @@ export function WorkPanels({ locale, count = 3, id = 'work' }: { locale: Locale;
       </SectionHead>
       <ol className="ag-cases">
         {jobs.slice(0, count).map((j, i) => (
-          <li key={j.slug} className="ag-case">
+          <li key={j.slug} className="ag-case" data-reveal="up">
             <button type="button" className="ag-case__pic" data-see={j.slug} aria-label={`${L.see}: ${j[locale].title}`}>
               <img src={j.photos[0]} alt="" loading="lazy" decoding="async" width={1280} height={800} />
               {j.sample && <span className="ag-sample">{L.sample}</span>}

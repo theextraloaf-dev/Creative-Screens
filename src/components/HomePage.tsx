@@ -22,6 +22,9 @@ import { WorkPanels } from './agency/WorkPanels';
 export function HomePage({ locale, routeKey = 'home' }: { locale: Locale; routeKey?: 'home' | 'preview' }) {
   return (
     <Shell locale={locale} routeKey={routeKey}>
+      {/* first visit only: the inline check runs before paint so a returning visitor never sees the loader flash */}
+      <script dangerouslySetInnerHTML={{ __html: "try{localStorage.getItem('cs-agency-loader')&&document.documentElement.classList.add('ag-seen')}catch(e){}" }} />
+      <div className="ag-load" data-agency-load aria-hidden="true"><i /><i /><i /><i /><i /><i /><b /></div>
       <AgencyPage locale={locale}>
         <Hero locale={locale} />
         <TrustedBy locale={locale} />

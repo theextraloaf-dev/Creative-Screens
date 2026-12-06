@@ -30,3 +30,42 @@
   .ag-topbar { font-size: 0.64rem; letter-spacing: 0.04em; }
   .ag-topbar__mark { display: none; }
 }
+
+/* ---------- the first-visit loader: six ink bars (the last one lime) that lift away one after another.
+   Pure CSS, so it can never hold the page: it is gone within 1.6 s. Only with motion, only on a first visit
+   (HomePage's pre-paint script sets html.ag-seen for a return visit; src/scripts/agency/index.js remembers it). */
+.ag-load { display: none; }
+html.motion:not(.ag-seen) .ag-load {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  pointer-events: none;
+  animation: ag-load-gone 0s 1.6s forwards;
+}
+.ag-load i {
+  background: var(--ink);
+  animation: ag-load-lift 0.6s var(--ease-inout) forwards;
+}
+.ag-load i:nth-child(1) { animation-delay: 0.35s; }
+.ag-load i:nth-child(2) { animation-delay: 0.45s; }
+.ag-load i:nth-child(3) { animation-delay: 0.55s; }
+.ag-load i:nth-child(4) { animation-delay: 0.65s; }
+.ag-load i:nth-child(5) { animation-delay: 0.75s; }
+.ag-load i:nth-child(6) { animation-delay: 0.85s; background: var(--lime); }
+.ag-load b {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: min(60vw, 28rem);
+  height: auto;
+  aspect-ratio: 997 / 66;
+  translate: -50% -50%;
+  background: var(--lime);
+  -webkit-mask: url('/img/logo-wordmark.svg') no-repeat center / contain;
+  mask: url('/img/logo-wordmark.svg') no-repeat center / contain;
+  animation: ag-load-word 0.35s 0.3s forwards;
+}
+@keyframes ag-load-lift { to { transform: translateY(-101%); } }
+@keyframes ag-load-word { to { opacity: 0; } }
+@keyframes ag-load-gone { to { visibility: hidden; } }

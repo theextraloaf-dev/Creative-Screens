@@ -8,7 +8,7 @@ export function Film({ locale, id = 'film' }: { locale: Locale; id?: string }) {
   return (
     <section className="ag-film ag-panel" aria-labelledby={`${id}-t`}>
       <SectionHead id={`${id}-t`} label={L.filmBold} title={L.filmTitle} lead={L.filmLead} split />
-      <figure className="ag-film__frame">
+      <figure className="ag-film__frame" data-reveal="up">
         <picture>
           <source media="(max-aspect-ratio: 4/5)" srcSet="/video/workshop-tall-poster.webp" width={720} height={1280} />
           <img src="/video/workshop-poster.webp" alt="" width={1920} height={1080} loading="lazy" decoding="async" />

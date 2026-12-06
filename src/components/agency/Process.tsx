@@ -12,7 +12,7 @@ export function Process({ locale, id = 'process' }: { locale: Locale; id?: strin
       </SectionHead>
       <ol className="ag-steps">
         {m.sub.steps.map((s, i) => (
-          <li key={s.h} className="ag-step">
+          <li key={s.h} className="ag-step" data-reveal="up" data-delay={i * 0.1}>
             <span className="ag-step__n ltr">//0{i + 1}</span>
             <h3 className="ag-h3">{s.h}</h3>
             <p>{s.p}</p>

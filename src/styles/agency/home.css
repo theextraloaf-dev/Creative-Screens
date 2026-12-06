@@ -707,3 +707,16 @@ html:not(.motion) .ag-ticker__set { flex-wrap: wrap; row-gap: 0.4rem; }
 /* Arabic: no uppercase or tracking (tokens.css), a little more air in the display lines */
 html[lang='ar'] .ag-ticker li,
 html[lang='ar'] .ag-card__n { line-height: 1.2; }
+
+/* the ticker stands still while it is off screen (src/scripts/agency/index.js) */
+.ag-ticker.is-off .ag-ticker__row { animation-play-state: paused; }
+
+/* the hero words rise into place once the loader has lifted (CSS only, so they are never left hidden) */
+@media (prefers-reduced-motion: no-preference) {
+  html.motion .ag-hero__word,
+  html.motion .ag-hero__tile { animation: ag-rise 0.9s var(--ease-out) both; }
+  html.motion:not(.ag-seen) .ag-hero__word { animation-delay: 1.05s; }
+  html.motion:not(.ag-seen) .ag-hero__tile { animation-delay: 1.2s; }
+  html.motion.ag-seen .ag-hero__tile { animation-delay: 0.12s; }
+}
+@keyframes ag-rise { from { opacity: 0; translate: 0 40px; } }

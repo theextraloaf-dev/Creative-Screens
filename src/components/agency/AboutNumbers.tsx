@@ -10,14 +10,14 @@ export function AboutNumbers({ locale, link = true, id = 'ag-about' }: { locale:
   return (
     <section className="ag-about ag-panel" aria-labelledby={`${id}-t`}>
       <p className="ag-label">{H.about.label}</p>
-      <h2 id={`${id}-t`} className="ag-about__statement">{m.pages.about.intro[0]}</h2>
+      <h2 id={`${id}-t`} className="ag-about__statement" data-reveal="up">{m.pages.about.intro[0]}</h2>
       {link && <a className="ag-about__more" href={hrefFor('about', locale)}>{H.about.more} <span aria-hidden="true">→</span></a>}
       <div className="ag-about__grid">
         <div className="ag-about__numbers">
           <p className="ag-about__lead">{H.about.numbersLead}</p>
           <ul className="ag-stats">
             {stats.map((s) => (
-              <li key={s.key} className="ag-stat">
+              <li key={s.key} className="ag-stat" data-reveal="up">
                 <span className="ag-stat__mark" aria-hidden="true" />
                 <p className="ag-stat__n ltr"><b data-count={s.value}>{formatCount(s.value, locale)}</b>{s.suffix}</p>
                 <p className="ag-stat__l">{H.stats[s.key]}</p>
@@ -25,7 +25,7 @@ export function AboutNumbers({ locale, link = true, id = 'ag-about' }: { locale:
             ))}
           </ul>
         </div>
-        <figure className="ag-about__pic">
+        <figure className="ag-about__pic" data-clip>
           <img src="/services/cover-print-stationery.webp" alt="" width={800} height={1000} loading="lazy" decoding="async" />
         </figure>
       </div>

@@ -12,7 +12,7 @@ export function FaqList({ locale, id = 'faq' }: { locale: Locale; id?: string })
       <SectionHead id={`${id}-t`} label={m.home.faqLabel} title={S.faqTitle} split>
         <span className="ag-sample">{S.faqSample}</span>
       </SectionHead>
-      <div className="ag-faq__list">
+      <div className="ag-faq__list" data-reveal="up">
         {S.faq.map((f, i) => (
           <details key={f.q} className="ag-faq__item" name={`${id}-q`}>
             <summary>
