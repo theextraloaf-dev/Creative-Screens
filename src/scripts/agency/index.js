@@ -1,8 +1,10 @@
-/* The agency homepage's motion (loaded lazily by motion.js when [data-agency] is on the page, so only when motion
-   is allowed: with reduced motion or no JS the page is already in its final state). Scroll reveals and count-ups
-   are motion.js's own ([data-reveal], [data-count]); this adds what is particular to the homepage:
-   the first-visit bar loader, the hero tile's cross-fade and clip, the workshop film, the road across Oman, and
-   pausing the ticker while it is off screen. */
+/* The agency pages' motion (loaded lazily by motion.js when [data-agency] is on the page, so only when motion is
+   allowed: with reduced motion or no JS the page is already in its final state). Plain scroll reveals and count-ups
+   are motion.js's own ([data-reveal], [data-count]); this adds the agency style's own: the first-visit bar loader,
+   titles that rise letter by letter (word by word in Arabic, whose letters must stay joined), counters that roll
+   their digits, the hero tile's cross-fade and clip, the films and clips, the road across Oman, and the values band
+   that drifts with the scroll and rests while off screen. */
+import { SplitText } from 'gsap/SplitText';
 
 const LOADER_KEY = 'cs-agency-loader';
 
@@ -73,6 +75,77 @@ function clips() {
   return () => undo.forEach((u) => u());
 }
 
+/** The titles that rise letter by letter. Kept in one list with the CSS that hides them until they are split
+    (pages.css, TITLES), so a title is never hidden without being animated. */
+const TITLES = '.ag-head .ag-h2, .lsection-title, .ag-page-head__title, .ag-close__title, .ag-contact__title';
+
+function titles({ gsap }) {
+  const els = [...document.querySelectorAll(TITLES)];
+  if (!els.length) return () => {};
+  const arabic = document.documentElement.lang === 'ar';
+  const splits = [];
+  const tweens = [];
+  (document.fonts?.ready ?? Promise.resolve()).then(() => {
+    els.forEach((el) => {
+      const split = SplitText.create(el, arabic
+        ? { type: 'words', wordsClass: 'ag-w' }
+        : { type: 'words,chars', wordsClass: 'ag-w', charsClass: 'ag-ch' });
+      splits.push(split);
+      const parts = arabic ? split.words : split.chars;
+      tweens.push(gsap.from(parts, {
+        opacity: 0,
+        yPercent: arabic ? 40 : 70,
+        rotateX: arabic ? 0 : -75,
+        transformPerspective: 500,
+        transformOrigin: '50% 100%',
+        duration: arabic ? 0.7 : 0.75,
+        ease: 'power3.out',
+        stagger: arabic ? 0.06 : Math.min(0.022, 0.6 / parts.length),
+        scrollTrigger: { trigger: el, start: 'top 88%', once: true },
+      }));
+      el.classList.add('is-split');
+    });
+  });
+  return () => { tweens.forEach((t) => t.kill()); splits.forEach((sp) => sp.revert()); els.forEach((el) => el.classList.remove('is-split')); };
+}
+
+/** Counters that roll their digits into place (odometer style). The final figure stays in the HTML (and, once
+    rolled, in a visually hidden copy); the rolling digits are decoration. */
+function rolls({ gsap }) {
+  const els = [...document.querySelectorAll('[data-roll]')];
+  const tweens = [];
+  els.forEach((el) => {
+    const text = el.textContent;
+    // screen readers hear the figure once (the hidden copy); the rolling digits are hidden from them
+    el.replaceChildren(Object.assign(document.createElement('span'), { textContent: text, className: 'sr-only' }));
+    let k = 0;
+    for (const ch of text) {
+      if (!/[0-9]/.test(ch)) {
+        const mark = Object.assign(document.createElement('span'), { textContent: ch, className: 'ag-roll__mark' });
+        mark.setAttribute('aria-hidden', 'true');
+        el.append(mark);
+        continue;
+      }
+      const cell = Object.assign(document.createElement('span'), { className: 'ag-roll' });
+      const strip = Object.assign(document.createElement('span'), { className: 'ag-roll__strip' });
+      // two runs of 0-9: every digit turns over at least once before it settles
+      for (let n = 0; n < 20; n++) strip.append(Object.assign(document.createElement('span'), { textContent: String(n % 10) }));
+      cell.append(strip);
+      cell.setAttribute('aria-hidden', 'true');
+      el.append(cell);
+      const d = Number(ch);
+      tweens.push(gsap.fromTo(strip, { yPercent: 0 }, {
+        yPercent: -((10 + d) / 20) * 100,
+        duration: 1.4 + k * 0.15,
+        ease: 'power3.out',
+        scrollTrigger: { trigger: el, start: 'top 92%', once: true },
+      }));
+      k++;
+    }
+  });
+  return () => tweens.forEach((t) => t.kill());
+}
+
 /** Across Oman: the road draws from the workshop as the section scrolls through, and each town lights up when the
     road reaches it. */
 function road({ gsap, ScrollTrigger }) {
@@ -99,17 +172,26 @@ function road({ gsap, ScrollTrigger }) {
   return () => st.kill();
 }
 
-/** The ticker rows are CSS animations; pause them while the band is off screen. */
-function ticker() {
+/** The values band: its rows run on their own (CSS) and drift further, in opposite directions, as the page scrolls
+    past; they rest while the band is off screen. */
+function ticker({ ScrollTrigger }) {
   const band = document.querySelector('.ag-ticker');
   if (!band) return () => {};
+  const rows = [...band.querySelectorAll('[data-ticker]')];
   const io = new IntersectionObserver(([e]) => band.classList.toggle('is-off', !e.isIntersecting));
   io.observe(band);
-  return () => io.disconnect();
+  const st = ScrollTrigger.create({
+    trigger: band,
+    start: 'top bottom',
+    end: 'bottom top',
+    scrub: 0.4,
+    onUpdate: ({ progress }) => rows.forEach((r) => r.style.setProperty('--shift', `${((progress - 0.5) * 240 * Number(r.dataset.dir || 1)).toFixed(1)}px`)),
+  });
+  return () => { io.disconnect(); st.kill(); };
 }
 
 export function initAgency({ gsap, ScrollTrigger }) {
   rememberLoader();
-  const undo = [heroTile(), film(), clips(), road({ gsap, ScrollTrigger }), ticker()];
+  const undo = [titles({ gsap }), rolls({ gsap }), heroTile(), film(), clips(), road({ gsap, ScrollTrigger }), ticker({ ScrollTrigger })];
   return () => undo.forEach((u) => u());
 }

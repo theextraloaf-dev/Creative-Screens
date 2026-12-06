@@ -76,7 +76,7 @@ function init() {
   });
 
   /* ---------- Count-up: the final number is in the HTML, so it reads without JS ---------- */
-  document.querySelectorAll('[data-count]').forEach((el) => {
+  document.querySelectorAll('[data-count]:not([data-roll])').forEach((el) => {   // [data-roll]: the agency's rolling digits
     const end = Number(el.dataset.count);
     const state = { v: 0 };
     // a figure written with a thousands comma in the HTML (10,000) keeps it while counting

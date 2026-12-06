@@ -7,6 +7,7 @@ import { jobs } from '@/data/jobs';
 import { hrefFor, messages, type Locale } from '@/i18n';
 import { ClosingPanel, Ground, JobsDialog, LightPage, PageHead } from './light/parts';
 import { WorksGrid } from './light/WorksGrid';
+import { Ticker } from './agency/Ticker';
 import { cardLabels } from './light/JobCard';
 import { Shell } from './Shell';
 
@@ -24,6 +25,7 @@ export function WorkPage({ locale }: { locale: Locale }) {
           <WorksGrid locale={locale} services={m.services.items.map((s) => ({ slug: s.slug, name: s.name }))}
             labels={{ ...cardLabels(m), filterLabel: S.filterLabel, all: S.all }} />
         </Ground>
+        <Ticker locale={locale} />
         <ClosingPanel locale={locale} from="ochre" seed={43} lines={S.workClose.lines} cta={S.workClose.cta} href={`${hrefFor('home', locale)}#quote`} />
       </LightPage>
       <JobsDialog locale={locale} />

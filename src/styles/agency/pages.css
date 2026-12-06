@@ -625,3 +625,116 @@ html[lang='ar'] .lbox__title { line-height: 1.35; }
 /* catalogue pieces are shot on white: their tiles are white too */
 :is(.ag-tiles__tile, .lsvcs__art, .lproduct__art, .lwork.is-object .lwork__media, .ljob__main):has(img.is-object),
 .ag-tiles__tile.is-object { background: var(--panel); }
+
+/* ---------------------------------------------------------------- motion: titles, rolling digits, the values band
+   (src/scripts/agency/index.js). Only while motion runs: no JS or reduced motion shows everything as it is. */
+/* a title waits, hidden, until it is split into letters; if the script never comes it shows anyway after 2.5 s.
+   Keep this list in step with TITLES in the script. */
+html.motion :is(.ag-head .ag-h2, .lsection-title, .ag-page-head__title, .ag-close__title, .ag-contact__title):not(.is-split) {
+  visibility: hidden;
+  animation: ag-unhide 0s 2.5s forwards;
+}
+@keyframes ag-unhide { to { visibility: visible; } }
+.ag-w { white-space: nowrap; }   /* a word's letters never wrap apart */
+.ag-ch { will-change: transform, opacity; }
+
+.ag-roll {
+  display: inline-block;
+  height: 1em;
+  overflow: hidden;
+  vertical-align: top;
+  line-height: 1;
+}
+.ag-roll__strip { display: block; }
+.ag-roll__strip span { display: block; height: 1em; line-height: 1; }
+.ag-roll__mark { display: inline-block; line-height: 1; }
+
+.ag-ticker__row { translate: var(--shift, 0px) 0; }
+
+/* ---------------------------------------------------------------- back to top: a ring that fills as the page is read */
+.ag-totop {
+  position: fixed;
+  inset-inline-end: 1.25rem;
+  inset-block-end: calc(1.25rem + 56px + 0.75rem);   /* above the WhatsApp button */
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--panel);
+  color: var(--ink);
+  box-shadow: 0 12px 30px -14px rgb(11 15 23 / 0.45);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity var(--dur-fast), transform var(--dur-fast) var(--ease-out), visibility 0s var(--dur-fast);
+}
+.ag-totop.is-on { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+.ag-totop:hover { transform: translateY(-2px); }
+.ag-totop svg { grid-area: 1 / 1; }
+.ag-totop__ring { width: 100%; height: 100%; transform: rotate(-90deg); }
+.ag-totop__ring circle { fill: none; stroke-width: 2.5; }
+.ag-totop__track { stroke: var(--line); }
+.ag-totop__fill {
+  stroke: var(--ink);
+  stroke-dasharray: 1;
+  stroke-dashoffset: calc(1 - var(--p, 0));
+}
+.ag-totop__arrow { width: 18px; height: 18px; }
+@media (max-width: 899px) {
+  .ag-totop { width: 48px; height: 48px; inset-inline-end: 1rem; inset-block-end: calc(76px + env(safe-area-inset-bottom)); }
+}
+
+/* ---------------------------------------------------------------- selected work as a slider (homepage) */
+.ag-slider__track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 100%;
+  gap: clamp(1rem, 2vw, 1.5rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.ag-slider__track::-webkit-scrollbar { display: none; }
+@media (min-width: 900px) { .ag-slider__track { grid-auto-columns: 88%; } }
+.ag-slider__track > li { scroll-snap-align: start; }
+.ag-slider__track:focus-visible { outline-offset: 6px; }
+.ag-slider__nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-block-start: clamp(1.25rem, 2.5vw, 2rem);
+}
+.ag-slider__count { margin: 0; font-family: var(--font-mono); font-size: 0.85rem; color: var(--body); }
+.ag-slider__count b { color: var(--ink); font-weight: 400; }
+.ag-slider__bar { flex: 1; height: 2px; background: var(--line); overflow: hidden; }
+.ag-slider__bar i {
+  display: block;
+  height: 100%;
+  width: 100%;
+  background: var(--ink);
+  transform-origin: var(--origin-start);
+  transform: scaleX(var(--p, 0.2));
+  transition: transform 0.4s var(--ease-out);
+}
+.ag-round {
+  display: grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background var(--dur-fast), color var(--dur-fast), border-color var(--dur-fast), opacity var(--dur-fast);
+}
+.ag-round:hover:not(:disabled) { background: var(--ink); border-color: var(--ink); color: #fff; }
+.ag-round:disabled { opacity: 0.35; cursor: default; }
+[dir='rtl'] .ag-round span { display: inline-block; transform: scaleX(-1); }

@@ -19,7 +19,7 @@ export function AboutNumbers({ locale, link = true, id = 'ag-about' }: { locale:
             {stats.map((s) => (
               <li key={s.key} className="ag-stat" data-reveal="up">
                 <span className="ag-stat__mark" aria-hidden="true" />
-                <p className="ag-stat__n ltr"><b data-count={s.value}>{formatCount(s.value, locale)}</b>{s.suffix}</p>
+                <p className="ag-stat__n ltr"><b data-roll data-count={s.value}>{formatCount(s.value, locale)}</b>{s.suffix}</p>
                 <p className="ag-stat__l">{H.stats[s.key]}</p>
               </li>
             ))}
