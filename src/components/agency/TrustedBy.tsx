@@ -4,8 +4,9 @@ import { messages, type Locale } from '@/i18n';
 import { beltRow } from '@/lib/clients';
 import { ClientsToggle } from '../light/ClientsToggle';
 
-/* "Trusted by": the 26 real client logos rolling in one endless row, greyscale until hovered or focused, with a
-   pause button. Without motion it is a static, wrapped row of the clients once. Data: src/data/clients.ts. */
+/* "Trusted by": one strip across the screen, a label cell ("// Trusted by brands across Oman", with the pause
+   button) and the 26 real client logos rolling past in hairline cells, greyscale until hovered. Without motion
+   it is a static, wrapped row of the clients once. Data: src/data/clients.ts. */
 export function TrustedBy({ locale, id = 'ag-trusted' }: { locale: Locale; id?: string }) {
   const m = messages(locale);
   const row = beltRow(clients, 26);
@@ -18,8 +19,8 @@ export function TrustedBy({ locale, id = 'ag-trusted' }: { locale: Locale; id?: 
   ));
   return (
     <section className="ag-trusted ag-panel ag-panel--flush" data-marquee aria-labelledby={`${id}-t`}>
-      <div className="ag-trusted__head">
-        <h2 id={`${id}-t`} className="ag-label">{m.home.trusted}</h2>
+      <div className="ag-trusted__label">
+        <h2 id={`${id}-t`} className="ag-trusted__t"><span aria-hidden="true">//</span>{m.home.trusted}</h2>
         <ClientsToggle pause={m.light.clientsPause} play={m.light.clientsPlay} />
       </div>
       <div className="ag-marquee" style={{ '--n': row.length } as CSSProperties}>

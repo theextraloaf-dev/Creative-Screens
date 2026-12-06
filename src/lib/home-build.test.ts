@@ -14,6 +14,8 @@ for (const page of ['out/index.html', 'out/ar/index.html']) {
     assert.ok(html.includes('id="quote"'), 'quote form');
     assert.ok(html.includes('/clients/lulu.webp'), 'real client logos');
     assert.ok(!html.includes('1,200'), 'no placeholder numbers');
+    const why = html.indexOf('id="why-t"'), trusted = html.indexOf('id="ag-trusted-t"');
+    assert.ok(why > 0 && trusted > why, 'the client logos come after "Why choose Creative Screens"');
   });
 }
 

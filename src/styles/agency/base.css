@@ -6,23 +6,22 @@ body {
   color: var(--body);
 }
 
-/* ---------- frame: a centred column with two full-height hairlines ---------- */
+/* ---------- frame: the whole width of the screen. The panels run edge to edge; their content keeps to a
+   1560px column on very wide screens (--ag-pad grows to centre it). The header and footer use the same gutter. ---------- */
+:root {
+  --ag-max: 1560px;
+  --ag-pad: max(clamp(1rem, 3.2vw, 2.5rem), calc((100vw - var(--ag-max)) / 2));
+}
 .ag-frame {
-  --ag-max: 1320px;
-  --ag-pad: clamp(1rem, 3.2vw, 2.5rem);
   position: relative;
-  max-width: calc(var(--ag-max) + 2px);
-  margin-inline: auto;
-  border-inline: 1px solid var(--line);
   background: var(--bg);
-  /* the panels' corner squares sit 4px outside them: on a phone that would push past the screen edge */
   overflow-x: clip;
 }
 .ag-wrap {
   padding-inline: var(--ag-pad, clamp(1rem, 3.2vw, 2.5rem));
 }
 
-/* ---------- panels: white blocks separated by hairlines, with small ink squares on their corners ---------- */
+/* ---------- panels: full-width white blocks separated by grey gaps and hairlines ---------- */
 .ag-panel {
   position: relative;
   background: var(--panel);
@@ -36,26 +35,12 @@ body {
 .ag-gap {
   height: clamp(0.75rem, 1.6vw, 1.25rem);
 }
-.ag-panel::before,
-.ag-panel::after {
-  content: '';
-  position: absolute;
-  inset-block-start: -4px;
-  width: 7px;
-  height: 7px;
-  background: var(--ink);
-  z-index: 2;
-}
-.ag-panel::before { inset-inline-start: -4px; }
-.ag-panel::after { inset-inline-end: -4px; }
 .ag-panel--flush { padding: 0; }
 .ag-panel--dark {
   background: var(--ink);
   color: rgba(255, 255, 255, 0.72);
   border-color: var(--ink);
 }
-.ag-panel--dark::before,
-.ag-panel--dark::after { background: var(--lime); }
 .ag-panel--dark :is(h1, h2, h3, .ag-h1, .ag-h2, .ag-h3) { color: #fff; }
 
 /* ---------- type ---------- */

@@ -27,8 +27,18 @@ test('the page-head title is never hidden waiting for the script; the script and
   assert.match(pages, /html\.motion \.ag-page-head__title \.ag-line\s*\{[^}]*animation:\s*ag-rise/, 'it rises in CSS instead');
 });
 
-test('lime is never a thin line on the white cards', () => {
-  const makes = rule(home, '.ag-card__makes') ?? '';
+test('lime is never a thin line on the white service columns (only over their photo, once open)', () => {
+  const makes = rule(home, '.ag-svc__makes') ?? '';
   assert.ok(makes.length > 0);
   assert.ok(!makes.includes('var(--lime)'), makes);
+});
+
+test('the site fills the screen: no centred column, no side border', () => {
+  const base = fs.readFileSync('src/styles/agency/base.css', 'utf8');
+  const frame = rule(base, '.ag-frame') ?? '';
+  assert.ok(frame.length > 0);
+  assert.ok(!/max-width|border-inline/.test(frame), frame);
+  for (const f of ['src/components/Header.css', 'src/components/Footer.css']) {
+    assert.ok(!/max-width:\s*1322px/.test(fs.readFileSync(f, 'utf8')), `${f} still caps the width`);
+  }
 });

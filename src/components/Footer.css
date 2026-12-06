@@ -1,14 +1,12 @@
-/* The footer: a dark ink panel inside the frame, with the wordmark across the whole width at the foot.
+/* The footer: a full-width dark ink panel, with the wordmark across the whole width at the foot.
    Agency-grid style: docs/superpowers/specs/2026-12-06-agency-grid-restyle-design.md */
 .ftr {
   padding-inline: 0;
 }
 .ftr__inner {
   position: relative;
-  max-width: 1322px;
-  margin-inline: auto;
   margin-block-start: clamp(0.75rem, 1.6vw, 1.25rem);
-  padding: clamp(3rem, 6vw, 5rem) clamp(1rem, 3.2vw, 2.5rem) clamp(1.25rem, 2vw, 2rem);
+  padding: clamp(3rem, 6vw, 5rem) var(--ag-pad) clamp(1.25rem, 2vw, 2rem);
   background: var(--ink);
   color: rgb(255 255 255 / 0.66);
   overflow: hidden;

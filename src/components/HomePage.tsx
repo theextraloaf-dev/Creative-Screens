@@ -29,7 +29,6 @@ export function HomePage({ locale, routeKey = 'home' }: { locale: Locale; routeK
       <div className="ag-load" data-agency-load aria-hidden="true"><i /><i /><i /><i /><i /><i /><b /></div>
       <AgencyPage locale={locale}>
         <Hero locale={locale} />
-        <TrustedBy locale={locale} />
         <AboutNumbers locale={locale} />
         <VisionMission locale={locale} />
         <ServiceCards locale={locale} />
@@ -39,6 +38,7 @@ export function HomePage({ locale, routeKey = 'home' }: { locale: Locale; routeK
         <Process locale={locale} />
         <Ticker locale={locale} />
         <Compare locale={locale} />
+        <TrustedBy locale={locale} />
         <FaqList locale={locale} />
         <Contact locale={locale} />
       </AgencyPage>

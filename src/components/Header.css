@@ -1,4 +1,4 @@
-/* The header: a white bar inside the page frame that sticks to the top once the top bar has scrolled away.
+/* The header: a full-width white bar that sticks to the top once the top bar has scrolled away.
    Logo at the start, nav in the middle, language + quote pill at the end; phones get a full-screen white menu.
    Agency-grid style: docs/superpowers/specs/2026-12-06-agency-grid-restyle-design.md */
 .hdr {
@@ -8,18 +8,15 @@
   --hdr-h: 68px;
 }
 .hdr__bar {
-  max-width: 1322px;
   height: var(--hdr-h);
-  margin-inline: auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding-inline: clamp(1rem, 3.2vw, 2.5rem);
+  padding-inline: var(--ag-pad);
   background: rgb(255 255 255 / 0.94);
   color: var(--ink);
-  border: 1px solid var(--line);
-  border-block-start: 0;
+  border-block-end: 1px solid var(--line);
   backdrop-filter: blur(10px);
 }
 .hdr__logo {

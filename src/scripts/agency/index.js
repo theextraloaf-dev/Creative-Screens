@@ -1,8 +1,9 @@
 /* The agency pages' motion (loaded lazily by motion.js when [data-agency] is on the page, so only when motion is
    allowed: with reduced motion or no JS the page is already in its final state). Plain scroll reveals and count-ups
-   are motion.js's own ([data-reveal], [data-count]); this adds the agency style's own: titles that rise letter by letter (word by word in Arabic, whose letters must stay joined), counters that roll
-   their digits, the hero tile's cross-fade and clip, the films and clips, the road across Oman, and the values band
-   that drifts with the scroll and rests while off screen. */
+   are motion.js's own ([data-reveal], [data-count]); this adds the agency style's own: titles that rise letter by
+   letter (word by word in Arabic, whose letters must stay joined), counters that roll their digits, the hero tile's
+   cross-fade and clip, the films and clips, the road across Oman, the service columns opening on touch screens, and
+   the values band that drifts with the scroll and rests while off screen. */
 import { SplitText } from 'gsap/SplitText';
 
 /** Plays a muted clip only while it is on screen; nothing loads until it is near. */
@@ -160,6 +161,15 @@ function road({ gsap, ScrollTrigger }) {
   return () => st.kill();
 }
 
+/** Touch screens have no hover: a service column lifts its white cover while it sits in the middle of the screen. */
+function servicePeek() {
+  const items = [...document.querySelectorAll('[data-svc]')];
+  if (!items.length || !matchMedia('(hover: none)').matches) return () => {};
+  const io = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle('is-open', e.isIntersecting)), { rootMargin: '-42% 0px -42% 0px' });
+  items.forEach((el) => io.observe(el));
+  return () => { io.disconnect(); items.forEach((el) => el.classList.remove('is-open')); };
+}
+
 /** The values band: its rows run on their own (CSS) and drift further, in opposite directions, as the page scrolls
     past; they rest while the band is off screen. */
 function ticker({ ScrollTrigger }) {
@@ -179,6 +189,6 @@ function ticker({ ScrollTrigger }) {
 }
 
 export function initAgency({ gsap, ScrollTrigger }) {
-  const undo = [titles({ gsap }), rolls({ gsap }), heroTile(), film(), clips(), road({ gsap, ScrollTrigger }), ticker({ ScrollTrigger })];
+  const undo = [titles({ gsap }), rolls({ gsap }), heroTile(), film(), clips(), road({ gsap, ScrollTrigger }), ticker({ ScrollTrigger }), servicePeek()];
   return () => undo.forEach((u) => u());
 }
