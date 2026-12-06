@@ -24,7 +24,7 @@ export function Kicker({ script, bold, before }: { script?: string; bold?: strin
 export function Giant({ lines, as: Tag = 'h2', id, className = '' }: { lines: string[]; as?: 'h1' | 'h2'; id?: string; className?: string }) {
   return (
     <Tag id={id} className={`ag-h2 ${className}`}>
-      {lines.map((l, i) => <span key={l} className={`ag-line${i > 0 ? ' is-soft' : ''}`}>{l}</span>)}
+      {lines.map((l, i) => <Fragment key={l}>{i > 0 && ' '}<span className={`ag-line${i > 0 ? ' is-soft' : ''}`}>{l}</span></Fragment>)}
     </Tag>
   );
 }
@@ -166,9 +166,12 @@ export function PageHead({ locale, id, trail, script, bold, lines, count, lead, 
           {(script || bold) && <Kicker script={script} bold={bold} />}
           <h1 id={id} className={`ag-h1 ag-page-head__title${long ? ' is-long' : ''}`}>
             {lines.map((l, i) => (
-              <span key={l} className={`ag-line${i > 0 ? ' is-soft' : ''}`}>
-                {l}{count && i === lines.length - 1 && <sup className="ag-page-head__count ltr">{count}</sup>}
-              </span>
+              <Fragment key={l}>
+                {i > 0 && ' '}
+                <span className={`ag-line${i > 0 ? ' is-soft' : ''}`}>
+                  {l}{count && i === lines.length - 1 && <sup className="ag-page-head__count ltr">{` ${count}`}</sup>}
+                </span>
+              </Fragment>
             ))}
           </h1>
         </div>

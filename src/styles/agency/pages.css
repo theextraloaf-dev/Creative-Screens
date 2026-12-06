@@ -630,11 +630,16 @@ html[lang='ar'] .lbox__title { line-height: 1.35; }
    (src/scripts/agency/index.js). Only while motion runs: no JS or reduced motion shows everything as it is. */
 /* a title waits, hidden, until it is split into letters; if the script never comes it shows anyway after 2.5 s.
    Keep this list in step with TITLES in the script. */
-html.motion :is(.ag-head .ag-h2, .lsection-title, .ag-page-head__title, .ag-close__title, .ag-contact__title):not(.is-split) {
+html.motion :is(.ag-head .ag-h2, .lsection-title, .ag-close__title, .ag-contact__title):not(.is-split) {
   visibility: hidden;
   animation: ag-unhide 0s 2.5s forwards;
 }
 @keyframes ag-unhide { to { visibility: visible; } }
+/* the page head's title is on the first screen: it never waits for the script, its lines rise in CSS */
+@media (prefers-reduced-motion: no-preference) {
+  html.motion .ag-page-head__title .ag-line { animation: ag-rise 0.9s var(--ease-out) both; }
+  html.motion .ag-page-head__title .ag-line + .ag-line { animation-delay: 0.12s; }
+}
 .ag-w { white-space: nowrap; }   /* a word's letters never wrap apart */
 .ag-ch { will-change: transform, opacity; }
 

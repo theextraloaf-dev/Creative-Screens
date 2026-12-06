@@ -33,7 +33,7 @@
 
 /* ---------- the first-visit loader: six ink bars (the last one lime) that lift away one after another.
    Pure CSS, so it can never hold the page: it is gone within 1.6 s. Only with motion, only on a first visit
-   (HomePage's pre-paint script sets html.ag-seen for a return visit; src/scripts/agency/index.js remembers it). */
+   (HomePage's pre-paint script sets html.ag-seen for a return visit; the same script remembers the first). */
 .ag-load { display: none; }
 html.motion:not(.ag-seen) .ag-load {
   position: fixed;

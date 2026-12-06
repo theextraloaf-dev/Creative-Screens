@@ -1,22 +1,9 @@
 /* The agency pages' motion (loaded lazily by motion.js when [data-agency] is on the page, so only when motion is
    allowed: with reduced motion or no JS the page is already in its final state). Plain scroll reveals and count-ups
-   are motion.js's own ([data-reveal], [data-count]); this adds the agency style's own: the first-visit bar loader,
-   titles that rise letter by letter (word by word in Arabic, whose letters must stay joined), counters that roll
+   are motion.js's own ([data-reveal], [data-count]); this adds the agency style's own: titles that rise letter by letter (word by word in Arabic, whose letters must stay joined), counters that roll
    their digits, the hero tile's cross-fade and clip, the films and clips, the road across Oman, and the values band
    that drifts with the scroll and rests while off screen. */
 import { SplitText } from 'gsap/SplitText';
-
-const LOADER_KEY = 'cs-agency-loader';
-
-/** The bar loader is pure CSS (chrome.css); once it has played, remember it so a return visit skips it. */
-function rememberLoader() {
-  const el = document.querySelector('[data-agency-load]');
-  if (!el || getComputedStyle(el).display === 'none') return;
-  el.addEventListener('animationend', (e) => {
-    if (e.target !== el) return;
-    try { localStorage.setItem(LOADER_KEY, '1'); } catch { /* private mode: it plays again next time */ }
-  });
-}
 
 /** Plays a muted clip only while it is on screen; nothing loads until it is near. */
 function playWhileVisible(v, src) {
@@ -76,8 +63,9 @@ function clips() {
 }
 
 /** The titles that rise letter by letter. Kept in one list with the CSS that hides them until they are split
-    (pages.css, TITLES), so a title is never hidden without being animated. */
-const TITLES = '.ag-head .ag-h2, .lsection-title, .ag-page-head__title, .ag-close__title, .ag-contact__title';
+    (pages.css, TITLES), so a title is never hidden without being animated. The page head's title is not one: it is on
+    the first screen, so it rises in CSS and never waits for this script. */
+const TITLES = '.ag-head .ag-h2, .lsection-title, .ag-close__title, .ag-contact__title';
 
 function titles({ gsap }) {
   const els = [...document.querySelectorAll(TITLES)];
@@ -191,7 +179,6 @@ function ticker({ ScrollTrigger }) {
 }
 
 export function initAgency({ gsap, ScrollTrigger }) {
-  rememberLoader();
   const undo = [titles({ gsap }), rolls({ gsap }), heroTile(), film(), clips(), road({ gsap, ScrollTrigger }), ticker({ ScrollTrigger })];
   return () => undo.forEach((u) => u());
 }

@@ -147,11 +147,14 @@ html:not(.motion) .ag-trusted .lclients__toggle { display: none; }
 .ag-logo:hover img { filter: none; opacity: 1; }
 .ag-logo__name { font-weight: 700; color: var(--ink); text-align: center; font-size: 0.85rem; }
 html.motion .ag-marquee__belt { animation: ag-belt calc(var(--n) * 2.6s) linear infinite; }
-[dir='rtl'] .ag-marquee__belt { animation-direction: reverse; }
 .ag-trusted:hover .ag-marquee__belt,
 .ag-trusted:focus-within .ag-marquee__belt,
 .ag-trusted.is-paused .ag-marquee__belt { animation-play-state: paused; }
 @keyframes ag-belt { to { transform: translateX(-50%); } }
+/* right to left the belt hangs from the right edge, so it slides right (a reversed direction would lose to the
+   shorthand above and leave the strip empty) */
+html.motion[dir='rtl'] .ag-marquee__belt { animation-name: ag-belt-rtl; }
+@keyframes ag-belt-rtl { to { transform: translateX(50%); } }
 /* no motion: the clients once, wrapped and centred */
 html:not(.motion) .ag-marquee { mask-image: none; }
 html:not(.motion) .ag-marquee__belt { width: auto; }
@@ -337,7 +340,7 @@ html:not(.motion) .ag-logo.is-repeat { display: none; }
   padding: 0 0 0 0;
   padding-inline-start: 0.9rem;
   list-style: none;
-  border-inline-start: 2px solid var(--lime);
+  border-inline-start: 2px solid var(--ink);
   font-size: 0.92rem;
 }
 .ag-card__go {
@@ -573,8 +576,7 @@ html:not(.motion) .ag-oman__stop rect { fill: var(--lime); }
 html[lang='ar'] .ag-ticker__row.is-back li { color: var(--ink); -webkit-text-stroke: 0; opacity: 0.55; }
 html.motion .ag-ticker__row { animation: ag-belt 38s linear infinite; }
 html.motion .ag-ticker__row.is-back { animation-direction: reverse; }
-[dir='rtl'] .ag-ticker__row { animation-direction: reverse; }
-[dir='rtl'] .ag-ticker__row.is-back { animation-direction: normal; }
+html.motion[dir='rtl'] .ag-ticker__row { animation-name: ag-belt-rtl; }
 html:not(.motion) .ag-ticker__set + .ag-ticker__set { display: none; }
 html:not(.motion) .ag-ticker__row { width: auto; padding-inline: var(--ag-pad); }
 html:not(.motion) .ag-ticker__set { flex-wrap: wrap; row-gap: 0.4rem; }

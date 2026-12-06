@@ -22,8 +22,10 @@ import { WorkPanels } from './agency/WorkPanels';
 export function HomePage({ locale, routeKey = 'home' }: { locale: Locale; routeKey?: 'home' | 'preview' }) {
   return (
     <Shell locale={locale} routeKey={routeKey}>
-      {/* first visit only: the inline check runs before paint so a returning visitor never sees the loader flash */}
-      <script dangerouslySetInnerHTML={{ __html: "try{localStorage.getItem('cs-agency-loader')&&document.documentElement.classList.add('ag-seen')}catch(e){}" }} />
+      {/* first visit only: the inline check runs before paint so a returning visitor never sees the loader flash. A
+          first visit with motion (the loader plays, chrome.css) is remembered here, not when the loader ends: the
+          script chunks may arrive after it has gone. */}
+      <script dangerouslySetInnerHTML={{ __html: "try{var d=document.documentElement,k='cs-agency-loader';localStorage.getItem(k)?d.classList.add('ag-seen'):d.classList.contains('motion')&&localStorage.setItem(k,'1')}catch(e){}" }} />
       <div className="ag-load" data-agency-load aria-hidden="true"><i /><i /><i /><i /><i /><i /><b /></div>
       <AgencyPage locale={locale}>
         <Hero locale={locale} />
