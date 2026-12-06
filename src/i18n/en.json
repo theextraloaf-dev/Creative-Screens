@@ -1659,6 +1659,82 @@
   },
   "home": {
     "topBar": "21 years of excellence in Muscat · {Now booking} December jobs",
-    "backTop": "Back to top"
+    "backTop": "Back to top",
+    "hero": {
+      "before": "We make",
+      "after": "brands seen",
+      "sub": "Corporate gifts and advertising, made in Muscat: print, signage, LED screens and exhibition stands, planned, made and fitted by one team.",
+      "quote": "Get a quote",
+      "services": "Our services",
+      "label": "Muscat, Oman · since 2005"
+    },
+    "trusted": "Trusted by brands across Oman",
+    "about": {
+      "label": "About us",
+      "numbersLead": "Every number here is a job we were trusted with.",
+      "more": "More about us"
+    },
+    "stats": {
+      "years": "Years making brands seen in Oman",
+      "customers": "Happy customers",
+      "services": "Services under one roof",
+      "brands": "Brands on our client list"
+    },
+    "vm": {
+      "label": "Vision & mission"
+    },
+    "servicesLabel": "Services",
+    "servicesTitle": "What we make",
+    "servicesAll": "All services",
+    "servicesSee": "See the range",
+    "workLabel": "Selected work",
+    "workTitle": "Work out on the street",
+    "coverageLabel": "Across Oman",
+    "processLabel": "Process",
+    "processTitle": "How an order works",
+    "valuesLabel": "What we care about",
+    "compare": {
+      "label": "The difference",
+      "title": "Why choose Creative Screens",
+      "them": "Several suppliers",
+      "us": "Creative Screens",
+      "rows": [
+        {
+          "them": "A designer here, a printer there, a fitter somewhere else",
+          "us": "One team plans, prints, finishes and fits"
+        },
+        {
+          "them": "Several quotes to chase and compare",
+          "us": "One quote for the whole job"
+        },
+        {
+          "them": "Your brief passed from supplier to supplier",
+          "us": "The people who plan it are the people who make it"
+        },
+        {
+          "them": "Fitting outside Muscat is extra hassle",
+          "us": "Our own crews fit it, from Sohar to Salalah"
+        },
+        {
+          "them": "A new name to get to know on every job",
+          "us": "21 years of jobs across Oman behind us"
+        },
+        {
+          "them": "Work sent away to be made",
+          "us": "Made in our own Muscat workshop"
+        }
+      ]
+    },
+    "faqLabel": "FAQs",
+    "contact": {
+      "label": "Contact",
+      "line1": "Let's start",
+      "line2": "your project",
+      "lead": "Tell us what you have in mind and we'll send you a quote.",
+      "phone": "Phone",
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "address": "Workshop"
+    }
   }
 }
