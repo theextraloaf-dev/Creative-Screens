@@ -1735,6 +1735,7 @@
       "email": "Email",
       "whatsapp": "WhatsApp",
       "address": "Workshop"
-    }
+    },
+    "workAll": "See all work"
   }
 }

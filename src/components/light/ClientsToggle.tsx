@@ -11,7 +11,7 @@ export function ClientsToggle({ pause, play }: { pause: string; play: string }) 
       onClick={(e) => {
         const next = !paused;
         setPaused(next);
-        e.currentTarget.closest('.lclients')?.classList.toggle('is-paused', next);
+        e.currentTarget.closest('.lclients, [data-marquee]')?.classList.toggle('is-paused', next);
       }}>
       <span aria-hidden="true">{paused ? '▶' : '❚❚'}</span>
     </button>

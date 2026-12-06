@@ -17,6 +17,7 @@ import '@/styles/base.css';
 import '@/styles/light.css';
 import '@/styles/agency/base.css';
 import '@/styles/agency/chrome.css';
+import '@/styles/agency/home.css';
 import { dirOf, type Locale } from '@/i18n';
 
 export const viewport: Viewport = {

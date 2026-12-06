@@ -132,7 +132,10 @@ function init() {
   }
 
   /* ---------- Light preview: loader, postcard hero, pinned services and jobs gallery (lazy) ---------- */
-  if (document.querySelector('[data-light]')) {
+  /* ---------- Agency homepage: loader, hero tile, counters, ticker, road (lazy) ---------- */
+  if (document.querySelector('[data-agency]')) {
+    import('./agency/index.js').then((m) => m.initAgency({ gsap, ScrollTrigger, lenis })).catch((e) => console.warn('Agency motion unavailable', e));
+  } else if (document.querySelector('[data-light]')) {
     import('./light/index.js').then((m) => m.initLight({ gsap, ScrollTrigger })).catch((e) => console.warn('Light preview motion unavailable', e));
   }
 
