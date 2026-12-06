@@ -14,7 +14,8 @@ export function Hero({ locale }: { locale: Locale }) {
       <span className="ag-pixels ag-pixels--end" aria-hidden="true"><i /><i /><i /></span>
       <p className="ag-label ag-hero__label">{H.label}</p>
       <h1 id="ag-hero-t" className="ag-hero__title ag-h1">
-        <span className="ag-hero__word" data-hero-word>{H.before}</span>
+        <span className="ag-hero__word" data-hero-word>{H.before}</span>{' '}
+        {/* the space keeps the heading's spoken name "We make brands seen" (grid layout ignores it) */}
         <span className="ag-hero__tile" data-tiles aria-hidden="true">
           {heroTiles.map((t, i) => (
             <span key={t.src} className={`ag-hero__pic${i === 0 ? ' is-on' : ''}`} data-tile>
@@ -23,7 +24,7 @@ export function Hero({ locale }: { locale: Locale }) {
               {t.video && <video muted loop playsInline preload="none" data-src={t.video} />}
             </span>
           ))}
-        </span>
+        </span>{' '}
         <span className="ag-hero__word" data-hero-word>{H.after}</span>
       </h1>
       <p className="ag-lead ag-hero__sub" data-reveal="up" data-delay="0.6">{H.sub}</p>
