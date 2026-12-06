@@ -1,6 +1,6 @@
 /* Privacy policy: a placeholder page in the light style, so the footer link has somewhere to go until real text lands. */
 import { messages, type Locale } from '@/i18n';
-import { Crumbs, Giant, Kicker, LightPage } from './light/parts';
+import { LightPage, PageHead } from './light/parts';
 import { Shell } from './Shell';
 
 export function PrivacyPage({ locale }: { locale: Locale }) {
@@ -10,12 +10,7 @@ export function PrivacyPage({ locale }: { locale: Locale }) {
   return (
     <Shell locale={locale} routeKey="privacy">
       <LightPage locale={locale}>
-        <section className="lpage-hero lpage-hero--text" aria-labelledby="pp-title">
-          <Crumbs locale={locale} trail={[{ label: p.title }]} />
-          <Kicker bold={p.eyebrow} />
-          <Giant as="h1" id="pp-title" className="lgiant--page" lines={[p.title]} />
-          <p className="lpage-lead" data-rise>{p.lead}</p>
-        </section>
+        <PageHead locale={locale} id="pp-title" trail={[{ label: p.title }]} bold={p.eyebrow} lines={[p.title]} lead={p.lead} />
       </LightPage>
     </Shell>
   );

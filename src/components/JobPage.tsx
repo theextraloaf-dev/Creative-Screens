@@ -7,6 +7,7 @@ import { jobs } from '@/data/jobs';
 import { hrefFor, messages, otherLocale, type Locale } from '@/i18n';
 import { moreJobs } from '@/lib/jobs-gallery';
 import { Ground, JobsDialog, Kicker, LightPage, Crumbs } from './light/parts';
+import { BtnChip } from './agency/BtnChip';
 import { JobCard, cardLabels } from './light/JobCard';
 import { JobMedia } from './light/JobMedia';
 import { QuoteSection } from './QuoteSection';
@@ -31,31 +32,26 @@ export function JobPage({ locale, slug }: { locale: Locale; slug: string }) {
   return (
     <Shell locale={locale} routeKey="work" alt={`${hrefFor('work', otherLocale(locale))}${job.slug}/`} waPage={{ service: svc?.name, job: c.title }}>
       <LightPage locale={locale}>
-        <article className="ljob" aria-labelledby="job-title">
+        <article className="ag-panel ljob" aria-labelledby="job-title">
           <JobMedia job={job} labels={job.photos.map((_, i) => `${L.photos} ${i + 1} ${L.of} ${job.photos.length}`)} />
           <div className="ljob__info">
             <Crumbs locale={locale} trail={[{ label: S.workTitle, href: workHref }, { label: c.title }]} />
-            {job.sample && <span className="lsample">{L.sample}</span>}
-            <h1 id="job-title" className="lgiant lgiant--job">{c.title}</h1>
+            {job.sample && <span className="ag-sample">{L.sample}</span>}
+            <h1 id="job-title" className="ag-h2 ljob__title">{c.title}</h1>
             <dl className="ljob__facts">
               {facts.map((f) => <div key={f.dt}><dt>{f.dt}</dt><dd>{f.dd}</dd></div>)}
             </dl>
             <p className="ljob__line">{c.line}</p>
-            <a className="lbtn lbtn--big" href="#quote">{S.askTitle}</a>
+            <a className="ag-btn ag-btn--dark" href="#quote"><BtnChip />{S.askTitle}</a>
           </div>
         </article>
 
-        <div className="lground on-cream lquote" data-ground="cream">
-          <QuoteSection locale={locale} service={job.service} brief={S.askBrief.replace('{title}', c.title)} />
-        </div>
-
-        <Ground on="ochre" from="cream" seed={47} className="lsub-sec lmore">
-          <section className="lsub-jobs" aria-labelledby="more-t">
-            <Kicker script={L.jobsScript} bold={L.jobsKicker} />
-            <h2 id="more-t" className="lsection-title">{S.moreJobs}</h2>
-            <ul className="lworks__grid">{moreJobs(jobs, job.slug, 4).map((j) => <JobCard key={j.slug} job={j} locale={locale} labels={cardLabels(m)} />)}</ul>
-          </section>
+        <Ground on="ochre" label="more-t" className="lsub-jobs lmore">
+          <Kicker script={L.jobsScript} bold={L.jobsKicker} />
+          <h2 id="more-t" className="lsection-title">{S.moreJobs}</h2>
+          <ul className="lworks__grid">{moreJobs(jobs, job.slug, 4).map((j) => <JobCard key={j.slug} job={j} locale={locale} labels={cardLabels(m)} />)}</ul>
         </Ground>
+        <QuoteSection locale={locale} service={job.service} brief={S.askBrief.replace('{title}', c.title)} />
       </LightPage>
       <JobsDialog locale={locale} />
     </Shell>

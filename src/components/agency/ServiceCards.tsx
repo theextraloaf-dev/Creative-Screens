@@ -6,7 +6,8 @@ const pad = (n: number) => String(n).padStart(2, '0');
 
 /* The nine services as big numbered cards: a faded numeral, the cover picture, the name, the first few things it
    makes, and the way into its page. On the homepage (with its own head) and on /services/ (under the page head). */
-export function ServiceCards({ locale, head = true, id = 'services' }: { locale: Locale; head?: boolean; id?: string }) {
+/** `cardHeading`: h2 where the cards sit straight under a page's h1 (the Services page), h3 under a section title. */
+export function ServiceCards({ locale, head = true, id = 'services', cardHeading: CardTitle = 'h3' }: { locale: Locale; head?: boolean; id?: string; cardHeading?: 'h2' | 'h3' }) {
   const m = messages(locale); const H = m.home;
   const base = hrefFor('services', locale);
   return (
@@ -26,7 +27,7 @@ export function ServiceCards({ locale, head = true, id = 'services' }: { locale:
                     <img src={cover.src} alt="" loading="lazy" decoding="async" />
                   </span>
                 )}
-                <h3 className="ag-h3">{s.name}</h3>
+                <CardTitle className="ag-h3">{s.name}</CardTitle>
                 <ul className="ag-card__makes">{s.makes.slice(0, 4).map((k) => <li key={k}>{k}</li>)}</ul>
                 <span className="ag-card__go">{H.servicesSee} <span aria-hidden="true">→</span></span>
               </a>

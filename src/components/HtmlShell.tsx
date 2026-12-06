@@ -14,10 +14,11 @@ import '@fontsource/yellowtail/400.css';
 import '@fontsource/aref-ruqaa/400.css';
 import '@/styles/tokens.css';
 import '@/styles/base.css';
-import '@/styles/light.css';
+// the old light style (src/styles/light.css) is no longer loaded: every page is in the agency style
 import '@/styles/agency/base.css';
 import '@/styles/agency/chrome.css';
 import '@/styles/agency/home.css';
+import '@/styles/agency/pages.css';
 import { dirOf, type Locale } from '@/i18n';
 
 export const viewport: Viewport = {

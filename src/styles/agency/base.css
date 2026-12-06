@@ -15,6 +15,8 @@ body {
   margin-inline: auto;
   border-inline: 1px solid var(--line);
   background: var(--bg);
+  /* the panels' corner squares sit 4px outside them: on a phone that would push past the screen edge */
+  overflow-x: clip;
 }
 .ag-wrap {
   padding-inline: var(--ag-pad, clamp(1rem, 3.2vw, 2.5rem));

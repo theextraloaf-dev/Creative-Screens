@@ -1,6 +1,5 @@
 /* One range of a service (e.g. /services/signage/3d-letters/), after dlxprint.com's range pages: the subpage head
-   (breadcrumb Services › Signage › 3D letters, the range's giant name, what the range is, a quote button, and a fan
-   of its photos); on ochre, every type in the range with its photo (a free stock photo of that kind of product, said
+   (breadcrumb Services › Signage › 3D letters, the range's big name, what the range is and a quote button); then every type in the range with its photo (a free stock photo of that kind of product, said
    so under the grid), its line and its own "Get a quote"; the catalogue pieces where the range has them (gifts,
    awards); the service's other ranges; the quote form set to this service and range; previous and next range.
    Copy: src/data/ranges.ts. Photos: src/data/range-photos.ts. */
@@ -10,8 +9,7 @@ import { ranges } from '@/data/ranges';
 import { rangePhotos } from '@/data/range-photos';
 import { subCategories } from '@/data/sub-categories';
 import { subCategoryProducts } from '@/data/sub-category-products';
-import { serviceCover, serviceMedia } from '@/data/service-media';
-import { Ground, LightPage, PageHead, type FanItem } from './light/parts';
+import { Ground, LightPage, PageHead } from './light/parts';
 import { QuoteLink } from './light/QuoteLink';
 import { QuoteSection } from './QuoteSection';
 import { Shell } from './Shell';
@@ -35,17 +33,6 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
   const brief = (what: string) => S.rangeBrief.replace('{name}', what);
   const quote = S.quoteShort;
 
-  // the fan (three or four pictures): the range's own photos, then its catalogue pieces, then the service's cover and
-  // footage stills, then the workshop; no picture twice
-  const cover = serviceCover[category];
-  const fan: FanItem[] = [
-    ...types.filter((ty) => ty.photo).map((ty) => ({ src: ty.photo!.src, look: 'photo' as const })),
-    ...pieces.map((pr) => ({ src: pr.image, look: pr.look ?? ('object' as const) })),
-    ...(cover ? [{ src: cover.src, look: cover.look }] : []),
-    ...(serviceMedia[category] ?? []).map((md) => ({ src: md.still, look: 'photo' as const })),
-    { src: '/video/hero-poster.webp', look: 'photo' as const }, { src: '/services/printer-banner.webp', look: 'photo' as const },
-  ].filter((it, k, all) => all.findIndex((o) => o.src === it.src) === k).slice(0, 4);
-
   const prev = subs[(at - 1 + subs.length) % subs.length];
   const next = subs[(at + 1) % subs.length];
 
@@ -56,7 +43,8 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
           trail={[{ label: m.nav.services, href: servicesHref }, { label: cat.name, href: serviceHref }, { label: name }]}
           script={cat.name} lines={[name]} lead={info.intro[locale]}
           count={types.length > 1 ? pad(types.length) : undefined}
-          cta={{ label: S.quoteFor.replace('{name}', name), href: '#quote' }} fan={fan.length ? fan : undefined} />
+          cta={{ label: S.quoteFor.replace('{name}', name), href: '#quote' }} />
+        {/* no row of pictures in the head: the types' own photos start straight under it */}
 
         <Ground on="ochre" from="cream" seed={33} className="lcat__body">
           <div className="lcat__layout">
@@ -116,9 +104,7 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
           </div>
         </Ground>
 
-        <div className="lground on-cream lquote" data-ground="cream">
-          <QuoteSection locale={locale} service={category} brief={brief(name)} />
-        </div>
+        <QuoteSection locale={locale} service={category} brief={brief(name)} />
 
         <nav className="lsvc-nav" aria-label={cat.name}>
           <a href={`${serviceHref}${prev}/`} rel="prev"><small>{S.prevRange}</small><b>{cat.makes[subs.indexOf(prev)]}</b></a>

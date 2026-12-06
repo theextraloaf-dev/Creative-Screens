@@ -13,7 +13,7 @@ import { subCategoryProducts } from '@/data/sub-category-products';
 import { ranges as rangeInfo } from '@/data/ranges';
 import { rangePhotos } from '@/data/range-photos';
 import { serviceCover, serviceMedia } from '@/data/service-media';
-import { Faq, Ground, Ink, JobsDialog, LightPage, PageHead, Steps, type FanItem } from './light/parts';
+import { Faq, Ground, JobsDialog, Kicker, LightPage, PageHead, Steps, type FanItem } from './light/parts';
 import { JobCard, cardLabels } from './light/JobCard';
 import { QuoteSection } from './QuoteSection';
 import { Shell } from './Shell';
@@ -49,17 +49,16 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
   });
 
   // the fan: the ranges' own pictures; a service without them shows its cover and its jobs
-  const pieces: FanItem[] = ranges.filter((rg) => rg.own && rg.art).map((rg) => rg.art!).slice(0, 4);
+  // the head's pictures: the service's own footage and cover, its jobs, then the workshop; never a picture the range
+  // cards below already show
+  const inCards = new Set(ranges.map((rg) => rg.art?.src));
   const workshop: FanItem[] = [{ src: '/video/hero-poster.webp', look: 'photo' }, { src: '/services/printer-banner.webp', look: 'photo' }];
-  // the service's own footage or visual goes in the middle of the fan, on top (src/data/service-media.ts)
   const own: FanItem[] = (serviceMedia[category] ?? []).map((md) => ({ src: md.still, look: 'photo', video: md.video, tag: md.tag === 'render' ? S.render : undefined }));
   const twin = own.length ? cover?.src : undefined;   // the cover is a frame of that footage: not shown twice
   const coverItem: FanItem[] = cover ? [{ src: cover.src, look: cover.look, tag: cover.render ? S.render : undefined }] : [];
-  const base: FanItem[] = pieces.length >= 2 ? pieces
-    : [...coverItem, ...ownJobs.map((j) => ({ src: j.photos[0], look: j.look })), ...workshop]
-      .filter((it, k, all) => it.src !== twin && all.findIndex((o) => o.src === it.src) === k).slice(0, 3);   // no picture twice; the workshop fills in
-  const fan: FanItem[] = own.length ? [base[0], ...own, ...base.slice(1)].filter(Boolean).slice(0, 4) : base;
-
+  const fan: FanItem[] = [...own, ...coverItem, ...ownJobs.map((j) => ({ src: j.photos[0], look: j.look })), ...workshop]
+    .filter((it, k, all) => it.src !== twin && !inCards.has(it.src) && all.findIndex((o) => o.src === it.src) === k)
+    .slice(0, 4);
   return (
     <Shell locale={locale} routeKey="services" alt={`${hrefFor('services', otherLocale(locale))}${category}/`} waPage={{ service: cat.name }}>
       <LightPage locale={locale}>
@@ -72,11 +71,10 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
           </div>
           <ol className="lsvcs lsvcs--ranges">
             {ranges.map((rg, i) => (
-              <li key={rg.slug} className="lsvcs__item" data-rise>
+              <li key={rg.slug} className="lsvcs__item" data-reveal="up" data-delay={(i % 3) * 0.08}>
                 <a className="lsvcs__card" href={`${servicesHref}${category}/${rg.slug}/`}>
                   <span className="lsvcs__art">
                     {rg.art && <img className={`is-${rg.art.look}`} src={rg.art.src} alt="" loading="lazy" decoding="async" />}
-                    <Ink />
                   </span>
                   <span className="lsvcs__num"><span className="ltr" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span> · {rg.count}</span>
                   <h3 className="lsvcs__name">{rg.name}</h3>
@@ -88,20 +86,16 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
           </ol>
         </Ground>
 
-        <Ground on="cream" from="ochre" seed={35} className="lsub-sec">
-          {ownJobs.length > 0 && (
-            <section className="lsub-jobs" aria-labelledby="cat-jobs-t">
-              <h2 id="cat-jobs-t" className="lsection-title">{S.jobsTitle}</h2>
-              <ul className="lworks__grid">{ownJobs.map((j) => <JobCard key={j.slug} job={j} locale={locale} labels={cardLabels(m)} />)}</ul>
-            </section>
-          )}
-          <Steps locale={locale} />
-          <Faq locale={locale} />
-        </Ground>
-
-        <div className="lground on-cream lquote" data-ground="cream">
-          <QuoteSection locale={locale} service={category} />
-        </div>
+        {ownJobs.length > 0 && (
+          <Ground on="cream" label="cat-jobs-t" className="lsub-jobs">
+            <Kicker script={L.jobsScript} bold={L.jobsKicker} />
+            <h2 id="cat-jobs-t" className="lsection-title">{S.jobsTitle}</h2>
+            <ul className="lworks__grid">{ownJobs.map((j) => <JobCard key={j.slug} job={j} locale={locale} labels={cardLabels(m)} />)}</ul>
+          </Ground>
+        )}
+        <Steps locale={locale} />
+        <Faq locale={locale} />
+        <QuoteSection locale={locale} service={category} />
 
         <nav className="lsvc-nav" aria-label={m.nav.services}>
           <a href={`${servicesHref}${prev.slug}/`} rel="prev"><small>{S.prevService}</small><b>{prev.name}</b></a>

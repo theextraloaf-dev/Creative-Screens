@@ -14,13 +14,12 @@ export function WorkPage({ locale }: { locale: Locale }) {
   const m = messages(locale);
   const L = m.light;
   const S = m.sub;
-  const fan = jobs.filter((j) => j.look === 'photo' || j.look === 'object').slice(0, 4).map((j) => ({ src: j.photos[0], look: j.look }));
 
   return (
     <Shell locale={locale} routeKey="work">
       <LightPage locale={locale}>
-        <PageHead locale={locale} id="wp-title" trail={[{ label: m.nav.work }]} script={L.workScript} lines={[S.workTitle]}
-          count={String(jobs.length).padStart(3, '0')} lead={L.workLead} fan={fan} />
+        <PageHead locale={locale} id="wp-title" trail={[{ label: m.nav.work }]} bold={`${L.jobsScript} ${L.jobsKicker}`} lines={[S.workTitle]}
+          count={String(jobs.length).padStart(3, '0')} lead={L.workLead} />
         <Ground on="ochre" from="cream" seed={41} className="lworks-sec">
           <WorksGrid locale={locale} services={m.services.items.map((s) => ({ slug: s.slug, name: s.name }))}
             labels={{ ...cardLabels(m), filterLabel: S.filterLabel, all: S.all }} />

@@ -1,19 +1,21 @@
-/* "About us" in the light style (real copy from the client's company profile): a "21 Years" lockup over the giant title,
-   the intro rising paragraph by paragraph, the fact sheet as large rows, the core values as a pinned list on ochre
-   (the live value in full ink, its sentence beside it; replaces the old dark band), then the closing panel.
-   Design: docs/superpowers/specs/2026-11-20-light-style-sitewide-design.md */
+/* "About us" (real copy from the client's company profile): the page head (breadcrumb, the title, the rest of the intro
+   and a row of our own pictures), the statement with the confirmed numbers, the workshop film, vision and mission,
+   the values as numbered cards, the clients we have worked for, and the closing panel.
+   Design: docs/superpowers/specs/2026-12-06-agency-grid-restyle-design.md */
 import { hl, messages, type Locale } from '@/i18n';
-import { site } from '@/config/site';
-import { ClosingPanel, Crumbs, Fan, Ground, Kicker, LightPage, WorkshopFilm } from './light/parts';
+import { ClosingPanel, Crumbs, Fan, Kicker, LightPage, WorkshopFilm } from './light/parts';
+import { AboutNumbers } from './agency/AboutNumbers';
+import { SectionHead } from './agency/AgencyPage';
+import { TrustedBy } from './agency/TrustedBy';
+import { VisionMission } from './agency/VisionMission';
 import { Shell } from './Shell';
 
-// the head's fan (as on Biegajaca's About): the workshop, the corniche in the middle, two catalogue pieces
+// the head's pictures: the workshop, the printer, two catalogue pieces
 const FAN = [
   { src: '/video/hero-poster.webp', look: 'photo' as const },
   { src: '/subcategories/acrylic-awards/trophy-crop.webp', look: 'object' as const },
-  { src: '/video/hero-light-poster.webp', look: 'photo' as const },
-  { src: '/gifts/dallah-set.webp', look: 'object' as const },
   { src: '/services/printer-banner.webp', look: 'photo' as const },
+  { src: '/gifts/dallah-set.webp', look: 'object' as const },
 ];
 
 export function AboutPage({ locale }: { locale: Locale }) {
@@ -22,63 +24,42 @@ export function AboutPage({ locale }: { locale: Locale }) {
   const L = m.light;
   const pad = (n: number) => String(n).padStart(2, '0');
 
-  const facts = [
-    { dt: p.vision.h, dd: p.vision.body },
-    { dt: p.mission.h, dd: p.mission.body },
-    { dt: p.experienceLabel, dd: p.experienceValue },
-    { dt: p.customersLabel, dd: <span className="ltr">{p.customersValue}</span> },
-    { dt: p.hqLabel, dd: site.address },
-  ];
-
   return (
     <Shell locale={locale} routeKey="about">
       <LightPage locale={locale}>
-        <section className="lpage-head has-fan is-fan-first labout__hero" aria-labelledby="ap-title">
-          <div className="lpage-head__text">
+        <section className="ag-panel ag-page-head labout__head" aria-labelledby="ap-title">
           <Crumbs locale={locale} trail={[{ label: m.nav.about }]} />
-          <p className="labout__lockup" aria-hidden="true"><b className="ltr">21</b> <i className="lscript">{L.years}</i></p>
-          <Kicker bold={p.eyebrow} />
-          <h1 id="ap-title" className="lgiant lgiant--page" data-rise dangerouslySetInnerHTML={{ __html: hl(p.title) }} />
-          <div className="labout__intro">
-            {p.intro.map((para, i) => <p key={i} className="lpage-lead" data-rise>{para}</p>)}
-          </div>
+          <div className="ag-page-head__grid">
+            <div>
+              <Kicker bold={p.eyebrow} />
+              <h1 id="ap-title" className="ag-h2 ag-page-head__title is-sentence" dangerouslySetInnerHTML={{ __html: hl(p.title) }} />
+            </div>
+            <div className="ag-page-head__side" data-reveal="up">
+              {p.intro.slice(1).map((para, i) => <p key={i} className="ag-lead">{para}</p>)}
+            </div>
           </div>
           <Fan items={FAN} />
         </section>
 
-        <WorkshopFilm locale={locale} id="l-film" />
+        <AboutNumbers locale={locale} link={false} id="ap-numbers" />
+        <WorkshopFilm locale={locale} id="ap-film" />
+        <VisionMission locale={locale} id="ap-vm" />
 
-        <section className="labout__facts" aria-label={p.eyebrow}>
-          <dl className="lfacts">
-            {facts.map((f) => (
-              <div key={f.dt} className="lfacts__row" data-rise>
-                <dt>{f.dt}</dt>
-                <dd>{f.dd}</dd>
-              </div>
+        <section className="ag-panel labout__values" aria-labelledby="ap-values-t">
+          <SectionHead id="ap-values-t" label={m.home.valuesLabel} title={p.valuesTitle} split />
+          <ol className="ag-steps">
+            {p.values.map((v, i) => (
+              <li key={v.h} className="ag-step" data-reveal="up" data-delay={(i % 4) * 0.08}>
+                <span className="ag-step__n ltr">//{pad(i + 1)}</span>
+                <h3 className="ag-h3">{v.h}</h3>
+                <p>{v.body}</p>
+              </li>
             ))}
-          </dl>
+          </ol>
         </section>
 
-        {/* the values: pinned; the scroll moves the live value down the list (src/scripts/light/reveals.js) */}
-        <Ground on="ochre" from="cream" seed={51} id="l-values" label="l-values-t" className="lsvc lvalues">
-          <div className="lsvc__pin" data-services-list>
-            <div className="lsvc__side">
-              <Kicker script={L.valuesScript} bold={L.valuesBold} />
-              <h2 id="l-values-t" className="lsvc__kicker">{p.valuesTitle}</h2>
-              <p className="lcount"><b className="ltr" data-svc-count>01</b> <span className="ltr">/ {pad(p.values.length)}</span></p>
-              <p className="lvalues__body" data-svc-body aria-live="polite">{p.values[0].body}</p>
-            </div>
-            <ol className="lsvc__list lgiant">
-              {p.values.map((v, i) => (
-                <li key={v.h} data-svc={i} data-body={v.body} className={i === 0 ? 'is-live' : ''}>
-                  <span>{v.h}</span>
-                </li>
-              ))}
-            </ol>
-          </div>
-        </Ground>
-
-        <ClosingPanel locale={locale} from="ochre" seed={53} />
+        <TrustedBy locale={locale} id="ap-trusted" />
+        <ClosingPanel locale={locale} />
       </LightPage>
     </Shell>
   );

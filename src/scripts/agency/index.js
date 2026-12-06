@@ -66,6 +66,13 @@ function film() {
   return playWhileVisible(v, () => (portrait ? v.dataset.srcTall : small ? v.dataset.srcMid : v.dataset.srcWide));
 }
 
+/** Short muted clips elsewhere (an inner page's head tiles): each plays only while on screen. */
+function clips() {
+  const vids = [...document.querySelectorAll('video[data-autoplay][data-src]')].filter((v) => !v.closest('[data-tiles]'));
+  const undo = vids.map((v) => playWhileVisible(v, () => v.dataset.src));
+  return () => undo.forEach((u) => u());
+}
+
 /** Across Oman: the road draws from the workshop as the section scrolls through, and each town lights up when the
     road reaches it. */
 function road({ gsap, ScrollTrigger }) {
@@ -103,6 +110,6 @@ function ticker() {
 
 export function initAgency({ gsap, ScrollTrigger }) {
   rememberLoader();
-  const undo = [heroTile(), film(), road({ gsap, ScrollTrigger }), ticker()];
+  const undo = [heroTile(), film(), clips(), road({ gsap, ScrollTrigger }), ticker()];
   return () => undo.forEach((u) => u());
 }

@@ -171,7 +171,7 @@
 @media (min-width: 960px) {
   .hdr__nav { display: flex; }
   .hdr__quote { display: inline-flex; }
-  html:has(.light.has-dialogs) .hdr__svc { display: inline-grid; }
+  html:has([data-light].has-dialogs) .hdr__svc { display: inline-grid; }
   .hdr__menu,
   .hdr__panel { display: none !important; }
 }
