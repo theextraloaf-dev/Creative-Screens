@@ -8,6 +8,7 @@
     "start": "npx serve out",
     "size": "node scripts/size-report.mjs",
     "test": "node --test src/lib/*.test.ts",
+    "share": "node scripts/build-share.mjs",
     "test:geo": "python -m unittest 3d/map/test_geo.py",
     "diorama:data": "python 3d/map/fetch_data.py",
     "diorama:street": "node scripts/blender.mjs 3d/build_street.py",
