@@ -16,6 +16,14 @@ test('every client has a unique slug, a name in both languages, and a logo file 
   }
 });
 
+test('the real client list: 26 clients, none sample, every one with a logo file', () => {
+  assert.equal(clients.length, 26);
+  for (const c of clients) {
+    assert.ok(!c.sample, `${c.slug} is not a sample`);
+    assert.ok(c.logo && fs.existsSync(path.join('public', c.logo)), `${c.slug}: logo file`);
+  }
+});
+
 test('the clients section has its copy in both languages', () => {
   for (const k of ['clientsScript', 'clientsKicker', 'clientsTitle', 'clientsLead', 'clientsList', 'clientsPause', 'clientsPlay'] as const) {
     assert.ok(en.light[k] && ar.light[k] && en.light[k] !== ar.light[k], `light.${k}`);
