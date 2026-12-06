@@ -16,7 +16,8 @@
     "contact": "Contact us",
     "menu": "Menu",
     "close": "Close",
-    "primary": "Main navigation"
+    "primary": "Main navigation",
+    "home": "Home"
   },
   "cta": {
     "quote": "Get a Quote",
@@ -1655,5 +1656,9 @@
     "stockLink": "See what we've made",
     "prevRange": "Previous range",
     "nextRange": "Next range"
+  },
+  "home": {
+    "topBar": "21 years of excellence in Muscat · {Now booking} December jobs",
+    "backTop": "Back to top"
   }
 }

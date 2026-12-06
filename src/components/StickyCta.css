@@ -8,8 +8,9 @@
     grid-template-columns: 1.3fr 1fr;
     gap: 0.5rem;
     padding: 0.6rem var(--gutter) calc(0.6rem + env(safe-area-inset-bottom));
-    background: var(--paper);
-    border-block-start: 1px solid var(--hairline);
+    background: rgb(255 255 255 / 0.96);
+    border-block-start: 1px solid var(--line);
+    backdrop-filter: blur(8px);
     transition: transform 0.4s var(--ease-out);
   }
   .js .cta-bar {
@@ -18,10 +19,12 @@
   .js .cta-bar.is-on {
     transform: none;
   }
-  .cta-bar .btn {
+  .cta-bar .ag-btn {
     min-height: 46px;
+    justify-content: center;
     padding-inline: 0.75rem;
-    font-size: var(--step--1);
+    font-size: 0.9rem;
+    box-shadow: none;
   }
   .wa-float {
     display: none;
@@ -33,10 +36,10 @@
     height: 56px;
     border-radius: 50%;
     place-items: center;
-    background: var(--lime);
-    border: 1px solid rgba(74, 59, 44, 0.2);
-    color: var(--sepia);
-    box-shadow: 0 10px 28px -12px rgba(74, 59, 44, 0.4);
+    background: var(--ink);
+    border: 1px solid var(--ink);
+    color: var(--lime);
+    box-shadow: 0 12px 30px -12px rgba(11, 15, 23, 0.55);
     transition: transform var(--dur-fast) var(--ease-out);
   }
   .wa-float:hover {

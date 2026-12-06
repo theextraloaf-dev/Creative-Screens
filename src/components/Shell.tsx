@@ -5,6 +5,7 @@ import { Footer } from './Footer';
 import { Header } from './Header';
 import { Loader } from './Loader';
 import { StickyCta } from './StickyCta';
+import { TopBar } from './agency/TopBar';
 
 interface Props {
   locale: Locale;
@@ -25,6 +26,7 @@ export function Shell({ locale, routeKey, alt, waPage, world, loader = false, ch
     <>
       {loader && <Loader label={m.loader.label} />}
       <a className="skip-link" href="#main">{locale === 'ar' ? 'انتقل إلى المحتوى' : 'Skip to content'}</a>
+      <TopBar locale={locale} />
       <Header locale={locale} routeKey={routeKey} alt={alt} />
       {world}
       <main id="main">{children}</main>

@@ -1,0 +1,32 @@
+/* Site chrome that has no component stylesheet of its own: the top bar above the header.
+   (Header.css, Footer.css and StickyCta.css hold the rest.) */
+.ag-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  min-height: 2.25rem;
+  padding: 0.35rem 1rem;
+  background: var(--ink);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+}
+.ag-topbar p { margin: 0; }
+.ag-topbar mark {
+  background: none;
+  color: var(--lime);
+}
+.ag-topbar__mark {
+  width: 6px;
+  height: 6px;
+  background: var(--lime);
+  flex: none;
+}
+@media (max-width: 479px) {
+  .ag-topbar { font-size: 0.64rem; letter-spacing: 0.04em; }
+  .ag-topbar__mark { display: none; }
+}

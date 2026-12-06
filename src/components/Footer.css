@@ -1,89 +1,107 @@
-
-  .ftr {
-    position: relative;
-    z-index: 1;
-    background: var(--ochre);                 /* a warm ground: the footer rises from the page on a worn edge */
-    color: var(--sepia);
-    padding-block: var(--space-5) 5.6rem;
-  }
-  .ftr__grid {
-    display: grid;
-    gap: var(--space-4);
-  }
-  .ftr__brand {
-    font-family: var(--font-display);
-    font-size: var(--step-2);
-    font-weight: 600;
-  }
-  .ftr__muted {
-    color: rgb(74 59 44 / 0.72);
-  }
-  .ftr__list {
-    margin: 0;
-    display: grid;
-    gap: var(--space-2);
-  }
-  .ftr__list dt {
-    font-family: var(--font-mono);
-    font-size: var(--step--1);
-    color: rgb(74 59 44 / 0.72);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-  }
-  .ftr__list dd {
-    margin: 0;
-  }
-  .ftr__list dd a {
-    color: inherit;
-    text-decoration: none;
-    transition: color 0.2s;
-  }
-  .ftr__list dd a:hover {
-    color: rgb(74 59 44 / 0.72);
-  }
-  .ftr__lang {
-    display: inline-block;
-    padding: 0.6rem 1.1rem;
-    border: 1px solid rgb(74 59 44 / 0.4);
-    border-radius: var(--pill);
-    text-decoration: none;
-    font-weight: 700;
-  }
-  .ftr__lang:hover {
-    background: var(--lime);
-    color: var(--navy);
-  }
-  .ftr { overflow: clip visible; }   /* sideways clip only: the worn edge reaches up into the page above */
-  .ftr__word { margin-block-start: var(--space-4); display: grid; gap: 2.2vw; margin-block-end: -0.4vw; user-select: none; }
-  .ftr__word i {
-    display: block; background: #fbf6ea; -webkit-mask-repeat: no-repeat;   /* the wordmark cut out of the ochre in paper */ mask-repeat: no-repeat; -webkit-mask-size: 100% 100%; mask-size: 100% 100%;
-  }
-  .ftr__word .w1 { aspect-ratio: 487 / 66; -webkit-mask-image: url('/img/logo-creative.svg'); mask-image: url('/img/logo-creative.svg'); }
-  .ftr__word .w2 { aspect-ratio: 468 / 66; width: 96.1%; -webkit-mask-image: url('/img/logo-screens.svg'); mask-image: url('/img/logo-screens.svg'); }
-  .ftr__logo { display: block; height: 15px; aspect-ratio: 997 / 66; background: var(--sepia); -webkit-mask: url('/img/logo-wordmark.svg') no-repeat left center / contain; mask: url('/img/logo-wordmark.svg') no-repeat left center / contain; }
-  .ftr__tag { display: block; margin-block-start: 0.7rem; height: 9px; aspect-ratio: 700 / 37; background: rgb(74 59 44 / 0.72); -webkit-mask: url('/img/logo-tagline.svg') no-repeat left center / contain; mask: url('/img/logo-tagline.svg') no-repeat left center / contain; }
-  .ftr__city { margin-block-start: 0.7rem; }
-  .ftr__socials { list-style: none; margin: 0.6rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
-  .ftr__socials a { color: rgb(74 59 44 / 0.8); text-decoration: none; font-size: var(--step--1); border: 1px solid rgb(74 59 44 / 0.35); border-radius: var(--pill); padding: 0.3rem 0.8rem; }
-  .ftr__socials a:hover { color: var(--sepia); background: var(--lime); border-color: var(--lime); }
-  .ftr__base {
-    margin-block-start: var(--space-5);
-    padding-block-start: var(--space-3);
-    border-block-start: 1px solid rgb(74 59 44 / 0.25);
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem 2rem;
-    justify-content: space-between;
-    font-size: var(--step--1);
-  }
-  @media (min-width: 900px) {
-    .ftr__grid {
-      grid-template-columns: 1.2fr 1.6fr auto;
-      align-items: start;
-    }
-    .ftr {
-      padding-block-end: 0;
-    }
-  }
-
-/* the worn edge the footer rises on (shared Erode, pointing up) */
+/* The footer: a dark ink panel inside the frame, with the wordmark across the whole width at the foot.
+   Agency-grid style: docs/superpowers/specs/2026-12-06-agency-grid-restyle-design.md */
+.ftr {
+  padding-inline: 0;
+}
+.ftr__inner {
+  position: relative;
+  max-width: 1322px;
+  margin-inline: auto;
+  margin-block-start: clamp(0.75rem, 1.6vw, 1.25rem);
+  padding: clamp(3rem, 6vw, 5rem) clamp(1rem, 3.2vw, 2.5rem) clamp(1.25rem, 2vw, 2rem);
+  background: var(--ink);
+  color: rgb(255 255 255 / 0.66);
+  overflow: hidden;
+}
+.ftr__inner::before,
+.ftr__inner::after {
+  content: '';
+  position: absolute;
+  inset-block-start: 0;
+  width: 7px;
+  height: 7px;
+  background: var(--lime);
+}
+.ftr__inner::before { inset-inline-start: 0; }
+.ftr__inner::after { inset-inline-end: 0; }
+.ftr a { color: #fff; text-decoration: none; }
+.ftr a:hover { color: var(--lime); }
+.ftr__grid {
+  display: grid;
+  gap: 2.5rem;
+}
+@media (min-width: 900px) {
+  .ftr__grid { grid-template-columns: 1.3fr 0.8fr 1.4fr; gap: 3rem; }
+}
+.ftr__logo {
+  display: block;
+  height: 16px;
+  aspect-ratio: 997 / 66;
+  background: var(--lime);
+  -webkit-mask: url('/img/logo-wordmark.svg') no-repeat center / contain;
+  mask: url('/img/logo-wordmark.svg') no-repeat center / contain;
+}
+.ftr__city { margin: 1.25rem 0 0; max-width: 22rem; }
+.ftr__socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.ftr__pages {
+  display: grid;
+  align-content: start;
+  gap: 0.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.ftr__list {
+  margin: 0;
+  display: grid;
+  gap: 1.1rem;
+}
+.ftr__list dt {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgb(255 255 255 / 0.45);
+}
+.ftr__list dd {
+  margin: 0.2rem 0 0;
+  color: #fff;
+  font-weight: 600;
+}
+.ftr__base {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.75rem;
+  margin-block-start: clamp(2.5rem, 5vw, 4rem);
+  padding-block-start: 1.25rem;
+  border-block-start: 1px solid rgb(255 255 255 / 0.12);
+  font-size: 0.85rem;
+}
+.ftr__lang {
+  padding: 0.35rem 0.85rem;
+  border: 1px solid rgb(255 255 255 / 0.25);
+  border-radius: 999px;
+  font-weight: 700;
+}
+.ftr__top { margin-inline-start: auto; font-weight: 700; }
+/* the wordmark across the whole width, cut off at the foot of the panel */
+.ftr__word {
+  height: clamp(2.5rem, 8.2vw, 7rem);
+  margin-block: clamp(2rem, 4vw, 3rem) calc(clamp(2.5rem, 8.2vw, 7rem) * -0.32);
+  background: rgb(255 255 255 / 0.08);
+  -webkit-mask: url('/img/logo-wordmark.svg') no-repeat center / 100% 100%;
+  mask: url('/img/logo-wordmark.svg') no-repeat center / 100% 100%;
+}
+/* phones: leave room for the sticky quote bar */
+@media (max-width: 899px) {
+  .ftr { padding-block-end: 4.5rem; }
+}

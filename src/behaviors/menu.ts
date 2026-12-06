@@ -15,6 +15,9 @@ export function initMenu(): () => void {
     if (!toggle || !panel) return;
     toggle.setAttribute('aria-expanded', String(open));
     if (open) {
+      // the sheet starts right under the header bar, wherever the bar is (the top bar above it may still show)
+      const bar = toggle.closest('[data-header]')?.querySelector('.hdr__bar');
+      if (bar) panel.style.setProperty('--menu-top', `${Math.round(bar.getBoundingClientRect().bottom)}px`);
       panel.hidden = false;
       requestAnimationFrame(() => panel.classList.add('is-open'));
       lenis()?.stop();
