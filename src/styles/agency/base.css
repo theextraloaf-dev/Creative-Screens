@@ -109,7 +109,7 @@ html[lang='ar'] :is(.ag-h1, .ag-h2, .ag-h3) { line-height: 1.25; font-weight: 70
 }
 .ag-head--center .ag-lead { margin-inline: auto; }
 
-/* ---------- buttons: pills; the dark one carries a lime square with an arrow ---------- */
+/* ---------- buttons: glass pills that lead with a lime circle holding an arrow ---------- */
 .ag-btn {
   display: inline-flex;
   align-items: center;
@@ -117,8 +117,13 @@ html[lang='ar'] :is(.ag-h1, .ag-h2, .ag-h3) { line-height: 1.25; font-weight: 70
   min-height: 3.4rem;
   padding: 0.45rem 1.6rem 0.45rem 0.45rem;
   border-radius: 999px;
-  border: 1px solid var(--line);
-  background: var(--panel);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid var(--glass-light-edge);
+  background: var(--glass-light);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
   color: var(--ink);
   font-family: var(--font-body);
   font-weight: 700;
@@ -126,23 +131,41 @@ html[lang='ar'] :is(.ag-h1, .ag-h2, .ag-h3) { line-height: 1.25; font-weight: 70
   text-decoration: none;
   cursor: pointer;
   transition: transform var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out), background var(--dur-fast);
-  box-shadow: 0 1px 0 rgba(11, 15, 23, 0.04), 0 8px 24px -14px rgba(11, 15, 23, 0.35);
+  box-shadow: var(--glass-light-shadow);
 }
+/* a band of light sweeps across the glass on hover */
+.ag-btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: var(--glass-sheen);
+  transform: translateX(-110%);
+  transition: transform 0.8s var(--ease-out);
+  pointer-events: none;
+}
+.ag-btn:hover::after { transform: translateX(110%); }
+.ag-btn:hover { background: var(--glass-light-hover); }
 .ag-btn:not(:has(.ag-btn__chip)) { padding-inline: 1.6rem; }
 .ag-btn:hover { transform: translateY(-2px); }
 .ag-btn--dark {
-  background: linear-gradient(180deg, #232833, var(--ink));
-  border-color: var(--ink);
+  background: var(--glass-dark);
+  border-color: var(--glass-dark-edge);
+  box-shadow: var(--glass-dark-shadow);
   color: #fff;
 }
+.ag-btn--dark:hover { background: var(--glass-dark-hover); }
+.ag-btn--dark::after { opacity: 0.35; }
 .ag-btn__chip {
   display: grid;
   place-items: center;
   width: 2.5rem;
   height: 2.5rem;
-  border-radius: 10px;
-  background: var(--lime);
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 30%, #d6ea72, var(--lime) 70%);
   color: var(--ink);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.6), inset 0 -1px 0 rgb(60 75 0 / 0.18), 0 3px 8px -3px rgb(60 75 0 / 0.55);
   flex: none;
 }
 .ag-btn__chip svg { width: 1rem; height: 1rem; transition: transform var(--dur-fast) var(--ease-out); }
@@ -150,7 +173,7 @@ html[lang='ar'] :is(.ag-h1, .ag-h2, .ag-h3) { line-height: 1.25; font-weight: 70
 [dir='rtl'] .ag-btn__chip svg { transform: scaleX(-1); }
 [dir='rtl'] .ag-btn:hover .ag-btn__chip svg { transform: scaleX(-1) translateX(3px); }
 .ag-btn--sm { min-height: 2.75rem; font-size: 0.9rem; }
-.ag-btn--sm .ag-btn__chip { width: 2rem; height: 2rem; border-radius: 8px; }
+.ag-btn--sm .ag-btn__chip { width: 2rem; height: 2rem; }
 .ag-btns {
   display: flex;
   flex-wrap: wrap;
@@ -172,3 +195,6 @@ html.motion .ag-reveal {
   opacity: 0;
   transform: translateY(28px);
 }
+
+/* glass buttons: no light sweep for anyone who asks for less motion */
+@media (prefers-reduced-motion: reduce) { .ag-btn::after { display: none; } }

@@ -36,10 +36,12 @@
     height: 56px;
     border-radius: 50%;
     place-items: center;
-    background: var(--ink);
-    border: 1px solid var(--ink);
+    background: var(--glass-dark);
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-dark-edge);
     color: var(--lime);
-    box-shadow: 0 12px 30px -12px rgba(11, 15, 23, 0.55);
+    box-shadow: var(--glass-dark-shadow);
     transition: transform var(--dur-fast) var(--ease-out);
   }
   .wa-float:hover {

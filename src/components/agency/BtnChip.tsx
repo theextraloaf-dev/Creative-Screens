@@ -1,4 +1,4 @@
-/* The lime square with an arrow that leads a dark pill button (.ag-btn__chip in src/styles/agency/base.css).
+/* The lime circle with an arrow that leads a dark pill button (.ag-btn__chip in src/styles/agency/base.css).
    The arrow points the reading direction: base.css mirrors it for Arabic. */
 export function BtnChip() {
   return (
