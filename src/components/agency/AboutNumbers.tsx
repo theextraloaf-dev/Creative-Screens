@@ -2,8 +2,8 @@ import { clients } from '@/data/clients';
 import { hrefFor, messages, type Locale } from '@/i18n';
 import { formatCount, homeStats } from '@/lib/home';
 
-/* About + numbers: the opening line of our About copy as a statement, then the four confirmed numbers beside a
-   black-and-white workshop picture. Each number is in the HTML at its final value; with motion it counts up to it. */
+/* About + numbers: the opening line of our About copy as a statement, then the four confirmed numbers beside our
+   team at work (IMG_9648 at 9.0 s, cropped so no face shows), in black and white. Each number is in the HTML at its final value; with motion it counts up to it. */
 export function AboutNumbers({ locale, link = true, id = 'ag-about' }: { locale: Locale; link?: boolean; id?: string }) {
   const m = messages(locale); const H = m.home;
   const stats = homeStats(m.services.items.length, clients.length);
@@ -26,7 +26,7 @@ export function AboutNumbers({ locale, link = true, id = 'ag-about' }: { locale:
           </ul>
         </div>
         <figure className="ag-about__pic" data-liquid>
-          <img src="/services/cover-print-stationery.webp" alt="" width={800} height={1000} loading="lazy" decoding="async" />
+          <img src="/services/about-team-fitting.webp" alt="" width={800} height={1000} loading="lazy" decoding="async" />
         </figure>
       </div>
     </section>

@@ -3,7 +3,8 @@ import { hrefFor, messages, type Locale } from '@/i18n';
 import { SectionHead } from './AgencyPage';
 import { BtnChip } from './BtnChip';
 
-/* Selected work as a slider of case-study panels (swipe, or the arrows; src/behaviors/slider.ts): the picture on one side; the title, its line and client / place / service /
+/* Our work as a slider of case-study panels (swipe, or the arrows; src/behaviors/slider.ts). On wide screens with motion the section pins and the page scroll
+   carries the panels sideways (workScroll in src/scripts/agency/index.js). Each panel: the picture on one side; the title, its line and client / place / service /
    year on the other, and "See the job" opening the shared lightbox. The pictures are liquid (src/scripts/agency/liquid.js). The jobs are still samples (tagged) until the
    client sends real ones (src/data/jobs.ts). */
 const pad = (n: number) => String(n).padStart(2, '0');
@@ -13,7 +14,8 @@ export function WorkPanels({ locale, count = 5, id = 'work' }: { locale: Locale;
   const shown = jobs.slice(0, count);
   const svcName = (slug: string) => m.services.items.find((s) => s.slug === slug)?.name ?? slug;
   return (
-    <section className="ag-work ag-panel" id={id} aria-labelledby={`${id}-t`}>
+    <section className="ag-work ag-panel" id={id} aria-labelledby={`${id}-t`} data-work-scroll>
+      <div className="ag-work__stage">
       <SectionHead id={`${id}-t`} label={H.workLabel} title={H.workTitle} lead={L.jobsLead} split>
         <a className="ag-btn" href={hrefFor('work', locale)}>{H.workAll}</a>
       </SectionHead>
@@ -45,6 +47,7 @@ export function WorkPanels({ locale, count = 5, id = 'work' }: { locale: Locale;
           <button type="button" className="ag-round" data-prev aria-label={L.prev}><span aria-hidden="true">←</span></button>
           <button type="button" className="ag-round" data-next aria-label={L.next}><span aria-hidden="true">→</span></button>
         </div>
+      </div>
       </div>
     </section>
   );

@@ -346,6 +346,72 @@ function values({ ScrollTrigger }) {
   };
 }
 
+/** Our work (WorkPanels.tsx): wide screens pin the section and the page scroll carries the case panels sideways, one
+    panel per screen of scroll; the count, bar and arrows follow the scroll, and tabbing into a panel scrolls to it.
+    Phones and reduced motion keep the swipe slider (src/behaviors/slider.ts). */
+function workScroll({ gsap, ScrollTrigger, lenis }) {
+  const sec = document.querySelector('[data-work-scroll]');
+  const track = sec?.querySelector('[data-track]');
+  if (!track || track.children.length < 2) return () => {};
+  const slides = [...track.children];
+  const last = slides.length - 1;
+  const count = sec.querySelector('[data-slide-n]');
+  const bar = sec.querySelector('[data-slide-bar]');
+  const prev = sec.querySelector('[data-prev]');
+  const next = sec.querySelector('[data-next]');
+  const mm = gsap.matchMedia();
+  mm.add('(min-width: 900px) and (prefers-reduced-motion: no-preference)', () => {
+    const rtl = getComputedStyle(track).direction === 'rtl';
+    let travel = 0;
+    const measure = () => {
+      const a = slides[0].getBoundingClientRect();
+      const b = slides[1].getBoundingClientRect();
+      travel = Math.round(Math.abs(b.left - a.left) * last);
+      sec.style.setProperty('--travel', `${travel}px`);
+    };
+    const set = (p) => {
+      track.style.setProperty('--x', `${((rtl ? 1 : -1) * p * travel).toFixed(1)}px`);
+      if (count) count.textContent = String(Math.round(p * last) + 1).padStart(2, '0');
+      bar?.style.setProperty('--p', ((p * last + 1) / slides.length).toFixed(3));
+      if (prev) prev.disabled = p < 0.02;
+      if (next) next.disabled = p > 0.98;
+    };
+    track.scrollLeft = 0;
+    sec.classList.add('is-hscroll');
+    measure();
+    ScrollTrigger.addEventListener('refreshInit', measure);
+    const st = ScrollTrigger.create({ trigger: sec, start: 'top top', end: 'bottom bottom', onUpdate: (t) => set(t.progress) });
+    const to = (i, immediate = false) => {
+      const y = st.start + (Math.min(last, Math.max(0, i)) / last) * (st.end - st.start);
+      if (lenis) lenis.scrollTo(y, immediate ? { immediate: true } : { duration: 1.1 });
+      else window.scrollTo({ top: y, behavior: immediate ? 'auto' : 'smooth' });
+    };
+    const at = () => Math.round(st.progress * last);
+    const onPrev = (e) => { e.stopImmediatePropagation(); to(at() - 1); };
+    const onNext = (e) => { e.stopImmediatePropagation(); to(at() + 1); };
+    const onFocus = (e) => {
+      const i = slides.findIndex((s) => s.contains(e.target));
+      if (i >= 0 && i !== at()) to(i, true);
+    };
+    prev?.addEventListener('click', onPrev, true);
+    next?.addEventListener('click', onNext, true);
+    track.addEventListener('focusin', onFocus);
+    set(st.progress);
+    ScrollTrigger.refresh();
+    return () => {
+      st.kill();
+      ScrollTrigger.removeEventListener('refreshInit', measure);
+      prev?.removeEventListener('click', onPrev, true);
+      next?.removeEventListener('click', onNext, true);
+      track.removeEventListener('focusin', onFocus);
+      sec.classList.remove('is-hscroll');
+      sec.style.removeProperty('--travel');
+      track.style.removeProperty('--x');
+    };
+  });
+  return () => mm.revert();
+}
+
 export function initAgency({ gsap, ScrollTrigger, lenis }) {
   // the liquid photos load on their own (Three.js is only fetched on a page that has them)
   let unLiquid = () => {};
@@ -353,6 +419,6 @@ export function initAgency({ gsap, ScrollTrigger, lenis }) {
   if (document.querySelector('[data-liquid]')) {
     import('./liquid.js').then((m) => { if (!gone) unLiquid = m.initLiquid({ gsap, lenis }); }).catch((e) => console.warn('Liquid photos unavailable', e));
   }
-  const undo = [() => { gone = true; unLiquid(); }, loaderHold({ lenis }), titles({ gsap }), rolls({ gsap }), values({ ScrollTrigger }), vision({ gsap, ScrollTrigger }), heroTile(), heroFilm(), film(), clips(), road({ gsap, ScrollTrigger }), ticker({ ScrollTrigger }), servicePeek()];
+  const undo = [() => { gone = true; unLiquid(); }, loaderHold({ lenis }), titles({ gsap }), rolls({ gsap }), values({ ScrollTrigger }), vision({ gsap, ScrollTrigger }), heroTile(), heroFilm(), film(), clips(), road({ gsap, ScrollTrigger }), ticker({ ScrollTrigger }), servicePeek(), workScroll({ gsap, ScrollTrigger, lenis })];
   return () => undo.forEach((u) => u());
 }

@@ -217,6 +217,14 @@ export const ranges: Record<string, RangeInfo> = {
       t('entrance-arches', 'Entrance arches', 'أقواس المداخل', 'Wooden and printed arches for event entrances.', 'أقواس خشبية ومطبوعة لمداخل الفعاليات.'),
     ]),
 
+  'exhibitions-events/backdrops': r(
+    'The wall behind your stand or stage: printed fabric or panels on a frame, lit or unlit, with your brand across it.',
+    'الجدار خلف جناحك أو مسرحك: قماش أو ألواح مطبوعة على إطار، مضيئة أو بلا إضاءة، تحمل علامتك.', [
+      t('fabric-backdrops', 'Fabric backdrop walls', 'جدران خلفية قماشية', 'Tension fabric on an aluminium frame, smooth and crease-free.', 'قماش مشدود على إطار ألمنيوم، أملس وبلا تجاعيد.'),
+      t('backlit-backdrops', 'Backlit backdrops', 'خلفيات مضيئة', 'Fabric walls lit from behind, bright on a busy show floor.', 'جدران قماشية مضاءة من الخلف، واضحة وسط زحام المعرض.'),
+      t('logo-walls', 'Logo & photo walls', 'جدران الشعارات والتصوير', 'Step-and-repeat walls for launches, press and photos.', 'جدران شعارات متكررة للإطلاقات والصحافة والتصوير.'),
+    ]),
+
   /* ---------------------------------------------------------------- event setup */
   'event-setup/stage-backdrops': r(
     'The wall behind the stage, the stage itself and the photo spot your guests will love.',

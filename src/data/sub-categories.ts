@@ -9,7 +9,7 @@ export const subCategories: Record<string, string[]> = {
   signage: ['shop-fronts', '3d-letters', 'lightboxes', 'wayfinding', 'name-plates', 'labels-safety', 'standing-signs'],
   graphics: ['window-film', 'wall-murals', 'floor-graphics', 'fleet-wraps'],
   'flags-banners': ['feather-flags', 'pole-flags', 'roll-ups', 'large-banners'],
-  'exhibitions-events': ['booths', 'fabrication'],
+  'exhibitions-events': ['booths', 'fabrication', 'backdrops'],
   'event-setup': ['stage-backdrops', 'event-branding'],
   // after the screen types FineLED (fineledscreen.com/products) sells, grouped the way they group them
   'led-screens': ['indoor-outdoor', 'creative-led', 'rental-events', 'led-signs', 'installation'],

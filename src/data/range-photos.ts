@@ -8,7 +8,7 @@ const p = (service: string, type: string, source: string): [string, RangePhoto] 
   [`${service}/${type}`, { src: `/subcategories/${service}/${type}.webp`, site: source.includes('pexels.com') ? 'Pexels' : source.includes('pixabay.com') ? 'Pixabay' : 'Unsplash', source }];
 
 export const rangePhotos: Record<string, RangePhoto> = Object.fromEntries([
-  p('led-screens', 'indoor-led-walls', 'https://unsplash.com/photos/a-large-display-of-a-waterfall-inside-of-a-building-4NfAhnr721E'),
+  p('led-screens', 'indoor-led-walls', 'https://www.pexels.com/photo/shanghai-airport-interior-with-skyline-display-40229189/'),
   p('led-screens', 'outdoor-led-screens', 'https://unsplash.com/photos/modern-building-with-vibrant-digital-art-display-at-night-NpwbASm2_l0'),
   p('led-screens', 'stadium-screens', 'https://unsplash.com/photos/empty-stadium-seats-with-illuminated-advertising-boards-JOV2_bt3H0A'),
   p('led-screens', 'conference-walls', 'https://unsplash.com/photos/speaker-presenting-to-a-large-audience-in-an-auditorium-qzO9a6oQ8AM'),
@@ -88,7 +88,7 @@ export const rangePhotos: Record<string, RangePhoto> = Object.fromEntries([
   p('graphics', 'car-magnets', 'https://unsplash.com/photos/vintage-green-van-with-the-backwaters-decal-n-j8Y1Vbe9k'),
   p('graphics', 'boat-graphics', 'https://unsplash.com/photos/a-modern-speedboat-with-a-colorful-design-cruises-on-water-o1GJjm21lHA'),
   p('flags-banners', 'sail-flags', 'https://www.pexels.com/photo/colorful-flags-on-beach-19966316/'),
-  p('flags-banners', 'rectangle-flags', 'https://unsplash.com/photos/row-of-red-and-yellow-flags-on-a-sunny-beach-NFm-wUbGPNo'),
+  p('flags-banners', 'rectangle-flags', 'https://www.pexels.com/photo/serene-beachfront-with-colorful-flags-35687517/'),
   p('flags-banners', 'hoisting-flags', 'https://unsplash.com/photos/flags-of-many-nations-waving-against-a-blue-sky-zyDsvyEVZ1s'),
   p('flags-banners', 'building-flags', 'https://www.pexels.com/photo/a-large-flag-of-turkey-hanging-on-the-outside-of-a-building-27166613/'),
   p('flags-banners', 'table-flags', 'https://unsplash.com/photos/a-bunch-of-flags-that-are-on-a-table-UDYYONqLPvw'),
@@ -142,5 +142,6 @@ export const rangePhotos: Record<string, RangePhoto> = Object.fromEntries([
   p('event-setup', 'cutout-standees', 'https://www.pexels.com/photo/boy-and-girl-cutout-decals-1386336/'),
   p('exhibitions-events', 'modular-booths', 'https://www.pexels.com/photo/modern-booth-design-with-scandinavian-furniture-31311141/'),
   p('exhibitions-events', 'popup-stands', 'https://www.pexels.com/photo/modern-exhibition-stand-with-blank-display-40987442/'),
+  p('exhibitions-events', 'fabric-backdrops', 'https://www.pexels.com/photo/minimalist-exhibition-stand-with-blank-backdrop-40987443/'),
   p('acrylic-awards', 'acrylic-trophies', 'https://unsplash.com/photos/several-clear-statuettes-stand-in-a-row-shsJnMCkvhY'),
 ]);

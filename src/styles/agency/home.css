@@ -583,6 +583,20 @@ html[dir='rtl'] .ag-value::before { transform-origin: right; }
 .ag-svc__item.is-open .ag-svc__link::before { clip-path: inset(0 0 100% 0); }
 .ag-svc__link:is(:hover, :focus-visible) .ag-svc__pic img,
 .ag-svc__item.is-open .ag-svc__pic img { transform: scale(1); }
+/* with a mouse, the column under the pointer widens so its picture gets more room; the other two give way */
+@media (hover: hover) and (pointer: fine) and (min-width: 700px) {
+  .ag-svc { transition: grid-template-columns 0.8s var(--ease-inout); }
+}
+@media (hover: hover) and (pointer: fine) and (min-width: 700px) and (max-width: 1099px) {
+  .ag-svc:has(> .ag-svc__item:nth-child(odd):not(:last-child:nth-child(odd)) > .ag-svc__link:is(:hover, :focus-visible)) { grid-template-columns: 1.55fr 1fr; }
+  .ag-svc:has(> .ag-svc__item:nth-child(even) > .ag-svc__link:is(:hover, :focus-visible)) { grid-template-columns: 1fr 1.55fr; }
+}
+@media (hover: hover) and (pointer: fine) and (min-width: 1100px) {
+  .ag-svc:has(> .ag-svc__item:nth-child(3n+1) > .ag-svc__link:is(:hover, :focus-visible)) { grid-template-columns: 1.7fr 1fr 1fr; }
+  .ag-svc:has(> .ag-svc__item:nth-child(3n+2) > .ag-svc__link:is(:hover, :focus-visible)) { grid-template-columns: 1fr 1.7fr 1fr; }
+  .ag-svc:has(> .ag-svc__item:nth-child(3n) > .ag-svc__link:is(:hover, :focus-visible)) { grid-template-columns: 1fr 1fr 1.7fr; }
+}
+@media (prefers-reduced-motion: reduce) { .ag-svc { transition: none; } }
 /* the name on its tag, and the line that appears when open */
 .ag-svc__top { display: grid; justify-items: start; gap: 0.9rem; }
 .ag-svc__tag {
@@ -747,7 +761,16 @@ html[lang='ar'] .ag-svc__tag { font-family: var(--font-body); font-size: 0.9rem;
   text-transform: uppercase;
 }
 .ag-case__facts dd { margin: 0.25rem 0 0; color: var(--ink); font-weight: 700; font-size: 0.92rem; }
-@media (max-width: 479px) { .ag-case__facts { grid-template-columns: 1fr; } }
+/* the facts follow the width of the text column, not the screen: three across only when each has room; otherwise
+   client and place share a row and the service (the longest) takes the row below; very narrow columns stack all three */
+.ag-case__text { container-type: inline-size; }
+@container (max-width: 34rem) {
+  .ag-case__facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ag-case__facts div:last-child { grid-column: 1 / -1; }
+}
+@container (max-width: 16rem) {
+  .ag-case__facts { grid-template-columns: 1fr; }
+}
 .ag-sample {
   display: inline-block;
   padding: 0.25rem 0.6rem;
@@ -1089,3 +1112,42 @@ html[lang='ar'] .ag-ticker li { line-height: 1.2; }
   60% { clip-path: inset(84% 0 0 0); translate: -5px 0; animation-timing-function: steps(1, end); }
   70%, 100% { opacity: 0; }
 }
+
+/* ---------------------------------------------------------------- our work, side-scrolling (wide screens with motion; the script
+   adds .is-hscroll and --travel, the distance the panels move): the section is one screen plus that distance tall, its
+   stage sticks to the top, and the scroll slides the panels along (--x). The panels run out to the screen's edges. */
+.ag-work.is-hscroll { height: calc(100svh + var(--travel, 0px)); padding-block: 0; }
+.ag-work.is-hscroll .ag-work__stage {
+  position: sticky;
+  inset-block-start: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100svh;
+  margin-inline: calc(-1 * var(--ag-pad, clamp(1rem, 3.2vw, 2.5rem)));
+  padding: 5.5rem var(--ag-pad, clamp(1rem, 3.2vw, 2.5rem)) 2rem;
+  overflow-x: clip;
+}
+.ag-work.is-hscroll .ag-slider__track {
+  overflow: visible;
+  scroll-snap-type: none;
+  transform: translate3d(var(--x, 0px), 0, 0);
+  will-change: transform;
+}
+/* the head, panel and arrows share one screen: tighter spacing, and on shorter screens a smaller headline and panel */
+.ag-work.is-hscroll .ag-head { margin-block-end: clamp(1.25rem, 3svh, 2.5rem); }
+.ag-work.is-hscroll .ag-slider__nav { margin-block-start: clamp(0.75rem, 2svh, 1.5rem); }
+@media (max-height: 880px) {
+  .ag-work.is-hscroll .ag-work__stage { padding-block: 4.75rem 1rem; }
+  .ag-work.is-hscroll .ag-head :is(h2, .ag-h2) { font-size: min(9svh, 4.5rem); }
+  .ag-work.is-hscroll .ag-case__text { gap: 0.6rem; padding: clamp(1.25rem, 3svh, 2rem) clamp(1.5rem, 3vw, 2.5rem); }
+  .ag-work.is-hscroll .ag-case__title { font-size: clamp(1.4rem, 4svh, 2rem); }
+  .ag-work.is-hscroll .ag-case__facts { margin: 0.25rem 0; }
+}
+/* smaller laptops: wider panels, split half and half, so the text column has room */
+@media (max-width: 1199px) {
+  .ag-work.is-hscroll .ag-slider__track { grid-auto-columns: 92%; }
+  .ag-work.is-hscroll .ag-case { grid-template-columns: 1fr 1fr; }
+}
+/* the arrows sit at the foot of the pinned screen: keep them clear of the floating back-to-top and WhatsApp buttons */
+.ag-work.is-hscroll .ag-slider__nav { padding-inline-end: 5rem; }

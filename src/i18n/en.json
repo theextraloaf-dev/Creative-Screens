@@ -83,7 +83,7 @@
       },
       {
         "slug": "graphics",
-        "name": "Window Vinyl Stickers",
+        "name": "Digital Printing & Branding",
         "line": "Window film, wall murals, floor graphics and vehicle wraps that turn any surface into an advert.",
         "machine": "Wide-format printer",
         "makes": [
@@ -245,7 +245,8 @@
         "machine": "Booth build area",
         "makes": [
           "Exhibition booths",
-          "Custom fabrication"
+          "Custom fabrication",
+          "Backdrops"
         ],
         "parts": [
           {
@@ -339,7 +340,7 @@
       },
       {
         "slug": "acrylic-awards",
-        "name": "Acrylic & Awards",
+        "name": "Customised Acrylic Works & Custom Awards",
         "line": "Laser-cut acrylic, plaques, trophies and stands, to thank your people and show off your products.",
         "machine": "Laser cutter",
         "makes": [
@@ -1490,7 +1491,7 @@
     "servicesLead": "Everything your brand needs, under one roof in Muscat.",
     "jobsScript": "Finished",
     "jobsKicker": "jobs",
-    "jobsTitle": "Out on the street",
+    "jobsTitle": "Our work",
     "jobsLead": "Signs, wraps, screens and gifts for businesses across Oman.",
     "clientsScript": "Our",
     "clientsKicker": "clients",
@@ -1687,8 +1688,8 @@
     "servicesTitle": "What we make",
     "servicesAll": "All services",
     "servicesSee": "See the range",
-    "workLabel": "Selected work",
-    "workTitle": "Out on the street",
+    "workLabel": "From the workshop",
+    "workTitle": "Our work",
     "coverageLabel": "Across Oman",
     "processLabel": "Process",
     "processTitle": "How an order works",

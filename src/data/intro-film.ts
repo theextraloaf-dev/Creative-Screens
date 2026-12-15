@@ -9,11 +9,11 @@ export const introBeats: { at: number; service: ServiceSlug }[] = [
   { at: 0, service: 'print-stationery' }, // card stock at the press, vinyl roll
   { at: 1.92, service: 'graphics' }, // car wrap, outdoor mural, wall graphics
   { at: 5.72, service: 'signage' }, // 3D letters
-  { at: 7.32, service: 'flags-banners' }, // feather flags on the beach
+  { at: 7.32, service: 'flags-banners' }, // feather flags on the beach (the site's key image)
   { at: 8.12, service: 'exhibitions-events' }, // exhibition stand build
-  { at: 10.76, service: 'event-setup' }, // event backdrop and stage
+  { at: 10.76, service: 'event-setup' }, // a dressed event hall: stage, lit backdrop, set tables (the site's key image)
   { at: 11.56, service: 'led-screens' }, // LED install, building screen, event stage
-  { at: 13.8, service: 'acrylic-awards' }, // long-service award plaques
+  { at: 13.8, service: 'acrylic-awards' }, // the laser cutter at work (the site's key image)
   { at: 14.6, service: 'gifts-apparel' }, // the gift set (the site's gifts key image), then the team in branded shirts
 ];
 export const introLogoAt = 16.68;
