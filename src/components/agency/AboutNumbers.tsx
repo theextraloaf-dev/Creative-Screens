@@ -25,7 +25,7 @@ export function AboutNumbers({ locale, link = true, id = 'ag-about' }: { locale:
             ))}
           </ul>
         </div>
-        <figure className="ag-about__pic" data-clip>
+        <figure className="ag-about__pic" data-liquid>
           <img src="/services/cover-print-stationery.webp" alt="" width={800} height={1000} loading="lazy" decoding="async" />
         </figure>
       </div>

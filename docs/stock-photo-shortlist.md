@@ -281,3 +281,40 @@ Teardrop flags came last (Pixabay's search was reachable again): after teardrop 
 | flags-banners / feather-flags / teardrop-flags | teardrop-flags.webp | [Pixabay](https://pixabay.com/photos/beach-sea-sand-shore-flags-7079348/) | one blue teardrop flag on its spike base on a beach (cropped to the left flag of two: the other carries a club slogan and website; the cropped one shows only part of a word) |
 
 Every range type now has a photo.
+
+## Service key images (2026-12-15)
+
+Each service now leads with one key image (`serviceCover` in src/data/service-media.ts): the home services list, the
+Services page cards, the first picture of a service page's head and a range card with no photo. No new stock was
+downloaded: Unsplash's free results for crystal trophies, gift sets and event backdrops were thin or branded (a gift
+box with the "quokka" brand on the lid was rejected), so the key images reuse our own footage and photos already
+cleared above.
+
+| service | key image | source |
+|---|---|---|
+| gifts-apparel | /services/cover-gifts-set.webp | Pexels 9218691 (free licence): cork notebook and pen, bamboo-lid glass bottle, wooden coasters, candle; no logos, no faces. Cropped 4:5 (0,120,1600,2120) from the 1600x2397 version. Replaced the team-shirt frame on 2026-12-15 (it read as a person's back, not gifts). Rejected: Pexels 10757836 / 10757834 (Pexels-branded mug box), 38041130 (cap and notebook printed with another brand's name) |
+| graphics | /services/cover-graphics.webp | own footage (vehicle wrap) |
+| print-stationery | /services/cover-print-stationery-paper.webp | [Pexels](https://www.pexels.com/photo/a-man-holding-sheets-of-paper-6620970/): hands holding coloured card stock at a press; cropped 4:5 below the press nameplate, no face. Replaced the intro-film press frame (wide-format, which reads as Graphics) on 2026-12-15 |
+| signage | /services/cover-signage.webp | own footage (fitting letters) |
+| flags-banners | /subcategories/flags-banners/teardrop-flags.webp | [Pixabay](https://pixabay.com/photos/beach-sea-sand-shore-flags-7079348/) (already cleared) |
+| exhibitions-events | /services/cover-exhibition-booth.webp | own intro film frame at 8.4 s; a design render, tagged as such |
+| event-setup | /subcategories/event-setup/fabric-backdrops.webp | [Pexels](https://www.pexels.com/photo/elegant-50th-birthday-celebration-decor-setup-34278805/) (already cleared) |
+| led-screens | /services/cover-led-fitting.webp | own footage: intro film frame at 10.7 s (fitting an LED module) |
+| acrylic-awards | /subcategories/acrylic-awards/acrylic-plaques.webp | [Unsplash](https://unsplash.com/photos/row-of-green-awards-with-numbers-five-and-ten-FQ5Vr2vlBjg) (already cleared) |
+
+Spare free candidate, not used: [feather flag reading "Welcome"](https://unsplash.com/photos/a-white-and-blue-flag-with-the-word-welcome-on-it-Rb7w1mJb314) (Unsplash License).
+
+Rejected for print-stationery (2026-12-15): [stacked printed cards](https://www.pexels.com/photo/stacks-of-printed-leaflets-with-an-elegant-font-in-a-studio-10897656/) (a real café's name and tagline on the cards); [press worker](https://www.pexels.com/photo/industrial-printing-machine-in-action-at-moldovan-print-shop-41088459/) (another print shop's logo on his T-shirt); Unsplash "brand identity stationery" results (all carry brand logos).
+
+## Hero intro film v5 (2026-12-15)
+
+The hero film (DaVinci timeline "Hero Intro v5", public/video/intro-*.mp4) drops the stock printer opening and adds
+the key images as short push-in shots (intro-edit/tools/make_stills.py, originals in intro-edit/stills/src):
+
+| shot | source |
+|---|---|
+| print: card stock at the press | [Pexels](https://www.pexels.com/photo/a-man-holding-sheets-of-paper-6620970/) |
+| flags: feather flags on the beach | [Unsplash](https://unsplash.com/photos/row-of-red-and-yellow-flags-on-a-sunny-beach-NFm-wUbGPNo) (landscape; the site's teardrop-flag photo can't crop to 16:9 without the other flag's slogan) |
+| event setup: backdrop and stage | [Pexels](https://www.pexels.com/photo/elegant-50th-birthday-celebration-decor-setup-34278805/) |
+| awards: long-service plaques | [Unsplash](https://unsplash.com/photos/row-of-green-awards-with-numbers-five-and-ten-FQ5Vr2vlBjg) |
+| gifts: flat-lay | composed from our own catalogue pieces (public/gifts); taken out again on 2026-12-15, the gifts beat is the team in branded shirts |

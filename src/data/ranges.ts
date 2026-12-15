@@ -37,8 +37,8 @@ export const ranges: Record<string, RangeInfo> = {
       t('menus', 'Menu cards', 'قوائم الطعام', 'Restaurant menus, laminated or on heavy card, that stand up to daily use.', 'قوائم مطاعم مغلّفة أو على ورق مقوّى تتحمّل الاستخدام اليومي.'),
     ]),
   'print-stationery/stickers-labels': r(
-    'Stickers cut to any shape you like, on paper, vinyl or clear film, as singles or on rolls for your packing line.',
-    'ملصقات بأي شكل تريده، على ورق أو فينيل أو فيلم شفاف، مفردة أو على لفات لخط التعبئة لديك.', [
+    'Stickers cut to any shape, on paper, vinyl or clear film, as singles or on rolls for your packing line.',
+    'ملصقات بأي شكل، على ورق أو فينيل أو فيلم شفاف، مفردة أو على لفات لخط التعبئة لديك.', [
       t('die-cut-stickers', 'Die-cut stickers', 'ملصقات مقصوصة بالشكل', 'Cut around your logo or any shape, on white or clear vinyl.', 'مقصوصة حول شعارك أو أي شكل، على فينيل أبيض أو شفاف.'),
       t('clear-stickers', 'Clear stickers', 'ملصقات شفافة', 'Printed on clear film for glass, bottles and packaging.', 'مطبوعة على فيلم شفاف للزجاج والعبوات والتغليف.'),
       t('roll-labels', 'Roll labels', 'ملصقات على لفات', 'Product labels on rolls, ready for hand or machine application.', 'ملصقات منتجات على لفات جاهزة للّصق اليدوي أو الآلي.'),
@@ -71,8 +71,8 @@ export const ranges: Record<string, RangeInfo> = {
 
   /* ---------------------------------------------------------------- signage */
   'signage/shop-fronts': r(
-    'The sign over your door is the first thing customers see. We build it in our workshop, lit or unlit, and fit it for you.',
-    'اللوحة فوق بابك أول ما يراه عملاؤك. نصنعها في ورشتنا، مضيئة أو بلا إضاءة، ونركّبها لك.', [
+    'The sign over your door is the first thing customers see. We build it lit or unlit, and fit it for you.',
+    'اللوحة فوق بابك أول ما يراه عملاؤك. نصنعها مضيئة أو بلا إضاءة، ونركّبها لك.', [
       t('unlit-3d', 'Unlit 3D signs', 'لوحات بارزة بلا إضاءة', 'Raised letters in acrylic, metal or foam, seen by daylight or a spotlight.', 'حروف بارزة من الأكريليك أو المعدن أو الفوم، تُرى بضوء النهار أو بكشاف.'),
       t('backlit-3d', 'Halo-lit signs', 'لوحات بإضاءة خلفية', 'LEDs behind each letter throw a soft glow onto the wall.', 'إضاءة LED خلف كل حرف تنشر هالة ناعمة على الجدار.'),
       t('frontlit-3d', 'Front-lit 3D signs', 'لوحات بإضاءة أمامية', 'Letters with lit acrylic faces, bright and readable at night.', 'حروف بواجهات أكريليك مضيئة، ساطعة وواضحة ليلاً.'),
@@ -82,7 +82,7 @@ export const ranges: Record<string, RangeInfo> = {
       t('neon', 'Neon signs', 'لوحات النيون', 'LED neon flex bent into words and logos.', 'نيون LED مرن يُشكّل كلمات وشعارات.'),
     ]),
   'signage/3d-letters': r(
-    'Letters that stand out from the wall and get noticed. We\'ll help you pick the material that suits your look and your budget.',
+    'Letters that stand off the wall and get noticed. We\'ll help you choose a material that suits your look and budget.',
     'حروف بارزة تلفت الأنظار. نساعدك في اختيار الخامة التي تناسب مظهرك وميزانيتك.', [
       t('acrylic-letters', 'Acrylic letters', 'حروف أكريليك', 'Laser-cut acrylic in any colour: gloss, mirror or frosted.', 'أكريليك مقصوص بالليزر بأي لون: لامع أو مرآة أو مطفأ.'),
       t('metal-letters', 'Metal letters', 'حروف معدنية', 'Stainless steel, brass or aluminium, brushed or polished.', 'ستانلس ستيل أو نحاس أو ألمنيوم، مصقول أو مخدوش.'),
@@ -90,31 +90,31 @@ export const ranges: Record<string, RangeInfo> = {
       t('wooden-letters', 'Wooden letters', 'حروف خشبية', 'MDF or solid wood, painted or left natural.', 'خشب MDF أو طبيعي، مدهون أو بلونه الأصلي.'),
     ]),
   'signage/lightboxes': r(
-    'Lit panels for menus, offers and brand walls that glow day and night. We\'ll help you choose a face that\'s easy to update.',
-    'ألواح مضيئة للقوائم والعروض وجدران العلامة تتوهّج ليلاً ونهاراً، ونساعدك في اختيار واجهة يسهل تحديثها.', [
+    'Lit panels for menus, offers and brand walls, bright day and night, with faces that are easy to update.',
+    'ألواح مضيئة للقوائم والعروض وجدران العلامة مضيئة ليلاً ونهاراً، بواجهات يسهل تحديثها.', [
       t('flex-lightbox', 'Flex-face light boxes', 'صناديق إضاءة فليكس', 'Large printed flex faces stretched on a lit frame.', 'واجهات فليكس مطبوعة مشدودة على إطار مضيء.'),
       t('fabric-lightbox', 'Fabric light boxes', 'صناديق إضاءة قماشية', 'Printed fabric that slots into a slim frame and swaps in minutes.', 'قماش مطبوع يُركّب في إطار نحيف ويُستبدل في دقائق.'),
       t('acrylic-lightbox', 'Acrylic light boxes', 'صناديق إضاءة أكريليك', 'Printed or cut acrylic faces, slim and evenly lit.', 'واجهات أكريليك مطبوعة أو مقصوصة، نحيفة ومتساوية الإضاءة.'),
       t('poster-lightbox', 'Poster light boxes', 'صناديق إضاءة للملصقات', 'Snap frames that take a new poster whenever the offer changes.', 'إطارات تُفتح لتغيير الملصق كلما تغيّر العرض.'),
     ]),
   'signage/wayfinding': r(
-    'Signs that make visitors feel at home, guiding them from the entrance to the right door.',
-    'لوحات تُشعر زوارك بالراحة، وترشدهم من المدخل إلى الباب الصحيح.', [
+    'Signs that guide visitors from the entrance to the right door.',
+    'لوحات ترشد زوارك من المدخل إلى الباب الصحيح.', [
       t('wall-signs', 'Wall-mounted signs', 'لوحات جدارية', 'Room, floor and department signs fixed to walls and doors.', 'لوحات الغرف والطوابق والأقسام مثبتة على الجدران والأبواب.'),
       t('hanging-signs', 'Hanging signs', 'لوحات معلّقة', 'Signs hung from the ceiling over corridors and open areas.', 'لوحات تتدلّى من السقف فوق الممرات والمساحات المفتوحة.'),
       t('freestanding-wayfinding', 'Freestanding wayfinding', 'لوحات إرشادية قائمة', 'Totems and posts that point the way outdoors and in lobbies.', 'أعمدة ولوحات قائمة ترشد الزوار في الخارج والردهات.'),
       t('directory-signs', 'Directory signs', 'لوحات الدليل', 'Floor and tenant directories for buildings, malls and hospitals.', 'أدلة الطوابق والمستأجرين للمباني والمراكز التجارية والمستشفيات.'),
     ]),
   'signage/name-plates': r(
-    'Smaller signs people read up close, on a door, a gate or a desk, made to look just right.',
-    'لوحات أصغر تُقرأ عن قرب، على باب أو بوابة أو مكتب، بمظهر أنيق.', [
+    'Small signs people read up close: on a door, a gate or a desk.',
+    'لوحات صغيرة تُقرأ عن قرب: على باب أو بوابة أو مكتب.', [
       t('office-name-plates', 'Office name plates', 'لوحات أسماء المكاتب', 'Acrylic or metal plates for doors and meeting rooms.', 'لوحات أكريليك أو معدن للأبواب وغرف الاجتماعات.'),
       t('home-name-plates', 'Home name plates', 'لوحات أسماء المنازل', 'Weatherproof plates for gates and villa entrances.', 'لوحات مقاومة للطقس للبوابات ومداخل الفلل.'),
       t('desk-name-plates', 'Desk name plates', 'لوحات المكاتب', 'Tabletop plates for reception desks and conferences.', 'لوحات مكتبية لمكاتب الاستقبال والمؤتمرات.'),
     ]),
   'signage/labels-safety': r(
-    'Labels for equipment and doors, and the safety signs every site needs to keep people safe.',
-    'ملصقات للمعدات والأبواب، ولوحات السلامة التي يحتاجها كل موقع لحماية الناس.', [
+    'Labels for equipment and doors, and the safety signs every site needs.',
+    'ملصقات للمعدات والأبواب، ولوحات السلامة التي يحتاجها كل موقع.', [
       t('equipment-labels', 'Equipment labels', 'ملصقات المعدات', 'Engraved traffolyte, PVC or acrylic labels for panels and assets.', 'ملصقات محفورة من الترافولايت أو PVC أو الأكريليك للّوحات الكهربائية والأصول.'),
       t('metal-labels', 'Metal labels', 'ملصقات معدنية', 'Etched or engraved aluminium and steel tags that last outdoors.', 'بطاقات ألمنيوم أو ستيل محفورة تدوم في الخارج.'),
       t('safety-signs', 'Safety signs', 'لوحات السلامة', 'Fire, hazard and instruction signs, including glow-in-the-dark.', 'لوحات الحريق والمخاطر والتعليمات، ومنها المضيئة في الظلام.'),
@@ -139,8 +139,8 @@ export const ranges: Record<string, RangeInfo> = {
       t('static-cling', 'Static cling', 'ملصقات بلا غراء', 'Glue-free film that sticks to glass and peels off clean.', 'فيلم يلتصق بالزجاج دون غراء ويُزال دون أثر.'),
     ]),
   'graphics/wall-murals': r(
-    'Bring your walls to life with print or lettering, in offices, shops, cafés and homes.',
-    'أضف الحياة إلى جدرانك بالطباعة أو الكتابة، في المكاتب والمحلات والمقاهي والمنازل.', [
+    'Printed murals and lettering for offices, shops, cafés and homes.',
+    'جداريات مطبوعة وكتابة على الجدران للمكاتب والمحلات والمقاهي والمنازل.', [
       t('wall-lettering', 'Wall lettering', 'حروف جدارية', 'Values, names and quotes cut from vinyl and applied by hand.', 'القيم والأسماء والعبارات مقصوصة من الفينيل ومركّبة يدوياً.'),
       t('wall-stickers', 'Wall stickers & decals', 'ملصقات جدارية', 'Printed stickers cut to shape for feature walls.', 'ملصقات مطبوعة ومقصوصة بالشكل للجدران المميزة.'),
       t('wallpaper', 'Printed wallpaper', 'ورق جدران مطبوع', 'Custom wallpaper printed to the size of your wall.', 'ورق جدران مطبوع حسب مقاس جدارك.'),
@@ -165,16 +165,16 @@ export const ranges: Record<string, RangeInfo> = {
 
   /* ---------------------------------------------------------------- flags & banners */
   'flags-banners/feather-flags': r(
-    'Tall printed flags that dance in the wind and catch every eye outside your shop or event.',
-    'أعلام مطبوعة طويلة تتمايل مع الريح وتلفت كل الأنظار أمام محلك أو فعاليتك.', [
+    'Tall printed flags that move in the wind and catch the eye outside your shop or event.',
+    'أعلام مطبوعة طويلة تتمايل مع الريح وتلفت الأنظار أمام محلك أو فعاليتك.', [
       t('sail-flags', 'Sail flags', 'أعلام الشراع', 'The classic curved feather shape.', 'الشكل المنحني الكلاسيكي.'),
       t('teardrop-flags', 'Teardrop flags', 'أعلام القطرة', 'A rounded shape that keeps the message open even in still air.', 'شكل مستدير يُبقي الرسالة ظاهرة حتى دون رياح.'),
       t('rectangle-flags', 'L-shape & blade flags', 'أعلام مستطيلة', 'Straight-edged flags that give the most print area.', 'أعلام بحواف مستقيمة تمنح أكبر مساحة طباعة.'),
       t('flag-bases', 'Flag bases', 'قواعد الأعلام', 'Cross, water and concrete bases for any ground.', 'قواعد متقاطعة ومائية وخرسانية لأي أرضية.'),
     ]),
   'flags-banners/pole-flags': r(
-    'Flags for buildings, desks, crowds and national days, printed or sewn with care.',
-    'أعلام للمباني والمكاتب والجماهير والأعياد الوطنية، مطبوعة أو مخيطة بعناية.', [
+    'Flags for buildings, desks, crowds and national days, printed or sewn.',
+    'أعلام للمباني والمكاتب والجماهير والأعياد الوطنية، مطبوعة أو مخيطة.', [
       t('hoisting-flags', 'Hoisting flags', 'أعلام السواري', 'Country and company flags for flagpoles.', 'أعلام الدول والشركات للسواري.'),
       t('building-flags', 'Giant building flags', 'أعلام المباني الضخمة', 'Large flags that hang down building faces for national days.', 'أعلام كبيرة تتدلّى على واجهات المباني في الأعياد الوطنية.'),
       t('table-flags', 'Table & conference flags', 'أعلام الطاولات والمؤتمرات', 'Desk flags and indoor pole flags for meetings.', 'أعلام مكتبية وأعلام سارية داخلية للاجتماعات.'),
@@ -209,7 +209,7 @@ export const ranges: Record<string, RangeInfo> = {
       t('popup-stands', 'Fabric pop-up stands', 'ستاندات قماشية منبثقة', 'Curved or straight walls that open out of a case.', 'جدران منحنية أو مستقيمة تُفتح من حقيبة.'),
     ]),
   'exhibitions-events/fabrication': r(
-    'Custom pieces we build in our own workshop for your stand, store or event.',
+    'Custom pieces built in our workshop for your stand, store or event.',
     'قطع حسب الطلب نصنعها في ورشتنا لجناحك أو متجرك أو فعاليتك.', [
       t('counters', 'Exhibition counters', 'كاونترات المعارض', 'Branded counters and promotion tables.', 'كاونترات وطاولات ترويجية بعلامتك.'),
       t('display-cubes', 'Display cubes & plinths', 'مكعبات وقواعد العرض', 'Plinths and cubes that lift products to eye level.', 'قواعد ومكعبات ترفع المنتجات إلى مستوى النظر.'),
@@ -254,8 +254,8 @@ export const ranges: Record<string, RangeInfo> = {
       t('sculptural-3d', '3D & sculptural LED', 'شاشات LED مجسّمة وثلاثية الأبعاد', 'Corner screens, cubes and shapes, with content made to look 3D.', 'شاشات زوايا ومكعبات وأشكال بمحتوى يبدو ثلاثي الأبعاد.'),
     ]),
   'led-screens/rental-events': r(
-    'Screens for a day or a season. We deliver them, set them up and run them, so you can enjoy the event.',
-    'شاشات ليوم أو لموسم. نوصلها ونركّبها ونشغّلها، لتستمتع أنت بالفعالية.', [
+    'Screens for a day or a season. We deliver, set up and run them, so you can focus on the event.',
+    'شاشات ليوم أو لموسم. نوصلها ونركّبها ونشغّلها، لتتفرّغ أنت لفعاليتك.', [
       t('stage-event-screens', 'Stage & event screens', 'شاشات المسارح والفعاليات', 'Rental walls for concerts, launches and conferences, set up and run by our crew.', 'جدران للإيجار للحفلات وإطلاق المنتجات والمؤتمرات، يركّبها ويشغّلها فريقنا.'),
       t('portable-kiosks', 'Portable screens & kiosks', 'شاشات متنقلة وأكشاك رقمية', 'Freestanding digital posters and touch kiosks you can move.', 'ملصقات رقمية قائمة وأكشاك لمس يمكن نقلها.'),
       t('studio-walls', 'Studio & broadcast walls', 'شاشات الاستوديو والبث', 'LED backdrops for TV sets, podcasts and virtual production.', 'خلفيات LED لاستوديوهات التلفزيون والبودكاست والإنتاج الافتراضي.'),
@@ -284,8 +284,8 @@ export const ranges: Record<string, RangeInfo> = {
 
   /* ---------------------------------------------------------------- acrylic & awards */
   'acrylic-awards/laser-cut-acrylic': r(
-    'Acrylic cut and engraved on our own laser: clean edges, any shape, any colour you like.',
-    'أكريليك يُقصّ ويُحفر بالليزر في ورشتنا: حواف نظيفة وأي شكل وأي لون تحبه.', [
+    'Acrylic cut and engraved on our own laser: clean edges, any shape, any colour.',
+    'أكريليك يُقصّ ويُحفر بالليزر في ورشتنا: حواف نظيفة وأي شكل وأي لون.', [
       t('acrylic-logos', 'Acrylic logos & letters', 'شعارات وحروف أكريليك', 'Your logo cut in acrylic for walls, desks and counters.', 'شعارك مقصوصاً من الأكريليك للجدران والمكاتب والكاونترات.'),
       t('acrylic-frames', 'Acrylic photo frames & blocks', 'إطارات وكتل صور أكريليك', 'Clear frames and photo blocks, printed or engraved.', 'إطارات وكتل صور شفافة، مطبوعة أو محفورة.'),
       t('acrylic-boxes', 'Acrylic boxes & cases', 'صناديق وعلب أكريليك', 'Clear boxes for gifts, collections and displays.', 'صناديق شفافة للهدايا والمقتنيات والعرض.'),
@@ -297,8 +297,8 @@ export const ranges: Record<string, RangeInfo> = {
       t('wood-plaques', 'Wood & metal plaques', 'دروع خشب ومعدن', 'Wooden boards carrying an engraved metal plate.', 'ألواح خشبية تحمل لوحة معدنية محفورة.'),
     ]),
   'acrylic-awards/trophies': r(
-    'Trophies and medals that make sports days, staff awards and competitions feel special.',
-    'كؤوس وميداليات تجعل الأيام الرياضية وجوائز الموظفين والمسابقات مميّزة.', [
+    'Trophies and medals for sports days, staff awards and competitions.',
+    'كؤوس وميداليات للأيام الرياضية وجوائز الموظفين والمسابقات.', [
       t('crystal-trophies', 'Crystal trophies', 'كؤوس كريستال', 'Engraved crystal and glass awards in a gift box.', 'جوائز كريستال وزجاج محفورة في علبة هدايا.'),
       t('acrylic-trophies', 'Acrylic trophies', 'كؤوس أكريليك', 'Cut acrylic shapes with your logo, at a lower cost.', 'أشكال أكريليك مقصوصة بشعارك بتكلفة أقل.'),
       t('medals', 'Medals', 'الميداليات', 'Cast or printed medals on ribbons for every finisher.', 'ميداليات مصبوبة أو مطبوعة بأشرطة لكل مشارك.'),

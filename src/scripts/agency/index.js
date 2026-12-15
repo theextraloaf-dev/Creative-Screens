@@ -7,11 +7,13 @@
 import { SplitText } from 'gsap/SplitText';
 
 /** Plays a muted clip only while it is on screen; nothing loads until it is near. */
-function playWhileVisible(v, src) {
+function playWhileVisible(v, src, ready = Promise.resolve()) {
+  let visible = false;
   const io = new IntersectionObserver(([e]) => {
-    if (e.isIntersecting) {
+    visible = e.isIntersecting;
+    if (visible) {
       if (!v.getAttribute('src')) v.src = src();
-      v.play().catch(() => {});
+      ready.then(() => { if (visible) v.play().catch(() => {}); });
     } else if (!v.paused) v.pause();
   }, { rootMargin: '200px 0px', threshold: 0.01 });
   v.addEventListener('playing', () => v.classList.add('is-playing'));
@@ -56,6 +58,70 @@ function film() {
   return playWhileVisible(v, () => (portrait ? v.dataset.srcTall : small ? v.dataset.srcMid : v.dataset.srcWide));
 }
 
+/** The hero's intro film: 720p on smaller screens or with data saving, 1080p otherwise. */
+function heroFilm() {
+  const v = document.querySelector('video[data-hero-film]');
+  if (!v) return () => {};
+  const small = innerWidth < 1100 || navigator.connection?.saveData;
+  const src = () => (small ? v.dataset.srcMid : v.dataset.srcWide);
+  // with the loader up (chrome.css), the film buffers while it counts and starts from its first frame once the
+  // black screen has wiped away
+  const load = document.querySelector('[data-agency-load]');
+  const wipe = load?.getAnimations().find((a) => a.animationName === 'ag-load-gone');
+  if (wipe && wipe.playState !== 'finished') { v.preload = 'auto'; v.src = src(); }
+  const undo = playWhileVisible(v, src, wipe ? wipe.finished.catch(() => {}) : undefined);
+  // the service tags: the one whose beat the film is in shows, none once the logo card is up
+  const beats = [...v.parentElement.querySelectorAll('[data-beat]')];
+  const logoAt = Number(v.dataset.logoAt);
+  const hero = v.closest('.ag-hero');
+  let on = null, frame = 0, first = true;
+  const sync = () => {
+    const t = v.currentTime;
+    const next = t >= logoAt ? null : beats.findLast((b) => t >= Number(b.dataset.beat)) ?? null;
+    if (next !== on) {
+      on?.classList.remove('is-on'); next?.classList.add('is-on'); on = next;
+      // the film's own logo card: the headline steps aside so the logo plays clean, and comes back as it loops
+      hero?.classList.toggle('is-logo', t >= logoAt);
+      // the headline glitches with every cut (not on the very first frame: its entrance glitch covers that)
+      if (!first) glitchWords();
+    }
+    first = false;
+    frame = v.paused ? 0 : requestAnimationFrame(sync);
+  };
+  v.addEventListener('playing', sync);
+  return () => { undo(); cancelAnimationFrame(frame); v.removeEventListener('playing', sync); hero?.classList.remove('is-logo'); };
+}
+
+/* The hero headline's glitch at a cut: each half jumps sideways, skews and flickers while its lime and pink copies
+   (home.css, ::before and ::after) flash in slices thrown either way. Web Animations, so it plays over the CSS entrance
+   without restarting it. Each step holds until the next (steps), like the film's own flicker cut-outs. */
+const HOLD = 'steps(1, end)';
+const shake = [
+  { translate: '0 0', skew: '0deg 0deg', opacity: 1, easing: HOLD },
+  { offset: 0.15, translate: '-9px 0', skew: '-8deg 0deg', opacity: 1, easing: HOLD },
+  { offset: 0.3, translate: '7px -2px', skew: '5deg 0deg', opacity: 0.55, easing: HOLD },
+  { offset: 0.45, translate: '-3px 1px', skew: '0deg 0deg', opacity: 1, easing: HOLD },
+  { offset: 0.6, translate: '0 0', opacity: 1 },
+  { translate: '0 0', skew: '0deg 0deg', opacity: 1 },
+];
+const slice = (dir) => [
+  { opacity: 1, clipPath: 'inset(10% 0 66% 0)', translate: `${-16 * dir}px 0`, easing: HOLD },
+  { offset: 0.2, opacity: 1, clipPath: 'inset(54% 0 20% 0)', translate: `${12 * dir}px 0`, easing: HOLD },
+  { offset: 0.4, opacity: 1, clipPath: 'inset(28% 0 50% 0)', translate: `${-8 * dir}px 0`, easing: HOLD },
+  { offset: 0.6, opacity: 1, clipPath: 'inset(78% 0 4% 0)', translate: `${5 * dir}px 0`, easing: HOLD },
+  { offset: 0.75, opacity: 0 },
+  { opacity: 0 },
+];
+function glitchWords() {
+  if (!document.documentElement.classList.contains('motion')) return;
+  document.querySelectorAll('.ag-hero__word').forEach((w, k) => {
+    const at = { duration: 420, delay: k * 70 };
+    w.animate(shake, at);
+    w.animate(slice(1), { ...at, pseudoElement: '::before' });
+    w.animate(slice(-1), { ...at, delay: at.delay + 40, pseudoElement: '::after' });
+  });
+}
+
 /** Short muted clips elsewhere (an inner page's head tiles): each plays only while on screen. */
 function clips() {
   const vids = [...document.querySelectorAll('video[data-autoplay][data-src]')].filter((v) => !v.closest('[data-tiles]'));
@@ -87,8 +153,8 @@ function titles({ gsap }) {
         rotateX: arabic ? 0 : -75,
         transformPerspective: 500,
         transformOrigin: '50% 100%',
-        duration: arabic ? 0.7 : 0.75,
-        ease: 'power3.out',
+        duration: 0.8,
+        ease: 'power4.out',
         stagger: arabic ? 0.06 : Math.min(0.022, 0.6 / parts.length),
         scrollTrigger: { trigger: el, start: 'top 88%', once: true },
       }));
@@ -188,7 +254,105 @@ function ticker({ ScrollTrigger }) {
   return () => { io.disconnect(); st.kill(); };
 }
 
-export function initAgency({ gsap, ScrollTrigger }) {
-  const undo = [titles({ gsap }), rolls({ gsap }), heroTile(), film(), clips(), road({ gsap, ScrollTrigger }), ticker({ ScrollTrigger }), servicePeek()];
+/** While the loader's black screen is up (chrome.css), the page holds still at the top: smooth scroll stops and
+    starts again as the wipe ends, so the hero's entrance is always the first thing seen. */
+function loaderHold({ lenis }) {
+  const gone = document.querySelector('[data-agency-load]')?.getAnimations().find((a) => a.animationName === 'ag-load-gone');
+  if (!lenis || !gone || gone.playState === 'finished') return () => {};
+  lenis.scrollTo(0, { immediate: true });
+  lenis.stop();
+  let held = true;
+  const release = () => { if (held) { held = false; lenis.start(); } };
+  gone.finished.then(release, release);
+  return release;
+}
+
+/** Vision & mission (VisionMission.tsx): each statement's words fill from faint to full ink with the scroll, and a lime
+    marker sweeps under its promise once it has filled. Wide screens pin the stage for three screens of scroll: vision
+    fills over the first stretch, then mission takes its place (the counter rolls 01 → 02) and fills over the last;
+    the bar on the side follows the whole way. Phones: the two stack and each fills as it passes. */
+function vision({ gsap, ScrollTrigger }) {
+  const scene = document.querySelector('[data-vm]');
+  if (!scene) return () => {};
+  const slides = [...scene.querySelectorAll('[data-vm-slide]')];
+  const words = slides.map((s) => [...s.querySelectorAll('.ag-vm__w')]);
+  const strip = scene.querySelector('[data-vm-strip]');
+  const bar = scene.querySelector('[data-vm-bar]');
+  const clamp01 = (x) => Math.min(1, Math.max(0, x));
+  const fill = (k, p) => {
+    const ws = words[k];
+    ws.forEach((w, i) => w.style.setProperty('--f', clamp01(p * ws.length - i).toFixed(2)));
+    slides[k].classList.toggle('is-done', p >= 0.999);
+  };
+  scene.classList.add('is-live');
+  const mm = gsap.matchMedia();
+  mm.add('(min-width: 900px)', () => {
+    scene.classList.add('is-pinned');
+    const show = (p) => {
+      const at = p < 0.5 ? 0 : 1;
+      slides.forEach((s, k) => { s.classList.toggle('is-on', k === at); s.classList.toggle('is-past', k < at); });
+      strip?.style.setProperty('--at', String(at));
+      bar?.style.setProperty('--p', p.toFixed(3));
+      fill(0, clamp01(p / 0.38));
+      fill(1, clamp01((p - 0.54) / 0.38));
+    };
+    const st = ScrollTrigger.create({ trigger: scene, start: 'top top', end: 'bottom bottom', onUpdate: (t) => show(t.progress) });
+    show(st.progress);
+    return () => { scene.classList.remove('is-pinned'); slides.forEach((s) => s.classList.remove('is-on', 'is-past')); };
+  });
+  mm.add('(max-width: 899px)', () => {
+    slides.forEach((s, k) => {
+      const st = ScrollTrigger.create({ trigger: s, start: 'top 85%', end: 'bottom 50%', onUpdate: (t) => fill(k, t.progress) });
+      fill(k, st.progress);
+    });
+  });
+  ScrollTrigger.refresh();
+  return () => {
+    mm.revert();
+    scene.classList.remove('is-live', 'is-pinned');
+    slides.forEach((s) => s.classList.remove('is-done'));
+    words.flat().forEach((w) => w.style.removeProperty('--f'));
+  };
+}
+
+/** The values index (VisionMission.tsx): each row arrives as it scrolls in; the row crossing the middle of the screen
+    is lit, the side counter rolls to its number and the lime bar fills with the way through the list. */
+function values({ ScrollTrigger }) {
+  const root = document.querySelector('[data-values]');
+  if (!root) return () => {};
+  const rows = [...root.querySelectorAll('[data-value]')];
+  const strip = root.querySelector('[data-values-strip]');
+  const bar = root.querySelector('[data-values-bar]');
+  root.classList.add('is-live');
+  const light = (i) => {
+    rows.forEach((r, k) => r.classList.toggle('is-on', k === i));
+    strip?.style.setProperty('--at', String(i));
+  };
+  light(0);
+  const triggers = rows.flatMap((row, i) => [
+    ScrollTrigger.create({ trigger: row, start: 'top 92%', once: true, onEnter: () => row.classList.add('is-in') }),
+    ScrollTrigger.create({ trigger: row, start: 'top 55%', end: 'bottom 55%', onToggle: (st) => st.isActive && light(i) }),
+  ]);
+  triggers.push(ScrollTrigger.create({
+    trigger: root.querySelector('.ag-values__list'),
+    start: 'top 55%',
+    end: 'bottom 55%',
+    onUpdate: ({ progress }) => bar?.style.setProperty('--p', progress.toFixed(3)),
+  }));
+  return () => {
+    triggers.forEach((t) => t.kill());
+    root.classList.remove('is-live');
+    rows.forEach((r) => r.classList.remove('is-in', 'is-on'));
+  };
+}
+
+export function initAgency({ gsap, ScrollTrigger, lenis }) {
+  // the liquid photos load on their own (Three.js is only fetched on a page that has them)
+  let unLiquid = () => {};
+  let gone = false;
+  if (document.querySelector('[data-liquid]')) {
+    import('./liquid.js').then((m) => { if (!gone) unLiquid = m.initLiquid({ gsap, lenis }); }).catch((e) => console.warn('Liquid photos unavailable', e));
+  }
+  const undo = [() => { gone = true; unLiquid(); }, loaderHold({ lenis }), titles({ gsap }), rolls({ gsap }), values({ ScrollTrigger }), vision({ gsap, ScrollTrigger }), heroTile(), heroFilm(), film(), clips(), road({ gsap, ScrollTrigger }), ticker({ ScrollTrigger }), servicePeek()];
   return () => undo.forEach((u) => u());
 }

@@ -43,7 +43,7 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
           trail={[{ label: m.nav.services, href: servicesHref }, { label: cat.name, href: serviceHref }, { label: name }]}
           script={cat.name} lines={[name]} lead={info.intro[locale]}
           count={types.length > 1 ? pad(types.length) : undefined}
-          cta={{ label: S.quoteFor.replace('{name}', name), href: '#quote' }} />
+          cta={{ label: S.quoteFor.split('{name}')[0].replace(/[:\s]+$/, ''), topic: name, href: '#quote' }} />
         {/* no row of pictures in the head: the types' own photos start straight under it */}
 
         <Ground on="ochre" from="cream" seed={33} className="lcat__body">

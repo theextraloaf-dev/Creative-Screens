@@ -154,7 +154,7 @@ export function Fan({ items }: { items: FanItem[] }) {
     after the last word), the lead, one action, and the row of picture tiles under it. */
 export function PageHead({ locale, id, trail, script, bold, lines, count, lead, cta, fan, className = '', children }: {
   locale: Locale; id: string; trail: { label: string; href?: string }[]; script?: string; bold?: string; lines: string[];
-  count?: string; lead?: string; cta?: { label: string; href: string }; fan?: FanItem[]; fanFirst?: boolean; className?: string; children?: ReactNode;
+  count?: string; lead?: string; cta?: { label: string; href: string; topic?: string }; fan?: FanItem[]; fanFirst?: boolean; className?: string; children?: ReactNode;
 }) {
   // a word of ten letters or more (PROMOTIONAL, INSTALLATION) sets the title a size down on the narrowest phones
   const long = lines.join(' ').split(/\s+/).some((w) => w.length >= 10);
@@ -179,7 +179,11 @@ export function PageHead({ locale, id, trail, script, bold, lines, count, lead, 
           <div className="ag-page-head__side" data-reveal="up">
             {lead && <p className="ag-lead">{lead}</p>}
             {children}
-            {cta && <a className="ag-btn ag-btn--dark" href={cta.href}><BtnChip />{cta.label}</a>}
+            {cta && (cta.topic
+              /* a quote for one service: a two-line block (a small "Get a quote for" over the service's name) so a long
+                 name sets as a title instead of wrapping inside a pill */
+              ? <a className="ag-quote" href={cta.href} data-magnet><span className="ag-quote__text"><small>{cta.label}</small><b><span data-text={cta.topic}>{cta.topic}</span></b></span><BtnChip /></a>
+              : <a className="ag-btn ag-btn--dark" href={cta.href}><BtnChip />{cta.label}</a>)}
           </div>
         )}
       </div>

@@ -12,18 +12,28 @@ export const serviceMedia: Record<string, ServiceMedia[]> = {
   'flags-banners': [{ still: '/services/roll-banner.webp' }],
 };
 
-/* One picture per service wherever a service is shown whole: the home services list, the Services page cards, a
-   service page's fan, and a range with no product photos yet. The client's own footage (stills cut at 800x1000 from
-   the same shots as the clips above), else a photo or a catalogue piece; never a drawing. */
-export interface ServiceCover { src: string; look: 'photo' | 'object'; /** a design visual, not a photo of finished work (labelled in a fan) */ render?: boolean }
+/* Each service's key image, wherever a service is shown whole: the home services list, the Services page cards, the
+   first picture of a service page's fan, and a range with no product photos yet. One scene that says what the trade
+   is, never a lone catalogue piece. In order of preference: the team's own footage (800x1000 stills cut from the job
+   clips and the intro film, intro-edit/renders/hero-intro-v4-base.mp4); a free stock photo already cleared for a range
+   (src/data/range-photos.ts, docs/stock-photo-shortlist.md); or, for gifts, a flat-lay composed from the catalogue
+   pieces we sell (public/gifts). Never a drawing. `twin`: a frame of the service's own clip above, so the fan shows
+   the clip and not the still as well. */
+export interface ServiceCover {
+  src: string;
+  look: 'photo' | 'object';
+  /** a design visual, not a photo of finished work (labelled in a fan) */
+  render?: boolean;
+  twin?: boolean;
+}
 export const serviceCover: Record<string, ServiceCover> = {
-  'gifts-apparel': { src: '/gifts/dallah-set.webp', look: 'object' },
-  graphics: { src: '/services/cover-graphics.webp', look: 'photo' },
-  'print-stationery': { src: '/services/cover-print-stationery.webp', look: 'photo' },
-  signage: { src: '/services/cover-signage.webp', look: 'photo' },
-  'flags-banners': { src: '/services/roll-banner.webp', look: 'photo' },
-  'exhibitions-events': { src: '/services/cover-exhibitions-events.webp', look: 'photo', render: true },
-  'event-setup': { src: '/services/cover-exhibitions-events.webp', look: 'photo', render: true },
-  'led-screens': { src: '/services/led-building.webp', look: 'photo' },
-  'acrylic-awards': { src: '/subcategories/acrylic-awards/trophy-crop.webp', look: 'object' },
+  'gifts-apparel': { src: '/services/cover-gifts-set.webp', look: 'photo' },
+  graphics: { src: '/services/cover-graphics.webp', look: 'photo', twin: true },
+  'print-stationery': { src: '/services/cover-print-stationery-paper.webp', look: 'photo' },
+  signage: { src: '/services/cover-signage.webp', look: 'photo', twin: true },
+  'flags-banners': { src: '/subcategories/flags-banners/teardrop-flags.webp', look: 'photo' },
+  'exhibitions-events': { src: '/services/cover-exhibition-booth.webp', look: 'photo', render: true },
+  'event-setup': { src: '/subcategories/event-setup/fabric-backdrops.webp', look: 'photo' },
+  'led-screens': { src: '/services/cover-led-fitting.webp', look: 'photo' },
+  'acrylic-awards': { src: '/subcategories/acrylic-awards/acrylic-plaques.webp', look: 'photo' },
 };

@@ -7,11 +7,12 @@ import { ServiceCards } from './agency/ServiceCards';
 import { TrustedBy } from './agency/TrustedBy';
 import { Shell } from './Shell';
 
+// the head's row: the team's own job footage (the cards below lead with each trade's key image, so no repeats)
 const FAN = [
-  { src: '/video/hero-poster.webp', look: 'photo' as const },
-  { src: '/subcategories/gifts-apparel/cap-trucker-navy.jpg', look: 'object' as const },
-  { src: '/services/printer-banner.webp', look: 'photo' as const },
-  { src: '/subcategories/acrylic-awards/trophy-crop.webp', look: 'object' as const },
+  { src: '/video/svc/print-stationery.webp', look: 'photo' as const },
+  { src: '/video/svc/graphics.webp', look: 'photo' as const },
+  { src: '/video/svc/signage.webp', look: 'photo' as const },
+  { src: '/services/led-building.webp', look: 'photo' as const },
 ];
 
 export function ServicesPage({ locale }: { locale: Locale }) {

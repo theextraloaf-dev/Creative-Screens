@@ -4,7 +4,7 @@ import { SectionHead } from './AgencyPage';
 import { BtnChip } from './BtnChip';
 
 /* Selected work as a slider of case-study panels (swipe, or the arrows; src/behaviors/slider.ts): the picture on one side; the title, its line and client / place / service /
-   year on the other, and "See the job" opening the shared lightbox. The jobs are still samples (tagged) until the
+   year on the other, and "See the job" opening the shared lightbox. The pictures are liquid (src/scripts/agency/liquid.js). The jobs are still samples (tagged) until the
    client sends real ones (src/data/jobs.ts). */
 const pad = (n: number) => String(n).padStart(2, '0');
 
@@ -21,7 +21,7 @@ export function WorkPanels({ locale, count = 5, id = 'work' }: { locale: Locale;
         <ol className="ag-cases ag-slider__track" data-track tabIndex={0} aria-label={H.workTitle}>
           {shown.map((j, i) => (
             <li key={j.slug} className="ag-case" aria-label={`${i + 1} / ${shown.length}`}>
-              <button type="button" className="ag-case__pic" data-see={j.slug} aria-label={`${L.see}: ${j[locale].title}`}>
+              <button type="button" className="ag-case__pic" data-liquid data-see={j.slug} aria-label={`${L.see}: ${j[locale].title}`}>
                 <img src={j.photos[0]} alt="" loading="lazy" decoding="async" width={1280} height={800} />
                 {j.sample && <span className="ag-sample">{L.sample}</span>}
               </button>

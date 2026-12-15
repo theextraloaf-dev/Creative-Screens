@@ -22,11 +22,11 @@ import { WorkPanels } from './agency/WorkPanels';
 export function HomePage({ locale, routeKey = 'home' }: { locale: Locale; routeKey?: 'home' | 'preview' }) {
   return (
     <Shell locale={locale} routeKey={routeKey}>
-      {/* first visit only: the inline check runs before paint so a returning visitor never sees the loader flash. A
-          first visit with motion (the loader plays, chrome.css) is remembered here, not when the loader ends: the
-          script chunks may arrive after it has gone. */}
-      <script dangerouslySetInnerHTML={{ __html: "try{var d=document.documentElement,k='cs-agency-loader';localStorage.getItem(k)?d.classList.add('ag-seen'):d.classList.contains('motion')&&localStorage.setItem(k,'1')}catch(e){}" }} />
-      <div className="ag-load" data-agency-load aria-hidden="true"><i /><i /><i /><i /><i /><i /><b /></div>
+      {/* the loader (chrome.css) plays on every fresh load and reload of this page. It is skipped (html.ag-seen) only
+          when the visitor came here from another page of the site, by a link or the back button. The check runs
+          inline, before paint, so a skipped loader never flashes. */}
+      <script dangerouslySetInnerHTML={{ __html: "try{var d=document.documentElement,n=performance.getEntriesByType('navigation')[0],r=document.referrer;n&&n.type!=='reload'&&r&&new URL(r).origin===location.origin&&d.classList.add('ag-seen')}catch(e){}" }} />
+      <div className="ag-load" data-agency-load aria-hidden="true"><b /><span className="ag-load__num" /><span className="ag-load__bar" /></div>
       <AgencyPage locale={locale}>
         <Hero locale={locale} />
         <AboutNumbers locale={locale} />

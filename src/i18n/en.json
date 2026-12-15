@@ -1,7 +1,7 @@
 {
   "meta": {
     "homeTitle": "Creative Screens | Printing, signage and LED screens in Muscat",
-    "homeDesc": "Signs, print, vehicle wraps, LED screens, gifts and awards for businesses across Oman, made in our Muscat workshop and fitted by our own team. Tell us what you need and we'll send a quote.",
+    "homeDesc": "Signs, print, vehicle wraps, LED screens, gifts and awards for businesses across Oman, made in our Muscat workshop and fitted by our crews. Tell us what you need and we'll send a quote.",
     "labTitle": "Motion lab | Creative Screens",
     "servicesTitle": "Our Services | Creative Screens",
     "workTitle": "Our Work | Creative Screens",
@@ -42,7 +42,7 @@
       {
         "slug": "gifts-apparel",
         "name": "Gifts & Apparel",
-        "line": "Mugs, bags, caps, tech and gifts with a local touch, branded with your logo for your team, clients and guests.",
+        "line": "Mugs, bags, caps, tech and local gifts, branded with your logo for your team, clients and guests.",
         "machine": "Heat press",
         "makes": [
           "Drinkware",
@@ -122,7 +122,7 @@
       {
         "slug": "print-stationery",
         "name": "Print & Stationery",
-        "line": "Business cards, brochures, letterheads and packaging, printed in our own workshop and matched to your brand.",
+        "line": "Business cards, brochures, letterheads and packaging, printed in-house and matched to your brand.",
         "machine": "Digital press",
         "makes": [
           "Business stationery",
@@ -241,7 +241,7 @@
       {
         "slug": "exhibitions-events",
         "name": "Exhibition Booths & Fabrication",
-        "line": "Exhibition booths and custom pieces, built in our workshop and set up for you on site.",
+        "line": "Exhibition booths and custom builds, made in our workshop and set up on site.",
         "machine": "Booth build area",
         "makes": [
           "Exhibition booths",
@@ -707,7 +707,7 @@
   "quote": {
     "eyebrow": "Get a quote",
     "title": "Tell us what you have in mind. We'll get back to you within one working day.*",
-    "lead": "Three things are enough to start: what you need, your name and a number. Add more if you like; it helps us quote faster.",
+    "lead": "We only need three things to start: what you need, your name and a phone number. Anything more helps us quote faster.",
     "sections": {
       "contact": "Your details",
       "project": "Your project",
@@ -775,8 +775,8 @@
       "whatsapp": "Send on WhatsApp",
       "email": "Send by email"
     },
-    "required": "Almost there: please choose a service and add your name and phone number (and check your email if you added one).",
-    "help": "Nothing is stored on this site. The button opens WhatsApp or your email with your request already written, and you can attach files there.",
+    "required": "Almost there: choose a service and add your name and phone number. If you added an email, check it's correct.",
+    "help": "Nothing is stored on this site. The button opens WhatsApp or your email with your request written out, ready for you to add files and send.",
     "msg": {
       "hello": "Hello Creative Screens, I would like a quote.",
       "sections": {
@@ -798,7 +798,7 @@
       "deadline": "Needed",
       "artwork": "Artwork"
     },
-    "pick": "Choose a service and we'll ask just the right questions.",
+    "pick": "Choose a service and we'll ask only what we need.",
     "where": {
       "site": {
         "label": "Where is the job?",
@@ -1382,10 +1382,10 @@
       "eyebrow": "What we make",
       "titleBold": "Nine trades,",
       "titleMuted": "one workshop in Muscat.",
-      "lead": "Whatever you're planning, start here. Pick a category to see what we can make for you.",
+      "lead": "Whatever you're planning, start here: pick a category to see what we make.",
       "subLead": "Pick a range to see it",
       "allLabel": "All categories",
-      "comingSoon": "Photos for this range are coming soon. Tell us what you need and we'll happily quote it anyway.",
+      "comingSoon": "Photos for this range are on the way. Tell us what you need and we'll quote it anyway.",
       "cta": "Get a quote for this",
       "bottomCta": "Get a quote"
     },
@@ -1402,12 +1402,12 @@
       "title": "21 years of signs, print and branding, made {in-house} in Muscat.",
       "intro": [
         "For 21 years we've helped businesses across Oman get noticed: the sign above the shop, the wrap on the van, the gift that stays on the desk.",
-        "We plan it with you, make it in our own Muscat workshop and fit it ourselves, so you deal with one friendly team from the first idea to the finished job.",
-        "Whether it's one box of business cards or a whole exhibition stand, we give it the same care, and we'd love to hear what you're planning."
+        "We plan it with you, make it in our Muscat workshop and fit it ourselves, so you deal with one team from first idea to finished job.",
+        "One box of business cards or a whole exhibition stand, every job gets the same care. Tell us what you're planning."
       ],
       "vision": {
         "h": "Vision",
-        "body": "To be the partner businesses across Oman call first when they want their brand to be seen."
+        "body": "To be the first call for businesses across Oman that want their brand seen."
       },
       "mission": {
         "h": "Mission",
@@ -1487,11 +1487,11 @@
     ],
     "servicesScript": "Services",
     "servicesKicker": "What we make",
-    "servicesLead": "Everything your brand needs, made under one roof in Muscat. One team, one call.",
+    "servicesLead": "Everything your brand needs, under one roof in Muscat.",
     "jobsScript": "Finished",
     "jobsKicker": "jobs",
-    "jobsTitle": "Work out on the street",
-    "jobsLead": "Real jobs for real businesses, made in our workshop and fitted by our own team.",
+    "jobsTitle": "Out on the street",
+    "jobsLead": "Signs, wraps, screens and gifts for businesses across Oman.",
     "clientsScript": "Our",
     "clientsKicker": "clients",
     "clientsTitle": "Brands we have worked with",
@@ -1529,7 +1529,7 @@
       "From our workshop",
       "to every corner"
     ],
-    "routeLead": "We make it in Muscat and our own crews fit it on site, from Sohar to Salalah. Wherever you are, we'll come to you.",
+    "routeLead": "Made in Muscat and fitted by our crews from Sohar to Salalah. Wherever you are, we'll come to you.",
     "km": "km of road",
     "cities": [
       "Muscat",
@@ -1544,7 +1544,7 @@
       "Finished",
       "jobs"
     ],
-    "workLead": "Jobs we've made in our Muscat workshop and fitted on site. These are samples for now; photos of our real projects are on their way.",
+    "workLead": "Signs, wraps, screens and gifts made in our Muscat workshop. The jobs shown are samples while we gather photos of our own projects.",
     "aboutScript": "Since",
     "valuesScript": "What we",
     "valuesBold": "stand for",
@@ -1552,8 +1552,8 @@
     "customers": "happy customers",
     "filmScript": "Made in",
     "filmBold": "our workshop",
-    "filmTitle": "Real jobs, made by our own hands",
-    "filmLead": "Printed, cut and fitted by our own team. Here they are on the job: wall wraps, 3D letters and vehicle graphics."
+    "filmTitle": "Made by hand, fitted on site",
+    "filmLead": "Our team at work on wall wraps, 3D letters and vehicle graphics."
   },
   "sub": {
     "home": "Home",
@@ -1569,7 +1569,7 @@
     "steps": [
       {
         "h": "Tell us what you need.",
-        "p": "A photo, a size or a rough idea is all we need to start."
+        "p": "A photo, a size or a rough idea is enough to start."
       },
       {
         "h": "We send a quote and a date.",
@@ -1577,14 +1577,14 @@
       },
       {
         "h": "We make it in Muscat.",
-        "p": "Printed, cut and built by our own team, in our own workshop."
+        "p": "Printed, cut and built in our own workshop."
       },
       {
         "h": "We deliver and fit it.",
-        "p": "Our crews bring it to you and fit it on site, so you don't have to."
+        "p": "Our crews bring it to you and fit it on site."
       }
     ],
-    "faqTitle": "Questions people often ask",
+    "faqTitle": "Common questions",
     "faqSample": "Sample answers",
     "faq": [
       {
@@ -1593,23 +1593,23 @@
       },
       {
         "q": "Can you prepare the artwork too?",
-        "a": "Yes, happily. Send us your logo and your idea, and we'll prepare the artwork and show it to you before anything is made."
+        "a": "Yes. Send us your logo and your idea, and we'll prepare the artwork and show you a proof before anything is made."
       },
       {
         "q": "Do you work in Arabic and English?",
-        "a": "Yes. Any job can carry both languages, and we check the Arabic and the English with you before we print."
+        "a": "Yes. Any job can carry both languages, and we check both with you before we print."
       },
       {
         "q": "Do you fit on site?",
-        "a": "Yes. Our own crews fit signs, graphics and screens on site, across Oman."
+        "a": "Yes. Our crews fit signs, graphics and screens anywhere in Oman."
       },
       {
         "q": "How long does a job take?",
-        "a": "It depends on the job. We'll give you a date with your quote, so you can plan around it."
+        "a": "It depends on the job. Your quote comes with a date you can plan around."
       },
       {
         "q": "Is there a minimum order?",
-        "a": "It depends on the product. Tell us roughly how many you need, and we'll suggest what makes sense for your budget."
+        "a": "It depends on the product. Tell us roughly how many you need and we'll suggest what fits your budget."
       }
     ],
     "whatTitle": "What we make",
@@ -1637,8 +1637,8 @@
     },
     "workClose": {
       "lines": [
-        "A job like yours",
-        "not here yet?"
+        "Don't see",
+        "a job like yours?"
       ],
       "cta": "Tell us about it"
     },
@@ -1658,12 +1658,12 @@
     "nextRange": "Next range"
   },
   "home": {
-    "topBar": "21 years of excellence in Muscat · {Now booking} December jobs",
+    "topBar": "21 years in Muscat · {Now booking} December jobs",
     "backTop": "Back to top",
     "hero": {
       "before": "We make",
       "after": "brands seen",
-      "sub": "Corporate gifts and advertising, made in Muscat: print, signage, LED screens and exhibition stands, planned, made and fitted by one team.",
+      "sub": "Print, signage, LED screens, exhibition stands and corporate gifts, designed, made and fitted by one team in Muscat.",
       "quote": "Get a quote",
       "services": "Our services",
       "label": "Muscat, Oman · since 2005"
@@ -1671,11 +1671,11 @@
     "trusted": "Trusted by brands across Oman",
     "about": {
       "label": "About us",
-      "numbersLead": "Every number here is a job we were trusted with.",
+      "numbersLead": "Our work so far, in numbers.",
       "more": "More about us"
     },
     "stats": {
-      "years": "Years making brands seen in Oman",
+      "years": "Years making brands seen",
       "customers": "Happy customers",
       "services": "Services under one roof",
       "brands": "Brands on our client list"
@@ -1688,7 +1688,7 @@
     "servicesAll": "All services",
     "servicesSee": "See the range",
     "workLabel": "Selected work",
-    "workTitle": "Work out on the street",
+    "workTitle": "Out on the street",
     "coverageLabel": "Across Oman",
     "processLabel": "Process",
     "processTitle": "How an order works",
@@ -1717,10 +1717,10 @@
         },
         {
           "them": "A new name to get to know on every job",
-          "us": "21 years of jobs across Oman behind us"
+          "us": "21 years of work across Oman"
         },
         {
-          "them": "Work sent away to be made",
+          "them": "Work sent elsewhere to be made",
           "us": "Made in our own Muscat workshop"
         }
       ]

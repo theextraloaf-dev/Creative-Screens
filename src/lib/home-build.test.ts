@@ -42,19 +42,21 @@ test('every built title keeps a space between its lines and before its count (sc
   assert.deepEqual(glued, []);
 });
 
-test('out/index.html: the first visit with motion is remembered before any script chunk loads', { skip: !fs.existsSync('out/index.html') && 'no build' }, () => {
+test('out/index.html: the loader plays on a fresh load or reload, not when coming from another page of the site', { skip: !fs.existsSync('out/index.html') && 'no build' }, () => {
   const html = fs.readFileSync('out/index.html', 'utf8');
-  const code = html.match(/<script>([^<]*cs-agency-loader[^<]*)<\/script>/)?.[1];
+  const code = html.match(/<script>([^<]*ag-seen[^<]*)<\/script>/)?.[1];
   assert.ok(code, 'pre-paint loader script');
-  const run = (stored: string | null, motion: boolean) => {
-    const set: string[] = [];
-    const cls = new Set(motion ? ['motion'] : []);
-    const localStorage = { getItem: () => stored, setItem: (k: string, v: string) => set.push(`${k}=${v}`) };
-    const document = { documentElement: { classList: { add: (c: string) => cls.add(c), contains: (c: string) => cls.has(c) } } };
-    new Function('localStorage', 'document', code)(localStorage, document);
-    return { set, seen: cls.has('ag-seen') };
+  const skipped = (type: string, referrer: string) => {
+    const cls = new Set<string>();
+    const performance = { getEntriesByType: () => [{ type }] };
+    const document = { referrer, documentElement: { classList: { add: (c: string) => cls.add(c) } } };
+    const location = { origin: 'https://creativescreens.example' };
+    new Function('performance', 'document', 'location', code)(performance, document, location);
+    return cls.has('ag-seen');
   };
-  assert.deepEqual(run(null, true), { set: ['cs-agency-loader=1'], seen: false }, 'first visit: plays, and is remembered');
-  assert.deepEqual(run('1', true), { set: [], seen: true }, 'return visit: skipped');
-  assert.deepEqual(run(null, false), { set: [], seen: false }, 'no motion: the loader never showed, nothing to remember');
+  assert.equal(skipped('navigate', ''), false, 'typed or bookmarked: plays');
+  assert.equal(skipped('navigate', 'https://www.google.com/'), false, 'from another site: plays');
+  assert.equal(skipped('reload', 'https://creativescreens.example/services/'), false, 'reload: plays');
+  assert.equal(skipped('navigate', 'https://creativescreens.example/services/'), true, 'link from our own page: skipped');
+  assert.equal(skipped('back_forward', 'https://creativescreens.example/work/'), true, 'back to the home page: skipped');
 });

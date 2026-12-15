@@ -41,6 +41,7 @@
   --dur-fast: 0.25s;
   --dur-base: 0.5s;
   --dur-ink: 0.35s;
+  --dur-enter: 0.8s;   /* every entrance: hero, page heads, scroll reveals (motion-tokens.js) */
 
   /* Direction helpers: flip with the document direction */
   --dir: 1;

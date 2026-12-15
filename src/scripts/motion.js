@@ -34,21 +34,26 @@ function init() {
   };
   const trigger = (el, extra = {}) => ({ trigger: el, start: T.start, once: true, ...extra });
 
-  /* ---------- Reveal: data-reveal="up|fade|inline" data-delay data-offset ---------- */
-  document.querySelectorAll('[data-reveal]').forEach((el) => {
+  /* ---------- Reveal: data-reveal="up|fade|inline" data-delay data-offset ----------
+     Elements that come into view together (a row of cards, a list) rise one after another, T.reveal.stagger apart, in
+     page order; one with its own data-delay keeps it and goes alone. */
+  const reveals = [...document.querySelectorAll('[data-reveal]')];
+  const shown = { opacity: 1, x: 0, y: 0, duration: T.reveal.duration, ease: T.reveal.ease };
+  reveals.forEach((el) => {
     const kind = el.dataset.reveal || 'up';
     const offset = Number(el.dataset.offset ?? T.reveal.y);
     const from = { opacity: 0 };
     if (kind === 'up' || kind === '') from.y = offset;
     if (kind === 'inline') from.x = offset * dir();
-    gsap.fromTo(el, from, {
-      opacity: 1, x: 0, y: 0,
-      duration: T.reveal.duration,
-      ease: T.reveal.ease,
-      delay: Number(el.dataset.delay ?? 0),
-      scrollTrigger: trigger(el),
-      onComplete: () => done(el),
-    });
+    gsap.set(el, from);
+    if (el.dataset.delay != null) {
+      gsap.to(el, { ...shown, delay: Number(el.dataset.delay), scrollTrigger: trigger(el), onComplete: () => done(el) });
+    }
+  });
+  ScrollTrigger.batch(reveals.filter((el) => el.dataset.delay == null), {
+    start: T.start,
+    once: true,
+    onEnter: (batch) => gsap.to(batch, { ...shown, stagger: T.reveal.stagger, onComplete: () => batch.forEach(done) }),
   });
 
   /* ---------- Clip image: data-clip, direction follows the document ---------- */
@@ -61,7 +66,7 @@ function init() {
       scrollTrigger: trigger(el),
       onComplete: () => done(el),
     });
-    if (img) gsap.fromTo(img, { scale: 1.15 }, { scale: 1, duration: 1.1, ease: 'power2.out', scrollTrigger: trigger(el) });
+    if (img) gsap.fromTo(img, { scale: 1.15 }, { scale: 1, duration: 1.1, ease: T.reveal.ease, scrollTrigger: trigger(el) });
   });
 
   /* ---------- Blur-in: short English statements only; Arabic falls back to a plain fade ---------- */
@@ -134,6 +139,20 @@ function init() {
   /* ---------- Agency homepage: loader, hero tile, counters, ticker, road (lazy) ---------- */
   if (document.querySelector('[data-agency]')) {
     import('./agency/index.js').then((m) => m.initAgency({ gsap, ScrollTrigger, lenis })).catch((e) => console.warn('Agency motion unavailable', e));
+  }
+
+  /* ---------- Magnetic buttons: [data-magnet] leans toward the pointer (its arrow square a little further) ---------- */
+  if (matchMedia('(pointer: fine)').matches) {
+    document.querySelectorAll('[data-magnet]').forEach((el) => {
+      el.addEventListener('pointermove', (e) => {
+        const r = el.getBoundingClientRect();
+        const x = (e.clientX - (r.left + r.width / 2)) / (r.width / 2);
+        const y = (e.clientY - (r.top + r.height / 2)) / (r.height / 2);
+        el.style.setProperty('--mx', `${(x * 8).toFixed(1)}px`);
+        el.style.setProperty('--my', `${(y * 5).toFixed(1)}px`);
+      });
+      el.addEventListener('pointerleave', () => { el.style.setProperty('--mx', '0px'); el.style.setProperty('--my', '0px'); });
+    });
   }
 
   if (!document.querySelector('[data-light]')) initCursor();

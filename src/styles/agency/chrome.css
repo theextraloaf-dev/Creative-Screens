@@ -31,41 +31,55 @@
   .ag-topbar__mark { display: none; }
 }
 
-/* ---------- the first-visit loader: six ink bars (the last one lime) that lift away one after another.
-   Pure CSS, so it can never hold the page: it is gone within 1.6 s. Only with motion, only on a first visit
-   (HomePage's pre-paint script sets html.ag-seen for a return visit; the same script remembers the first). */
+/* ---------- the loader: a black screen counts 00 to 100 under the lime wordmark, then wipes away upwards (the full
+   lime bar leading) and the hero film starts (src/scripts/agency/index.js waits for the wipe's end).
+   Pure CSS, so it can never hold the page: it is gone at 2.6 s. Only with motion, on a fresh load or reload
+   (HomePage's pre-paint script sets html.ag-seen when the visitor came from another page of the site). The count is an animated integer
+   (@property); a browser without @property jumps from 0 to 100 halfway through. */
+@property --ag-load-n { syntax: '<integer>'; inherits: false; initial-value: 0; }
 .ag-load { display: none; }
 html.motion:not(.ag-seen) .ag-load {
   position: fixed;
   inset: 0;
   z-index: 200;
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  pointer-events: none;
-  animation: ag-load-gone 0s 1.6s forwards;
-}
-.ag-load i {
+  display: block;
   background: var(--ink);
-  animation: ag-load-lift 0.6s var(--ease-inout) forwards;
+  color: #fff;
+  pointer-events: none;
+  animation: ag-load-wipe 0.75s 1.85s var(--ease-inout) forwards, ag-load-gone 0s 2.6s forwards;
 }
-.ag-load i:nth-child(1) { animation-delay: 0.35s; }
-.ag-load i:nth-child(2) { animation-delay: 0.45s; }
-.ag-load i:nth-child(3) { animation-delay: 0.55s; }
-.ag-load i:nth-child(4) { animation-delay: 0.65s; }
-.ag-load i:nth-child(5) { animation-delay: 0.75s; }
-.ag-load i:nth-child(6) { animation-delay: 0.85s; background: var(--lime); }
 .ag-load b {
   position: absolute;
   inset: 50% auto auto 50%;
   width: min(60vw, 28rem);
-  height: auto;
   aspect-ratio: 997 / 66;
   translate: -50% -50%;
   background: var(--lime);
   -webkit-mask: url('/img/logo-wordmark.svg') no-repeat center / contain;
   mask: url('/img/logo-wordmark.svg') no-repeat center / contain;
-  animation: ag-load-word 0.35s 0.3s forwards;
 }
-@keyframes ag-load-lift { to { transform: translateY(-101%); } }
-@keyframes ag-load-word { to { opacity: 0; } }
+.ag-load__num {
+  position: absolute;
+  inset: auto auto clamp(1.5rem, 5vw, 3.5rem) clamp(1rem, 4vw, 3rem);
+  direction: ltr;
+  font-family: var(--font-display);
+  font-size: clamp(4.5rem, 16vw, 13rem);
+  line-height: 0.8;
+  font-variant-numeric: tabular-nums;
+  counter-reset: ag-load var(--ag-load-n);
+  animation: ag-load-count 1.6s 0.15s cubic-bezier(0.3, 0, 0.2, 1) both;
+}
+.ag-load__num::before { content: counter(ag-load, decimal-leading-zero); }
+.ag-load__num::after { content: '%'; font-size: 0.3em; color: var(--lime); margin-inline-start: 0.1em; }
+.ag-load__bar {
+  position: absolute;
+  inset: auto 0 0;
+  height: 6px;
+  background: var(--lime);
+  transform-origin: left;
+  animation: ag-load-bar 1.6s 0.15s cubic-bezier(0.3, 0, 0.2, 1) both;
+}
+@keyframes ag-load-count { from { --ag-load-n: 0; } to { --ag-load-n: 100; } }
+@keyframes ag-load-bar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes ag-load-wipe { to { transform: translateY(-101%); } }
 @keyframes ag-load-gone { to { visibility: hidden; } }
