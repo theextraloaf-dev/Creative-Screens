@@ -773,16 +773,8 @@ html.motion :is(.ag-head .ag-h2, .lsection-title, .ag-close__title, .ag-contact_
 .ag-w { white-space: nowrap; }   /* a word's letters never wrap apart */
 .ag-ch { will-change: transform, opacity; }
 
-.ag-roll {
-  display: inline-block;
-  height: 1em;
-  overflow: hidden;
-  vertical-align: top;
-  line-height: 1;
-}
-.ag-roll__strip { display: block; }
-.ag-roll__strip span { display: block; height: 1em; line-height: 1; }
-.ag-roll__mark { display: inline-block; line-height: 1; }
+/* a running counter (index.js rolls): fixed-width figures so the digits don't shimmy as they change */
+.ag-run { font-variant-numeric: tabular-nums; }
 
 .ag-ticker__row { translate: var(--shift, 0px) 0; }
 

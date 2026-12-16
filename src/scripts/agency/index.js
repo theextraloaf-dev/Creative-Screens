@@ -164,41 +164,35 @@ function titles({ gsap }) {
   return () => { tweens.forEach((t) => t.kill()); splits.forEach((sp) => sp.revert()); els.forEach((el) => el.classList.remove('is-split')); };
 }
 
-/** Counters that roll their digits into place (odometer style). The final figure stays in the HTML (and, once
-    rolled, in a visually hidden copy); the rolling digits are decoration. */
-function rolls({ gsap }) {
+/** Counters that run: each number counts up from 0 to its figure once the list is well on screen, one after another,
+    and runs again if the reader scrolls back above it and comes down again. The final figure stays in the HTML (and in a
+    visually hidden copy for screen readers); the running digits are decoration, set in fixed-width figures so they
+    don't shimmy, and left on the start edge so the number stays lined up with its label. */
+function rolls({ gsap, ScrollTrigger }) {
   const els = [...document.querySelectorAll('[data-roll]')];
-  const tweens = [];
-  els.forEach((el) => {
+  const undo = [];
+  els.forEach((el, k) => {
     const text = el.textContent;
-    // screen readers hear the figure once (the hidden copy); the rolling digits are hidden from them
-    el.replaceChildren(Object.assign(document.createElement('span'), { textContent: text, className: 'sr-only' }));
-    let k = 0;
-    for (const ch of text) {
-      if (!/[0-9]/.test(ch)) {
-        const mark = Object.assign(document.createElement('span'), { textContent: ch, className: 'ag-roll__mark' });
-        mark.setAttribute('aria-hidden', 'true');
-        el.append(mark);
-        continue;
-      }
-      const cell = Object.assign(document.createElement('span'), { className: 'ag-roll' });
-      const strip = Object.assign(document.createElement('span'), { className: 'ag-roll__strip' });
-      // two runs of 0-9: every digit turns over at least once before it settles
-      for (let n = 0; n < 20; n++) strip.append(Object.assign(document.createElement('span'), { textContent: String(n % 10) }));
-      cell.append(strip);
-      cell.setAttribute('aria-hidden', 'true');
-      el.append(cell);
-      const d = Number(ch);
-      tweens.push(gsap.fromTo(strip, { yPercent: 0 }, {
-        yPercent: -((10 + d) / 20) * 100,
-        duration: 1.4 + k * 0.15,
-        ease: 'power3.out',
-        scrollTrigger: { trigger: el, start: 'top 92%', once: true },
-      }));
-      k++;
-    }
+    const end = Number(el.dataset.count ?? text.replace(/[^0-9]/g, ''));
+    if (!Number.isFinite(end)) return;
+    const show = text.includes(',') ? (n) => n.toLocaleString('en-US') : (n) => String(n);
+    const run = Object.assign(document.createElement('span'), { textContent: text, className: 'ag-run' });
+    run.setAttribute('aria-hidden', 'true');
+    el.replaceChildren(Object.assign(document.createElement('span'), { textContent: text, className: 'sr-only' }), run);
+    const state = { v: 0 };
+    const paint = () => { run.textContent = show(Math.round(state.v)); };
+    const tween = gsap.to(state, { v: end, duration: 2.2, ease: 'power3.out', delay: (k % 4) * 0.15, paused: true, onUpdate: paint, onComplete: () => { run.textContent = text; } });
+    const reset = () => { tween.pause(0); state.v = 0; paint(); };
+    reset();
+    const st = ScrollTrigger.create({
+      trigger: el.closest('ul, ol') ?? el,
+      start: 'top 78%',
+      onEnter: () => tween.restart(true),
+      onLeaveBack: reset,
+    });
+    undo.push(() => { st.kill(); tween.kill(); el.replaceChildren(text); });
   });
-  return () => tweens.forEach((t) => t.kill());
+  return () => undo.forEach((f) => f());
 }
 
 /** Across Oman: the road draws from the workshop as the section scrolls through, and each town lights up when the
@@ -419,6 +413,6 @@ export function initAgency({ gsap, ScrollTrigger, lenis }) {
   if (document.querySelector('[data-liquid]')) {
     import('./liquid.js').then((m) => { if (!gone) unLiquid = m.initLiquid({ gsap, lenis }); }).catch((e) => console.warn('Liquid photos unavailable', e));
   }
-  const undo = [() => { gone = true; unLiquid(); }, loaderHold({ lenis }), titles({ gsap }), rolls({ gsap }), values({ ScrollTrigger }), vision({ gsap, ScrollTrigger }), heroTile(), heroFilm(), film(), clips(), road({ gsap, ScrollTrigger }), ticker({ ScrollTrigger }), servicePeek(), workScroll({ gsap, ScrollTrigger, lenis })];
+  const undo = [() => { gone = true; unLiquid(); }, loaderHold({ lenis }), titles({ gsap }), rolls({ gsap, ScrollTrigger }), values({ ScrollTrigger }), vision({ gsap, ScrollTrigger }), heroTile(), heroFilm(), film(), clips(), road({ gsap, ScrollTrigger }), ticker({ ScrollTrigger }), servicePeek(), workScroll({ gsap, ScrollTrigger, lenis })];
   return () => undo.forEach((u) => u());
 }
