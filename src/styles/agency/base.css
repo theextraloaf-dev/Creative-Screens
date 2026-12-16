@@ -108,6 +108,17 @@ html[lang='ar'] :is(.ag-h1, .ag-h2, .ag-h3) { line-height: 1.25; font-weight: 70
   text-align: center;
 }
 .ag-head--center .ag-lead { margin-inline: auto; }
+/* the side of a head: its lead, then a button or link with room to breathe under it */
+.ag-head__side {
+  display: grid;
+  justify-items: start;
+  align-content: end;
+  gap: 1.25rem;
+}
+.ag-head--center .ag-head__side { justify-items: center; }
+/* split heads: the title's box ends on its baseline (not the empty space under it), so the side column's foot lines
+   up with the bottom of the letters. Latin only: Arabic letters reach below the line. */
+html:not([lang='ar']) .ag-head--split .ag-h2 { text-box: trim-end cap alphabetic; }
 
 /* ---------- buttons: glass pills that lead with a lime circle holding an arrow ---------- */
 .ag-btn {
