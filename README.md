@@ -56,4 +56,5 @@ npm run godaddy    # the same, packed as a zip for GoDaddy Web Hosting (cPanel) 
 ## Next
 - The client's real finished jobs (photos, client, place, service, year) are added in the admin.
 - Confirm the placeholder facts: the route claim "fit on site from Sohar to Salalah", and the placeholder copy in the jobs.
-- Set up the admin on Cloudflare (`admin/README.md`) and the Cloudflare Pages deploy.
+- Move hosting to Cloudflare Pages: build command `npm run build`, output `out`, Node from `.nvmrc`, production branch `light-redesign`. `public/_redirects` and `public/_headers` are its settings; `vercel.json` holds the same redirects for Vercel (a test keeps them alike).
+- Set up the admin on Cloudflare (`admin/README.md`).
