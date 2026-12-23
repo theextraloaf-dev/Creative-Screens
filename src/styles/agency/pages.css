@@ -627,11 +627,16 @@ html.motion :is(.ag-head .ag-h2, .lsection-title, .ag-close__title, .ag-contact_
   animation: ag-unhide 0s 2.5s forwards;
 }
 @keyframes ag-unhide { to { visibility: visible; } }
-/* the page head's title is on the first screen: it never waits for the script, its lines rise in CSS */
+/* the page head is on the first screen: it never waits for the script. Its title's lines rise in CSS, and its lead and
+   pictures slide up without fading, so they count as shown from the first paint */
 @media (prefers-reduced-motion: no-preference) {
   html.motion .ag-page-head__title .ag-line { animation: ag-rise var(--dur-enter) var(--ease-out) both; }
   html.motion .ag-page-head__title .ag-line + .ag-line { animation-delay: 80ms; }
+  html.motion .ag-page-head__side,
+  html.motion .ag-page-head .ag-tiles__tile { animation: ag-slide var(--dur-enter) var(--ease-out) both; }
+  html.motion .ag-page-head .ag-tiles__tile { animation-delay: calc(var(--n, 0) * 60ms); }
 }
+@keyframes ag-slide { from { transform: translateY(24px); } }
 .ag-w { white-space: nowrap; }   /* a word's letters never wrap apart */
 .ag-ch { will-change: transform, opacity; }
 

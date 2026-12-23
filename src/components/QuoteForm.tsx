@@ -5,6 +5,7 @@ import { acrossRows } from '@/lib/even-grid';
 import { answerRows, sizeKeys, type FieldDef } from '@/lib/quote-fields';
 import { buildQuoteMessage, isEmailValid, isQuoteReady, mailtoHref } from '@/lib/quote-message';
 import type { Messages } from '@/i18n';
+import { track } from '@/behaviors/analytics';
 import { whatsappHref } from '@/i18n/links';
 import './QuoteForm.css';
 
@@ -94,6 +95,7 @@ export function QuoteForm({ copy, services, whatsapp, email, preset = '', brief:
   const send = (channel: 'whatsapp' | 'email') => {
     if (!ready) { setShowError(true); return; }
     setShowError(false);
+    track('generate_lead', { method: channel, service });
     if (channel === 'whatsapp') window.open(whatsappHref(whatsapp, message()), '_blank', 'noopener');
     else window.location.href = mailtoHref(email, `${copy.msg.subject}: ${serviceName}`, message());
   };

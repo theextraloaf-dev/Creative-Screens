@@ -1,0 +1,93 @@
+/* What search engines are told: titles, descriptions, the list of public pages, and the structured data.
+   Everything is worked out from the content, so a service added in the admin is covered without touching code. */
+import settings from '../../content/settings.json' with { type: 'json' };
+import { site } from '../config/site.ts';
+import { jobs } from '../data/jobs.ts';
+import { searchTerms } from '../data/search-terms.ts';
+import { ONE_PAGE } from '../data/service-pages.ts';
+import { allServices } from '../data/services.ts';
+
+export type Locale = 'en' | 'ar';
+
+/** Search results cut titles and descriptions at about these lengths. */
+const TITLE_MAX = 62;
+const DESCRIPTION_MAX = 160;
+
+const WORDS = {
+  en: { place: ' in Muscat, Oman', city: ' in Muscat', brand: ' | Creative Screens', by: ' Creative Screens, Muscat: get a quote on WhatsApp.' },
+  ar: { place: ' في مسقط، عُمان', city: ' في مسقط', brand: ' | كرييتف سكرينز', by: ' كرييتف سكرينز، مسقط: اطلب عرض سعر عبر واتساب.' },
+} as const;
+
+/** What the service is + where + who, dropping the country and then the company name when it runs long. */
+export function serviceTitle(locale: Locale, service: string, range?: string, name = ''): string {
+  const w = WORDS[locale];
+  const what = searchTerms[range ? `${service}/${range}` : service]?.[locale] || name;
+  const options = [what + w.place + w.brand, what + w.city + w.brand];
+  return options.find((t) => t.length <= TITLE_MAX) ?? what + w.city;
+}
+
+/** The page's own opening line, with who and where after it when there is room. */
+export function pageDescription(locale: Locale, line: string): string {
+  const full = line + WORDS[locale].by;
+  if (full.length <= DESCRIPTION_MAX) return full;
+  if (line.length <= DESCRIPTION_MAX) return line;
+  return `${line.slice(0, DESCRIPTION_MAX - 1).replace(/\s+\S*$/, '')}…`;
+}
+
+/** The address of a page (given by its English path) in one language. */
+export const localPath = (locale: Locale, path: string): string => (locale === 'ar' ? `/ar${path}` : path);
+
+/** Finished jobs are kept out of search while they are samples; the list of them, while it holds nothing else. */
+export const realJobs = jobs.filter((j) => !j.sample);
+
+/** Every page meant for search, by its English path. The lab, the preview and the unfinished privacy page are not. */
+export function publicPaths(): string[] {
+  const services = allServices.flatMap((s) => [
+    `/services/${s.slug}/`,
+    ...(ONE_PAGE.has(s.slug) ? [] : s.ranges.map((r) => `/services/${s.slug}/${r.slug}/`)),
+  ]);
+  const work = realJobs.length ? ['/work/', ...realJobs.map((j) => `/work/${j.slug}/`)] : [];
+  return ['/', '/services/', ...services, ...work, '/about/'];
+}
+
+const BUSINESS_ID = `${site.url}/#business`;
+const COUNTRY = { '@type': 'Country', name: 'Oman' } as const;
+
+/** The company. Opening hours and the map position are left out until the client confirms them. */
+export function businessLd(locale: Locale) {
+  const sameAs = Object.values(site.socials).filter(Boolean);
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'LocalBusiness',
+    '@id': BUSINESS_ID,
+    name: site.name,
+    alternateName: 'كرييتف سكرينز',
+    url: `${site.url}${localPath(locale, '/')}`,
+    image: `${site.url}${SHARE_IMAGE.url}`,
+    logo: `${site.url}/icon.svg`,
+    telephone: site.phones[0]?.tel ?? `+${site.whatsapp}`,
+    email: site.email,
+    foundingDate: '2005',
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: settings.address[locale] || settings.address.en,
+      addressLocality: 'Muscat',
+      addressCountry: 'OM',
+    },
+    areaServed: COUNTRY,
+    ...(sameAs.length ? { sameAs } : {}),
+  };
+}
+
+export const websiteLd = () => ({
+  '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, alternateName: 'كرييتف سكرينز', url: `${site.url}/`,
+  inLanguage: ['en', 'ar'], publisher: { '@id': BUSINESS_ID },
+});
+
+export const serviceLd = (locale: Locale, { name, description, path }: { name: string; description: string; path: string }) => ({
+  '@context': 'https://schema.org', '@type': 'Service', name, description,
+  url: `${site.url}${localPath(locale, path)}`, areaServed: COUNTRY, provider: { '@id': BUSINESS_ID },
+});
+
+/** The picture shown when a link to the site is shared. */
+export const SHARE_IMAGE = { url: '/img/share.jpg', width: 1200, height: 630 } as const;

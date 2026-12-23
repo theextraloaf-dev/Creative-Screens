@@ -10,6 +10,7 @@ import '@/styles/tokens.css';
 import '@/styles/base.css';
 import '@/styles/agency/base.css';
 import '@/styles/agency/chrome.css';
+import '@/styles/agency/consent.css';
 import '@/styles/agency/home.css';
 import '@/styles/agency/hero.css';
 import '@/styles/agency/pages.css';

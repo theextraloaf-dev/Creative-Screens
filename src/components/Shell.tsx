@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { messages, type Locale, type RouteKey } from '@/i18n';
 import { Behaviors } from './Behaviors';
+import { Consent } from './Consent';
 import { Footer } from './Footer';
 import { Header } from './Header';
 import { Loader } from './Loader';
@@ -32,6 +33,7 @@ export function Shell({ locale, routeKey, alt, waPage, world, loader = false, ch
       <main id="main">{children}</main>
       <Footer locale={locale} routeKey={routeKey} alt={alt} waPage={waPage} />
       <StickyCta locale={locale} waPage={waPage} />
+      <Consent locale={locale} />
       <Behaviors />
     </>
   );

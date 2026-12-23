@@ -4,7 +4,7 @@ import { pageMetadata } from '@/lib/meta';
 
 const m = messages('ar');
 
-export const metadata = pageMetadata('about', 'ar', { title: m.meta.aboutTitle, description: m.pages.about.intro[0] });
+export const metadata = pageMetadata('about', 'ar', { title: m.meta.aboutTitle, description: m.meta.aboutDesc });
 
 export default function Page() {
   return <AboutPage locale="ar" />;

@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import { JobPage } from '@/components/JobPage';
 import { jobs } from '@/data/jobs';
+import { jobMetadata } from '@/lib/service-meta';
 
 export function generateStaticParams() {
   return jobs.map((j) => ({ slug: j.slug }));
@@ -8,9 +9,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const job = jobs.find((j) => j.slug === slug);
-  if (!job) return {};
-  return { title: `${job.ar.title} | كرييتف سكرينز`, description: job.ar.line, ...(job.sample && { robots: { index: false, follow: true } }) };   // placeholders stay out of search
+  return jobMetadata('ar', slug);
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {

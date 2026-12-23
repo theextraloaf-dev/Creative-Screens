@@ -4,6 +4,8 @@
 import type { Locale } from '@/i18n';
 import { JobsDialog } from './light/parts';
 import { Shell } from './Shell';
+import { StructuredData } from './StructuredData';
+import { businessLd, websiteLd } from '@/lib/seo';
 import { AboutNumbers } from './agency/AboutNumbers';
 import { AgencyPage } from './agency/AgencyPage';
 import { Compare } from './agency/Compare';
@@ -22,6 +24,7 @@ import { WorkPanels } from './agency/WorkPanels';
 export function HomePage({ locale, routeKey = 'home' }: { locale: Locale; routeKey?: 'home' | 'preview' }) {
   return (
     <Shell locale={locale} routeKey={routeKey}>
+      <StructuredData data={[websiteLd(), businessLd(locale)]} />
       {/* the loader (chrome.css) plays on every fresh load and reload of this page. It is skipped (html.ag-seen) only
           when the visitor came here from another page of the site, by a link or the back button. The check runs
           inline, before paint, so a skipped loader never flashes. */}

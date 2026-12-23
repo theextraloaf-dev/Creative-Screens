@@ -1,0 +1,19 @@
+/* The one question before Google Analytics runs (src/components/Consent.tsx). Both answers look alike on purpose. */
+.ag-consent {
+  position: fixed; inset-block-end: 1rem; inset-inline-start: 1rem; z-index: 60;
+  inline-size: min(24rem, calc(100vw - 2rem)); padding: 1rem 1.1rem;
+  background: #fff; color: #0b0f19; border-radius: 1rem; box-shadow: 0 12px 40px rgb(11 15 25 / 0.18);
+  font-size: 0.9rem; line-height: 1.5;
+}
+.ag-consent[hidden] { display: none; }
+.ag-consent p { margin: 0; }
+.ag-consent a { text-decoration: underline; }
+.ag-consent__answers { display: flex; gap: 0.5rem; margin-block-start: 0.8rem; }
+.ag-consent button {
+  flex: 1; min-block-size: 2.75rem; border: 1px solid #0b0f19; border-radius: 999px;
+  background: transparent; color: inherit; font: inherit; font-weight: 600; cursor: pointer;
+}
+.ag-consent button:hover { background: #0b0f19; color: #fff; }
+.ag-consent :focus-visible { outline: 2px solid #0b0f19; outline-offset: 2px; }
+@media (max-width: 899px) { .ag-consent { inset-block-end: 5.5rem; } } /* clear of the phone's call and quote bar */
+.ag-consent-open { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }

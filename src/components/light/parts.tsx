@@ -3,7 +3,7 @@
    src/scripts/agency/. The old light homepage's own parts (Erode, ServicesPinned, JobsGallery) are archived in
    archive/2026-12-06-light-preview/. */
 import { TILES, titleSize, type HeadTile } from '@/lib/head-tiles';
-import { Fragment, type ReactNode } from 'react';
+import { Fragment, type CSSProperties, type ReactNode } from 'react';
 import { jobs } from '@/data/jobs';
 import { hrefFor, messages, type Locale } from '@/i18n';
 import { site } from '@/config/site';
@@ -136,14 +136,15 @@ export type FanItem = HeadTile;
 
 /** The head's pictures: a straight row of rounded tiles (photos fill their tile, catalogue pieces sit on white); a clip
     plays while it is on screen (src/scripts/agency/index.js; its still with reduced motion). */
-export function Fan({ items }: { items: FanItem[] }) {
+/** `head`: the row on a page's first screen, which slides up in CSS (pages.css) instead of waiting for the motion script. */
+export function Fan({ items, head = false }: { items: FanItem[]; head?: boolean }) {
   return (
     <div className={`ag-tiles is-${Math.min(items.length, TILES)}`} aria-hidden="true">
       {items.map((it, i) => (
-        <span key={`${it.src}-${i}`} className={`ag-tiles__tile is-${it.look ?? 'photo'}`} data-reveal="up" data-delay={i * 0.08}>
+        <span key={`${it.src}-${i}`} className={`ag-tiles__tile is-${it.look ?? 'photo'}`} {...(head ? { style: { '--n': i } as CSSProperties } : { 'data-reveal': 'up', 'data-delay': i * 0.08 })}>
           {it.video
             ? <video muted loop playsInline preload="none" poster={it.src} data-autoplay data-src={it.video} />
-            : <img src={it.src} alt="" decoding="async" />}
+            : <img src={it.src} alt="" decoding="async" fetchPriority={head && i === 0 ? 'high' : undefined} />}
           {it.tag && <span className={`ag-sample ag-tiles__tag${it.quiet ? ' is-quiet' : ''}`}>{it.tag}</span>}
         </span>
       ))}
@@ -167,12 +168,12 @@ export function PageHead({ locale, id, trail, label, lines, lead, more, quoteHre
             <span className="ag-line">{lines[0]}</span>{' '}<span className="ag-line is-soft">{lines[1]}</span>
           </h1>
         </div>
-        <div className="ag-page-head__side" data-reveal="up">
+        <div className="ag-page-head__side">
           {[lead, ...(more ?? [])].map((para) => <p key={para} className="ag-lead">{para}</p>)}
           <a className="ag-btn ag-btn--dark" href={quoteHref}><BtnChip />{messages(locale).sub.quoteShort}</a>
         </div>
       </div>
-      <Fan items={tiles.slice(0, TILES)} />
+      <Fan head items={tiles.slice(0, TILES)} />
     </section>
   );
 }

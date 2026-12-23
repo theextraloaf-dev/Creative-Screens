@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import { CategoryPage } from '@/components/CategoryPage';
 import { subCategories } from '@/data/sub-categories';
-import { messages } from '@/i18n';
+import { categoryMetadata } from '@/lib/service-meta';
 
 export function generateStaticParams() {
   return Object.keys(subCategories).map((category) => ({ category }));
@@ -9,9 +9,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ category: string }> }) {
   const { category } = await params;
-  const cat = messages('ar').services.items.find((s) => s.slug === category);
-  if (!cat) return {};
-  return { title: `${cat.name} | كرييتف سكرينز`, description: cat.line };
+  return categoryMetadata('ar', category);
 }
 
 export default async function Page({ params }: { params: Promise<{ category: string }> }) {

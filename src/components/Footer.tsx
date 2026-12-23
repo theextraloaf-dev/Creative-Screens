@@ -1,3 +1,4 @@
+import { ConsentLink } from './Consent';
 import { hrefFor, messages, otherLocale, whatsappHref, type Locale, type RouteKey } from '@/i18n';
 import { addressFor, isStaging, site } from '@/config/site';
 import { waGreeting } from '@/lib/quote-message';
@@ -52,6 +53,7 @@ export function Footer({ locale, routeKey, alt, waPage }: Props) {
           {isStaging && <span>{locale === 'ar' ? 'محتوى مؤقت قيد الإعداد' : 'Staging build: placeholder content'}</span>}
           <a className="ftr__lang" href={alt ?? hrefFor(routeKey, other)} hrefLang={other} lang={other} data-lang-switch={other}>{m.lang.label}</a>
           <a className="ftr__top" href="#main">{messages(locale).home.backTop} <span aria-hidden="true">↑</span></a>
+          <ConsentLink locale={locale} />
         </div>
         <div className="ftr__word" aria-hidden="true"></div>
       </div>

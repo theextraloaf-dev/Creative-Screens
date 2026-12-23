@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
+import { initAnalytics } from '@/behaviors/analytics';
 import { initCtaBar } from '@/behaviors/ctaBar';
 import { initHeroVideo } from '@/behaviors/heroVideo';
 import { initLoader } from '@/behaviors/loader';
@@ -13,7 +14,7 @@ import { initToTop } from '@/behaviors/toTop';
 export function Behaviors() {
   useEffect(() => {
     initLoader(); // before motion: motion waits for cs:loader-done when the loader is up
-    const cleanups = [initMenu(), initCtaBar(), initHeroVideo(), initToTop(), initSliders()];
+    const cleanups = [initMenu(), initCtaBar(), initHeroVideo(), initToTop(), initSliders(), initAnalytics()];
     if (document.querySelector('[data-light]')) {
       // the light preview's lightbox and menu work with or without motion
       (window as unknown as { __lightDialogs?: Promise<unknown> }).__lightDialogs = import('@/scripts/light/dialogs.js').then((m) => m.initDialogs());

@@ -16,6 +16,7 @@ import { rangePhotos } from '@/data/range-photos';
 import { serviceCover } from '@/data/service-media';
 import { MADE_TO_ORDER, ONE_PAGE } from '@/data/service-pages';
 import { fillPhoto } from '@/data/fill-photos';
+import { serviceLd } from '@/lib/seo';
 import { pickTiles, rangeTiles, serviceTiles } from '@/lib/head-tiles';
 import { Faq, Ground, JobsDialog, Kicker, LightPage, PageHead, Steps, type FanItem } from './light/parts';
 import { GridFill, fillLabels } from './light/GridFill';
@@ -24,6 +25,7 @@ import { TypesGrid } from './light/TypesGrid';
 import { JobCard, cardLabels } from './light/JobCard';
 import { QuoteSection } from './QuoteSection';
 import { Shell } from './Shell';
+import { StructuredData } from './StructuredData';
 
 export function CategoryPage({ locale, category }: { locale: Locale; category: string }) {
   const m = messages(locale);
@@ -70,6 +72,7 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
 
   return (
     <Shell locale={locale} routeKey="services" alt={`${hrefFor('services', otherLocale(locale))}${category}/`} waPage={{ service: cat.name }}>
+      <StructuredData data={serviceLd(locale, { name: cat.name, description: cat.line, path: `/services/${category}/` })} />
       <LightPage locale={locale}>
         <PageHead locale={locale} id="cat-title" className="lcat__head" trail={[{ label: m.nav.services, href: servicesHref }, { label: cat.name }]}
           label={L.categoryScript} lines={MADE_TO_ORDER.has(category) ? [`${cat.name}${S.comma}`, S.yourWay] : [cat.name, S.inMuscat]} lead={cat.line} quoteHref="#quote" tiles={tiles} />

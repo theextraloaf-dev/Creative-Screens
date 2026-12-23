@@ -9,6 +9,8 @@ import { SectionHead } from './agency/AgencyPage';
 import { TrustedBy } from './agency/TrustedBy';
 import { VisionMission } from './agency/VisionMission';
 import { Shell } from './Shell';
+import { StructuredData } from './StructuredData';
+import { businessLd } from '@/lib/seo';
 
 // the head's pictures: the workshop, the printer, two catalogue pieces
 const FAN = [
@@ -26,6 +28,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
 
   return (
     <Shell locale={locale} routeKey="about">
+      <StructuredData data={businessLd(locale)} />
       <LightPage locale={locale}>
         <PageHead locale={locale} id="ap-title" trail={[{ label: m.nav.about }]} label={p.eyebrow}
           lines={[p.titleBold, p.titleMuted]} lead={p.intro[1]} more={p.intro.slice(2)} quoteHref={`${hrefFor('home', locale)}#quote`} tiles={FAN} />

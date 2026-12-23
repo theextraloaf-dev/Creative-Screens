@@ -10,6 +10,7 @@ import { rangePhotos } from '@/data/range-photos';
 import { subCategories } from '@/data/sub-categories';
 import { subCategoryProducts } from '@/data/sub-category-products';
 import { fillPhoto } from '@/data/fill-photos';
+import { serviceLd } from '@/lib/seo';
 import { rangeHead } from '@/lib/head-tiles';
 import { Ground, LightPage, PageHead } from './light/parts';
 import { EventStory } from './light/EventStory';
@@ -18,6 +19,7 @@ import { QuoteLink } from './light/QuoteLink';
 import { TypesGrid } from './light/TypesGrid';
 import { QuoteSection } from './QuoteSection';
 import { Shell } from './Shell';
+import { StructuredData } from './StructuredData';
 
 /** Ranges whose first types are also told as a scroll story: one piece after another arrives as the reader scrolls. */
 const STORIES = new Set(['event-setup/event-branding']);
@@ -51,6 +53,7 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
 
   return (
     <Shell locale={locale} routeKey="services" alt={`${hrefFor('services', otherLocale(locale))}${category}/${range}/`} waPage={{ service: `${cat.name}: ${name}` }}>
+      <StructuredData data={serviceLd(locale, { name, description: info.intro[locale], path: `/services/${category}/${range}/` })} />
       <LightPage locale={locale}>
         <PageHead locale={locale} id="range-title" className="lcat__head"
           trail={[{ label: m.nav.services, href: servicesHref }, { label: cat.name, href: serviceHref }, { label: name }]}
