@@ -9,7 +9,8 @@
     "start": "npx serve out",
     "size": "node scripts/size-report.mjs",
     "test": "node --test src/lib/*.test.ts content/*.test.ts scripts/*.test.ts",
-    "share": "node scripts/build-share.mjs"
+    "share": "node scripts/build-share.mjs",
+    "godaddy": "npm run build && node scripts/godaddy.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "5.3.0",

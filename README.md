@@ -14,6 +14,7 @@ Static bilingual (English default, Arabic RTL) site for Creative Screens. Next.j
 npm install
 npm run dev        # http://localhost:3000
 npm run build      # static export to out/, then the size report
+npm run godaddy    # the same, packed as a zip for GoDaddy Web Hosting (cPanel) in share/godaddy/
 ```
 
 ## Layout
