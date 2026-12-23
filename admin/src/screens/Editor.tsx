@@ -1,0 +1,152 @@
+/* One item's form: holds what has been typed until it is saved, says what is still missing, saves and deletes. */
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { publishIssues } from '../../../content/checks.ts';
+import { itemName, same } from '../../../content/diff.ts';
+import { isListKind, type Client, type Content, type Home, type Kind, type ListItem, type Question, type Service, type Settings, type Work } from '../../../content/schema.ts';
+import { api } from '../api.ts';
+import type { Shared } from '../App.tsx';
+import { KIND_TITLES, linkTo, LISTS, pageOf } from '../kinds.ts';
+import { Dialog } from '../ui/Dialog.tsx';
+import { Toggle } from '../ui/Fields.tsx';
+import { UploadCount } from '../ui/Photo.tsx';
+import { ClientForm, HomeForm, QuestionForm, SettingsForm } from './forms.tsx';
+import { RangeForm } from './RangeForm.tsx';
+import { ServiceForm } from './ServiceForm.tsx';
+import { WorkForm } from './WorkForm.tsx';
+
+type Item = ListItem | Home | Settings;
+
+function find(content: Content, kind: Kind, id: string): Item | undefined {
+  if (!isListKind(kind)) return content[kind];
+  return id === 'new' ? LISTS[kind].blank(content) : (content[kind] as ListItem[]).find((x) => x.slug === id);
+}
+
+function withItem(content: Content, kind: Kind, id: string, item: Item): Content {
+  if (!isListKind(kind)) return { ...content, [kind]: item };
+  const list = content[kind] as ListItem[];
+  return { ...content, [kind]: id === 'new' ? [...list, item] : list.map((x) => (x.slug === id ? item : x)) };
+}
+
+function Form({ kind, item, content, sub, id, set }: { kind: Kind; item: Item; content: Content; sub?: string; id: string; set: (x: Item) => void }) {
+  if (kind === 'services') {
+    const service = item as Service, at = Number(sub);
+    return sub !== undefined && service.ranges[at] ? <RangeForm service={service} at={at} onChange={set} /> : <ServiceForm service={service} id={id} onChange={set} />;
+  }
+  if (kind === 'work') return <WorkForm job={item as Work} services={content.services} onChange={set} />;
+  if (kind === 'clients') return <ClientForm client={item as Client} onChange={set} />;
+  if (kind === 'faq') return <QuestionForm question={item as Question} onChange={set} />;
+  return kind === 'home' ? <HomeForm home={item as Home} onChange={set} /> : <SettingsForm settings={item as Settings} onChange={set} />;
+}
+
+export function Editor({ kind, id, sub, state, reload, say, onDirty }: Shared & { kind: Kind; id: string; sub?: string; onDirty: (d: boolean) => void }) {
+  const [start, setStart] = useState(() => find(state.content, kind, id));
+  const [item, setItem] = useState(start);
+  const [rev, setRev] = useState(state.meta[`${kind}/${id}`]?.rev ?? 0);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  const [deleting, setDeleting] = useState(false);
+  const [uploads, setUploads] = useState(0);
+  const countUpload = useCallback((by: 1 | -1) => setUploads((n) => n + by), []);
+  const isNew = id === 'new';
+  const dirty = !!item && !same(item, start);
+
+  useEffect(() => { onDirty(dirty || uploads > 0); return () => onDirty(false); }, [dirty, uploads, onDirty]);
+
+  const issues = useMemo(() => {
+    if (!item) return [];
+    const own = isListKind(kind) ? (item as ListItem).slug : 'main';
+    return publishIssues(withItem(state.content, kind, id, item)).filter((x) => x.kind === kind && x.id === own);
+  }, [item, kind, id, state.content]);
+
+  if (!item) return <p className="empty">This no longer exists. <a href={linkTo(kind)}>Back to {KIND_TITLES[kind]}</a></p>;
+  const list = isListKind(kind) ? (item as ListItem) : null;
+  const service = kind === 'services' ? (item as Service) : null;
+  const range = sub !== undefined ? service?.ranges[Number(sub)] : undefined;
+  const name = list ? (isNew && !itemNameTyped(list) ? `New ${LISTS[kind as keyof typeof LISTS].one}` : itemName(kind, list)) : KIND_TITLES[kind];
+
+  // a link to the public page only once there is one: published, and shown
+  const change = state.changes.find((c) => c.kind === kind && c.id === id);
+  const onSite = !isNew && change?.what !== 'added' && (!list || list.visible);
+
+  const save = async () => {
+    if (busy || uploads > 0) return;
+    setBusy(true); setError('');
+    try {
+      if (isNew && isListKind(kind)) {
+        const added = await api.add(kind, item as ListItem);
+        onDirty(false);
+        await reload();
+        window.location.replace(linkTo(kind, added.id, range ? Number(sub) : undefined));
+      } else {
+        const saved = await api.save(kind, id, item, rev);
+        setRev(saved.rev); setStart(saved.item as Item);
+        // the saved copy has addresses for new ranges; anything typed since pressing Save stays as typed
+        setItem((now) => (now === item ? (saved.item as Item) : now));
+        await reload();
+      }
+      say('Saved. Publish when you are ready.');
+    } catch (e) {
+      setError((e as Error).message);
+    }
+    setBusy(false);
+  };
+
+  const remove = async () => {
+    if (!isListKind(kind)) return;
+    setBusy(true); setDeleting(false); setError('');
+    try {
+      await api.remove(kind, id, rev);
+      onDirty(false);
+      await reload();
+      window.location.replace(linkTo(kind));
+      say(`${name} deleted. The website changes when you publish.`);
+    } catch (e) {
+      setError((e as Error).message);
+      setBusy(false);
+    }
+  };
+
+  return (
+    <form className="editor" onSubmit={(e) => { e.preventDefault(); void save(); }}>
+      {list && (
+        <nav className="crumbs" aria-label="Breadcrumb">
+          <a href={linkTo(kind)}>{KIND_TITLES[kind]}</a>
+          {range && <> <span aria-hidden="true">›</span> <a href={linkTo(kind, id)}>{name}</a></>}
+        </nav>
+      )}
+      <header className="page-head">
+        <div><h1>{range ? range.name.en || 'New range' : name}</h1></div>
+        {onSite && !range && <a className="link" href={`${state.siteUrl}${pageOf(kind, id)}`} target="_blank" rel="noopener noreferrer">See it on the website ↗</a>}
+      </header>
+
+      {list && !range && <Toggle label="Show on the website" hint={list.visible ? 'Visitors will see this after you publish.' : 'Hidden from visitors. You can finish it in your own time.'} checked={list.visible} onChange={(visible) => setItem({ ...list, visible })} />}
+      {issues.length > 0 && (
+        <section className="banner" aria-label="Still needed">
+          <b>Still needed before this can go live</b>
+          <ul>{issues.map((x) => <li key={x.message}>{x.range !== undefined && !range ? <a href={linkTo(kind, id, x.range)}>{x.message}</a> : x.message}</li>)}</ul>
+        </section>
+      )}
+
+      <UploadCount value={countUpload}>
+      <div className="editor" inert={busy && isNew}>
+        <Form kind={kind} item={item} content={state.content} sub={sub} id={id} set={setItem} />
+      </div>
+      </UploadCount>
+
+      <footer className="savebar">
+        <button className="btn" type="submit" disabled={busy || uploads > 0 || (!dirty && !isNew)}>{uploads > 0 ? 'Photo uploading…' : busy ? 'Saving…' : dirty || isNew ? 'Save' : 'Saved'}</button>
+        {dirty && !busy && !isNew && <button type="button" className="link" onClick={() => setItem(start)}>Undo my changes</button>}
+        {error && <p className="error" role="alert">{error}</p>}
+        {list && !isNew && !range && <button type="button" className="link link--danger" disabled={busy} onClick={() => setDeleting(true)}>Delete</button>}
+      </footer>
+      {deleting && (
+        <Dialog title={`Delete ${name}?`} onClose={() => setDeleting(false)} actions={<>
+          <button type="button" className="btn btn--plain" onClick={() => setDeleting(false)}>Keep it</button>
+          <button type="button" className="btn btn--danger" onClick={() => void remove()}>Delete</button>
+        </>}><p>It leaves the website when you next publish. If you only want it out of sight for now, turn off "Show on the website" instead.</p></Dialog>
+      )}
+    </form>
+  );
+}
+
+const itemNameTyped = (x: ListItem): boolean => ('title' in x ? x.title.en : 'question' in x ? x.question.en : x.name.en).trim() !== '';
