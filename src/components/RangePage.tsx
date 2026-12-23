@@ -10,7 +10,7 @@ import { rangePhotos } from '@/data/range-photos';
 import { subCategories } from '@/data/sub-categories';
 import { subCategoryProducts } from '@/data/sub-category-products';
 import { fillPhoto } from '@/data/fill-photos';
-import { serviceLd } from '@/lib/seo';
+import { serviceHeading, serviceLd } from '@/lib/seo';
 import { rangeHead } from '@/lib/head-tiles';
 import { Ground, LightPage, PageHead } from './light/parts';
 import { EventStory } from './light/EventStory';
@@ -57,7 +57,7 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
       <LightPage locale={locale}>
         <PageHead locale={locale} id="range-title" className="lcat__head"
           trail={[{ label: m.nav.services, href: servicesHref }, { label: cat.name, href: serviceHref }, { label: name }]}
-          label={cat.name} lines={[`${name}${S.comma}`, S.yourWay]} lead={info.intro[locale]} quoteHref="#quote" tiles={rangeHead(category, range, S.render)} />
+          label={cat.name} lines={serviceHeading(locale, category, range, name)} lead={info.intro[locale]} quoteHref="#quote" tiles={rangeHead(category, range, S.render)} />
 
         {STORIES.has(`${category}/${range}`) && (
           <EventStory label={S.storyLabel} title={S.storyTitle} stockTag={S.illustration}

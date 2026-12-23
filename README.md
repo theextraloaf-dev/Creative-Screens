@@ -50,7 +50,7 @@ npm run build      # static export to out/, then the size report
 - Reduced motion or no JS: the `motion` class is never set, so content shows in its final form.
 
 ## Search engines
-- `src/lib/seo.ts` works out titles, descriptions, the sitemap and the structured data from the content, so services added in the admin are covered. The words people search for are in `src/data/search-terms.ts`: change them there if a service is renamed.
+- `src/lib/seo.ts` works out titles, descriptions, the sitemap and the structured data from the content, so services added in the admin are covered. The words people search for are in `src/data/search-terms.ts`: change them there if a service is renamed. They set both the page title and the main heading of each service page; the service's own name still shows in the breadcrumb.
 - `src/lib/seo-build.test.ts` checks every built page (official address, language twin, unique title, sharing card, indexing).
 - Google Analytics 4 loads only with `NEXT_PUBLIC_GA_ID` set, and only after the visitor agrees.
 - Launch, in this order: point the domain at the new site; write the real privacy policy (it must mention Google Analytics); set `NEXT_PUBLIC_STAGING=false` and `NEXT_PUBLIC_GA_ID`; add the domain to Google Search Console and submit `/sitemap.xml`.

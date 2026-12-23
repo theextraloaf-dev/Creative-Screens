@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import { allServices } from '../data/services.ts';
 import { site } from '../config/site.ts';
 import { ONE_PAGE } from '../data/service-pages.ts';
-import { businessLd, pageDescription, publicPaths, serviceLd, serviceTitle } from './seo.ts';
+import { businessLd, pageDescription, publicPaths, serviceHeading, serviceLd, serviceTitle } from './seo.ts';
 
 const locales = ['en', 'ar'] as const;
 const ranges = allServices.filter((s) => !ONE_PAGE.has(s.slug)).flatMap((s) => s.ranges.map((r) => ({ service: s.slug, range: r.slug })));
@@ -18,6 +18,13 @@ test('every service page title names the place, fits a search result and is unli
     }
     assert.equal(new Set(titles).size, titles.length, 'duplicate title');
   }
+});
+
+test('a service page\'s main heading says what people search for and where', () => {
+  assert.deepEqual(serviceHeading('en', 'signage', 'lightboxes', 'Light boxes'), ['Light Box Signs', 'in Muscat.']);
+  assert.deepEqual(serviceHeading('ar', 'print-stationery', undefined, 'الطباعة'), ['مطبعة وخدمات طباعة', 'في مسقط.']);
+  assert.deepEqual(serviceHeading('en', 'neon', undefined, 'Neon Signs'), ['Neon Signs', 'in Muscat.']);
+  assert.deepEqual(serviceHeading('en', 'neon', undefined, 'Badges', { comma: ',', ending: 'your way.' }), ['Badges,', 'your way.']);
 });
 
 test('a service added in the admin gets a title from its own name', () => {

@@ -26,6 +26,13 @@ export function serviceTitle(locale: Locale, service: string, range?: string, na
   return options.find((t) => t.length <= TITLE_MAX) ?? what + w.city;
 }
 
+/** A service page's main heading in its two tones: what people search for, then the city. `madeElsewhere`: no city, as we
+    make those to order and not in the Muscat workshop. */
+export function serviceHeading(locale: Locale, service: string, range: string | undefined, name: string, madeElsewhere?: { comma: string; ending: string }): [string, string] {
+  const what = searchTerms[range ? `${service}/${range}` : service]?.[locale] || name;
+  return madeElsewhere ? [what + madeElsewhere.comma, madeElsewhere.ending] : [what, `${WORDS[locale].city.trim()}.`];
+}
+
 /** The page's own opening line, with who and where after it when there is room. */
 export function pageDescription(locale: Locale, line: string): string {
   const full = line + WORDS[locale].by;

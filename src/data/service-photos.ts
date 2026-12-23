@@ -1,6 +1,6 @@
 /* Real product photos per service, shown in the service detail view. To add or swap a photo, drop a file in
    /public/<folder> and edit the list. gifts-apparel are from the Jasani catalogue, plus a supplier drinkware
-   set (tumblers, mugs, bottles); graphics and led-screens are free Unsplash photos (see docs/stock-photo-shortlist.md). */
+   set (tumblers, mugs, bottles); oman-flag is drawn from the national flag on Wikimedia Commons (Open Government Licence, Oman); graphics and led-screens are free Unsplash photos (see docs/stock-photo-shortlist.md). */
 export const servicePhotos: Record<string, string[]> = {
   graphics: ['/services/printer-banner.webp'],
   'led-screens': ['/services/led-building.webp'],
@@ -14,7 +14,7 @@ export const servicePhotos: Record<string, string[]> = {
     // office & writing
     'notebook', 'notebook-spiral',
     // culture gifts
-    'dallah-set', 'uae-flag',
+    'dallah-set', 'oman-flag',
     // tumblers
     'tumbler-glass', 'tumbler-navy', 'tumbler-red', 'tumbler-duo',
     'tumbler-black-cork', 'tumbler-pink-handle', 'tumbler-bronze-straw', 'tumbler-blue',

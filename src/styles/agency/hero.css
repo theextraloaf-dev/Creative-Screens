@@ -65,6 +65,8 @@ html[lang='ar'] .ag-hero__giant { letter-spacing: 0; line-height: 1; }
   padding: clamp(1rem, 3cqh, 2.5rem) var(--ag-pad, 1.25rem) 0;
 }
 .ag-hero__label { margin-block-end: clamp(0.5rem, 1.6cqh, 1.25rem); color: inherit; }
+/* the first scene's label is part of the page's main heading: it says what we do and where */
+.ag-hero__title .ag-hero__label { display: flex; font-weight: 400; line-height: 1.4; }
 .ag-hero .ag-hero__title { font-size: min(12.4cqw, 8.4cqh); line-height: 0.94; color: inherit; }
 html[lang='ar'] .ag-hero .ag-hero__title { line-height: 1.2; }
 .ag-hero__sub { max-width: 32rem; margin-block: clamp(0.6rem, 1.6cqh, 1.25rem); font-size: clamp(0.92rem, 2.3cqh, 1.15rem); line-height: 1.45; color: inherit; opacity: 0.82; }
@@ -74,7 +76,7 @@ html[lang='ar'] .ag-hero .ag-hero__title { line-height: 1.2; }
 @media (min-width: 600px) and (max-aspect-ratio: 1599/1000) {
   .ag-hero__text { text-align: center; }
   .ag-hero__sub { margin-inline: auto; }
-  .ag-hero__btns { justify-content: center; }
+  .ag-hero__btns, .ag-hero__title .ag-hero__label { justify-content: center; }
 }
 
 /* wide screens: words at the start, picture at the end. The picture's own left third is clear for the words; in Arabic
@@ -114,7 +116,7 @@ html[lang='ar'] .ag-hero .ag-hero__title { line-height: 1.2; }
 }
 /* a phone on its side: only the headline and the buttons fit */
 @media (min-aspect-ratio: 8/5) and (max-height: 480px) {
-  .ag-hero__label, .ag-hero__sub, .ag-hero__btns > :nth-child(3) { display: none; }
+  .ag-hero__label, .ag-hero__title .ag-hero__label, .ag-hero__sub, .ag-hero__btns > :nth-child(3) { display: none; }
   .ag-hero__btns { margin-block-start: 0.75rem; }
 }
 @media (min-aspect-ratio: 8/5) and (max-height: 380px) {

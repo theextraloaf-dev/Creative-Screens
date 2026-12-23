@@ -1103,7 +1103,7 @@
   "pages": {
     "services": {
       "eyebrow": "What we make",
-      "titleBold": "Nine trades,",
+      "titleBold": "Printing, signs & LED,",
       "titleMuted": "one workshop in Muscat.",
       "lead": "Whatever you're planning, start here: pick a category to see what we make.",
       "subLead": "Pick a range to see it",
@@ -1363,7 +1363,6 @@
     "fillTitle": "Need something different?",
     "fillLine": "Tell us what you have in mind and we'll send you a quote.",
     "illustration": "For illustration",
-    "inMuscat": "in Muscat.",
     "yourWay": "your way.",
     "comma": ",",
     "quoteShort": "Get a quote",
@@ -1384,7 +1383,7 @@
     "hero": {
       "quote": "Get a quote",
       "services": "Our services",
-      "label": "Muscat, Oman · since 2005",
+      "label": "Printing & signage in Muscat, Oman · since 2005",
       "print": "Print",
       "nav": "The story, scene by scene", "skip": "Skip the story",
       "wrap": {"word": "Wrap", "title": "Put it on the road", "line": "Vans, cars, trucks and boats, from door logos to full wraps.", "links": ["See vehicle graphics"]},

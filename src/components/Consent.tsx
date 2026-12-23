@@ -2,8 +2,8 @@ import { hrefFor, type Locale } from '@/i18n';
 import { measurementId } from '@/lib/analytics-events';
 
 const COPY = {
-  en: { label: 'Visitor statistics', text: 'May we count visits with Google Analytics, to see which pages help?', more: 'Privacy policy', yes: 'Yes, fine', no: 'No thanks' },
-  ar: { label: 'إحصاءات الزوار', text: 'هل تسمح لنا بإحصاء الزيارات عبر Google Analytics لنعرف أي الصفحات تفيدك؟', more: 'سياسة الخصوصية', yes: 'نعم، موافق', no: 'لا، شكراً' },
+  en: { label: 'Visitor statistics', text: 'May we count visits with Google Analytics, to see which pages help? Google may process this outside Oman.', more: 'Privacy policy', yes: 'Yes, fine', no: 'No thanks' },
+  ar: { label: 'إحصاءات الزوار', text: 'هل تسمح لنا بإحصاء الزيارات عبر Google Analytics لنعرف أي الصفحات تفيدك؟ قد تعالج Google هذه البيانات خارج عُمان.', more: 'سياسة الخصوصية', yes: 'نعم، موافق', no: 'لا، شكراً' },
 } as const;
 
 /** Brings the question back, so an answer can be changed (footer). */

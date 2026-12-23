@@ -353,3 +353,9 @@ The event story (/services/event-setup/event-branding/) reuses stock photos alre
 /subcategories/event-setup/: entrance-arches (exhibitions-events), pylon-stands (signage, freestanding-wayfinding) and
 event-flags (flags-banners, teardrop-flags). Its backdrop is the fabric-backdrops photo. All are tagged "For
 illustration" until the client sends photos of their own events.
+
+## Oman flag (gifts, culture-gifts)
+
+/gifts/oman-flag.webp is our own drawing of a hand flag. The flag on it is
+[Flag of Oman.svg](https://commons.wikimedia.org/wiki/File:Flag_of_Oman.svg) from Wikimedia Commons, under the
+Open Government Licence - Oman 1.0. Replace it with a photo of the real product when the client sends one.

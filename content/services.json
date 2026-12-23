@@ -32,7 +32,7 @@
             "slug": "tumbler-glass",
             "name": {
               "en": "Glass Tumbler",
-              "ar": ""
+              "ar": "كأس زجاجي"
             },
             "photo": {
               "src": "/gifts/tumbler-glass.webp",
@@ -43,7 +43,7 @@
             "slug": "tumbler-navy",
             "name": {
               "en": "Tumbler — Navy",
-              "ar": ""
+              "ar": "كأس حراري كحلي"
             },
             "photo": {
               "src": "/gifts/tumbler-navy.webp",
@@ -54,7 +54,7 @@
             "slug": "tumbler-red",
             "name": {
               "en": "Tumbler — Red",
-              "ar": ""
+              "ar": "كأس حراري أحمر"
             },
             "photo": {
               "src": "/gifts/tumbler-red.webp",
@@ -65,7 +65,7 @@
             "slug": "tumbler-duo",
             "name": {
               "en": "Tumbler Duo Set",
-              "ar": ""
+              "ar": "طقم كأسين حراريين"
             },
             "photo": {
               "src": "/gifts/tumbler-duo.webp",
@@ -76,7 +76,7 @@
             "slug": "tumbler-black-cork",
             "name": {
               "en": "Tumbler — Black Cork",
-              "ar": ""
+              "ar": "كأس حراري أسود بالفلين"
             },
             "photo": {
               "src": "/gifts/tumbler-black-cork.webp",
@@ -87,7 +87,7 @@
             "slug": "tumbler-pink-handle",
             "name": {
               "en": "Tumbler — Pink Handle",
-              "ar": ""
+              "ar": "كأس حراري وردي بمقبض"
             },
             "photo": {
               "src": "/gifts/tumbler-pink-handle.webp",
@@ -98,7 +98,7 @@
             "slug": "tumbler-bronze-straw",
             "name": {
               "en": "Tumbler — Bronze Straw",
-              "ar": ""
+              "ar": "كأس حراري برونزي بمصاصة"
             },
             "photo": {
               "src": "/gifts/tumbler-bronze-straw.webp",
@@ -109,7 +109,7 @@
             "slug": "tumbler-blue",
             "name": {
               "en": "Tumbler — Blue",
-              "ar": ""
+              "ar": "كأس حراري أزرق"
             },
             "photo": {
               "src": "/gifts/tumbler-blue.webp",
@@ -120,7 +120,7 @@
             "slug": "mug-pink",
             "name": {
               "en": "Mug — Pink",
-              "ar": ""
+              "ar": "كوب وردي"
             },
             "photo": {
               "src": "/gifts/mug-pink.webp",
@@ -131,7 +131,7 @@
             "slug": "mug-grey",
             "name": {
               "en": "Mug — Grey",
-              "ar": ""
+              "ar": "كوب رمادي"
             },
             "photo": {
               "src": "/gifts/mug-grey.webp",
@@ -142,7 +142,7 @@
             "slug": "mug-cork",
             "name": {
               "en": "Mug — Cork Base",
-              "ar": ""
+              "ar": "كوب بقاعدة فلين"
             },
             "photo": {
               "src": "/gifts/mug-cork.webp",
@@ -153,7 +153,7 @@
             "slug": "mug-black-cork",
             "name": {
               "en": "Mug — Black Cork Base",
-              "ar": ""
+              "ar": "كوب أسود بقاعدة فلين"
             },
             "photo": {
               "src": "/gifts/mug-black-cork.webp",
@@ -164,7 +164,7 @@
             "slug": "bottle",
             "name": {
               "en": "Bottle",
-              "ar": ""
+              "ar": "قارورة"
             },
             "photo": {
               "src": "/gifts/bottle.webp",
@@ -175,7 +175,7 @@
             "slug": "bottle-blue",
             "name": {
               "en": "Bottle — Blue",
-              "ar": ""
+              "ar": "قارورة زرقاء"
             },
             "photo": {
               "src": "/gifts/bottle-blue.webp",
@@ -186,7 +186,7 @@
             "slug": "bottle-aluminium",
             "name": {
               "en": "Aluminium Bottle",
-              "ar": ""
+              "ar": "قارورة ألمنيوم"
             },
             "photo": {
               "src": "/gifts/bottle-aluminium.webp",
@@ -197,7 +197,7 @@
             "slug": "bottle-aluminium-black",
             "name": {
               "en": "Aluminium Bottle — Black",
-              "ar": ""
+              "ar": "قارورة ألمنيوم سوداء"
             },
             "photo": {
               "src": "/gifts/bottle-aluminium-black.webp",
@@ -208,7 +208,7 @@
             "slug": "bottle-aluminium-silver",
             "name": {
               "en": "Aluminium Bottle — Silver",
-              "ar": ""
+              "ar": "قارورة ألمنيوم فضية"
             },
             "photo": {
               "src": "/gifts/bottle-aluminium-silver.webp",
@@ -219,7 +219,7 @@
             "slug": "bottle-lavender",
             "name": {
               "en": "Bottle — Lavender",
-              "ar": ""
+              "ar": "قارورة بلون اللافندر"
             },
             "photo": {
               "src": "/gifts/bottle-lavender.webp",
@@ -230,7 +230,7 @@
             "slug": "bottle-olive",
             "name": {
               "en": "Bottle — Olive",
-              "ar": ""
+              "ar": "قارورة زيتية اللون"
             },
             "photo": {
               "src": "/gifts/bottle-olive.webp",
@@ -241,7 +241,7 @@
             "slug": "bottle-forest-loop",
             "name": {
               "en": "Bottle — Forest Loop",
-              "ar": ""
+              "ar": "قارورة خضراء بحلقة حمل"
             },
             "photo": {
               "src": "/gifts/bottle-forest-loop.webp",
@@ -252,7 +252,7 @@
             "slug": "bottle-temp-display",
             "name": {
               "en": "Bottle — Temp Display",
-              "ar": ""
+              "ar": "قارورة بشاشة حرارة"
             },
             "photo": {
               "src": "/gifts/bottle-temp-display.webp",
@@ -277,7 +277,7 @@
             "slug": "backpack",
             "name": {
               "en": "Backpack",
-              "ar": ""
+              "ar": "حقيبة ظهر"
             },
             "photo": {
               "src": "/gifts/backpack.webp",
@@ -288,7 +288,7 @@
             "slug": "crossbody-bag",
             "name": {
               "en": "Crossbody Bag",
-              "ar": ""
+              "ar": "حقيبة كتف"
             },
             "photo": {
               "src": "/gifts/crossbody-bag.webp",
@@ -299,7 +299,7 @@
             "slug": "pouch",
             "name": {
               "en": "Pouch",
-              "ar": ""
+              "ar": "حقيبة صغيرة"
             },
             "photo": {
               "src": "/gifts/pouch.webp",
@@ -310,7 +310,7 @@
             "slug": "tote-bag",
             "name": {
               "en": "Recycled Cotton Tote Bag",
-              "ar": ""
+              "ar": "حقيبة قماشية من القطن المعاد تدويره"
             },
             "photo": {
               "src": "/subcategories/gifts-apparel/tote-bag.jpg",
@@ -321,7 +321,7 @@
             "slug": "drawstring-bag",
             "name": {
               "en": "Reflective Drawstring Bag",
-              "ar": ""
+              "ar": "حقيبة برباط عاكسة للضوء"
             },
             "photo": {
               "src": "/subcategories/gifts-apparel/drawstring-bag.jpg",
@@ -346,7 +346,7 @@
             "slug": "cap",
             "name": {
               "en": "Cap",
-              "ar": ""
+              "ar": "قبعة"
             },
             "photo": {
               "src": "/gifts/cap.webp",
@@ -357,7 +357,7 @@
             "slug": "cap-purple",
             "name": {
               "en": "Seamless 6-Panel Cap — Purple",
-              "ar": ""
+              "ar": "قبعة بنفسجية بست قطع دون درزات"
             },
             "photo": {
               "src": "/subcategories/gifts-apparel/cap-purple.jpg",
@@ -368,7 +368,7 @@
             "slug": "cap-trucker-navy",
             "name": {
               "en": "Trucker Cap — Navy/White",
-              "ar": ""
+              "ar": "قبعة تراكر كحلي وأبيض"
             },
             "photo": {
               "src": "/subcategories/gifts-apparel/cap-trucker-navy.jpg",
@@ -379,7 +379,7 @@
             "slug": "cap-stone",
             "name": {
               "en": "Seamless 6-Panel Cap — Stone",
-              "ar": ""
+              "ar": "قبعة بيج بست قطع دون درزات"
             },
             "photo": {
               "src": "/subcategories/gifts-apparel/cap-stone.jpg",
@@ -404,7 +404,7 @@
             "slug": "speaker",
             "name": {
               "en": "Speaker",
-              "ar": ""
+              "ar": "مكبر صوت"
             },
             "photo": {
               "src": "/gifts/speaker.webp",
@@ -415,7 +415,7 @@
             "slug": "earbuds",
             "name": {
               "en": "Earbuds",
-              "ar": ""
+              "ar": "سماعات أذن"
             },
             "photo": {
               "src": "/gifts/earbuds.webp",
@@ -426,7 +426,7 @@
             "slug": "travel-adapter",
             "name": {
               "en": "Travel Adapter",
-              "ar": ""
+              "ar": "محوّل سفر"
             },
             "photo": {
               "src": "/gifts/travel-adapter.webp",
@@ -437,7 +437,7 @@
             "slug": "powerbank",
             "name": {
               "en": "20,000mAh Fast-Charge Power Bank",
-              "ar": ""
+              "ar": "شاحن متنقل سريع 20,000 مللي أمبير"
             },
             "photo": {
               "src": "/subcategories/gifts-apparel/powerbank.jpg",
@@ -462,7 +462,7 @@
             "slug": "notebook",
             "name": {
               "en": "Notebook",
-              "ar": ""
+              "ar": "دفتر ملاحظات"
             },
             "photo": {
               "src": "/gifts/notebook.webp",
@@ -473,7 +473,7 @@
             "slug": "notebook-spiral",
             "name": {
               "en": "Spiral Notebook",
-              "ar": ""
+              "ar": "دفتر سلكي"
             },
             "photo": {
               "src": "/gifts/notebook-spiral.webp",
@@ -484,7 +484,7 @@
             "slug": "notebook-cork",
             "name": {
               "en": "Cork Spiral Notebook",
-              "ar": ""
+              "ar": "دفتر سلكي بغلاف فلين"
             },
             "photo": {
               "src": "/subcategories/gifts-apparel/notebook-cork.jpg",
@@ -509,7 +509,7 @@
             "slug": "coasters-cork",
             "name": {
               "en": "Cork Coaster Set with Stand",
-              "ar": ""
+              "ar": "طقم قواعد أكواب من الفلين مع حامل"
             },
             "photo": {
               "src": "/subcategories/gifts-apparel/coasters-cork.jpg",
@@ -520,7 +520,7 @@
             "slug": "cutlery-bamboo",
             "name": {
               "en": "Bamboo Travel Cutlery Set",
-              "ar": ""
+              "ar": "طقم أدوات مائدة من الخيزران للسفر"
             },
             "photo": {
               "src": "/subcategories/gifts-apparel/cutlery-bamboo.jpg",
@@ -531,7 +531,7 @@
             "slug": "games-box",
             "name": {
               "en": "4-in-1 Wooden Games Box",
-              "ar": ""
+              "ar": "صندوق ألعاب خشبي 4 في 1"
             },
             "photo": {
               "src": "/subcategories/gifts-apparel/games-box.jpg",
@@ -556,7 +556,7 @@
             "slug": "frisbee-navy",
             "name": {
               "en": "Foldable Frisbee — Navy",
-              "ar": ""
+              "ar": "قرص طائر كحلي قابل للطي"
             },
             "photo": {
               "src": "/subcategories/gifts-apparel/frisbee-navy.jpg",
@@ -581,7 +581,7 @@
             "slug": "dallah-set",
             "name": {
               "en": "Dallah Set",
-              "ar": ""
+              "ar": "طقم دلال"
             },
             "photo": {
               "src": "/gifts/dallah-set.webp",
@@ -589,13 +589,13 @@
             }
           },
           {
-            "slug": "uae-flag",
+            "slug": "oman-flag",
             "name": {
-              "en": "UAE Flag",
-              "ar": ""
+              "en": "Oman Flag",
+              "ar": "علم عُمان"
             },
             "photo": {
-              "src": "/gifts/uae-flag.webp",
+              "src": "/gifts/oman-flag.webp",
               "look": "object"
             }
           },
@@ -603,7 +603,7 @@
             "slug": "camel-plush",
             "name": {
               "en": "Camel Plush Toy",
-              "ar": ""
+              "ar": "دمية جمل قماشية"
             },
             "photo": {
               "src": "/subcategories/gifts-apparel/camel-plush.jpg",
@@ -817,8 +817,8 @@
           "ar": "ملصقات النوافذ"
         },
         "intro": {
-          "en": "Film for your glass that adds privacy, shows off your brand, or does both.",
-          "ar": "أفلام لزجاجك تمنحك الخصوصية أو تُبرز علامتك، أو الاثنين معاً."
+          "en": "Frosted film, window stickers and lettering for your glass: for privacy, for your brand, or for both.",
+          "ar": "فيلم مصنفر وملصقات زجاج وحروف لنوافذك: للخصوصية أو لإبراز علامتك أو للاثنين معاً."
         },
         "types": [
           {
@@ -927,8 +927,8 @@
           "ar": "ملصقات الجدران"
         },
         "intro": {
-          "en": "Printed murals and lettering for offices, shops, cafés and homes.",
-          "ar": "جداريات مطبوعة وكتابة على الجدران للمكاتب والمحلات والمقاهي والمنازل."
+          "en": "Printed wallpaper, murals and lettering for offices, shops, cafés and homes.",
+          "ar": "ورق جدران مطبوع وجداريات وكتابة على الجدران للمكاتب والمحلات والمقاهي والمنازل."
         },
         "types": [
           {
@@ -1067,8 +1067,8 @@
           "ar": "ملصقات المركبات"
         },
         "intro": {
-          "en": "Turn every drive into an advert: from door logos to full wraps on cars, vans, trucks and boats.",
-          "ar": "اجعل كل مشوار إعلاناً لك: من شعارات الأبواب إلى التغليف الكامل للسيارات والشاحنات والقوارب."
+          "en": "Vehicle branding that turns every drive into an advert: from door logos to full wraps on cars, vans, trucks and boats.",
+          "ar": "ملصقات وتغليف سيارات تجعل كل مشوار إعلاناً لك: من شعارات الأبواب إلى التغليف الكامل للسيارات والشاحنات والقوارب."
         },
         "types": [
           {
@@ -1178,8 +1178,8 @@
       "ar": "الطباعة والقرطاسية"
     },
     "line": {
-      "en": "Business cards, brochures, letterheads and packaging, printed in-house and matched to your brand.",
-      "ar": "بطاقات أعمال وكتيبات وأوراق رسمية وتغليف، نطبعها بأنفسنا ومتناسقة مع هويتك."
+      "en": "Business cards, brochures, stickers, invoice books and boxes, printed in-house and matched to your brand.",
+      "ar": "بطاقات عمل وبروشورات واستكرات ودفاتر فواتير وبوكسات، نطبعها بأنفسنا ومتناسقة مع هويتك."
     },
     "photo": {
       "src": "/services/cover-print-stationery-paper.webp",
@@ -1199,8 +1199,8 @@
           "ar": "القرطاسية التجارية"
         },
         "intro": {
-          "en": "Everything your office needs with your name on it, printed on good paper and matched across the whole set.",
-          "ar": "كل ما يحتاجه مكتبك باسمك، مطبوع على ورق جيد ومتناسق في المجموعة كلها."
+          "en": "Business cards, letterheads, envelopes and folders with your name on them, printed on good paper and matched across the whole set.",
+          "ar": "بطاقات عمل (بزنس كارد) وأوراق رسمية وأظرف وملفات باسمك، مطبوعة على ورق جيد ومتناسقة في المجموعة كلها."
         },
         "types": [
           {
@@ -1341,8 +1341,8 @@
           "ar": "المطويات والكتالوجات"
         },
         "intro": {
-          "en": "Print that tells people what you sell: folded, stapled or bound, from fifty copies to thousands.",
-          "ar": "مطبوعات تعرّف الناس بما تبيعه: مطوية أو مدبّسة أو مجلّدة، من خمسين نسخة إلى الآلاف."
+          "en": "Brochures, flyers, catalogues and menus that tell people what you sell: folded, stapled or bound, from fifty copies to thousands.",
+          "ar": "بروشورات وفلايرات وكتالوجات وقوائم طعام تعرّف الناس بما تبيعه: مطوية أو مدبّسة أو مجلّدة، من خمسين نسخة إلى الآلاف."
         },
         "types": [
           {
@@ -1420,7 +1420,7 @@
         },
         "intro": {
           "en": "Stickers cut to any shape, on paper, vinyl or clear film, as singles or on rolls for your packing line.",
-          "ar": "ملصقات بأي شكل، على ورق أو فينيل أو فيلم شفاف، مفردة أو على لفات لخط التعبئة لديك."
+          "ar": "استكرات وملصقات بأي شكل، على ورق أو فينيل أو فيلم شفاف، مفردة أو على لفات لخط التعبئة لديك."
         },
         "types": [
           {
@@ -1513,8 +1513,8 @@
           "ar": "الدفاتر والأختام"
         },
         "intro": {
-          "en": "The everyday paperwork your business runs on: numbered books in duplicate or triplicate, and the stamps to go with them.",
-          "ar": "الأوراق اليومية التي يقوم عليها عملك: دفاتر مرقّمة بنسختين أو ثلاث، والأختام التي ترافقها."
+          "en": "Invoice books, receipt books and vouchers, numbered in duplicate or triplicate, and the stamps to go with them.",
+          "ar": "دفاتر فواتير وإيصالات وسندات مرقّمة بنسختين أو ثلاث، والأختام التي ترافقها."
         },
         "types": [
           {
@@ -1669,8 +1669,8 @@
           "ar": "التغليف"
         },
         "intro": {
-          "en": "Packaging that makes what you sell look its best: bags, boxes and sleeves printed in your brand.",
-          "ar": "تغليف يُظهر منتجاتك في أجمل صورة: أكياس وعلب وأغلفة مطبوعة بهويتك."
+          "en": "Printed boxes, paper bags and sleeves in your brand, so what you sell looks its best.",
+          "ar": "بوكسات وعلب وأكياس ورقية وأغلفة مطبوعة بهويتك، تُظهر منتجاتك في أجمل صورة."
         },
         "types": [
           {
@@ -2590,8 +2590,8 @@
           "ar": "البنرات الكبيرة"
         },
         "intro": {
-          "en": "Big prints for building fronts, fences and events, hemmed and eyeleted so they're ready to hang.",
-          "ar": "مطبوعات كبيرة لواجهات المباني والأسوار والفعاليات، بحواف مخيطة وحلقات لتكون جاهزة للتعليق."
+          "en": "Large banners for building fronts, fences and events, hemmed and eyeleted so they're ready to hang.",
+          "ar": "بنرات كبيرة لواجهات المباني والأسوار والفعاليات، بحواف مخيطة وحلقات لتكون جاهزة للتعليق."
         },
         "types": [
           {
@@ -3332,8 +3332,8 @@
           "ar": "التأجير والفعاليات"
         },
         "intro": {
-          "en": "Screens for a day or a season. We deliver, set up and run them, so you can focus on the event.",
-          "ar": "شاشات ليوم أو لموسم. نوصلها ونركّبها ونشغّلها، لتتفرّغ أنت لفعاليتك."
+          "en": "LED screens to rent for a day or a season. We deliver, set up and run them, so you can focus on the event.",
+          "ar": "شاشات عرض للتأجير ليوم أو لموسم. نوصلها ونركّبها ونشغّلها، لتتفرّغ أنت لفعاليتك."
         },
         "types": [
           {
@@ -3593,7 +3593,7 @@
             "slug": "plaques",
             "name": {
               "en": "Wood & Mirror Plaque",
-              "ar": ""
+              "ar": "درع خشبي بمرآة"
             },
             "photo": {
               "src": "/subcategories/acrylic-awards/plaques.jpg",
@@ -3667,7 +3667,7 @@
             "slug": "trophies",
             "name": {
               "en": "Beech Wood & Marble Award",
-              "ar": ""
+              "ar": "درع من خشب الزان والرخام"
             },
             "photo": {
               "src": "/subcategories/acrylic-awards/trophies.jpg",

@@ -94,8 +94,8 @@ export function Hero({ locale }: { locale: Locale }) {
           <Picture name={REST.print} className={STILL} first />
           <Picture name="parked" className={LIVE} from={FIRST.fall} />
         </>}>
-          <p className="ag-label ag-hero__label">{H.label}</p>
           <h1 id="ag-hero-t" className="ag-hero__title ag-h1">
+            <span className="ag-label ag-hero__label">{H.label}</span>{' '}
             <span className="ag-hero__word" data-text={H.before}>{H.before}</span>{' '}
             <span className="ag-hero__word" data-text={H.after}>{H.after}</span>
           </h1>

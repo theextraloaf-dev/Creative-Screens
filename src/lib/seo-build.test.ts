@@ -13,13 +13,15 @@ const staging = !skip && /name="robots" content="noindex/.test(read('/'));
 
 test('every public page names itself, its twin, and carries a title, description and sharing card', { skip }, () => {
   const titles = new Set<string>(), descriptions = new Set<string>();
-  for (const { p, path } of all) {
+  for (const { p, path, locale } of all) {
     const html = read(path);
     assert.equal(head(html, /rel="canonical" href="([^"]+)"/), site.url + path, path);
     for (const [lang, to] of [['en', p], ['ar', localPath('ar', p)], ['x-default', p]]) {
       assert.ok(html.includes(`hrefLang="${lang}" href="${site.url}${to}"`), `${path} ${lang}`);
     }
     assert.equal(html.match(/<h1/g)?.length, 1, `${path}: one main heading`);
+    const heading = (html.match(/<h1[\s\S]*?<\/h1>/)?.[0] ?? '').replace(/<[^>]+>/g, '');
+    if (!p.includes('custom-gifts')) assert.ok(heading.includes(locale === 'ar' ? 'مسقط' : 'Muscat'), `${path}: the main heading names the city`);
     assert.ok(html.includes(`property="og:url" content="${site.url}${path}"`), `${path} og:url`);
     assert.ok(html.includes('/img/share.jpg'), `${path} share picture`);
     const title = head(html, /<title>([^<]+)/), description = head(html, /name="description" content="([^"]+)"/);

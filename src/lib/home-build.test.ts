@@ -20,11 +20,12 @@ for (const page of ['out/index.html', 'out/ar/index.html']) {
 }
 
 for (const [page, locale] of [['out/index.html', 'en'], ['out/ar/index.html', 'ar']] as const) {
-  test(`${page}: the hero heading reads as one sentence, its two halves apart`, { skip: !fs.existsSync(page) && 'no build' }, () => {
+  test(`${page}: the hero heading says what we do and where, then the headline, its two halves apart`, { skip: !fs.existsSync(page) && 'no build' }, () => {
     const html = fs.readFileSync(page, 'utf8');
     const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1] ?? '';
     const text = h1.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-    assert.equal(text, `${copy.headlineStart[locale]} ${copy.headlineEnd[locale]}`);
+    assert.ok(text.endsWith(` ${copy.headlineStart[locale]} ${copy.headlineEnd[locale]}`), text);
+    assert.match(text, locale === 'ar' ? /^طباعة.*مسقط/ : /^Printing.*Muscat/);
   });
   test(`${page}: the hero's six scenes stand on their own without JavaScript, and their links lead somewhere`, { skip: !fs.existsSync(page) && 'no build' }, () => {
     const html = fs.readFileSync(page, 'utf8');
