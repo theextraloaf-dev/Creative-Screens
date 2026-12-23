@@ -7,22 +7,22 @@
       "permanent": true
     },
     {
-      "source": "/preview/:path*",
+      "source": "/preview/(.*)",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/ar/preview/:path*",
+      "source": "/ar/preview/(.*)",
       "destination": "/ar/",
       "permanent": true
     },
     {
-      "source": "/lab/:path*",
+      "source": "/lab/(.*)",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/ar/lab/:path*",
+      "source": "/ar/lab/(.*)",
       "destination": "/ar/",
       "permanent": true
     }
