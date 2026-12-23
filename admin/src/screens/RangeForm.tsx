@@ -1,15 +1,22 @@
-import type { Product, Range, RangeType, Service } from '../../../content/schema.ts';
+import { Plus } from 'lucide-react';
+import type { Bi, Product, Range, RangeType, Service } from '../../../content/schema.ts';
 import { move, removeAt, replaceAt } from '../lists.ts';
-import { Card, Pair, RowTools, Toggle } from '../ui/Fields.tsx';
+import { Card, Pair, Toggle } from '../ui/Fields.tsx';
+import { Part } from '../ui/Part.tsx';
 import { PhotoField } from '../ui/Photo.tsx';
+import { useKeys } from '../ui/useKeys.ts';
 
 const empty = () => ({ en: '', ar: '' });
+const both = (b: Bi) => b.en.trim() !== '' && b.ar.trim() !== '';
 
 export function RangeForm({ service, at, onChange }: { service: Service; at: number; onChange: (s: Service) => void }) {
   const r = service.ranges[at];
+  const types = useKeys(r.types.length), products = useKeys(r.products.length);
   const set = (next: Partial<Range>) => onChange({ ...service, ranges: replaceAt(service.ranges, at, { ...r, ...next }) });
   const setType = (i: number, next: RangeType) => set({ types: replaceAt(r.types, i, next) });
   const setProduct = (i: number, next: Product) => set({ products: replaceAt(r.products, i, next) });
+  const addType = <button type="button" className="btn btn--small" onClick={() => set({ types: [...r.types, { slug: '', name: empty(), line: empty() }] })}><Plus size={16} aria-hidden="true" />Add a type</button>;
+  const addProduct = <button type="button" className="btn btn--small" onClick={() => set({ products: [...r.products, { slug: '', name: empty() }] })}><Plus size={16} aria-hidden="true" />Add a product</button>;
 
   return (
     <>
@@ -17,27 +24,29 @@ export function RangeForm({ service, at, onChange }: { service: Service; at: num
         <Pair label="Name" value={r.name} onChange={(name) => set({ name })} max={60} />
         <Pair label="Explanation" hint="One or two sentences on what this range covers." value={r.intro} onChange={(intro) => set({ intro })} max={600} long />
       </Card>
-      <Card title="Types" note="The kinds of thing in this range, each with a photo and a line." action={<button type="button" className="btn btn--small" onClick={() => set({ types: [...r.types, { slug: '', name: empty(), line: empty() }] })}>Add a type</button>}>
+      <Card title="Types" note="The kinds of thing in this range. Open one to change its photo or words." action={addType}>
+        {r.types.length === 0 && <p className="empty">No types yet. For example, "3D letters" has acrylic letters and metal letters.</p>}
         <ul className="parts">
           {r.types.map((t, i) => (
-            <li key={t.slug || `new-${i}`} className="part">
-              <header><b>{t.name.en || 'New type'}</b><RowTools name={t.name.en || 'type'} i={i} count={r.types.length} onMove={(to) => set({ types: move(r.types, i, to) })} onRemove={() => set({ types: removeAt(r.types, i) })} /></header>
+            <Part key={types.keys[i]} name={t.name.en || 'New type'} note={t.line.en} src={t.photo?.src} unfinished={!both(t.name) || !both(t.line)} startOpen={!t.slug} i={i} count={r.types.length}
+              onMove={(to) => { types.moveKey(i, to); set({ types: move(r.types, i, to) }); }} onRemove={() => { types.dropKey(i); set({ types: removeAt(r.types, i) }); }}>
               <PhotoField label="Photo" hint={t.photo?.source ? 'This is a stock photo. Your own will look better.' : 'Square photos work best. Without one, the type shows as text.'} src={t.photo?.src} onChange={(src) => setType(i, { ...t, photo: { src } })} onRemove={() => setType(i, { slug: t.slug, name: t.name, line: t.line })} />
               <Pair label="Name" value={t.name} onChange={(name) => setType(i, { ...t, name })} max={60} />
               <Pair label="Short line" value={t.line} onChange={(line) => setType(i, { ...t, line })} max={300} long />
-            </li>
+            </Part>
           ))}
         </ul>
       </Card>
-      <Card title="Products" note="Single items with just a name and a photo, such as a mug or a trophy." action={<button type="button" className="btn btn--small" onClick={() => set({ products: [...r.products, { slug: '', name: empty() }] })}>Add a product</button>}>
+      <Card title="Products" note="Single items with just a name and a photo, such as a mug or a trophy." action={addProduct}>
+        {r.products.length === 0 && <p className="empty">No products in this range.</p>}
         <ul className="parts">
           {r.products.map((p, i) => (
-            <li key={p.slug || `new-${i}`} className="part">
-              <header><b>{p.name.en || 'New product'}</b><RowTools name={p.name.en || 'product'} i={i} count={r.products.length} onMove={(to) => set({ products: move(r.products, i, to) })} onRemove={() => set({ products: removeAt(r.products, i) })} /></header>
+            <Part key={products.keys[i]} name={p.name.en || 'New product'} src={p.photo?.src} whole={p.photo?.look === 'object'} unfinished={!p.name.en.trim() || !p.photo} startOpen={!p.slug} i={i} count={r.products.length}
+              onMove={(to) => { products.moveKey(i, to); set({ products: move(r.products, i, to) }); }} onRemove={() => { products.dropKey(i); set({ products: removeAt(r.products, i) }); }}>
               <PhotoField label="Photo" src={p.photo?.src} whole={p.photo?.look === 'object'} onChange={(src) => setProduct(i, { ...p, photo: { src, look: p.photo?.look ?? 'object' } })} />
               {p.photo && <Toggle label="Show the whole product" hint="Best for a product on a white background. Off: the photo fills the frame." checked={p.photo.look === 'object'} onChange={(on) => p.photo && setProduct(i, { ...p, photo: { ...p.photo, look: on ? 'object' : 'photo' } })} />}
               <Pair label="Name" value={p.name} onChange={(name) => setProduct(i, { ...p, name })} max={80} arabicOptional />
-            </li>
+            </Part>
           ))}
         </ul>
       </Card>

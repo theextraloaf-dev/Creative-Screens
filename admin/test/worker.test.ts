@@ -49,7 +49,7 @@ async function call(method: string, path: string, data?: unknown, over: { header
   const type = res.headers.get('content-type') ?? '';
   return { status: res.status, type, body: (type.includes('json') ? await res.json() : await res.arrayBuffer()) as Json };
 }
-const state = async () => (await call('GET', '/api/state')).body as { content: Content; meta: Json; changes: Json[]; issues: Json[]; published: Json; user: string };
+const state = async () => (await call('GET', '/api/state')).body as { content: Content; meta: Json; changes: Json[]; issues: Json[]; published: Json; shown: string[]; user: string };
 const neon = (over: Partial<Service> = {}): Service => ({
   slug: '', visible: true, name: { en: 'Neon signs', ar: 'نيون' }, line: { en: 'Bright.', ar: 'ساطع.' }, photo: { src: '/services/signage.webp', look: 'photo' }, gallery: [],
   ranges: [{ slug: '', name: { en: 'Letters', ar: 'حروف' }, intro: { en: 'Glass.', ar: 'زجاج.' }, types: [{ slug: '', name: { en: 'Open', ar: 'مفتوح' }, line: { en: 'Sign.', ar: 'لوحة.' } }], products: [] }],
@@ -226,4 +226,14 @@ test('Access tokens: the right team, audience, signature and time, or nothing', 
     assert.equal(await accessUser(bad, e, keys), null);
   }
   assert.equal(await accessUser(await sign(), { ...e, ACCESS_AUD: '' }, keys), null, 'refuses until it is configured');
+});
+
+test('the admin is told what visitors can see now, not what the drafts say', async () => {
+  const before = await state();
+  const first = before.content.clients.find((x) => before.shown.includes(`clients/${x.slug}`))!;
+  const id = `clients/${first.slug}`;
+  await call('PUT', `/api/entries/${id}`, { data: { ...first, visible: false }, rev: before.meta[id].rev });
+  assert.ok((await state()).shown.includes(id), 'hidden in the draft only: still on the site');
+  assert.equal((await call('POST', '/api/publish')).status, 200);
+  assert.ok(!(await state()).shown.includes(id));
 });

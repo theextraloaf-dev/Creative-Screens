@@ -5,7 +5,9 @@ import type { Content, Kind, ListItem, ListKind } from '../../content/schema.ts'
 
 export interface Version { id: number; created_at: string; created_by: string }
 export interface Meta { rev: number; updatedAt: string; updatedBy: string }
-export interface AdminState { user: string; siteUrl: string; content: Content; meta: Record<string, Meta>; changes: Change[]; issues: Issue[]; published: Version }
+export interface AdminState { user: string; siteUrl: string; content: Content; meta: Record<string, Meta>; changes: Change[]; issues: Issue[]; published: Version;
+  /** What visitors can see now, as "kind/slug". */
+  shown: string[] }
 export type Deploy = 'started' | 'failed' | 'not-connected';
 
 async function call<T>(method: string, path: string, body?: unknown): Promise<T> {

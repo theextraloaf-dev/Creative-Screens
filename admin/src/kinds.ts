@@ -33,6 +33,17 @@ export const thumbOf = (item: ListItem): string | undefined => {
   return 'photo' in item ? item.photo?.src : undefined;
 };
 
+const NAMED = 2;
+const list = (names: string[]) => (names.length > NAMED + 1 ? `${names.slice(0, NAMED).join(', ')} and ${names.length - NAMED} more` : names.join(', '));
+
+/** The line under an item's name in its list: what is inside it, in the client's own words. */
+export function summary(kind: ListKind, item: ListItem, c: Content): string {
+  if ('ranges' in item) return list(item.ranges.map((r) => r.name.en).filter(Boolean)) || 'No ranges yet';
+  if ('photos' in item) return `${c.services.find((s) => s.slug === item.service)?.name.en ?? 'No service'}, ${item.year}`;
+  if ('answer' in item) return item.answer.en;
+  return kind === 'clients' && 'logo' in item && !item.logo ? 'No logo, the name shows instead' : '';
+}
+
 export const linkTo = (kind: Kind, id = '', range?: number): string =>
   `#/${kind}${id && id !== 'main' ? `/${encodeURIComponent(id)}` : ''}${range !== undefined ? `/${range}` : ''}`;
 

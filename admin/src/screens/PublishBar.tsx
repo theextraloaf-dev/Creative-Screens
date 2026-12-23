@@ -1,4 +1,5 @@
 /* Always at the top: is everything live, is something waiting, is the website updating. */
+import { CircleCheck, Clock, LoaderCircle, Send, TriangleAlert } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { api, type Deploy } from '../api.ts';
 import type { Shared } from '../App.tsx';
@@ -46,18 +47,20 @@ export function PublishBar({ state, reload, say, dirty }: Shared & { dirty: bool
   const retry = async () => { try { after((await api.deploy()).deploy); } catch (e) { say((e as Error).message); } };
 
   const status = {
-    idle: n ? `${some} waiting. Only you can see ${n === 1 ? 'it' : 'them'}.` : 'Everything is published.',
+    idle: n ? `${some} saved, not on the website yet` : 'The website is up to date',
     updating: 'The website is updating. This usually takes 1 to 3 minutes.',
     late: 'The website has not updated yet. The current one is still up.',
     failed: 'Published, but the website update did not start.',
     'not-connected': 'Published here. This admin is not connected to the website yet.',
   }[progress];
 
+  const Icon = progress === 'updating' ? LoaderCircle : progress === 'late' || progress === 'failed' ? TriangleAlert : n ? Clock : CircleCheck;
+
   return (
     <div className={`bar bar--${progress}${n ? ' has-changes' : ''}`}>
-      <p role="status"><i aria-hidden="true" />{status}</p>
+      <p role="status"><Icon size={18} aria-hidden="true" />{status}</p>
       {(progress === 'late' || progress === 'failed') && <button className="link" onClick={() => void retry()}>Try again</button>}
-      <button className="btn btn--go" disabled={n === 0} onClick={() => { setError(''); setOpen(true); }}>{n ? `Publish ${some}` : 'Publish'}</button>
+      {n > 0 && <button className="btn btn--go" onClick={() => { setError(''); setOpen(true); }}><Send size={17} aria-hidden="true" />Publish</button>}
       {open && (
         <Dialog title={issues.length ? 'A few things to finish first' : `Publish ${some}?`} onClose={() => setOpen(false)} actions={<>
           <button className="btn btn--plain" onClick={() => setOpen(false)}>{issues.length ? 'Close' : 'Not yet'}</button>
@@ -70,7 +73,10 @@ export function PublishBar({ state, reload, say, dirty }: Shared & { dirty: bool
               <ul className="changes">{issues.map((x) => <li key={`${x.kind}/${x.id}/${x.message}`}><a href={linkTo(x.kind, x.id, x.range)} onClick={() => setOpen(false)}><b>{x.item}</b> {x.message}</a></li>)}</ul>
             </>
           ) : (
+            <>
+            <p>These go to the website together. It takes a few minutes.</p>
             <ul className="changes">{changes.map((x) => <li key={`${x.kind}/${x.id}/${x.what}`}><span className="tag tag--new">{WORDS[x.what]}</span> <b>{x.item}</b> <small>{KIND_TITLES[x.kind]}</small></li>)}</ul>
+            </>
           )}
           {error && <p className="error" role="alert">{error}</p>}
         </Dialog>

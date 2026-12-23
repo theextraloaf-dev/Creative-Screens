@@ -19,7 +19,7 @@ export function History({ state, reload, say }: Shared) {
 
   return (
     <>
-      <header className="page-head"><div><h1>History</h1><p>Every time you published. You can go back to any of them.</p></div></header>
+      <header className="page-head"><div><h1>History</h1><p>Every time you published. Going back is safe: nothing reaches the website until you publish again.</p></div></header>
       {error && <p className="banner banner--bad" role="alert">{error}</p>}
       {!versions && !error && <p>Loading…</p>}
       <ul className="rows">

@@ -3,7 +3,7 @@ import { Hono, type Context } from 'hono';
 import { bodyLimit } from 'hono/body-limit';
 import { publishIssues, visibleOnly } from '../../content/checks.ts';
 import { changes } from '../../content/diff.ts';
-import { contentSchema, entrySchemas, isKind, isListKind, type Kind, type ListItem, type ListKind, type Service } from '../../content/schema.ts';
+import { LIST_KINDS, contentSchema, entrySchemas, isKind, isListKind, type Kind, type ListItem, type ListKind, type Service } from '../../content/schema.ts';
 import { fillServiceSlugs, newSlug } from '../../content/slugs.ts';
 import { sameOrigin, signedIn, siteBuild } from './auth.ts';
 import { Refusal, type App } from './env.ts';
@@ -50,6 +50,7 @@ app.get('/api/state', async (c) => {
   return c.json({
     user: c.get('user'), siteUrl: c.env.SITE_URL, content, meta: store.toMeta(rows), changes: changes(content, live.content),
     issues: publishIssues(content), published: { id: live.id, created_at: live.created_at, created_by: live.created_by },
+    shown: LIST_KINDS.flatMap((kind) => (live.content[kind] as ListItem[]).filter((x) => x.visible).map((x) => `${kind}/${x.slug}`)),
   });
 });
 

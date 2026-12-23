@@ -1,4 +1,4 @@
-/* The address bar: #/services, #/services/signage, #/services/signage/2 (its third range), #/services/new, #/history.
+/* The address bar: #/overview, #/services, #/services/signage, #/services/signage/2 (its third range), #/services/new, #/history.
    A form with unsaved changes can hold the page while it asks what to do. */
 import { useCallback, useEffect, useState } from 'react';
 
@@ -6,7 +6,7 @@ export interface Route { screen: string; id?: string; sub?: string }
 
 export function parse(hash: string): Route {
   const [screen = '', id, sub] = hash.replace(/^#\/?/, '').split('/').map((p) => { try { return decodeURIComponent(p); } catch { return ''; } });
-  return { screen: screen || 'services', ...(id && { id }), ...(sub && { sub }) };
+  return { screen: screen || 'overview', ...(id && { id }), ...(sub && { sub }) };
 }
 
 const sameForm = (a: Route, b: Route) => a.screen === b.screen && a.id === b.id;
@@ -33,7 +33,7 @@ export function useRoute(dirty: boolean) {
     return () => window.removeEventListener('beforeunload', onLeave);
   }, [dirty]);
 
-  const stay = useCallback(() => { window.history.replaceState(null, '', hash || '#/services'); setAsked(null); }, [hash]);
+  const stay = useCallback(() => { window.history.replaceState(null, '', hash || '#/overview'); setAsked(null); }, [hash]);
   const leave = useCallback(() => { if (asked !== null) { setHash(asked); setAsked(null); window.scrollTo(0, 0); } }, [asked]);
   return { route: parse(hash), asked: asked !== null, stay, leave };
 }

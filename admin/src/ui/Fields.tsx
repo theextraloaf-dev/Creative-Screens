@@ -1,9 +1,10 @@
+import { ArrowDown, ArrowUp, X } from 'lucide-react';
 import { useId, type ReactNode } from 'react';
 import type { Bi } from '../../../content/schema.ts';
 
 export function Card({ title, note, children, action }: { title: string; note?: string; children: ReactNode; action?: ReactNode }) {
   return (
-    <section className="card">
+    <section className="card" data-section={title} tabIndex={-1}>
       <header className="card__head"><div><h2>{title}</h2>{note && <p>{note}</p>}</div>{action}</header>
       {children}
     </section>
@@ -23,6 +24,8 @@ export function Text({ label, hint, value, onChange, max = 160, type = 'text', p
   );
 }
 
+const COUNT_FROM = 0.8;   // how full a text is before its length is shown
+
 /** One text in both languages, side by side. An empty side says so. */
 export function Pair({ label, hint, value, onChange, max = 160, long = false, arabicOptional = false }: {
   label: string; hint?: string; value: Bi; onChange: (v: Bi) => void; max?: number; long?: boolean; arabicOptional?: boolean;
@@ -36,7 +39,7 @@ export function Pair({ label, hint, value, onChange, max = 160, long = false, ar
     const missing = !value[lang].trim() && !(lang === 'ar' && arabicOptional);
     return (
       <div className={`pair__side${missing ? ' is-missing' : ''}`}>
-        <label htmlFor={props.id}><span className="sr">{label}, </span>{lang === 'en' ? 'English' : 'Arabic'}{lang === 'ar' && arabicOptional && ' (optional)'}{missing && <em>needed</em>}</label>
+        <label htmlFor={props.id}><span className="sr">{label}, </span>{lang === 'en' ? 'English' : 'Arabic'}{lang === 'ar' && arabicOptional && ' (optional)'}{missing && <em>needed</em>}{value[lang].length >= max * COUNT_FROM && <small>{value[lang].length} of {max}</small>}</label>
         {long ? <textarea rows={3} {...props} /> : <input type="text" {...props} />}
       </div>
     );
@@ -76,10 +79,10 @@ export function Choice({ label, hint, value, options, onChange }: { label: strin
 /** Up, down and remove for one line of a list. */
 export function RowTools({ name, i, count, onMove, onRemove }: { name: string; i: number; count: number; onMove: (to: number) => void; onRemove?: () => void }) {
   return (
-    <span className="tools">
-      <button type="button" className="tool" disabled={i === 0} aria-label={`Move ${name} up`} title="Move up" onClick={() => onMove(i - 1)}>↑</button>
-      <button type="button" className="tool" disabled={i === count - 1} aria-label={`Move ${name} down`} title="Move down" onClick={() => onMove(i + 1)}>↓</button>
-      {onRemove && <button type="button" className="tool tool--danger" aria-label={`Remove ${name}`} title="Remove" onClick={onRemove}>×</button>}
+    <span className="tools" data-waits>
+      <button type="button" className="tool" disabled={i === 0} aria-label={`Move ${name} up`} title="Move up" onClick={() => onMove(i - 1)}><ArrowUp size={18} aria-hidden="true" /></button>
+      <button type="button" className="tool" disabled={i === count - 1} aria-label={`Move ${name} down`} title="Move down" onClick={() => onMove(i + 1)}><ArrowDown size={18} aria-hidden="true" /></button>
+      {onRemove && <button type="button" className="tool tool--danger" aria-label={`Remove ${name}`} title="Remove" onClick={onRemove}><X size={18} aria-hidden="true" /></button>}
     </span>
   );
 }

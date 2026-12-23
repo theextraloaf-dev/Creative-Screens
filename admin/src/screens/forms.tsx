@@ -1,4 +1,5 @@
 /* The short forms: a client, a question, the home page and the contact details. */
+import { Plus } from 'lucide-react';
 import type { Client, Home, Question, Settings } from '../../../content/schema.ts';
 import { removeAt, replaceAt } from '../lists.ts';
 import { Card, Pair, Text, Toggle } from '../ui/Fields.tsx';
@@ -53,7 +54,7 @@ export function SettingsForm({ settings: s, onChange }: { settings: Settings; on
             {s.phones.length > 1 && <button type="button" className="link" aria-label={`Remove phone number ${i + 1}`} onClick={() => onChange({ ...s, phones: removeAt(s.phones, i) })}>Remove</button>}
           </div>
         ))}
-        {s.phones.length < MAX_PHONES && <button type="button" className="btn btn--small btn--plain" onClick={() => onChange({ ...s, phones: [...s.phones, ''] })}>Add a phone number</button>}
+        {s.phones.length < MAX_PHONES && <button type="button" className="btn btn--small btn--plain" onClick={() => onChange({ ...s, phones: [...s.phones, ''] })}><Plus size={16} aria-hidden="true" />Add a phone number</button>}
         <Text label="Email" type="email" max={120} value={s.email} onChange={(email) => onChange({ ...s, email: email.trim() })} />
       </Card>
       <Card title="Address and hours">

@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import { newSlug } from '../../content/slugs.ts';
 import { imageUrl } from '../src/api.ts';
 import { fitWithin, seeThrough } from '../src/image.ts';
-import { linkTo, pageOf } from '../src/kinds.ts';
+import { linkTo, pageOf, summary } from '../src/kinds.ts';
 import { move, removeAt, replaceAt } from '../src/lists.ts';
 import { parse } from '../src/route.ts';
 
@@ -31,10 +31,19 @@ test('an item called New does not take the address of the add form', () => {
   assert.equal(newSlug('clients', { slug: '', visible: true, name: { en: 'New', ar: '' }, logo: '' }, new Set()), 'new-2');
 });
 
+test('a list says what is inside each item', () => {
+  const range = (en: string) => ({ slug: en, name: { en, ar: '' }, intro: { en: '', ar: '' }, types: [], products: [] });
+  const service = (names: string[]) => ({ slug: 's', visible: true, name: { en: 'S', ar: '' }, line: { en: '', ar: '' }, gallery: [], ranges: names.map(range) });
+  const content = { services: [] } as unknown as Parameters<typeof summary>[2];
+  assert.equal(summary('services', service(['A', 'B', 'C', 'D', 'E']), content), 'A, B and 3 more');
+  assert.equal(summary('services', service(['A', 'B', 'C']), content), 'A, B, C');
+  assert.equal(summary('services', service([]), content), 'No ranges yet');
+});
+
 test('addresses go there and back', () => {
   assert.deepEqual(parse(linkTo('services', 'signage', 2)), { screen: 'services', id: 'signage', sub: '2' });
   assert.deepEqual(parse(linkTo('home', 'main')), { screen: 'home' });
-  assert.deepEqual(parse(''), { screen: 'services' });
+  assert.deepEqual(parse(''), { screen: 'overview' });
   assert.deepEqual(parse('#/work/%E0%A4%A'), { screen: 'work' });
   assert.equal(pageOf('work', 'x'), '/work/x/');
   assert.equal(imageUrl('/media/a.webp'), '/media/a.webp');
