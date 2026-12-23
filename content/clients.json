@@ -1,0 +1,236 @@
+[
+  {
+    "slug": "lulu",
+    "visible": true,
+    "name": {
+      "en": "LuLu",
+      "ar": "لولو"
+    },
+    "logo": "/clients/lulu.webp"
+  },
+  {
+    "slug": "slb",
+    "visible": true,
+    "name": {
+      "en": "SLB",
+      "ar": "إس إل بي"
+    },
+    "logo": "/clients/slb.webp"
+  },
+  {
+    "slug": "abq",
+    "visible": true,
+    "name": {
+      "en": "abq",
+      "ar": "إيه بي كيو"
+    },
+    "logo": "/clients/abq.webp"
+  },
+  {
+    "slug": "mhd-acere",
+    "visible": true,
+    "name": {
+      "en": "MHD ACERE",
+      "ar": "إم إتش دي أسير"
+    },
+    "logo": "/clients/mhd-acere.webp"
+  },
+  {
+    "slug": "muc",
+    "visible": true,
+    "name": {
+      "en": "Majan University College",
+      "ar": "كلية مجان الجامعية"
+    },
+    "logo": "/clients/muc.webp"
+  },
+  {
+    "slug": "saud-bahwan",
+    "visible": true,
+    "name": {
+      "en": "Saud Bahwan Group",
+      "ar": "مجموعة سعود بهوان"
+    },
+    "logo": "/clients/saud-bahwan.webp"
+  },
+  {
+    "slug": "avice",
+    "visible": true,
+    "name": {
+      "en": "Avice",
+      "ar": "أفيس"
+    },
+    "logo": "/clients/avice.webp"
+  },
+  {
+    "slug": "ambition-unlimited",
+    "visible": true,
+    "name": {
+      "en": "Ambition Unlimited",
+      "ar": "طموح بلا حدود"
+    },
+    "logo": "/clients/ambition-unlimited.webp"
+  },
+  {
+    "slug": "fifty-five-coffee",
+    "visible": true,
+    "name": {
+      "en": "Fifty Five Coffee",
+      "ar": "فيفتي فايف كوفي"
+    },
+    "logo": "/clients/fifty-five-coffee.webp"
+  },
+  {
+    "slug": "middle-east-college",
+    "visible": true,
+    "name": {
+      "en": "Middle East College",
+      "ar": "كلية الشرق الأوسط"
+    },
+    "logo": "/clients/middle-east-college.webp"
+  },
+  {
+    "slug": "isg",
+    "visible": true,
+    "name": {
+      "en": "Indian School Al Ghubra",
+      "ar": "المدرسة الهندية بالغبرة"
+    },
+    "logo": "/clients/isg.webp"
+  },
+  {
+    "slug": "petrogas",
+    "visible": true,
+    "name": {
+      "en": "Petrogas E&P",
+      "ar": "بتروغاز"
+    },
+    "logo": "/clients/petrogas.webp"
+  },
+  {
+    "slug": "lt",
+    "visible": true,
+    "name": {
+      "en": "L&T",
+      "ar": "إل آند تي"
+    },
+    "logo": "/clients/lt.webp"
+  },
+  {
+    "slug": "omanoil",
+    "visible": true,
+    "name": {
+      "en": "Omanoil",
+      "ar": "نفط عمان"
+    },
+    "logo": "/clients/omanoil.webp"
+  },
+  {
+    "slug": "gulf",
+    "visible": true,
+    "name": {
+      "en": "Gulf",
+      "ar": "غلف"
+    },
+    "logo": "/clients/gulf.webp"
+  },
+  {
+    "slug": "renaissance",
+    "visible": true,
+    "name": {
+      "en": "Renaissance",
+      "ar": "النهضة"
+    },
+    "logo": "/clients/renaissance.webp"
+  },
+  {
+    "slug": "alsi",
+    "visible": true,
+    "name": {
+      "en": "ALSI",
+      "ar": "ألسي"
+    },
+    "logo": "/clients/alsi.webp"
+  },
+  {
+    "slug": "tecs",
+    "visible": true,
+    "name": {
+      "en": "TECS Technical Supplies",
+      "ar": "تكس للتجهيزات الفنية"
+    },
+    "logo": "/clients/tecs.webp"
+  },
+  {
+    "slug": "omaleen",
+    "visible": true,
+    "name": {
+      "en": "Omaleen",
+      "ar": "أومالين"
+    },
+    "logo": "/clients/omaleen.webp"
+  },
+  {
+    "slug": "thermotech",
+    "visible": true,
+    "name": {
+      "en": "Thermotech",
+      "ar": "ثيرموتيك"
+    },
+    "logo": "/clients/thermotech.webp"
+  },
+  {
+    "slug": "client-diamond",
+    "visible": true,
+    "name": {
+      "en": "Client",
+      "ar": "عميل"
+    },
+    "logo": "/clients/client-diamond.webp"
+  },
+  {
+    "slug": "asoud",
+    "visible": true,
+    "name": {
+      "en": "A'Soud Global School",
+      "ar": "مدرسة السعد العالمية"
+    },
+    "logo": "/clients/asoud.webp"
+  },
+  {
+    "slug": "asharqiyah",
+    "visible": true,
+    "name": {
+      "en": "A'Sharqiyah University",
+      "ar": "جامعة الشرقية"
+    },
+    "logo": "/clients/asharqiyah.webp"
+  },
+  {
+    "slug": "moh",
+    "visible": true,
+    "name": {
+      "en": "Ministry of Housing",
+      "ar": "وزارة الإسكان"
+    },
+    "logo": "/clients/moh.webp"
+  },
+  {
+    "slug": "maple-bear",
+    "visible": true,
+    "name": {
+      "en": "Maple Bear Canadian School",
+      "ar": "مدرسة مابل بير الكندية"
+    },
+    "logo": "/clients/maple-bear.webp"
+  },
+  {
+    "slug": "biscoff",
+    "visible": true,
+    "name": {
+      "en": "Lotus Biscoff",
+      "ar": "لوتس بسكوف"
+    },
+    "logo": "/clients/biscoff.webp"
+  }
+]

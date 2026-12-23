@@ -1,0 +1,3492 @@
+[
+  {
+    "slug": "gifts-apparel",
+    "visible": true,
+    "name": {
+      "en": "Gifts & Apparel",
+      "ar": "الهدايا والملابس الترويجية"
+    },
+    "line": {
+      "en": "Mugs, bags, caps, tech and local gifts, branded with your logo for your team, clients and guests.",
+      "ar": "أكواب وحقائب وقبعات وأجهزة وهدايا محلية، تحمل شعارك لفريقك وعملائك وضيوفك."
+    },
+    "photo": {
+      "src": "/services/cover-gifts-set.webp",
+      "look": "photo"
+    },
+    "gallery": [],
+    "ranges": [
+      {
+        "slug": "drinkware",
+        "name": {
+          "en": "Drinkware",
+          "ar": "أدوات الشرب"
+        },
+        "intro": {
+          "en": "Mugs, tumblers and bottles with your logo, printed or engraved, that people use every day.",
+          "ar": "أكواب وكؤوس حرارية وقوارير بشعارك، مطبوعة أو محفورة، يستخدمها الناس كل يوم."
+        },
+        "types": [],
+        "products": [
+          {
+            "slug": "tumbler-glass",
+            "name": {
+              "en": "Glass Tumbler",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/tumbler-glass.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "tumbler-navy",
+            "name": {
+              "en": "Tumbler — Navy",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/tumbler-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "tumbler-red",
+            "name": {
+              "en": "Tumbler — Red",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/tumbler-red.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "tumbler-duo",
+            "name": {
+              "en": "Tumbler Duo Set",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/tumbler-duo.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "tumbler-black-cork",
+            "name": {
+              "en": "Tumbler — Black Cork",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/tumbler-black-cork.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "tumbler-pink-handle",
+            "name": {
+              "en": "Tumbler — Pink Handle",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/tumbler-pink-handle.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "tumbler-bronze-straw",
+            "name": {
+              "en": "Tumbler — Bronze Straw",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/tumbler-bronze-straw.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "tumbler-blue",
+            "name": {
+              "en": "Tumbler — Blue",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/tumbler-blue.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "mug-pink",
+            "name": {
+              "en": "Mug — Pink",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/mug-pink.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "mug-grey",
+            "name": {
+              "en": "Mug — Grey",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/mug-grey.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "mug-cork",
+            "name": {
+              "en": "Mug — Cork Base",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/mug-cork.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "mug-black-cork",
+            "name": {
+              "en": "Mug — Black Cork Base",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/mug-black-cork.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "bottle",
+            "name": {
+              "en": "Bottle",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/bottle.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "bottle-blue",
+            "name": {
+              "en": "Bottle — Blue",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/bottle-blue.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "bottle-aluminium",
+            "name": {
+              "en": "Aluminium Bottle",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/bottle-aluminium.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "bottle-aluminium-black",
+            "name": {
+              "en": "Aluminium Bottle — Black",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/bottle-aluminium-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "bottle-aluminium-silver",
+            "name": {
+              "en": "Aluminium Bottle — Silver",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/bottle-aluminium-silver.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "bottle-lavender",
+            "name": {
+              "en": "Bottle — Lavender",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/bottle-lavender.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "bottle-olive",
+            "name": {
+              "en": "Bottle — Olive",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/bottle-olive.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "bottle-forest-loop",
+            "name": {
+              "en": "Bottle — Forest Loop",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/bottle-forest-loop.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "bottle-temp-display",
+            "name": {
+              "en": "Bottle — Temp Display",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/bottle-temp-display.webp",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "bags-travel",
+        "name": {
+          "en": "Bags & Travel",
+          "ar": "الحقائب والسفر"
+        },
+        "intro": {
+          "en": "Backpacks, totes and pouches your delegates, staff and clients will be glad to carry.",
+          "ar": "حقائب ظهر وحقائب قماشية وأكياس يسعد المشاركون والموظفون والعملاء بحملها."
+        },
+        "types": [],
+        "products": [
+          {
+            "slug": "backpack",
+            "name": {
+              "en": "Backpack",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/backpack.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "crossbody-bag",
+            "name": {
+              "en": "Crossbody Bag",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/crossbody-bag.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "pouch",
+            "name": {
+              "en": "Pouch",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/pouch.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "tote-bag",
+            "name": {
+              "en": "Recycled Cotton Tote Bag",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/subcategories/gifts-apparel/tote-bag.jpg",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "drawstring-bag",
+            "name": {
+              "en": "Reflective Drawstring Bag",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/subcategories/gifts-apparel/drawstring-bag.jpg",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "headwear",
+        "name": {
+          "en": "Headwear",
+          "ar": "القبعات"
+        },
+        "intro": {
+          "en": "Caps embroidered or printed for your team and your events.",
+          "ar": "قبعات مطرّزة أو مطبوعة لفريقك وفعالياتك."
+        },
+        "types": [],
+        "products": [
+          {
+            "slug": "cap",
+            "name": {
+              "en": "Cap",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/cap.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "cap-purple",
+            "name": {
+              "en": "Seamless 6-Panel Cap — Purple",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/subcategories/gifts-apparel/cap-purple.jpg",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "cap-trucker-navy",
+            "name": {
+              "en": "Trucker Cap — Navy/White",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/subcategories/gifts-apparel/cap-trucker-navy.jpg",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "cap-stone",
+            "name": {
+              "en": "Seamless 6-Panel Cap — Stone",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/subcategories/gifts-apparel/cap-stone.jpg",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "technology",
+        "name": {
+          "en": "Technology",
+          "ar": "التقنية"
+        },
+        "intro": {
+          "en": "Speakers, earbuds, chargers and adapters with your brand on them: gifts people actually use.",
+          "ar": "مكبرات صوت وسماعات وشواحن ومحوّلات تحمل علامتك: هدايا يستخدمها الناس فعلاً."
+        },
+        "types": [],
+        "products": [
+          {
+            "slug": "speaker",
+            "name": {
+              "en": "Speaker",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/speaker.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "earbuds",
+            "name": {
+              "en": "Earbuds",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/earbuds.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "travel-adapter",
+            "name": {
+              "en": "Travel Adapter",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/travel-adapter.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "powerbank",
+            "name": {
+              "en": "20,000mAh Fast-Charge Power Bank",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/subcategories/gifts-apparel/powerbank.jpg",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "office-writing",
+        "name": {
+          "en": "Office & Writing",
+          "ar": "المكتب والكتابة"
+        },
+        "intro": {
+          "en": "Notebooks and desk pieces for the office and conferences, keeping your brand close at hand.",
+          "ar": "دفاتر وأدوات مكتبية للمكتب والمؤتمرات، تبقي علامتك قريبة دائماً."
+        },
+        "types": [],
+        "products": [
+          {
+            "slug": "notebook",
+            "name": {
+              "en": "Notebook",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/notebook.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "notebook-spiral",
+            "name": {
+              "en": "Spiral Notebook",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/notebook-spiral.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "notebook-cork",
+            "name": {
+              "en": "Cork Spiral Notebook",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/subcategories/gifts-apparel/notebook-cork.jpg",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "home-living",
+        "name": {
+          "en": "Home & Living",
+          "ar": "المنزل والمعيشة"
+        },
+        "intro": {
+          "en": "Gifts for the home, with a quiet touch of your brand.",
+          "ar": "هدايا للمنزل بلمسة هادئة من علامتك."
+        },
+        "types": [],
+        "products": [
+          {
+            "slug": "coasters-cork",
+            "name": {
+              "en": "Cork Coaster Set with Stand",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/subcategories/gifts-apparel/coasters-cork.jpg",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "cutlery-bamboo",
+            "name": {
+              "en": "Bamboo Travel Cutlery Set",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/subcategories/gifts-apparel/cutlery-bamboo.jpg",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "games-box",
+            "name": {
+              "en": "4-in-1 Wooden Games Box",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/subcategories/gifts-apparel/games-box.jpg",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "outdoor-recreation",
+        "name": {
+          "en": "Outdoor & Recreation",
+          "ar": "الأنشطة الخارجية"
+        },
+        "intro": {
+          "en": "Things for the beach, the desert and the weekend, with your brand along for the trip.",
+          "ar": "أغراض للشاطئ والصحراء وعطلة نهاية الأسبوع، ترافقها علامتك في كل رحلة."
+        },
+        "types": [],
+        "products": [
+          {
+            "slug": "frisbee-navy",
+            "name": {
+              "en": "Foldable Frisbee — Navy",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/subcategories/gifts-apparel/frisbee-navy.jpg",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "culture-gifts",
+        "name": {
+          "en": "Culture Gifts",
+          "ar": "هدايا بطابع محلي"
+        },
+        "intro": {
+          "en": "Dallah sets and gifts with a local touch, made for welcoming guests and celebrating Eid.",
+          "ar": "دلال وهدايا بلمسة محلية، لاستقبال الضيوف والاحتفال بالعيد."
+        },
+        "types": [],
+        "products": [
+          {
+            "slug": "dallah-set",
+            "name": {
+              "en": "Dallah Set",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/dallah-set.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "uae-flag",
+            "name": {
+              "en": "UAE Flag",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/gifts/uae-flag.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "camel-plush",
+            "name": {
+              "en": "Camel Plush Toy",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/subcategories/gifts-apparel/camel-plush.jpg",
+              "look": "object"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "graphics",
+    "visible": true,
+    "name": {
+      "en": "Digital Printing & Branding",
+      "ar": "الطباعة الرقمية والهوية التجارية"
+    },
+    "line": {
+      "en": "Window film, wall murals, floor graphics and vehicle wraps that turn any surface into an advert.",
+      "ar": "أفلام نوافذ وجداريات وملصقات أرضيات وتغليف مركبات، تجعل أي سطح إعلاناً لك."
+    },
+    "photo": {
+      "src": "/services/cover-graphics.webp",
+      "look": "photo",
+      "twin": true
+    },
+    "gallery": [
+      {
+        "src": "/video/svc/graphics.webp",
+        "video": "/video/svc/graphics.mp4"
+      }
+    ],
+    "ranges": [
+      {
+        "slug": "window-film",
+        "name": {
+          "en": "Window graphics",
+          "ar": "ملصقات النوافذ"
+        },
+        "intro": {
+          "en": "Film for your glass that adds privacy, shows off your brand, or does both.",
+          "ar": "أفلام لزجاجك تمنحك الخصوصية أو تُبرز علامتك، أو الاثنين معاً."
+        },
+        "types": [
+          {
+            "slug": "frosted-film",
+            "name": {
+              "en": "Frosted film",
+              "ar": "فيلم مصنفر"
+            },
+            "line": {
+              "en": "An etched-glass look for privacy, plain or with your logo cut out.",
+              "ar": "مظهر الزجاج المصنفر للخصوصية، سادة أو بشعار مقصوص."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/frosted-film.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/frosted-glass-door-with-the-word-meeting-r8oTxcb0VFY"
+            }
+          },
+          {
+            "slug": "vinyl-lettering",
+            "name": {
+              "en": "Cut vinyl lettering",
+              "ar": "حروف فينيل مقصوصة"
+            },
+            "line": {
+              "en": "Opening hours, names and logos cut from coloured vinyl.",
+              "ar": "مواعيد العمل والأسماء والشعارات مقصوصة من فينيل ملوّن."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/vinyl-lettering.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/text-WHxUrZt0I88"
+            }
+          },
+          {
+            "slug": "printed-window",
+            "name": {
+              "en": "Printed window graphics",
+              "ar": "ملصقات نوافذ مطبوعة"
+            },
+            "line": {
+              "en": "Full-colour prints for shopfronts and promotions.",
+              "ar": "طباعة كاملة الألوان لواجهات المحلات والعروض."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/printed-window.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-store-front-with-a-painting-of-trees-on-it-iPH11Q8Uhq8"
+            }
+          },
+          {
+            "slug": "one-way-vision",
+            "name": {
+              "en": "One-way vision",
+              "ar": "ملصقات الرؤية من جهة واحدة"
+            },
+            "line": {
+              "en": "Perforated film: a graphic outside, a clear view from inside.",
+              "ar": "فيلم مثقّب: تصميم من الخارج ورؤية واضحة من الداخل."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/one-way-vision.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/bus-seats-with-perforated-window-shade-pPIyCl_wXP4"
+            }
+          },
+          {
+            "slug": "decorative-film",
+            "name": {
+              "en": "Decorative & solar films",
+              "ar": "أفلام ديكور وعازلة"
+            },
+            "line": {
+              "en": "Patterned, tinted and heat-reducing films for offices and homes.",
+              "ar": "أفلام مزخرفة وملوّنة وعازلة للحرارة للمكاتب والمنازل."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/decorative-film.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/dots-on-a-window-with-a-blurred-background-hWoShh6Eh-A"
+            }
+          },
+          {
+            "slug": "static-cling",
+            "name": {
+              "en": "Static cling",
+              "ar": "ملصقات بلا غراء"
+            },
+            "line": {
+              "en": "Glue-free film that sticks to glass and peels off clean.",
+              "ar": "فيلم يلتصق بالزجاج دون غراء ويُزال دون أثر."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/static-cling.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-decorative-turkey-decal-on-a-glass-door-8BC_RbZkrAo"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "wall-murals",
+        "name": {
+          "en": "Wall graphics",
+          "ar": "ملصقات الجدران"
+        },
+        "intro": {
+          "en": "Printed murals and lettering for offices, shops, cafés and homes.",
+          "ar": "جداريات مطبوعة وكتابة على الجدران للمكاتب والمحلات والمقاهي والمنازل."
+        },
+        "types": [
+          {
+            "slug": "wall-lettering",
+            "name": {
+              "en": "Wall lettering",
+              "ar": "حروف جدارية"
+            },
+            "line": {
+              "en": "Values, names and quotes cut from vinyl and applied by hand.",
+              "ar": "القيم والأسماء والعبارات مقصوصة من الفينيل ومركّبة يدوياً."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/wall-lettering.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/creative-quote-on-the-white-wall-6659563/"
+            }
+          },
+          {
+            "slug": "wall-stickers",
+            "name": {
+              "en": "Wall stickers & decals",
+              "ar": "ملصقات جدارية"
+            },
+            "line": {
+              "en": "Printed stickers cut to shape for feature walls.",
+              "ar": "ملصقات مطبوعة ومقصوصة بالشكل للجدران المميزة."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/wall-stickers.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/interior-of-new-house-room-with-decorative-tree-on-wall-6436773/"
+            }
+          },
+          {
+            "slug": "wallpaper",
+            "name": {
+              "en": "Printed wallpaper",
+              "ar": "ورق جدران مطبوع"
+            },
+            "line": {
+              "en": "Custom wallpaper printed to the size of your wall.",
+              "ar": "ورق جدران مطبوع حسب مقاس جدارك."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/wallpaper.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-modern-meeting-room-with-floral-wallpaper-and-white-tables-_Esm_69bNbs"
+            }
+          },
+          {
+            "slug": "canvas-frames",
+            "name": {
+              "en": "Canvas & framed prints",
+              "ar": "لوحات كانفاس ومؤطرة"
+            },
+            "line": {
+              "en": "Canvas, acrylic and wooden frames for décor.",
+              "ar": "لوحات كانفاس وأكريليك وإطارات خشبية للديكور."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/canvas-frames.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/brown-and-green-mountains-painting-40dpU4ULfFw"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "floor-graphics",
+        "name": {
+          "en": "Floor graphics",
+          "ar": "ملصقات الأرضيات"
+        },
+        "intro": {
+          "en": "Floor stickers that guide, queue and sell, laminated to take busy foot traffic.",
+          "ar": "ملصقات أرضيات ترشد وتنظّم الطوابير وتبيع، مغلّفة لتتحمّل حركة الأقدام الكثيفة."
+        },
+        "types": [
+          {
+            "slug": "direction-stickers",
+            "name": {
+              "en": "Direction stickers",
+              "ar": "ملصقات الاتجاهات"
+            },
+            "line": {
+              "en": "Arrows, lanes and queue markers for shops and offices.",
+              "ar": "أسهم ومسارات وعلامات طوابير للمحلات والمكاتب."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/direction-stickers.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/colorful-indoor-corridor-with-directional-arrows-31951943/"
+            }
+          },
+          {
+            "slug": "promo-floor",
+            "name": {
+              "en": "Promotional floor stickers",
+              "ar": "ملصقات أرضيات ترويجية"
+            },
+            "line": {
+              "en": "Offers and logos on the floor in front of the shelf.",
+              "ar": "عروض وشعارات على الأرض أمام الرفوف."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/promo-floor.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/text-on-pavement-under-shoes-and-jeans-of-standing-person-21832938/"
+            }
+          },
+          {
+            "slug": "outdoor-floor",
+            "name": {
+              "en": "Outdoor & anti-slip graphics",
+              "ar": "ملصقات خارجية مانعة للانزلاق"
+            },
+            "line": {
+              "en": "Rough-textured laminate for pavements and wet areas.",
+              "ar": "تغليف خشن الملمس للأرصفة والمناطق الرطبة."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/outdoor-floor.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/white-and-pink-foot-print-signage-on-concrete-surface-4923437/"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "fleet-wraps",
+        "name": {
+          "en": "Vehicle graphics",
+          "ar": "ملصقات المركبات"
+        },
+        "intro": {
+          "en": "Turn every drive into an advert: from door logos to full wraps on cars, vans, trucks and boats.",
+          "ar": "اجعل كل مشوار إعلاناً لك: من شعارات الأبواب إلى التغليف الكامل للسيارات والشاحنات والقوارب."
+        },
+        "types": [
+          {
+            "slug": "door-logos",
+            "name": {
+              "en": "Door logos & lettering",
+              "ar": "شعارات وحروف الأبواب"
+            },
+            "line": {
+              "en": "Logo, phone number and website on the doors.",
+              "ar": "الشعار ورقم الهاتف والموقع على الأبواب."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/door-logos.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/man-inside-a-parked-van-7363197/"
+            }
+          },
+          {
+            "slug": "half-wrap",
+            "name": {
+              "en": "Half wraps",
+              "ar": "التغليف الجزئي"
+            },
+            "line": {
+              "en": "Printed graphics over part of the vehicle.",
+              "ar": "تصاميم مطبوعة على جزء من المركبة."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/half-wrap.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/yellow-and-orange-van-J2CnXdOF2N8"
+            }
+          },
+          {
+            "slug": "full-wrap",
+            "name": {
+              "en": "Full wraps",
+              "ar": "التغليف الكامل"
+            },
+            "line": {
+              "en": "The whole body wrapped in printed vinyl.",
+              "ar": "تغليف الهيكل كاملاً بفينيل مطبوع."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/full-wrap.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/custom-car-featuring-a-detailed-blue-and-green-dragon-wrap-2tc1rozzTx8"
+            }
+          },
+          {
+            "slug": "car-magnets",
+            "name": {
+              "en": "Car magnets",
+              "ar": "مغناطيس السيارات"
+            },
+            "line": {
+              "en": "Magnetic signs that come off after work.",
+              "ar": "لوحات مغناطيسية تُزال بعد العمل."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/car-magnets.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/vintage-green-van-with-the-backwaters-decal-n-j8Y1Vbe9k"
+            }
+          },
+          {
+            "slug": "boat-graphics",
+            "name": {
+              "en": "Boat & yacht graphics",
+              "ar": "ملصقات القوارب واليخوت"
+            },
+            "line": {
+              "en": "Marine-grade vinyl for names, stripes and logos.",
+              "ar": "فينيل بحري للأسماء والخطوط والشعارات."
+            },
+            "photo": {
+              "src": "/subcategories/graphics/boat-graphics.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-modern-speedboat-with-a-colorful-design-cruises-on-water-o1GJjm21lHA"
+            }
+          }
+        ],
+        "products": []
+      }
+    ]
+  },
+  {
+    "slug": "print-stationery",
+    "visible": true,
+    "name": {
+      "en": "Print & Stationery",
+      "ar": "الطباعة والقرطاسية"
+    },
+    "line": {
+      "en": "Business cards, brochures, letterheads and packaging, printed in-house and matched to your brand.",
+      "ar": "بطاقات أعمال وكتيبات وأوراق رسمية وتغليف، نطبعها بأنفسنا ومتناسقة مع هويتك."
+    },
+    "photo": {
+      "src": "/services/cover-print-stationery-paper.webp",
+      "look": "photo"
+    },
+    "gallery": [
+      {
+        "src": "/video/svc/print-stationery.webp",
+        "video": "/video/svc/print-stationery.mp4"
+      }
+    ],
+    "ranges": [
+      {
+        "slug": "stationery",
+        "name": {
+          "en": "Business stationery",
+          "ar": "القرطاسية التجارية"
+        },
+        "intro": {
+          "en": "Everything your office needs with your name on it, printed on good paper and matched across the whole set.",
+          "ar": "كل ما يحتاجه مكتبك باسمك، مطبوع على ورق جيد ومتناسق في المجموعة كلها."
+        },
+        "types": [
+          {
+            "slug": "business-cards",
+            "name": {
+              "en": "Business cards",
+              "ar": "بطاقات العمل"
+            },
+            "line": {
+              "en": "Matt, gloss or soft-touch, with foil, spot UV or rounded corners if you want them.",
+              "ar": "مطفأة أو لامعة أو بملمس ناعم، مع طباعة ذهبية أو ورنيش بارز أو زوايا مستديرة عند الطلب."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/business-cards.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/close-up-photo-of-blank-cards-9878725/"
+            }
+          },
+          {
+            "slug": "letterheads",
+            "name": {
+              "en": "Letterheads",
+              "ar": "الأوراق الرسمية"
+            },
+            "line": {
+              "en": "Your letterhead on 100–120 gsm paper that runs through an office printer.",
+              "ar": "ورق رسمي بشعارك بسماكة 100–120 غرام يصلح لطابعات المكتب."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/letterheads.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/flat-lay-photography-of-white-printer-papers-S0qh0ONK-AE"
+            }
+          },
+          {
+            "slug": "envelopes",
+            "name": {
+              "en": "Envelopes",
+              "ar": "الأظرف"
+            },
+            "line": {
+              "en": "DL, C5 and C4 envelopes printed with your logo and return address.",
+              "ar": "أظرف بمقاسات DL وC5 وC4 مطبوعة بشعارك وعنوانك."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/envelopes.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/envelope-paper-lot-uGcDWKN91Fs"
+            }
+          },
+          {
+            "slug": "folders",
+            "name": {
+              "en": "Presentation folders",
+              "ar": "ملفات العروض"
+            },
+            "line": {
+              "en": "Pocket folders that hold proposals, with a slot for your business card.",
+              "ar": "ملفات بجيب لحفظ العروض، مع فتحة لبطاقة العمل."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/folders.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/close-up-shot-of-a-brown-cardboard-folder-near-glass-window-8947694/"
+            }
+          },
+          {
+            "slug": "notepads",
+            "name": {
+              "en": "Notepads",
+              "ar": "المفكرات"
+            },
+            "line": {
+              "en": "Glued pads in A4, A5 and A6 for desks, meetings and hotel rooms.",
+              "ar": "مفكرات ملصوقة بمقاسات A4 وA5 وA6 للمكاتب والاجتماعات وغرف الفنادق."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/notepads.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/notepads-beside-sharpened-pencils-7718898/"
+            }
+          },
+          {
+            "slug": "certificates",
+            "name": {
+              "en": "Certificates",
+              "ar": "الشهادات"
+            },
+            "line": {
+              "en": "Certificates on heavy card, with gold foil or an embossed seal.",
+              "ar": "شهادات على ورق مقوّى، مع طباعة ذهبية أو ختم بارز."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/certificates.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/rolled-white-paper-and-a-certificate-on-a-pink-surface-8177922/"
+            }
+          },
+          {
+            "slug": "calendars",
+            "name": {
+              "en": "Calendars",
+              "ar": "التقاويم"
+            },
+            "line": {
+              "en": "Wall and desk calendars with your photos and dates through the year.",
+              "ar": "تقاويم حائط ومكتب بصورك ومناسباتك طوال العام."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/calendars.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-desk-calendar-sitting-on-top-of-a-wooden-table-1RAcSEKpVRw"
+            }
+          },
+          {
+            "slug": "hang-tags",
+            "name": {
+              "en": "Hang tags",
+              "ar": "بطاقات التعليق"
+            },
+            "line": {
+              "en": "Swing tags for clothing and products, punched and strung.",
+              "ar": "بطاقات تعليق للملابس والمنتجات، مثقوبة ومع خيط."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/hang-tags.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-red-sweatshirt-with-a-white-tag-attached-to-it-GzMZ86vsVjk"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "brochures",
+        "name": {
+          "en": "Brochures & catalogues",
+          "ar": "المطويات والكتالوجات"
+        },
+        "intro": {
+          "en": "Print that tells people what you sell: folded, stapled or bound, from fifty copies to thousands.",
+          "ar": "مطبوعات تعرّف الناس بما تبيعه: مطوية أو مدبّسة أو مجلّدة، من خمسين نسخة إلى الآلاف."
+        },
+        "types": [
+          {
+            "slug": "brochures",
+            "name": {
+              "en": "Brochures",
+              "ar": "المطويات"
+            },
+            "line": {
+              "en": "Bi-fold and tri-fold brochures on gloss or matt art paper.",
+              "ar": "مطويات بطيّتين أو ثلاث على ورق لامع أو مطفأ."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/brochures.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/a-person-holding-a-paper-with-printed-texts-7648305/"
+            }
+          },
+          {
+            "slug": "flyers",
+            "name": {
+              "en": "Flyers",
+              "ar": "النشرات الإعلانية"
+            },
+            "line": {
+              "en": "Single sheets, one or two sides, for handouts, mailers and counters.",
+              "ar": "أوراق مفردة بوجه أو وجهين للتوزيع والبريد والكاونترات."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/flyers.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/hands-holding-red-brochure-6565757/"
+            }
+          },
+          {
+            "slug": "catalogues",
+            "name": {
+              "en": "Booklets & catalogues",
+              "ar": "الكتيّبات والكتالوجات"
+            },
+            "line": {
+              "en": "Stapled or perfect-bound catalogues, company profiles and reports.",
+              "ar": "كتالوجات وملفات تعريف وتقارير بتدبيس أو تجليد حراري."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/catalogues.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/magazine-on-wooden-table-6580009/"
+            }
+          },
+          {
+            "slug": "menus",
+            "name": {
+              "en": "Menu cards",
+              "ar": "قوائم الطعام"
+            },
+            "line": {
+              "en": "Restaurant menus, laminated or on heavy card, that stand up to daily use.",
+              "ar": "قوائم مطاعم مغلّفة أو على ورق مقوّى تتحمّل الاستخدام اليومي."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/menus.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-white-plate-topped-with-a-piece-of-paper-next-to-a-fork-and-knife-IVj7aVIi0zM"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "stickers-labels",
+        "name": {
+          "en": "Stickers & labels",
+          "ar": "الملصقات"
+        },
+        "intro": {
+          "en": "Stickers cut to any shape, on paper, vinyl or clear film, as singles or on rolls for your packing line.",
+          "ar": "ملصقات بأي شكل، على ورق أو فينيل أو فيلم شفاف، مفردة أو على لفات لخط التعبئة لديك."
+        },
+        "types": [
+          {
+            "slug": "die-cut-stickers",
+            "name": {
+              "en": "Die-cut stickers",
+              "ar": "ملصقات مقصوصة بالشكل"
+            },
+            "line": {
+              "en": "Cut around your logo or any shape, on white or clear vinyl.",
+              "ar": "مقصوصة حول شعارك أو أي شكل، على فينيل أبيض أو شفاف."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/die-cut-stickers.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/pink-and-white-heart-shaped-decors-viS6AqOt7M0"
+            }
+          },
+          {
+            "slug": "clear-stickers",
+            "name": {
+              "en": "Clear stickers",
+              "ar": "ملصقات شفافة"
+            },
+            "line": {
+              "en": "Printed on clear film for glass, bottles and packaging.",
+              "ar": "مطبوعة على فيلم شفاف للزجاج والعبوات والتغليف."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/clear-stickers.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/sticker-letters-on-a-glass-12525493/"
+            }
+          },
+          {
+            "slug": "roll-labels",
+            "name": {
+              "en": "Roll labels",
+              "ar": "ملصقات على لفات"
+            },
+            "line": {
+              "en": "Product labels on rolls, ready for hand or machine application.",
+              "ar": "ملصقات منتجات على لفات جاهزة للّصق اليدوي أو الآلي."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/roll-labels.webp",
+              "site": "Pixabay",
+              "source": "https://pixabay.com/photos/print-label-thermal-label-label-8001411/"
+            }
+          },
+          {
+            "slug": "foil-hologram",
+            "name": {
+              "en": "Foil & hologram stickers",
+              "ar": "ملصقات ذهبية وهولوغرام"
+            },
+            "line": {
+              "en": "Gold, silver and holographic stickers for seals and premium packs.",
+              "ar": "ملصقات ذهبية وفضية وهولوغرامية للأختام والعبوات الفاخرة."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/foil-hologram.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-holographic-ghost-sticker-on-dark-gravel-yxRd-_rm6fg"
+            }
+          },
+          {
+            "slug": "epoxy-stickers",
+            "name": {
+              "en": "Domed epoxy stickers",
+              "ar": "ملصقات إيبوكسي بارزة"
+            },
+            "line": {
+              "en": "Raised, glossy resin stickers for products, keys and equipment.",
+              "ar": "ملصقات بارزة لامعة بطبقة راتنج للمنتجات والمفاتيح والأجهزة."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/epoxy-stickers.webp",
+              "site": "Pixabay",
+              "source": "https://pixabay.com/photos/smilies-fun-happy-smile-2495082/"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "business-books",
+        "name": {
+          "en": "Invoice books & stamps",
+          "ar": "الدفاتر والأختام"
+        },
+        "intro": {
+          "en": "The everyday paperwork your business runs on: numbered books in duplicate or triplicate, and the stamps to go with them.",
+          "ar": "الأوراق اليومية التي يقوم عليها عملك: دفاتر مرقّمة بنسختين أو ثلاث، والأختام التي ترافقها."
+        },
+        "types": [
+          {
+            "slug": "invoice-books",
+            "name": {
+              "en": "Invoice & receipt books",
+              "ar": "دفاتر الفواتير والإيصالات"
+            },
+            "line": {
+              "en": "Numbered, carbonless books in duplicate or triplicate.",
+              "ar": "دفاتر مرقّمة بنسخ كربونية مزدوجة أو ثلاثية."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/invoice-books.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/white-papers-in-brown-folder-8872400/"
+            }
+          },
+          {
+            "slug": "vouchers",
+            "name": {
+              "en": "Payment & delivery vouchers",
+              "ar": "سندات الصرف والتسليم"
+            },
+            "line": {
+              "en": "Payment, petty-cash, LPO and delivery-order books in your layout.",
+              "ar": "دفاتر سندات صرف وعهدة وأوامر شراء وتسليم بتصميمك."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/vouchers.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/document-on-top-of-a-box-6169580/"
+            }
+          },
+          {
+            "slug": "stamps",
+            "name": {
+              "en": "Self-inking stamps",
+              "ar": "الأختام ذاتية الحبر"
+            },
+            "line": {
+              "en": "Company stamps with your name, logo and number.",
+              "ar": "أختام الشركة باسمك وشعارك ورقمك."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/stamps.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/rubber-stamp-on-legal-document-7PMGUqYQpYc"
+            }
+          },
+          {
+            "slug": "seals",
+            "name": {
+              "en": "Embossing & wax seals",
+              "ar": "الأختام البارزة والشمعية"
+            },
+            "line": {
+              "en": "Embossers for certificates and wax seals for invitations.",
+              "ar": "أختام بارزة للشهادات وأختام شمع للدعوات."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/seals.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-white-envelope-with-a-wax-stamp-and-a-wax-seal-Fcd6LJ4HDNk"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "promotional-print",
+        "name": {
+          "en": "Promotional print",
+          "ar": "المطبوعات الترويجية"
+        },
+        "intro": {
+          "en": "Small printed pieces that bring customers through your door: coupons, cards and tags for doors, tables and counters.",
+          "ar": "مطبوعات صغيرة تجلب العملاء إلى بابك: قسائم وبطاقات ومعلّقات للأبواب والطاولات والكاونترات."
+        },
+        "types": [
+          {
+            "slug": "coupons",
+            "name": {
+              "en": "Tickets & coupons",
+              "ar": "التذاكر والقسائم"
+            },
+            "line": {
+              "en": "Numbered, perforated tickets and coupons for events and offers.",
+              "ar": "تذاكر وقسائم مرقّمة ومثقّبة للفعاليات والعروض."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/coupons.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-bowl-full-of-tickets-sitting-on-top-of-a-table-PyO1DiAFPPQ"
+            }
+          },
+          {
+            "slug": "scratch-cards",
+            "name": {
+              "en": "Scratch cards",
+              "ar": "بطاقات الخدش"
+            },
+            "line": {
+              "en": "Scratch-and-win cards for promotions and draws.",
+              "ar": "بطاقات اخدش واربح للعروض والسحوبات."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/scratch-cards.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/close-up-of-hands-scratching-lottery-tickets-30427909/"
+            }
+          },
+          {
+            "slug": "door-hangers",
+            "name": {
+              "en": "Door hangers",
+              "ar": "معلّقات الأبواب"
+            },
+            "line": {
+              "en": "Die-cut hangers for hotels, offers and deliveries.",
+              "ar": "معلّقات مقصوصة للأبواب للفنادق والعروض والتوصيل."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/door-hangers.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-dark-do-not-disturb-sign-hangs-on-a-wall-BCHls2qz-wI"
+            }
+          },
+          {
+            "slug": "tent-cards",
+            "name": {
+              "en": "Table tent cards",
+              "ar": "بطاقات الطاولات"
+            },
+            "line": {
+              "en": "Folded cards that stand on tables, counters and reception desks.",
+              "ar": "بطاقات مطوية تقف على الطاولات والكاونترات ومكاتب الاستقبال."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/tent-cards.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/reservation-sign-with-pink-orchid-BtJKV303MIY"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "packaging",
+        "name": {
+          "en": "Packaging",
+          "ar": "التغليف"
+        },
+        "intro": {
+          "en": "Packaging that makes what you sell look its best: bags, boxes and sleeves printed in your brand.",
+          "ar": "تغليف يُظهر منتجاتك في أجمل صورة: أكياس وعلب وأغلفة مطبوعة بهويتك."
+        },
+        "types": [
+          {
+            "slug": "paper-bags",
+            "name": {
+              "en": "Paper & kraft bags",
+              "ar": "أكياس ورقية وكرافت"
+            },
+            "line": {
+              "en": "Paper and kraft bags with your logo and rope or twisted handles.",
+              "ar": "أكياس ورقية وكرافت بشعارك، بمقابض حبل أو ملفوفة."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/paper-bags.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/hand-holding-colorful-shopping-bags-against-a-light-background-uaWMyAIpF2g"
+            }
+          },
+          {
+            "slug": "product-boxes",
+            "name": {
+              "en": "Product boxes",
+              "ar": "علب المنتجات"
+            },
+            "line": {
+              "en": "Folding boxes for products, gifts and food, printed and die-cut.",
+              "ar": "علب قابلة للطي للمنتجات والهدايا والأطعمة، مطبوعة ومقصوصة."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/product-boxes.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/brown-cardboard-box-on-white-table-fMveBTz2qWw"
+            }
+          },
+          {
+            "slug": "sleeves-wraps",
+            "name": {
+              "en": "Sleeves & wraps",
+              "ar": "الأغلفة والأحزمة"
+            },
+            "line": {
+              "en": "Printed sleeves and wraps that dress a plain box or tray.",
+              "ar": "أغلفة وأحزمة مطبوعة تكسو العلب والصواني السادة."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/sleeves-wraps.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/brown-cardboard-box-on-white-table-7KKy7-TeeVs"
+            }
+          }
+        ],
+        "products": []
+      }
+    ]
+  },
+  {
+    "slug": "signage",
+    "visible": true,
+    "name": {
+      "en": "Signage",
+      "ar": "اللوحات واللافتات الإعلانية"
+    },
+    "line": {
+      "en": "Shop fronts, 3D letters, lightboxes and wayfinding that help people find you and remember you.",
+      "ar": "واجهات محلات وحروف بارزة وصناديق إضاءة ولوحات إرشادية، تساعد الناس على إيجادك وتذكّرك."
+    },
+    "photo": {
+      "src": "/services/cover-signage-letters.webp",
+      "look": "photo"
+    },
+    "gallery": [
+      {
+        "src": "/video/svc/signage.webp",
+        "video": "/video/svc/signage.mp4"
+      }
+    ],
+    "ranges": [
+      {
+        "slug": "shop-fronts",
+        "name": {
+          "en": "Shop signs",
+          "ar": "لوحات المحلات"
+        },
+        "intro": {
+          "en": "The sign over your door is the first thing customers see. We build it lit or unlit, and fit it for you.",
+          "ar": "اللوحة فوق بابك أول ما يراه عملاؤك. نصنعها مضيئة أو بلا إضاءة، ونركّبها لك."
+        },
+        "types": [
+          {
+            "slug": "unlit-3d",
+            "name": {
+              "en": "Unlit 3D signs",
+              "ar": "لوحات بارزة بلا إضاءة"
+            },
+            "line": {
+              "en": "Raised letters in acrylic, metal or foam, seen by daylight or a spotlight.",
+              "ar": "حروف بارزة من الأكريليك أو المعدن أو الفوم، تُرى بضوء النهار أو بكشاف."
+            },
+            "photo": {
+              "src": "/subcategories/signage/unlit-3d.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/gray-studio-signage-WZpNVE-oFbg"
+            }
+          },
+          {
+            "slug": "backlit-3d",
+            "name": {
+              "en": "Halo-lit signs",
+              "ar": "لوحات بإضاءة خلفية"
+            },
+            "line": {
+              "en": "LEDs behind each letter throw a soft glow onto the wall.",
+              "ar": "إضاءة LED خلف كل حرف تنشر هالة ناعمة على الجدار."
+            },
+            "photo": {
+              "src": "/subcategories/signage/backlit-3d.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/illuminated-cafe-sign-12944739/"
+            }
+          },
+          {
+            "slug": "frontlit-3d",
+            "name": {
+              "en": "Front-lit 3D signs",
+              "ar": "لوحات بإضاءة أمامية"
+            },
+            "line": {
+              "en": "Letters with lit acrylic faces, bright and readable at night.",
+              "ar": "حروف بواجهات أكريليك مضيئة، ساطعة وواضحة ليلاً."
+            },
+            "photo": {
+              "src": "/subcategories/signage/frontlit-3d.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/lit-sign-spelling-stylowa-on-building-at-night-Tn08HyodV58"
+            }
+          },
+          {
+            "slug": "spotlit",
+            "name": {
+              "en": "Spot-lit signs",
+              "ar": "لوحات بإضاءة خارجية"
+            },
+            "line": {
+              "en": "A sign board lit by lamps or LED bars fixed in front of it.",
+              "ar": "لوحة تضيئها كشافات أو قضبان LED مثبتة أمامها."
+            },
+            "photo": {
+              "src": "/subcategories/signage/spotlit.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/red-brick-building-with-restaurant-sign-in-nyc-37785062/"
+            }
+          },
+          {
+            "slug": "flex-face",
+            "name": {
+              "en": "Flex-face sign boards",
+              "ar": "لوحات فليكس"
+            },
+            "line": {
+              "en": "A printed flex face on a lit frame, for wide fascias.",
+              "ar": "واجهة فليكس مطبوعة على إطار مضيء للواجهات العريضة."
+            },
+            "photo": {
+              "src": "/subcategories/signage/flex-face.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/glowing-sign-reading-more-comfy-inside-K7POp95l3jk"
+            }
+          },
+          {
+            "slug": "push-through",
+            "name": {
+              "en": "Push-through signs",
+              "ar": "لوحات بحروف نافذة"
+            },
+            "line": {
+              "en": "Acrylic letters pushed through a cut metal face and lit from inside.",
+              "ar": "حروف أكريليك تنفذ من واجهة معدنية مقصوصة وتُضاء من الداخل."
+            },
+            "photo": {
+              "src": "/subcategories/signage/push-through.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-glowing-coffee-sign-at-night-0nI7hESANlg"
+            }
+          },
+          {
+            "slug": "neon",
+            "name": {
+              "en": "Neon signs",
+              "ar": "لوحات النيون"
+            },
+            "line": {
+              "en": "LED neon flex bent into words and logos.",
+              "ar": "نيون LED مرن يُشكّل كلمات وشعارات."
+            },
+            "photo": {
+              "src": "/subcategories/signage/neon.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-neon-sign-that-says-we-are-open-t9bl5HArngc"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "3d-letters",
+        "name": {
+          "en": "3D letters",
+          "ar": "الحروف البارزة"
+        },
+        "intro": {
+          "en": "Letters that stand off the wall and get noticed. We'll help you choose a material that suits your look and budget.",
+          "ar": "حروف بارزة تلفت الأنظار. نساعدك في اختيار الخامة التي تناسب مظهرك وميزانيتك."
+        },
+        "types": [
+          {
+            "slug": "acrylic-letters",
+            "name": {
+              "en": "Acrylic letters",
+              "ar": "حروف أكريليك"
+            },
+            "line": {
+              "en": "Laser-cut acrylic in any colour: gloss, mirror or frosted.",
+              "ar": "أكريليك مقصوص بالليزر بأي لون: لامع أو مرآة أو مطفأ."
+            },
+            "photo": {
+              "src": "/subcategories/signage/acrylic-letters.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/black-app-sign-on-white-wall-HVp2MG15y3E"
+            }
+          },
+          {
+            "slug": "metal-letters",
+            "name": {
+              "en": "Metal letters",
+              "ar": "حروف معدنية"
+            },
+            "line": {
+              "en": "Stainless steel, brass or aluminium, brushed or polished.",
+              "ar": "ستانلس ستيل أو نحاس أو ألمنيوم، مصقول أو مخدوش."
+            },
+            "photo": {
+              "src": "/subcategories/signage/metal-letters.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/brown-and-beige-love-wall-decor-67Jb8c8jRmM"
+            }
+          },
+          {
+            "slug": "foam-letters",
+            "name": {
+              "en": "Forex & foam letters",
+              "ar": "حروف فوركس وفوم"
+            },
+            "line": {
+              "en": "Light, lower-cost letters for reception walls and events.",
+              "ar": "حروف خفيفة وأقل تكلفة لجدران الاستقبال والفعاليات."
+            },
+            "photo": {
+              "src": "/subcategories/signage/foam-letters.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/reception-sign-on-the-wall-in-a-hotel-7821344/"
+            }
+          },
+          {
+            "slug": "wooden-letters",
+            "name": {
+              "en": "Wooden letters",
+              "ar": "حروف خشبية"
+            },
+            "line": {
+              "en": "MDF or solid wood, painted or left natural.",
+              "ar": "خشب MDF أو طبيعي، مدهون أو بلونه الأصلي."
+            },
+            "photo": {
+              "src": "/subcategories/signage/wooden-letters.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/brown-wooden-l-freestanding-letter-zXTNTzTcyBw"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "lightboxes",
+        "name": {
+          "en": "Light boxes",
+          "ar": "صناديق الإضاءة"
+        },
+        "intro": {
+          "en": "Lit panels for menus, offers and brand walls, bright day and night, with faces that are easy to update.",
+          "ar": "ألواح مضيئة للقوائم والعروض وجدران العلامة مضيئة ليلاً ونهاراً، بواجهات يسهل تحديثها."
+        },
+        "types": [
+          {
+            "slug": "flex-lightbox",
+            "name": {
+              "en": "Flex-face light boxes",
+              "ar": "صناديق إضاءة فليكس"
+            },
+            "line": {
+              "en": "Large printed flex faces stretched on a lit frame.",
+              "ar": "واجهات فليكس مطبوعة مشدودة على إطار مضيء."
+            },
+            "photo": {
+              "src": "/subcategories/signage/flex-lightbox.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/glowing-coffee-sign-in-dark--CFrhnKfhwA"
+            }
+          },
+          {
+            "slug": "fabric-lightbox",
+            "name": {
+              "en": "Fabric light boxes",
+              "ar": "صناديق إضاءة قماشية"
+            },
+            "line": {
+              "en": "Printed fabric that slots into a slim frame and swaps in minutes.",
+              "ar": "قماش مطبوع يُركّب في إطار نحيف ويُستبدل في دقائق."
+            },
+            "photo": {
+              "src": "/subcategories/signage/fabric-lightbox.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/signage-on-a-posted-store-9418047/"
+            }
+          },
+          {
+            "slug": "acrylic-lightbox",
+            "name": {
+              "en": "Acrylic light boxes",
+              "ar": "صناديق إضاءة أكريليك"
+            },
+            "line": {
+              "en": "Printed or cut acrylic faces, slim and evenly lit.",
+              "ar": "واجهات أكريليك مطبوعة أو مقصوصة، نحيفة ومتساوية الإضاءة."
+            },
+            "photo": {
+              "src": "/subcategories/signage/acrylic-lightbox.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/blue-eyeglass-store-sign-display-outdoors-38150938/"
+            }
+          },
+          {
+            "slug": "poster-lightbox",
+            "name": {
+              "en": "Poster light boxes",
+              "ar": "صناديق إضاءة للملصقات"
+            },
+            "line": {
+              "en": "Snap frames that take a new poster whenever the offer changes.",
+              "ar": "إطارات تُفتح لتغيير الملصق كلما تغيّر العرض."
+            },
+            "photo": {
+              "src": "/subcategories/signage/poster-lightbox.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/blank-billboard-at-night-bus-stop-csDVMvtsS50"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "wayfinding",
+        "name": {
+          "en": "Wayfinding",
+          "ar": "اللوحات الإرشادية"
+        },
+        "intro": {
+          "en": "Signs that guide visitors from the entrance to the right door.",
+          "ar": "لوحات ترشد زوارك من المدخل إلى الباب الصحيح."
+        },
+        "types": [
+          {
+            "slug": "wall-signs",
+            "name": {
+              "en": "Wall-mounted signs",
+              "ar": "لوحات جدارية"
+            },
+            "line": {
+              "en": "Room, floor and department signs fixed to walls and doors.",
+              "ar": "لوحات الغرف والطوابق والأقسام مثبتة على الجدران والأبواب."
+            },
+            "photo": {
+              "src": "/subcategories/signage/wall-signs.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/hall-c-sign-on-glass-wall-akGqU2Q7CDI"
+            }
+          },
+          {
+            "slug": "hanging-signs",
+            "name": {
+              "en": "Hanging signs",
+              "ar": "لوحات معلّقة"
+            },
+            "line": {
+              "en": "Signs hung from the ceiling over corridors and open areas.",
+              "ar": "لوحات تتدلّى من السقف فوق الممرات والمساحات المفتوحة."
+            },
+            "photo": {
+              "src": "/subcategories/signage/hanging-signs.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-yellow-and-white-check-in-sign-hanging-from-a-ceiling-LWHPnRuJBVc"
+            }
+          },
+          {
+            "slug": "freestanding-wayfinding",
+            "name": {
+              "en": "Freestanding wayfinding",
+              "ar": "لوحات إرشادية قائمة"
+            },
+            "line": {
+              "en": "Totems and posts that point the way outdoors and in lobbies.",
+              "ar": "أعمدة ولوحات قائمة ترشد الزوار في الخارج والردهات."
+            },
+            "photo": {
+              "src": "/subcategories/signage/freestanding-wayfinding.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-sign-on-a-sidewalk-Omk3no3ttkc"
+            }
+          },
+          {
+            "slug": "directory-signs",
+            "name": {
+              "en": "Directory signs",
+              "ar": "لوحات الدليل"
+            },
+            "line": {
+              "en": "Floor and tenant directories for buildings, malls and hospitals.",
+              "ar": "أدلة الطوابق والمستأجرين للمباني والمراكز التجارية والمستشفيات."
+            },
+            "photo": {
+              "src": "/subcategories/signage/directory-signs.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/modern-elevator-lobby-with-floor-directory-signage-Vl9de5jX1H4"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "name-plates",
+        "name": {
+          "en": "Name plates",
+          "ar": "لوحات الأسماء"
+        },
+        "intro": {
+          "en": "Small signs people read up close: on a door, a gate or a desk.",
+          "ar": "لوحات صغيرة تُقرأ عن قرب: على باب أو بوابة أو مكتب."
+        },
+        "types": [
+          {
+            "slug": "office-name-plates",
+            "name": {
+              "en": "Office name plates",
+              "ar": "لوحات أسماء المكاتب"
+            },
+            "line": {
+              "en": "Acrylic or metal plates for doors and meeting rooms.",
+              "ar": "لوحات أكريليك أو معدن للأبواب وغرف الاجتماعات."
+            },
+            "photo": {
+              "src": "/subcategories/signage/office-name-plates.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-sign-on-a-glass-door-that-says-meeting-room-ZIMJQWbg41Q"
+            }
+          },
+          {
+            "slug": "home-name-plates",
+            "name": {
+              "en": "Home name plates",
+              "ar": "لوحات أسماء المنازل"
+            },
+            "line": {
+              "en": "Weatherproof plates for gates and villa entrances.",
+              "ar": "لوحات مقاومة للطقس للبوابات ومداخل الفلل."
+            },
+            "photo": {
+              "src": "/subcategories/signage/home-name-plates.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/house-number-89-on-a-textured-wall-OFJHH1BXYWM"
+            }
+          },
+          {
+            "slug": "desk-name-plates",
+            "name": {
+              "en": "Desk name plates",
+              "ar": "لوحات المكاتب"
+            },
+            "line": {
+              "en": "Tabletop plates for reception desks and conferences.",
+              "ar": "لوحات مكتبية لمكاتب الاستقبال والمؤتمرات."
+            },
+            "photo": {
+              "src": "/subcategories/signage/desk-name-plates.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/selective-focus-photo-of-reception-signage-3768095/"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "labels-safety",
+        "name": {
+          "en": "Labels & safety signs",
+          "ar": "الملصقات التعريفية ولوحات السلامة"
+        },
+        "intro": {
+          "en": "Labels for equipment and doors, and the safety signs every site needs.",
+          "ar": "ملصقات للمعدات والأبواب، ولوحات السلامة التي يحتاجها كل موقع."
+        },
+        "types": [
+          {
+            "slug": "equipment-labels",
+            "name": {
+              "en": "Equipment labels",
+              "ar": "ملصقات المعدات"
+            },
+            "line": {
+              "en": "Engraved traffolyte, PVC or acrylic labels for panels and assets.",
+              "ar": "ملصقات محفورة من الترافولايت أو PVC أو الأكريليك للّوحات الكهربائية والأصول."
+            },
+            "photo": {
+              "src": "/subcategories/signage/equipment-labels.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/close-up-of-an-electrical-main-switch-panel-iUv4vkuClDs"
+            }
+          },
+          {
+            "slug": "metal-labels",
+            "name": {
+              "en": "Metal labels",
+              "ar": "ملصقات معدنية"
+            },
+            "line": {
+              "en": "Etched or engraved aluminium and steel tags that last outdoors.",
+              "ar": "بطاقات ألمنيوم أو ستيل محفورة تدوم في الخارج."
+            },
+            "photo": {
+              "src": "/subcategories/signage/metal-labels.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/metal-plate-with-g-15-designation-on-wooden-planks-7epbl62XcXk"
+            }
+          },
+          {
+            "slug": "safety-signs",
+            "name": {
+              "en": "Safety signs",
+              "ar": "لوحات السلامة"
+            },
+            "line": {
+              "en": "Fire, hazard and instruction signs, including glow-in-the-dark.",
+              "ar": "لوحات الحريق والمخاطر والتعليمات، ومنها المضيئة في الظلام."
+            },
+            "photo": {
+              "src": "/subcategories/signage/safety-signs.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-green-fire-exit-sign-mounted-to-the-side-of-a-building-BHRDN3BEnmU"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "standing-signs",
+        "name": {
+          "en": "Standing signs",
+          "ar": "اللوحات القائمة"
+        },
+        "intro": {
+          "en": "Signs that stand on their own and go where you go. No drilling needed.",
+          "ar": "لوحات تقف بذاتها وتنتقل معك أينما ذهبت، دون حاجة إلى ثقب."
+        },
+        "types": [
+          {
+            "slug": "a-boards",
+            "name": {
+              "en": "Folding A-boards",
+              "ar": "لوحات A قابلة للطي"
+            },
+            "line": {
+              "en": "Two-sided pavement signs that fold flat at closing time.",
+              "ar": "لوحات رصيف بوجهين تُطوى عند الإغلاق."
+            },
+            "photo": {
+              "src": "/subcategories/signage/a-boards.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-frame-sign-with-open-and-smiley-face-QonZKQejtdI"
+            }
+          },
+          {
+            "slug": "easel-stands",
+            "name": {
+              "en": "Easel stands",
+              "ar": "حوامل اللوحات"
+            },
+            "line": {
+              "en": "Printed boards on an easel for welcomes and event notices.",
+              "ar": "لوحات مطبوعة على حامل للترحيب وإعلانات الفعاليات."
+            },
+            "photo": {
+              "src": "/subcategories/signage/easel-stands.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/gender-reveal-sign-with-balloons-QcaCufxaYmI"
+            }
+          },
+          {
+            "slug": "pipe-stands",
+            "name": {
+              "en": "Metal pipe stands",
+              "ar": "حوامل معدنية"
+            },
+            "line": {
+              "en": "A steel frame with a printed panel for lobbies and queues.",
+              "ar": "إطار معدني بلوحة مطبوعة للردهات والطوابير."
+            },
+            "photo": {
+              "src": "/subcategories/signage/pipe-stands.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-green-sign-that-says-please-exit-this-way-1jM9TjXCGuY"
+            }
+          }
+        ],
+        "products": []
+      }
+    ]
+  },
+  {
+    "slug": "flags-banners",
+    "visible": true,
+    "name": {
+      "en": "Flags & Banners",
+      "ar": "الأعلام واللافتات"
+    },
+    "line": {
+      "en": "Feather flags, pole flags, roll-ups and big banners that get you seen from across the street.",
+      "ar": "أعلام ريشة وأعلام سواري ورول أب ولافتات كبيرة، تجعلك مرئياً من الجهة الأخرى للشارع."
+    },
+    "photo": {
+      "src": "/services/cover-flags.webp",
+      "look": "photo"
+    },
+    "gallery": [
+      {
+        "src": "/services/roll-banner.webp"
+      }
+    ],
+    "ranges": [
+      {
+        "slug": "feather-flags",
+        "name": {
+          "en": "Feather flags",
+          "ar": "أعلام الريشة"
+        },
+        "intro": {
+          "en": "Tall printed flags that move in the wind and catch the eye outside your shop or event.",
+          "ar": "أعلام مطبوعة طويلة تتمايل مع الريح وتلفت الأنظار أمام محلك أو فعاليتك."
+        },
+        "types": [
+          {
+            "slug": "sail-flags",
+            "name": {
+              "en": "Sail flags",
+              "ar": "أعلام الشراع"
+            },
+            "line": {
+              "en": "The classic curved feather shape.",
+              "ar": "الشكل المنحني الكلاسيكي."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/sail-flags.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/colorful-flags-on-beach-19966316/"
+            }
+          },
+          {
+            "slug": "teardrop-flags",
+            "name": {
+              "en": "Teardrop flags",
+              "ar": "أعلام القطرة"
+            },
+            "line": {
+              "en": "A rounded shape that keeps the message open even in still air.",
+              "ar": "شكل مستدير يُبقي الرسالة ظاهرة حتى دون رياح."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/teardrop-flags.webp",
+              "site": "Pixabay",
+              "source": "https://pixabay.com/photos/beach-sea-sand-shore-flags-7079348/"
+            }
+          },
+          {
+            "slug": "rectangle-flags",
+            "name": {
+              "en": "L-shape & blade flags",
+              "ar": "أعلام مستطيلة"
+            },
+            "line": {
+              "en": "Straight-edged flags that give the most print area.",
+              "ar": "أعلام بحواف مستقيمة تمنح أكبر مساحة طباعة."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/rectangle-flags.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/serene-beachfront-with-colorful-flags-35687517/"
+            }
+          },
+          {
+            "slug": "flag-bases",
+            "name": {
+              "en": "Flag bases",
+              "ar": "قواعد الأعلام"
+            },
+            "line": {
+              "en": "Cross, water and concrete bases for any ground.",
+              "ar": "قواعد متقاطعة ومائية وخرسانية لأي أرضية."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/flag-bases.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/row-of-international-flags-displayed-indoors-Ws7PzdSfYf8"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "pole-flags",
+        "name": {
+          "en": "Flags",
+          "ar": "الأعلام"
+        },
+        "intro": {
+          "en": "Flags for buildings, desks, crowds and national days, printed or sewn.",
+          "ar": "أعلام للمباني والمكاتب والجماهير والأعياد الوطنية، مطبوعة أو مخيطة."
+        },
+        "types": [
+          {
+            "slug": "hoisting-flags",
+            "name": {
+              "en": "Hoisting flags",
+              "ar": "أعلام السواري"
+            },
+            "line": {
+              "en": "Country and company flags for flagpoles.",
+              "ar": "أعلام الدول والشركات للسواري."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/hoisting-flags.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/flags-of-many-nations-waving-against-a-blue-sky-zyDsvyEVZ1s"
+            }
+          },
+          {
+            "slug": "building-flags",
+            "name": {
+              "en": "Giant building flags",
+              "ar": "أعلام المباني الضخمة"
+            },
+            "line": {
+              "en": "Large flags that hang down building faces for national days.",
+              "ar": "أعلام كبيرة تتدلّى على واجهات المباني في الأعياد الوطنية."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/building-flags.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/a-large-flag-of-turkey-hanging-on-the-outside-of-a-building-27166613/"
+            }
+          },
+          {
+            "slug": "table-flags",
+            "name": {
+              "en": "Table & conference flags",
+              "ar": "أعلام الطاولات والمؤتمرات"
+            },
+            "line": {
+              "en": "Desk flags and indoor pole flags for meetings.",
+              "ar": "أعلام مكتبية وأعلام سارية داخلية للاجتماعات."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/table-flags.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-bunch-of-flags-that-are-on-a-table-UDYYONqLPvw"
+            }
+          },
+          {
+            "slug": "hand-flags",
+            "name": {
+              "en": "Hand-waving flags",
+              "ar": "أعلام اليد"
+            },
+            "line": {
+              "en": "Small flags for crowds, schools and parades.",
+              "ar": "أعلام صغيرة للجماهير والمدارس والمسيرات."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/hand-flags.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/peoples-hands-and-portuguese-flags-amidst-pink-smoke-FcEmw9vyUbg"
+            }
+          },
+          {
+            "slug": "car-flags",
+            "name": {
+              "en": "Car flags",
+              "ar": "أعلام السيارات"
+            },
+            "line": {
+              "en": "Window-clip flags for National Day and match days.",
+              "ar": "أعلام تُثبّت على نوافذ السيارات في العيد الوطني والمباريات."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/car-flags.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/belgian-flag-on-a-car-mirror-38379743/"
+            }
+          },
+          {
+            "slug": "bunting",
+            "name": {
+              "en": "Bunting & pennants",
+              "ar": "أعلام الزينة"
+            },
+            "line": {
+              "en": "Strings of small flags for decoration.",
+              "ar": "حبال من أعلام صغيرة للزينة."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/bunting.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/colorful-bunting-flags-in-outdoor-setting-38370912/"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "roll-ups",
+        "name": {
+          "en": "Roll-ups & stands",
+          "ar": "الرول أب والستاندات"
+        },
+        "intro": {
+          "en": "Banner stands that go up in a minute and pack into a bag, ready for your next event.",
+          "ar": "حوامل بنرات تُنصب في دقيقة وتُحفظ في حقيبة، جاهزة لفعاليتك القادمة."
+        },
+        "types": [
+          {
+            "slug": "rollup-banners",
+            "name": {
+              "en": "Roll-up banners",
+              "ar": "بنرات رول أب"
+            },
+            "line": {
+              "en": "The banner rolls into its base and pulls up on a pole.",
+              "ar": "البنر يلتفّ داخل قاعدته ويُسحب للأعلى على عمود."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/rollup-banners.webp",
+              "site": "Pixabay",
+              "source": "https://pixabay.com/photos/exhibition-stand-banner-blank-5052522/"
+            }
+          },
+          {
+            "slug": "x-banners",
+            "name": {
+              "en": "X-banners",
+              "ar": "بنرات X"
+            },
+            "line": {
+              "en": "A light, low-cost stand with the banner on an X frame.",
+              "ar": "حامل خفيف قليل التكلفة بإطار على شكل X."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/x-banners.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-blank-white-rectangular-sign-leaning-forward-0GywLiHMUTU"
+            }
+          },
+          {
+            "slug": "popout-banners",
+            "name": {
+              "en": "Pop-out banners",
+              "ar": "بنرات قابلة للفتح"
+            },
+            "line": {
+              "en": "Spring frames that open in seconds, for floors and counters.",
+              "ar": "إطارات نابضية تُفتح في ثوانٍ للأرضيات والكاونترات."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/popout-banners.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/minimalist-exhibition-stand-with-blank-backdrop-40987443/"
+            }
+          },
+          {
+            "slug": "a-frames",
+            "name": {
+              "en": "A-frame & totem stands",
+              "ar": "حوامل A والتوتم"
+            },
+            "line": {
+              "en": "Two-sided stands for walkways and entrances.",
+              "ar": "حوامل بوجهين للممرات والمداخل."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/a-frames.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/sandwich-board-sign-on-sidewalk-edihJi7WIPg"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "large-banners",
+        "name": {
+          "en": "Large banners",
+          "ar": "البنرات الكبيرة"
+        },
+        "intro": {
+          "en": "Big prints for building fronts, fences and events, hemmed and eyeleted so they're ready to hang.",
+          "ar": "مطبوعات كبيرة لواجهات المباني والأسوار والفعاليات، بحواف مخيطة وحلقات لتكون جاهزة للتعليق."
+        },
+        "types": [
+          {
+            "slug": "pvc-banners",
+            "name": {
+              "en": "PVC banners",
+              "ar": "بنرات PVC"
+            },
+            "line": {
+              "en": "Weatherproof flex banners for outdoors.",
+              "ar": "بنرات فليكس مقاومة للطقس للاستخدام الخارجي."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/pvc-banners.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-close-up-of-a-pink-and-blue-sign-on-a-wooden-table-fiQa_rgERF8"
+            }
+          },
+          {
+            "slug": "fabric-banners",
+            "name": {
+              "en": "Fabric banners",
+              "ar": "بنرات قماشية"
+            },
+            "line": {
+              "en": "Printed fabric that hangs smooth indoors.",
+              "ar": "قماش مطبوع ينسدل بسلاسة في الداخل."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/fabric-banners.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/colorful-banners-hanging-in-a-modern-indoor-walkway-w4CBrUvRtbc"
+            }
+          },
+          {
+            "slug": "mesh-banners",
+            "name": {
+              "en": "Mesh & fence banners",
+              "ar": "بنرات شبكية وللأسوار"
+            },
+            "line": {
+              "en": "Perforated mesh that lets the wind through on sites and fences.",
+              "ar": "شبك مثقّب يمرّر الهواء في المواقع والأسوار."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/mesh-banners.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/curved-building-facade-covered-in-grey-triangular-mesh-zaNiiLIafIA"
+            }
+          },
+          {
+            "slug": "barrier-covers",
+            "name": {
+              "en": "Crowd barrier covers",
+              "ar": "أغطية الحواجز"
+            },
+            "line": {
+              "en": "Printed sleeves for barriers at races and events.",
+              "ar": "أغطية مطبوعة للحواجز في السباقات والفعاليات."
+            },
+            "photo": {
+              "src": "/subcategories/flags-banners/barrier-covers.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/yum-yum-printed-railing-near-wall-CrYTr1335_4"
+            }
+          }
+        ],
+        "products": []
+      }
+    ]
+  },
+  {
+    "slug": "exhibitions-events",
+    "visible": true,
+    "name": {
+      "en": "Exhibition Booths & Fabrication",
+      "ar": "أجنحة المعارض والتصنيع"
+    },
+    "line": {
+      "en": "Exhibition booths and custom builds, made in our workshop and set up on site.",
+      "ar": "أجنحة معارض وأعمال تصنيع خاصة، نصنعها في ورشتنا ونركّبها في الموقع."
+    },
+    "photo": {
+      "src": "/services/cover-exhibition-full.webp",
+      "look": "photo",
+      "render": true
+    },
+    "gallery": [
+      {
+        "src": "/video/svc/exhibitions-events.webp",
+        "video": "/video/svc/exhibitions-events.mp4",
+        "render": true
+      }
+    ],
+    "ranges": [
+      {
+        "slug": "booths",
+        "name": {
+          "en": "Exhibition booths",
+          "ar": "أجنحة المعارض"
+        },
+        "intro": {
+          "en": "A stand that brings visitors to you, whatever the size: from a shell-scheme corner to a full custom booth.",
+          "ar": "جناح يجذب الزوار إليك مهما كان حجمه: من زاوية في جناح جاهز إلى جناح كامل حسب الطلب."
+        },
+        "types": [
+          {
+            "slug": "shell-scheme",
+            "name": {
+              "en": "Shell-scheme graphics",
+              "ar": "تجهيز الأجنحة الجاهزة"
+            },
+            "line": {
+              "en": "Panels printed and fitted to the organiser's shell scheme.",
+              "ar": "ألواح مطبوعة ومركّبة على الجناح الجاهز من المنظّم."
+            },
+            "photo": {
+              "src": "/subcategories/exhibitions-events/shell-scheme.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/modern-trade-show-exhibition-with-busy-attendees-35138560/"
+            }
+          },
+          {
+            "slug": "modular-booths",
+            "name": {
+              "en": "Modular booths",
+              "ar": "الأجنحة المعيارية"
+            },
+            "line": {
+              "en": "Reusable frame systems with printed or backlit fabric.",
+              "ar": "أنظمة إطارات قابلة لإعادة الاستخدام بقماش مطبوع أو مضيء."
+            },
+            "photo": {
+              "src": "/subcategories/exhibitions-events/modular-booths.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/modern-booth-design-with-scandinavian-furniture-31311141/"
+            }
+          },
+          {
+            "slug": "custom-booths",
+            "name": {
+              "en": "Custom-built booths",
+              "ar": "أجنحة حسب الطلب"
+            },
+            "line": {
+              "en": "Designed and built in our workshop around your brand.",
+              "ar": "تُصمَّم وتُبنى في ورشتنا حول علامتك."
+            },
+            "photo": {
+              "src": "/subcategories/exhibitions-events/custom-booths.webp",
+              "site": "Pixabay",
+              "source": "https://pixabay.com/photos/congress-exhibition-event-business-474319/"
+            }
+          },
+          {
+            "slug": "popup-stands",
+            "name": {
+              "en": "Fabric pop-up stands",
+              "ar": "ستاندات قماشية منبثقة"
+            },
+            "line": {
+              "en": "Curved or straight walls that open out of a case.",
+              "ar": "جدران منحنية أو مستقيمة تُفتح من حقيبة."
+            },
+            "photo": {
+              "src": "/subcategories/exhibitions-events/popup-stands.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/modern-exhibition-stand-with-blank-display-40987442/"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "fabrication",
+        "name": {
+          "en": "Custom fabrication",
+          "ar": "تصنيع حسب الطلب"
+        },
+        "intro": {
+          "en": "Custom pieces built in our workshop for your stand, store or event.",
+          "ar": "قطع حسب الطلب نصنعها في ورشتنا لجناحك أو متجرك أو فعاليتك."
+        },
+        "types": [
+          {
+            "slug": "counters",
+            "name": {
+              "en": "Exhibition counters",
+              "ar": "كاونترات المعارض"
+            },
+            "line": {
+              "en": "Branded counters and promotion tables.",
+              "ar": "كاونترات وطاولات ترويجية بعلامتك."
+            },
+            "photo": {
+              "src": "/subcategories/exhibitions-events/counters.webp",
+              "site": "Pixabay",
+              "source": "https://pixabay.com/photos/office-desk-reception-business-5053798/"
+            }
+          },
+          {
+            "slug": "display-cubes",
+            "name": {
+              "en": "Display cubes & plinths",
+              "ar": "مكعبات وقواعد العرض"
+            },
+            "line": {
+              "en": "Plinths and cubes that lift products to eye level.",
+              "ar": "قواعد ومكعبات ترفع المنتجات إلى مستوى النظر."
+            },
+            "photo": {
+              "src": "/subcategories/exhibitions-events/display-cubes.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/vases-in-bright-room-13192756/"
+            }
+          },
+          {
+            "slug": "pos-stands",
+            "name": {
+              "en": "POS display stands",
+              "ar": "حوامل نقاط البيع"
+            },
+            "line": {
+              "en": "Floor and shelf displays for retail.",
+              "ar": "حوامل أرضية ورفّية للمتاجر."
+            },
+            "photo": {
+              "src": "/subcategories/exhibitions-events/pos-stands.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/colorful-menorca-postcards-display-in-store-37838839/"
+            }
+          },
+          {
+            "slug": "entrance-arches",
+            "name": {
+              "en": "Entrance arches",
+              "ar": "أقواس المداخل"
+            },
+            "line": {
+              "en": "Wooden and printed arches for event entrances.",
+              "ar": "أقواس خشبية ومطبوعة لمداخل الفعاليات."
+            },
+            "photo": {
+              "src": "/subcategories/exhibitions-events/entrance-arches.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/a-colorful-archway-with-flags-on-it-in-the-middle-of-a-street-27894051/"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "backdrops",
+        "name": {
+          "en": "Backdrops",
+          "ar": "الخلفيات"
+        },
+        "intro": {
+          "en": "The wall behind your stand or stage: printed fabric or panels on a frame, lit or unlit, with your brand across it.",
+          "ar": "الجدار خلف جناحك أو مسرحك: قماش أو ألواح مطبوعة على إطار، مضيئة أو بلا إضاءة، تحمل علامتك."
+        },
+        "types": [
+          {
+            "slug": "fabric-backdrops",
+            "name": {
+              "en": "Fabric backdrop walls",
+              "ar": "جدران خلفية قماشية"
+            },
+            "line": {
+              "en": "Tension fabric on an aluminium frame, smooth and crease-free.",
+              "ar": "قماش مشدود على إطار ألمنيوم، أملس وبلا تجاعيد."
+            },
+            "photo": {
+              "src": "/subcategories/exhibitions-events/fabric-backdrops.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/minimalist-exhibition-stand-with-blank-backdrop-40987443/"
+            }
+          },
+          {
+            "slug": "backlit-backdrops",
+            "name": {
+              "en": "Backlit backdrops",
+              "ar": "خلفيات مضيئة"
+            },
+            "line": {
+              "en": "Fabric walls lit from behind, bright on a busy show floor.",
+              "ar": "جدران قماشية مضاءة من الخلف، واضحة وسط زحام المعرض."
+            }
+          },
+          {
+            "slug": "logo-walls",
+            "name": {
+              "en": "Logo & photo walls",
+              "ar": "جدران الشعارات والتصوير"
+            },
+            "line": {
+              "en": "Step-and-repeat walls for launches, press and photos.",
+              "ar": "جدران شعارات متكررة للإطلاقات والصحافة والتصوير."
+            }
+          }
+        ],
+        "products": []
+      }
+    ]
+  },
+  {
+    "slug": "event-setup",
+    "visible": true,
+    "name": {
+      "en": "Event Setup & Branding",
+      "ar": "تجهيز الفعاليات وهويتها"
+    },
+    "line": {
+      "en": "Stage backdrops and event branding, set up before your guests arrive and taken down after.",
+      "ar": "خلفيات مسارح وهوية فعاليات، نجهّزها قبل وصول ضيوفك ونفكّها بعد انتهاء الفعالية."
+    },
+    "photo": {
+      "src": "/services/cover-event-hall.webp",
+      "look": "photo"
+    },
+    "gallery": [],
+    "ranges": [
+      {
+        "slug": "stage-backdrops",
+        "name": {
+          "en": "Stage backdrops",
+          "ar": "خلفيات المسارح"
+        },
+        "intro": {
+          "en": "The wall behind the stage, the stage itself and the photo spot your guests will love.",
+          "ar": "الجدار خلف المسرح، والمسرح نفسه، وركن التصوير الذي سيحبه ضيوفك."
+        },
+        "types": [
+          {
+            "slug": "fabric-backdrops",
+            "name": {
+              "en": "Fabric backdrops",
+              "ar": "خلفيات قماشية"
+            },
+            "line": {
+              "en": "Tension fabric on a frame, smooth and crease-free.",
+              "ar": "قماش مشدود على إطار، أملس وبلا تجاعيد."
+            },
+            "photo": {
+              "src": "/subcategories/event-setup/fabric-backdrops.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/elegant-50th-birthday-celebration-decor-setup-34278805/"
+            }
+          },
+          {
+            "slug": "step-repeat",
+            "name": {
+              "en": "Step & repeat walls",
+              "ar": "جدران الشعارات للتصوير"
+            },
+            "line": {
+              "en": "Logo walls for red carpets and press photos.",
+              "ar": "جدران شعارات للسجادة الحمراء وصور الصحافة."
+            },
+            "photo": {
+              "src": "/subcategories/event-setup/step-repeat.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/love-text-on-a-light-blue-background-7679702/"
+            }
+          },
+          {
+            "slug": "curved-backdrops",
+            "name": {
+              "en": "Curved backdrops",
+              "ar": "خلفيات منحنية"
+            },
+            "line": {
+              "en": "Curved fabric walls for stages and lobbies.",
+              "ar": "جدران قماشية منحنية للمسارح والردهات."
+            },
+            "photo": {
+              "src": "/subcategories/event-setup/curved-backdrops.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/modern-hallway-with-red-and-blue-curved-walls-PpKzH2Jb1Oo"
+            }
+          },
+          {
+            "slug": "backlit-backdrops",
+            "name": {
+              "en": "Backlit backdrops",
+              "ar": "خلفيات مضيئة"
+            },
+            "line": {
+              "en": "Lit fabric walls that glow on stage.",
+              "ar": "جدران قماشية مضيئة تتوهّج على المسرح."
+            },
+            "photo": {
+              "src": "/subcategories/event-setup/backlit-backdrops.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/silhouettes-against-a-warm-lit-wall-35226362/"
+            }
+          },
+          {
+            "slug": "stages",
+            "name": {
+              "en": "Stages & platforms",
+              "ar": "المسارح والمنصات"
+            },
+            "line": {
+              "en": "Platforms, steps and skirting built to size.",
+              "ar": "منصات ودرجات وتنانير تُبنى حسب المقاس."
+            },
+            "photo": {
+              "src": "/subcategories/event-setup/stages.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-stage-with-a-red-carpet-and-a-green-curtain-FOMe_8nz2bI"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "event-branding",
+        "name": {
+          "en": "Event branding",
+          "ar": "هوية الفعاليات"
+        },
+        "intro": {
+          "en": "Everything with your event's name on it, from the welcome at the entrance to the photo corner.",
+          "ar": "كل ما يحمل اسم فعاليتك، من الترحيب عند المدخل إلى ركن التصوير."
+        },
+        "types": [
+          {
+            "slug": "photo-frames",
+            "name": {
+              "en": "Social media frames",
+              "ar": "إطارات التصوير"
+            },
+            "line": {
+              "en": "Hand-held frames and hashtag signs for photos.",
+              "ar": "إطارات يدوية ولوحات هاشتاق للتصوير."
+            },
+            "photo": {
+              "src": "/subcategories/event-setup/photo-frames.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/empty-wooden-frames-hanging-on-in-the-garden-8888563/"
+            }
+          },
+          {
+            "slug": "giant-cheques",
+            "name": {
+              "en": "Giant cheques",
+              "ar": "الشيكات الكبيرة"
+            },
+            "line": {
+              "en": "Presentation cheques for awards and donations.",
+              "ar": "شيكات عرض للجوائز والتبرعات."
+            },
+            "photo": {
+              "src": "/subcategories/event-setup/giant-cheques.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/winners-holding-paycheck-6805162/"
+            }
+          },
+          {
+            "slug": "cutout-standees",
+            "name": {
+              "en": "Cut-out standees",
+              "ar": "مجسمات مقصوصة"
+            },
+            "line": {
+              "en": "Life-size printed figures and product cut-outs.",
+              "ar": "مجسمات مطبوعة بالحجم الطبيعي ومقصوصات المنتجات."
+            },
+            "photo": {
+              "src": "/subcategories/event-setup/cutout-standees.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/boy-and-girl-cutout-decals-1386336/"
+            }
+          },
+          {
+            "slug": "marquee-letters",
+            "name": {
+              "en": "Marquee letters",
+              "ar": "حروف مضيئة كبيرة"
+            },
+            "line": {
+              "en": "Light-up letters and numbers for celebrations.",
+              "ar": "حروف وأرقام مضيئة للاحتفالات."
+            },
+            "photo": {
+              "src": "/subcategories/event-setup/marquee-letters.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/illuminated-love-sign-on-floor-6024437/"
+            }
+          },
+          {
+            "slug": "tents-gazebos",
+            "name": {
+              "en": "Tents & gazebos",
+              "ar": "الخيام والمظلات"
+            },
+            "line": {
+              "en": "Printed pop-up tents and umbrellas for outdoor events.",
+              "ar": "خيام ومظلات مطبوعة للفعاليات الخارجية."
+            },
+            "photo": {
+              "src": "/subcategories/event-setup/tents-gazebos.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/two-market-tents-display-goods-outside-a-rustic-brick-building-saTlWrQaU6c"
+            }
+          },
+          {
+            "slug": "table-covers",
+            "name": {
+              "en": "Table covers",
+              "ar": "أغطية الطاولات"
+            },
+            "line": {
+              "en": "Fitted and throw covers printed with your logo.",
+              "ar": "أغطية مفصّلة ومنسدلة مطبوعة بشعارك."
+            },
+            "photo": {
+              "src": "/subcategories/event-setup/table-covers.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/tables-with-red-and-blue-patterned-tablecloths-and-black-chairs-NMuin3ox0Ik"
+            }
+          }
+        ],
+        "products": []
+      }
+    ]
+  },
+  {
+    "slug": "led-screens",
+    "visible": true,
+    "name": {
+      "en": "LED Screens",
+      "ar": "شاشات LED"
+    },
+    "line": {
+      "en": "Indoor, outdoor, creative and rental LED screens, supplied, installed and looked after.",
+      "ar": "شاشات LED داخلية وخارجية وإبداعية وللتأجير، نورّدها ونركّبها ونعتني بها."
+    },
+    "photo": {
+      "src": "/services/cover-led-wall.webp",
+      "look": "photo"
+    },
+    "gallery": [],
+    "ranges": [
+      {
+        "slug": "indoor-outdoor",
+        "name": {
+          "en": "Indoor & outdoor screens",
+          "ar": "شاشات داخلية وخارجية"
+        },
+        "intro": {
+          "en": "Bright, sharp screens for inside and out, sized to your wall and to how far away people will be watching.",
+          "ar": "شاشات ساطعة وواضحة للداخل والخارج، بمقاس جدارك والمسافة التي يُشاهد منها الناس."
+        },
+        "types": [
+          {
+            "slug": "indoor-led-walls",
+            "name": {
+              "en": "Indoor LED walls",
+              "ar": "جدران LED داخلية"
+            },
+            "line": {
+              "en": "Fine-pitch walls for lobbies, showrooms and shops, sharp up close.",
+              "ar": "جدران عالية الدقة للردهات وصالات العرض والمحلات، واضحة عن قرب."
+            },
+            "photo": {
+              "src": "/subcategories/led-screens/indoor-led-walls.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/shanghai-airport-interior-with-skyline-display-40229189/"
+            }
+          },
+          {
+            "slug": "outdoor-led-screens",
+            "name": {
+              "en": "Outdoor screens & billboards",
+              "ar": "شاشات ولوحات إعلانية خارجية"
+            },
+            "line": {
+              "en": "Weather-rated, high-brightness screens for streets and facades.",
+              "ar": "شاشات عالية السطوع مقاومة للطقس للشوارع والواجهات."
+            },
+            "photo": {
+              "src": "/subcategories/led-screens/outdoor-led-screens.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/modern-building-with-vibrant-digital-art-display-at-night-NpwbASm2_l0"
+            }
+          },
+          {
+            "slug": "stadium-screens",
+            "name": {
+              "en": "Stadium & sports screens",
+              "ar": "شاشات الملاعب والرياضة"
+            },
+            "line": {
+              "en": "Big screens and perimeter boards for pitches, courts and fan zones.",
+              "ar": "شاشات كبيرة ولوحات محيطية للملاعب والصالات ومناطق المشجعين."
+            },
+            "photo": {
+              "src": "/subcategories/led-screens/stadium-screens.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/empty-stadium-seats-with-illuminated-advertising-boards-JOV2_bt3H0A"
+            }
+          },
+          {
+            "slug": "conference-walls",
+            "name": {
+              "en": "Conference & auditorium walls",
+              "ar": "شاشات قاعات المؤتمرات والمسارح"
+            },
+            "line": {
+              "en": "Meeting-room and auditorium walls in place of projectors.",
+              "ar": "جدران لقاعات الاجتماعات والمسارح بدلاً من أجهزة العرض."
+            },
+            "photo": {
+              "src": "/subcategories/led-screens/conference-walls.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/speaker-presenting-to-a-large-audience-in-an-auditorium-qzO9a6oQ8AM"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "creative-led",
+        "name": {
+          "en": "Creative LED",
+          "ar": "شاشات LED إبداعية"
+        },
+        "intro": {
+          "en": "Screens that bend, wrap and take shapes a flat wall can't, for spaces people remember.",
+          "ar": "شاشات تنحني وتلتف وتأخذ أشكالاً لا يقدر عليها الجدار المسطّح، لمساحات لا تُنسى."
+        },
+        "types": [
+          {
+            "slug": "curved-flexible",
+            "name": {
+              "en": "Curved & flexible LED",
+              "ar": "شاشات LED منحنية ومرنة"
+            },
+            "line": {
+              "en": "Flexible modules that bend round columns, curves and rings.",
+              "ar": "وحدات مرنة تنحني حول الأعمدة والمنحنيات والحلقات."
+            },
+            "photo": {
+              "src": "/subcategories/led-screens/curved-flexible.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/performers-on-a-stage-with-violet-lights-CX9quolwCfM"
+            }
+          },
+          {
+            "slug": "sculptural-3d",
+            "name": {
+              "en": "3D & sculptural LED",
+              "ar": "شاشات LED مجسّمة وثلاثية الأبعاد"
+            },
+            "line": {
+              "en": "Corner screens, cubes and shapes, with content made to look 3D.",
+              "ar": "شاشات زوايا ومكعبات وأشكال بمحتوى يبدو ثلاثي الأبعاد."
+            },
+            "photo": {
+              "src": "/subcategories/led-screens/sculptural-3d.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/low-angle-photography-of-cube-led-wall-SRIVLOiIZQQ"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "rental-events",
+        "name": {
+          "en": "Rental & events",
+          "ar": "التأجير والفعاليات"
+        },
+        "intro": {
+          "en": "Screens for a day or a season. We deliver, set up and run them, so you can focus on the event.",
+          "ar": "شاشات ليوم أو لموسم. نوصلها ونركّبها ونشغّلها، لتتفرّغ أنت لفعاليتك."
+        },
+        "types": [
+          {
+            "slug": "stage-event-screens",
+            "name": {
+              "en": "Stage & event screens",
+              "ar": "شاشات المسارح والفعاليات"
+            },
+            "line": {
+              "en": "Rental walls for concerts, launches and conferences, set up and run by our crew.",
+              "ar": "جدران للإيجار للحفلات وإطلاق المنتجات والمؤتمرات، يركّبها ويشغّلها فريقنا."
+            },
+            "photo": {
+              "src": "/subcategories/led-screens/stage-event-screens.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-large-crowd-watches-a-concert-on-a-blue-lit-stage-IOSLnFHMzss"
+            }
+          },
+          {
+            "slug": "portable-kiosks",
+            "name": {
+              "en": "Portable screens & kiosks",
+              "ar": "شاشات متنقلة وأكشاك رقمية"
+            },
+            "line": {
+              "en": "Freestanding digital posters and touch kiosks you can move.",
+              "ar": "ملصقات رقمية قائمة وأكشاك لمس يمكن نقلها."
+            },
+            "photo": {
+              "src": "/subcategories/led-screens/portable-kiosks.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/digital-menu-board-in-cafeteria-c7khRSSStJQ"
+            }
+          },
+          {
+            "slug": "studio-walls",
+            "name": {
+              "en": "Studio & broadcast walls",
+              "ar": "شاشات الاستوديو والبث"
+            },
+            "line": {
+              "en": "LED backdrops for TV sets, podcasts and virtual production.",
+              "ar": "خلفيات LED لاستوديوهات التلفزيون والبودكاست والإنتاج الافتراضي."
+            },
+            "photo": {
+              "src": "/subcategories/led-screens/studio-walls.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/modern-television-studio-with-purple-lighting-and-large-screens-yjlTDZdsvak"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "led-signs",
+        "name": {
+          "en": "LED signs",
+          "ar": "لوحات LED"
+        },
+        "intro": {
+          "en": "Small LED signs for messages you want to change often.",
+          "ar": "لوحات LED صغيرة للرسائل التي تريد تغييرها باستمرار."
+        },
+        "types": [
+          {
+            "slug": "scrolling-boards",
+            "name": {
+              "en": "Scrolling message boards",
+              "ar": "لوحات رسائل متحركة"
+            },
+            "line": {
+              "en": "Programmable message boards for shops, queues and offices.",
+              "ar": "لوحات رسائل قابلة للبرمجة للمحلات والطوابير والمكاتب."
+            },
+            "photo": {
+              "src": "/subcategories/led-screens/scrolling-boards.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/red-led-sign-displays-the-word-happy-repeated-Urz7qG9a2Ck"
+            }
+          },
+          {
+            "slug": "small-led-signs",
+            "name": {
+              "en": "Small LED signs",
+              "ar": "لوحات LED صغيرة"
+            },
+            "line": {
+              "en": "Open, closed, price and number signs in LED.",
+              "ar": "لوحات LED للفتح والإغلاق والأسعار والأرقام."
+            },
+            "photo": {
+              "src": "/subcategories/led-screens/small-led-signs.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/red-and-yellow-led-light-HFmiFFxGFdU"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "installation",
+        "name": {
+          "en": "Installation & support",
+          "ar": "التركيب والدعم"
+        },
+        "intro": {
+          "en": "We visit the site, supply the screen, fix it in place and keep it running for you.",
+          "ar": "نعاين الموقع ونورّد الشاشة ونثبّتها ونحافظ على تشغيلها لك."
+        },
+        "types": [
+          {
+            "slug": "installation",
+            "name": {
+              "en": "Supply, installation & upkeep",
+              "ar": "التوريد والتركيب والصيانة"
+            },
+            "line": {
+              "en": "Survey, supply, mounting, power, content set-up and maintenance.",
+              "ar": "المعاينة والتوريد والتثبيت والتوصيل وإعداد المحتوى والصيانة."
+            },
+            "photo": {
+              "src": "/subcategories/led-screens/installation.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/unrecognizable-workman-installing-digital-screen-on-stage-7513419/"
+            }
+          }
+        ],
+        "products": []
+      }
+    ]
+  },
+  {
+    "slug": "acrylic-awards",
+    "visible": true,
+    "name": {
+      "en": "Customised Acrylic Works & Custom Awards",
+      "ar": "أعمال الأكريليك والجوائز حسب الطلب"
+    },
+    "line": {
+      "en": "Laser-cut acrylic, plaques, trophies and stands, to thank your people and show off your products.",
+      "ar": "أكريليك مقصوص بالليزر ودروع وكؤوس وحوامل، لتكريم فريقك وعرض منتجاتك."
+    },
+    "photo": {
+      "src": "/services/cover-acrylic-laser.webp",
+      "look": "photo"
+    },
+    "gallery": [],
+    "ranges": [
+      {
+        "slug": "laser-cut-acrylic",
+        "name": {
+          "en": "Laser-cut acrylic",
+          "ar": "الأكريليك المقصوص بالليزر"
+        },
+        "intro": {
+          "en": "Acrylic cut and engraved on our own laser: clean edges, any shape, any colour.",
+          "ar": "أكريليك يُقصّ ويُحفر بالليزر في ورشتنا: حواف نظيفة وأي شكل وأي لون."
+        },
+        "types": [
+          {
+            "slug": "acrylic-logos",
+            "name": {
+              "en": "Acrylic logos & letters",
+              "ar": "شعارات وحروف أكريليك"
+            },
+            "line": {
+              "en": "Your logo cut in acrylic for walls, desks and counters.",
+              "ar": "شعارك مقصوصاً من الأكريليك للجدران والمكاتب والكاونترات."
+            },
+            "photo": {
+              "src": "/subcategories/acrylic-awards/acrylic-logos.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/black-app-sign-on-white-wall-HVp2MG15y3E"
+            }
+          },
+          {
+            "slug": "acrylic-frames",
+            "name": {
+              "en": "Acrylic photo frames & blocks",
+              "ar": "إطارات وكتل صور أكريليك"
+            },
+            "line": {
+              "en": "Clear frames and photo blocks, printed or engraved.",
+              "ar": "إطارات وكتل صور شفافة، مطبوعة أو محفورة."
+            },
+            "photo": {
+              "src": "/subcategories/acrylic-awards/acrylic-frames.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/a-translucent-empty-frame-on-a-white-surface-8015530/"
+            }
+          },
+          {
+            "slug": "acrylic-boxes",
+            "name": {
+              "en": "Acrylic boxes & cases",
+              "ar": "صناديق وعلب أكريليك"
+            },
+            "line": {
+              "en": "Clear boxes for gifts, collections and displays.",
+              "ar": "صناديق شفافة للهدايا والمقتنيات والعرض."
+            },
+            "photo": {
+              "src": "/subcategories/acrylic-awards/acrylic-boxes.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/ceramic-plaque-with-casa-e-templo-in-an-acrylic-box-SiQh8t-1rZU"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "plaques",
+        "name": {
+          "en": "Plaques",
+          "ar": "الدروع"
+        },
+        "intro": {
+          "en": "Plaques to say thank you for long service, a job well done or a grand opening, engraved with names and dates.",
+          "ar": "دروع لتقول شكراً على سنوات الخدمة أو عمل متقن أو افتتاح كبير، محفورة بالأسماء والتواريخ."
+        },
+        "types": [
+          {
+            "slug": "acrylic-plaques",
+            "name": {
+              "en": "Acrylic plaques",
+              "ar": "دروع أكريليك"
+            },
+            "line": {
+              "en": "Clear or coloured acrylic, on a stand or for the wall.",
+              "ar": "أكريليك شفاف أو ملوّن، على قاعدة أو للجدار."
+            },
+            "photo": {
+              "src": "/subcategories/acrylic-awards/acrylic-plaques.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/row-of-green-awards-with-numbers-five-and-ten-FQ5Vr2vlBjg"
+            }
+          },
+          {
+            "slug": "wood-plaques",
+            "name": {
+              "en": "Wood & metal plaques",
+              "ar": "دروع خشب ومعدن"
+            },
+            "line": {
+              "en": "Wooden boards carrying an engraved metal plate.",
+              "ar": "ألواح خشبية تحمل لوحة معدنية محفورة."
+            },
+            "photo": {
+              "src": "/subcategories/acrylic-awards/wood-plaques.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/a-person-holding-a-plaque-7005062/"
+            }
+          }
+        ],
+        "products": [
+          {
+            "slug": "plaques",
+            "name": {
+              "en": "Wood & Mirror Plaque",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/subcategories/acrylic-awards/plaques.jpg",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "trophies",
+        "name": {
+          "en": "Trophies & medals",
+          "ar": "الكؤوس والميداليات"
+        },
+        "intro": {
+          "en": "Trophies and medals for sports days, staff awards and competitions.",
+          "ar": "كؤوس وميداليات للأيام الرياضية وجوائز الموظفين والمسابقات."
+        },
+        "types": [
+          {
+            "slug": "crystal-trophies",
+            "name": {
+              "en": "Crystal trophies",
+              "ar": "كؤوس كريستال"
+            },
+            "line": {
+              "en": "Engraved crystal and glass awards in a gift box.",
+              "ar": "جوائز كريستال وزجاج محفورة في علبة هدايا."
+            },
+            "photo": {
+              "src": "/subcategories/acrylic-awards/crystal-trophies.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-glass-block-with-the-words-thank-you-on-it-qEwSmpYhYng"
+            }
+          },
+          {
+            "slug": "acrylic-trophies",
+            "name": {
+              "en": "Acrylic trophies",
+              "ar": "كؤوس أكريليك"
+            },
+            "line": {
+              "en": "Cut acrylic shapes with your logo, at a lower cost.",
+              "ar": "أشكال أكريليك مقصوصة بشعارك بتكلفة أقل."
+            },
+            "photo": {
+              "src": "/subcategories/acrylic-awards/acrylic-trophies.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/several-clear-statuettes-stand-in-a-row-shsJnMCkvhY"
+            }
+          },
+          {
+            "slug": "medals",
+            "name": {
+              "en": "Medals",
+              "ar": "الميداليات"
+            },
+            "line": {
+              "en": "Cast or printed medals on ribbons for every finisher.",
+              "ar": "ميداليات مصبوبة أو مطبوعة بأشرطة لكل مشارك."
+            },
+            "photo": {
+              "src": "/subcategories/acrylic-awards/medals.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-row-of-gold-medals-with-a-red-ribbon-u-OIymmnw1s"
+            }
+          }
+        ],
+        "products": [
+          {
+            "slug": "trophies",
+            "name": {
+              "en": "Beech Wood & Marble Award",
+              "ar": ""
+            },
+            "photo": {
+              "src": "/subcategories/acrylic-awards/trophies.jpg",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "display-stands",
+        "name": {
+          "en": "Display stands",
+          "ar": "حوامل العرض"
+        },
+        "intro": {
+          "en": "Clear stands that show off your menus, brochures, signs and products.",
+          "ar": "حوامل شفافة تُبرز قوائمك ومطوياتك ولوحاتك ومنتجاتك."
+        },
+        "types": [
+          {
+            "slug": "brochure-holders",
+            "name": {
+              "en": "Brochure holders",
+              "ar": "حوامل المطويات"
+            },
+            "line": {
+              "en": "Counter and wall holders for leaflets and catalogues.",
+              "ar": "حوامل كاونتر وجدار للنشرات والكتالوجات."
+            },
+            "photo": {
+              "src": "/subcategories/acrylic-awards/brochure-holders.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-magazine-holder-sitting-on-top-of-a-desk-xT5l_hUdWig"
+            }
+          },
+          {
+            "slug": "sign-holders",
+            "name": {
+              "en": "Sign & menu holders",
+              "ar": "حوامل اللوحات والقوائم"
+            },
+            "line": {
+              "en": "T-stands and L-stands for prices, menus and notices.",
+              "ar": "حوامل على شكل T وL للأسعار والقوائم والإعلانات."
+            },
+            "photo": {
+              "src": "/subcategories/acrylic-awards/sign-holders.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/a-table-number-signage-near-a-candle-12628200/"
+            }
+          },
+          {
+            "slug": "product-risers",
+            "name": {
+              "en": "Product risers",
+              "ar": "قواعد رفع المنتجات"
+            },
+            "line": {
+              "en": "Steps and blocks that lift products in a display.",
+              "ar": "درجات وكتل ترفع المنتجات في العرض."
+            },
+            "photo": {
+              "src": "/subcategories/acrylic-awards/product-risers.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/fancy-pieces-of-jewelry-on-display-9432649/"
+            }
+          }
+        ],
+        "products": []
+      }
+    ]
+  }
+]

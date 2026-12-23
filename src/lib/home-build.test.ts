@@ -3,8 +3,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { test } from 'node:test';
-import en from '../i18n/en.json' with { type: 'json' };
-import ar from '../i18n/ar.json' with { type: 'json' };
+import copy from '../../content/home.json' with { type: 'json' };
 
 for (const page of ['out/index.html', 'out/ar/index.html']) {
   test(`${page}: the agency homepage, with true numbers and the real clients`, { skip: !fs.existsSync(page) && 'no build' }, () => {
@@ -19,12 +18,12 @@ for (const page of ['out/index.html', 'out/ar/index.html']) {
   });
 }
 
-for (const [page, copy] of [['out/index.html', en], ['out/ar/index.html', ar]] as const) {
+for (const [page, locale] of [['out/index.html', 'en'], ['out/ar/index.html', 'ar']] as const) {
   test(`${page}: the hero heading reads as one sentence, its two halves apart`, { skip: !fs.existsSync(page) && 'no build' }, () => {
     const html = fs.readFileSync(page, 'utf8');
     const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1] ?? '';
     const text = h1.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-    assert.equal(text, `${copy.home.hero.before} ${copy.home.hero.after}`);
+    assert.equal(text, `${copy.headlineStart[locale]} ${copy.headlineEnd[locale]}`);
   });
 }
 

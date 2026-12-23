@@ -1,11 +1,9 @@
-import type { ServiceSlug } from './jobs';
-
 /* The hero intro film's beats (public/video/intro-*.mp4, cut in DaVinci Resolve, timeline "Hero Intro v5"): the
    second each line of work comes on screen, labelled with that service's name. The film is 25 fps, so every time
    is a cut frame / 25. The last beat ends where the logo card starts; the label is hidden from then on. v5 opens on
    the paper-stock still instead of the stock printer shot and adds the key-image stills for flags, event setup,
    awards and the gift set (intro-edit/tools/make_stills.py). */
-export const introBeats: { at: number; service: ServiceSlug }[] = [
+export const introBeats: { at: number; service: string }[] = [
   { at: 0, service: 'print-stationery' }, // card stock at the press, vinyl roll
   { at: 1.92, service: 'graphics' }, // car wrap, outdoor mural, wall graphics
   { at: 5.72, service: 'signage' }, // 3D letters

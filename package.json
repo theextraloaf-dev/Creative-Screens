@@ -4,10 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build && node scripts/size-report.mjs",
+    "content": "node scripts/pull-content.mjs",
+    "build": "npm run content && next build && node scripts/size-report.mjs",
     "start": "npx serve out",
     "size": "node scripts/size-report.mjs",
-    "test": "node --test src/lib/*.test.ts",
+    "test": "node --test src/lib/*.test.ts content/*.test.ts scripts/*.test.ts",
     "share": "node scripts/build-share.mjs",
     "test:geo": "python -m unittest 3d/map/test_geo.py",
     "diorama:data": "python 3d/map/fetch_data.py",
@@ -26,7 +27,8 @@
     "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "three": "0.187.0"
+    "three": "0.187.0",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@types/node": "26.6.6",

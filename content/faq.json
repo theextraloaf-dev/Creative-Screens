@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "q1",
+    "visible": true,
+    "sample": true,
+    "question": {
+      "en": "How do I get a quote?",
+      "ar": "كيف أحصل على عرض سعر؟"
+    },
+    "answer": {
+      "en": "Fill in the quote form or send us a WhatsApp message with what you need. We'll get back to you within one working day.",
+      "ar": "املأ نموذج عرض السعر أو أرسل لنا رسالة واتساب بما تحتاجه، ونعود إليك خلال يوم عمل واحد."
+    }
+  },
+  {
+    "slug": "q2",
+    "visible": true,
+    "sample": true,
+    "question": {
+      "en": "Can you prepare the artwork too?",
+      "ar": "هل تجهّزون التصميم أيضاً؟"
+    },
+    "answer": {
+      "en": "Yes. Send us your logo and your idea, and we'll prepare the artwork and show you a proof before anything is made.",
+      "ar": "نعم. أرسل لنا شعارك وفكرتك، ونجهّز التصميم ونعرض عليك نسخة للموافقة قبل التنفيذ."
+    }
+  },
+  {
+    "slug": "q3",
+    "visible": true,
+    "sample": true,
+    "question": {
+      "en": "Do you work in Arabic and English?",
+      "ar": "هل تعملون بالعربية والإنجليزية؟"
+    },
+    "answer": {
+      "en": "Yes. Any job can carry both languages, and we check both with you before we print.",
+      "ar": "نعم. يمكن أن يحمل أي عمل اللغتين، ونراجع النصين معك قبل الطباعة."
+    }
+  },
+  {
+    "slug": "q4",
+    "visible": true,
+    "sample": true,
+    "question": {
+      "en": "Do you fit on site?",
+      "ar": "هل تركّبون في الموقع؟"
+    },
+    "answer": {
+      "en": "Yes. Our crews fit signs, graphics and screens anywhere in Oman.",
+      "ar": "نعم. فرقنا تركّب اللوحات والملصقات والشاشات في أي مكان في عُمان."
+    }
+  },
+  {
+    "slug": "q5",
+    "visible": true,
+    "sample": true,
+    "question": {
+      "en": "How long does a job take?",
+      "ar": "كم يستغرق العمل؟"
+    },
+    "answer": {
+      "en": "It depends on the job. Your quote comes with a date you can plan around.",
+      "ar": "يعتمد ذلك على العمل. يصلك عرض السعر مع موعد تخطط على أساسه."
+    }
+  },
+  {
+    "slug": "q6",
+    "visible": true,
+    "sample": true,
+    "question": {
+      "en": "Is there a minimum order?",
+      "ar": "هل هناك حد أدنى للطلب؟"
+    },
+    "answer": {
+      "en": "It depends on the product. Tell us roughly how many you need and we'll suggest what fits your budget.",
+      "ar": "يعتمد على المنتج. أخبرنا بالعدد التقريبي الذي تحتاجه، ونقترح عليك ما يناسب ميزانيتك."
+    }
+  }
+]

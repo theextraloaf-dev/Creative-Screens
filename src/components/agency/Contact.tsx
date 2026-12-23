@@ -1,4 +1,4 @@
-import { site } from '@/config/site';
+import { addressFor, site } from '@/config/site';
 import { messages, whatsappHref, type Locale } from '@/i18n';
 import { waGreeting } from '@/lib/quote-message';
 import { PhoneLinks } from '../PhoneLinks';
@@ -21,7 +21,7 @@ export function Contact({ locale, service, brief }: { locale: Locale; service?: 
             <div><dt>{C.phone}</dt><dd><PhoneLinks /></dd></div>
             <div><dt>{C.whatsapp}</dt><dd><a className="ltr" href={whatsappHref(site.whatsapp, waGreeting(m.wa))} target="_blank" rel="noopener">{site.whatsappDisplay}</a></dd></div>
             <div><dt>{C.email}</dt><dd><a className="ltr" href={`mailto:${site.email}`}>{site.email}</a></dd></div>
-            <div><dt>{C.address}</dt><dd>{site.address}</dd></div>
+            <div><dt>{C.address}</dt><dd>{addressFor(locale)}</dd></div>
           </dl>
         </div>
         <QuoteForm copy={m.quote} services={services} whatsapp={site.whatsapp} email={site.email} preset={service} brief={brief} />

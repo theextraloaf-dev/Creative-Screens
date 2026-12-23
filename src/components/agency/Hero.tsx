@@ -10,6 +10,8 @@ export function Hero({ locale }: { locale: Locale }) {
   const H = messages(locale).home.hero;
   const home = hrefFor('home', locale);
   const services = Object.fromEntries(messages(locale).services.items.map((s) => [s.slug, s.name]));
+  // a beat whose service the client has hidden or removed stays, unnamed, so the one before it ends on time
+  const named = introBeats.filter((b) => services[b.service]);
   return (
     <section className="ag-hero ag-panel" id="start" aria-labelledby="ag-hero-t">
       <span className="ag-pixels ag-pixels--start" aria-hidden="true"><i /><i /><i /><i /><i /></span>
@@ -32,9 +34,9 @@ export function Hero({ locale }: { locale: Locale }) {
           data-src-wide="/video/intro-1080.mp4" data-src-mid="/video/intro-720.mp4" data-logo-at={introLogoAt} />
         {/* the name of the service on screen, switched in step with the film (only while it plays) */}
         <span className="ag-hero__beats">
-          {introBeats.map((b, i) => (
+          {introBeats.map((b) => !services[b.service] ? <span key={b.service} data-beat={b.at} /> : (
             <span key={b.service} className="ag-hero__beat" data-beat={b.at}>
-              <b>{String(i + 1).padStart(2, '0')} / {String(introBeats.length).padStart(2, '0')}</b>
+              <b>{String(named.indexOf(b) + 1).padStart(2, '0')} / {String(named.length).padStart(2, '0')}</b>
               <span>{services[b.service]}</span>
             </span>
           ))}

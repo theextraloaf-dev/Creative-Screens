@@ -11,3 +11,6 @@ next-env.d.ts
 .superpowers/
 3d/*.blend1
 share/
+# fetched from the admin before a build (scripts/pull-content.mjs)
+public/media/
+public/content-version.json

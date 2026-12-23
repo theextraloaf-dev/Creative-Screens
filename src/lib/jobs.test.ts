@@ -2,21 +2,20 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { test } from 'node:test';
-import en from '../i18n/en.json' with { type: 'json' };
 import { jobs } from '../data/jobs.ts';
 import { serviceCover } from '../data/service-media.ts';
+import { allServices } from '../data/services.ts';
 import {
   activeCard, cardPose, erodePath, galleryTravel, jobFromHash, jobHash, liftDelay, listIndex, moreJobs, placeAt, serviceCounts, placeY, slidePose, slideTarget, snapStep, stepTarget, tornPath,
 } from './jobs-gallery.ts';
 
-const SERVICES = en.services.items.map((s) => s.slug);
+const SERVICES = allServices.map((s) => s.slug);
 
-test('9 jobs with unique slugs, valid services, sample flags', () => {
-  assert.equal(jobs.length, 9);
+test('jobs have unique slugs, valid services and photos', () => {
+  assert.ok(jobs.length > 0);
   assert.equal(new Set(jobs.map((j) => j.slug)).size, jobs.length);
   for (const j of jobs) {
     assert.ok(SERVICES.includes(j.service), `${j.slug}: service ${j.service}`);
-    assert.equal(j.sample, true, `${j.slug} is a placeholder until the real jobs arrive`);
     assert.ok(j.photos.length >= 1, `${j.slug} photos`);
     for (const p of j.photos) assert.ok(fs.existsSync(path.join('public', p)), `${j.slug}: ${p} exists`);
     assert.ok(j.en.title && j.ar.title && j.en.title !== j.ar.title, `${j.slug}: titles in both languages`);

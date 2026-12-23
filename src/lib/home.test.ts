@@ -4,6 +4,9 @@ import path from 'node:path';
 import { test } from 'node:test';
 import en from '../i18n/en.json' with { type: 'json' };
 import ar from '../i18n/ar.json' with { type: 'json' };
+import { countTrades, generalQuestions } from '../i18n/defaults.ts';
+import { hl } from './highlight.ts';
+import { scriptJson } from './script-json.ts';
 import { heroTiles } from '../data/hero-tiles.ts';
 import { formatCount, homeStats } from './home.ts';
 
@@ -27,6 +30,23 @@ test('every hero tile picture (and clip) exists, with alt text in both languages
   }
 });
 
+test('the Services page title counts the services truly', () => {
+  const copy = { a: 'Nine trades,', b: ['One workshop, nine trades.'], n: 1 };
+  assert.equal(countTrades(copy, 9, 'en'), copy);
+  assert.deepEqual(countTrades(copy, 10, 'en'), { a: 'Ten trades,', b: ['One workshop, ten trades.'], n: 1 });
+  assert.equal(countTrades('Nine trades,', 40, 'en'), 'Every trade,');
+  assert.equal(countTrades('ورشة واحدة وتسع حِرَف.', 10, 'ar'), 'ورشة واحدة وعشر حِرَف.');
+  assert.equal(countTrades('تسع حِرَف،', 11, 'ar'), 'حِرَف كثيرة،');
+  assert.deepEqual(generalQuestions.en.fields.map((f) => f.key), generalQuestions.ar.fields.map((f) => f.key));
+});
+
+test("the client's text cannot break out into the page's HTML", () => {
+  assert.equal(hl('21 years {Now <b>booking</b>} & more'), '21 years <mark>Now &lt;b&gt;booking&lt;/b&gt;</mark> &amp; more');
+  const json = scriptJson({ t: '</script><script>alert(1)</script>' });
+  assert.ok(!json.includes('<'));
+  assert.deepEqual(JSON.parse(json), { t: '</script><script>alert(1)</script>' });
+});
+
 /** walks two copies of the same copy tree: same keys, same list lengths, every leaf a translated, non-empty string */
 function sameShape(a: unknown, b: unknown, at: string) {
   if (typeof a === 'string') {
@@ -47,7 +67,7 @@ function sameShape(a: unknown, b: unknown, at: string) {
 }
 
 test('the homepage copy has every section, in the same shape in both languages', () => {
-  for (const k of ['topBar', 'hero', 'trusted', 'about', 'stats', 'vm', 'servicesLabel', 'servicesTitle', 'workLabel', 'workTitle',
+  for (const k of ['hero', 'trusted', 'about', 'stats', 'vm', 'servicesLabel', 'servicesTitle', 'workLabel', 'workTitle',
     'coverageLabel', 'processLabel', 'processTitle', 'valuesLabel', 'compare', 'faqLabel', 'contact'] as const) {
     assert.ok(k in en.home, `home.${k}`);
   }

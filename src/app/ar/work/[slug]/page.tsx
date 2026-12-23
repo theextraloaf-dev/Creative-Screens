@@ -10,7 +10,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const job = jobs.find((j) => j.slug === slug);
   if (!job) return {};
-  return { title: `${job.ar.title} | كرييتف سكرينز`, description: job.ar.line, robots: { index: false, follow: true } };   // Sample jobs until the real ones land, like /work/
+  return { title: `${job.ar.title} | كرييتف سكرينز`, description: job.ar.line, ...(job.sample && { robots: { index: false, follow: true } }) };   // placeholders stay out of search
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {

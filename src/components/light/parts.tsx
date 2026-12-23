@@ -6,6 +6,7 @@ import { Fragment, type ReactNode } from 'react';
 import { jobs } from '@/data/jobs';
 import { hrefFor, messages, type Locale } from '@/i18n';
 import { site } from '@/config/site';
+import { scriptJson } from '@/lib/script-json';
 import { AgencyPage } from '../agency/AgencyPage';
 import { BtnChip } from '../agency/BtnChip';
 import { FaqList } from '../agency/FaqList';
@@ -57,7 +58,7 @@ export function JobsDialog({ locale }: { locale: Locale }) {
           <a className="ag-btn ag-btn--dark" href={hrefFor('work', locale)} data-box-link>{m.sub.openJob}</a>
         </div>
       </dialog>
-      <script type="application/json" id="l-jobs-data" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
+      <script type="application/json" id="l-jobs-data" dangerouslySetInnerHTML={{ __html: scriptJson(data) }} />
     </>
   );
 }
@@ -125,7 +126,7 @@ export function Crumbs({ locale, trail }: { locale: Locale; trail: { label: stri
           {it.href && i < items.length - 1 ? <a href={it.href}>{it.label}</a> : <span aria-current="page">{it.label}</span>}
         </Fragment>
       ))}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: scriptJson(ld) }} />
     </nav>
   );
 }

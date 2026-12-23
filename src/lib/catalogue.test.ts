@@ -2,8 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { test } from 'node:test';
-import en from '../i18n/en.json' with { type: 'json' };
-import ar from '../i18n/ar.json' with { type: 'json' };
+import { serviceItems } from '../data/services.ts';
 import { subCategories } from '../data/sub-categories.ts';
 import { subCategoryProducts } from '../data/sub-category-products.ts';
 import { ranges } from '../data/ranges.ts';
@@ -11,8 +10,8 @@ import { rangePhotos } from '../data/range-photos.ts';
 
 test('every range has its label in both languages, and every catalogue photo exists', () => {
   for (const [cat, subs] of Object.entries(subCategories)) {
-    const e = en.services.items.find((s) => s.slug === cat);
-    const a = ar.services.items.find((s) => s.slug === cat);
+    const e = serviceItems('en').find((s) => s.slug === cat);
+    const a = serviceItems('ar').find((s) => s.slug === cat);
     assert.equal(e?.makes.length, subs.length, `${cat}: English range names`);
     assert.equal(a?.makes.length, subs.length, `${cat}: Arabic range names`);
     for (const sub of subs) {
@@ -41,12 +40,12 @@ test('type slugs are unique within a service (they name its photos)', () => {
   }
 });
 
-test('every type photo exists, belongs to a type and says where it came from', () => {
+test('every type photo exists, belongs to a type, and says where it came from if it is a stock photo', () => {
   const typeKeys = new Set(Object.entries(ranges).flatMap(([k, v]) => v.types.map((ty) => `${k.split('/')[0]}/${ty.slug}`)));
   for (const [key, ph] of Object.entries(rangePhotos)) {
     assert.ok(typeKeys.has(key), `${key} is a type`);
     assert.ok(fs.existsSync(path.join('public', ph.src)), `${key}: ${ph.src} exists`);
-    assert.ok(['Unsplash', 'Pexels', 'Pixabay'].includes(ph.site) && /^https:\/\/(unsplash\.com|www\.pexels\.com|pixabay\.com)\//.test(ph.source), `${key}: free stock source`);
+    if (ph.source) assert.ok(['Unsplash', 'Pexels', 'Pixabay'].includes(ph.site ?? '') && /^https:\/\/(unsplash\.com|www\.pexels\.com|pixabay\.com)\//.test(ph.source), `${key}: free stock source`);
   }
 });
 

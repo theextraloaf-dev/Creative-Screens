@@ -33,10 +33,12 @@ npm run build      # static export to out/, then the size report
   - `lightbox.js`, `menu.js`, `dialogs.js`: the dialogs, which also run with reduced motion.
   - Pinned sections are created in page order with `refreshPriority`.
 - **Subpages** (after biegajaca-sztuka.pl's): each opens with `PageHead` (breadcrumb with structured data, giant title, a count on a listing, lead, one action, a fanned stack of pictures). Services: staggered cards, `Steps`, `Faq` (Sample answers until the client confirms them). A service page: its products, its jobs, the steps and questions, the quote form preset to that service, previous/next service. Work: filters with counts and a grid of `JobCard`s (ink strokes and Quick view under the pointer). Each job has its own page, `/work/<slug>/` (pictures stay in view beside the facts, quote form preset with the job, More jobs); noindex while the jobs are samples.
-- `src/data/jobs.ts`: the finished jobs for the gallery. These are Sample placeholders built from the original site's images until the real jobs arrive.
+- `content/`: everything the client can edit (services, jobs, clients, questions, home, settings) and the rules it must meet. `src/data/*.ts` and `src/i18n/compose.ts` turn it into the shapes the components read. Before a build, `scripts/pull-content.mjs` replaces it with the published version when `CONTENT_URL` is set.
+- `admin/`: the client admin, a Cloudflare Worker with its own package (`admin/README.md`).
+- The jobs in `content/work.json` are Sample placeholders built from the original site's images until the real jobs arrive.
 - `src/lib/jobs-gallery.ts`: the pure maths behind the gallery and edges (card and slide poses, slide target and snap, the reader's place through a resize, the eroded-edge shapes), tested in `src/lib/jobs.test.ts`.
 - `public/video/hero-light-*`: the homepage drone film (corniche), cropped and encoded from the client's file.
-- `src/i18n`: dictionaries and route table. `src/config/site.ts`: placeholder contact details.
+- `src/i18n`: the interface's own words and the route table. Contact details are in `content/settings.json`.
 - `3d/`: Blender sources from the earlier 3D versions.
 - `archive/`: retired versions, kept rather than deleted:
   - `2026-11-20-diorama-v3-map-journey/` (the 3D map journey, with a frozen built site);
@@ -48,6 +50,6 @@ npm run build      # static export to out/, then the size report
 - Reduced motion or no JS: the `motion` class is never set, so content shows in its final form.
 
 ## Next
-- The client's real finished jobs (photos, client, place, service, year) go into `src/data/jobs.ts`.
+- The client's real finished jobs (photos, client, place, service, year) are added in the admin.
 - Confirm the placeholder facts: the route claim "fit on site from Sohar to Salalah", and the placeholder copy in the jobs.
-- Then the Sanity admin and the Cloudflare Pages deploy.
+- Set up the admin on Cloudflare (`admin/README.md`) and the Cloudflare Pages deploy.

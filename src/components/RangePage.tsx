@@ -68,7 +68,7 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
                     </li>
                   ))}
                 </ol>
-                {types.some((ty) => ty.photo) && (
+                {types.some((ty) => ty.photo?.source) && (
                   <p className="ltypes__note">{S.stockNote} <a href={hrefFor('work', locale)}>{S.stockLink}</a></p>
                 )}
               </section>

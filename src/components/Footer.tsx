@@ -1,5 +1,5 @@
 import { hrefFor, messages, otherLocale, whatsappHref, type Locale, type RouteKey } from '@/i18n';
-import { isStaging, site } from '@/config/site';
+import { addressFor, isStaging, site } from '@/config/site';
 import { waGreeting } from '@/lib/quote-message';
 import { PhoneLinks } from './PhoneLinks';
 import './Footer.css';
@@ -28,7 +28,7 @@ export function Footer({ locale, routeKey, alt, waPage }: Props) {
         <div className="ftr__grid">
           <div className="ftr__intro">
             <span className="ftr__logo" role="img" aria-label={site.name}></span>
-            <p className="ftr__city">{site.address || m.footer.city}</p>
+            <p className="ftr__city">{addressFor(locale) || m.footer.city}</p>
             {socials.length > 0 && (
               <ul className="ftr__socials">
                 {socials.map(([key, href]) => (

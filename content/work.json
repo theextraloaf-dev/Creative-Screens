@@ -1,0 +1,250 @@
+[
+  {
+    "slug": "launch-banners",
+    "visible": true,
+    "service": "graphics",
+    "year": 2025,
+    "sample": true,
+    "look": "photo",
+    "photos": [
+      "/services/printer-banner.webp",
+      "/video/hero-poster.webp"
+    ],
+    "title": {
+      "en": "Banners for a retail launch",
+      "ar": "لافتات لافتتاح متجر"
+    },
+    "client": {
+      "en": "A retail chain",
+      "ar": "سلسلة متاجر"
+    },
+    "place": {
+      "en": "Muscat",
+      "ar": "مسقط"
+    },
+    "line": {
+      "en": "Printed on our large-format press, finished and hung in a day.",
+      "ar": "طُبعت على طابعتنا الكبيرة، وجُهّزت وعُلّقت في يوم واحد."
+    }
+  },
+  {
+    "slug": "reception-letters",
+    "visible": true,
+    "service": "signage",
+    "year": 2025,
+    "sample": true,
+    "look": "photo",
+    "photos": [
+      "/services/cover-signage.webp"
+    ],
+    "title": {
+      "en": "3D letters for a reception wall",
+      "ar": "حروف بارزة لجدار الاستقبال"
+    },
+    "client": {
+      "en": "A government office",
+      "ar": "جهة حكومية"
+    },
+    "place": {
+      "en": "Muscat",
+      "ar": "مسقط"
+    },
+    "line": {
+      "en": "Cut, painted and fixed on site in a day.",
+      "ar": "قُصّت ودُهنت وثُبّتت في الموقع خلال يوم."
+    }
+  },
+  {
+    "slug": "fleet-wrap",
+    "visible": true,
+    "service": "graphics",
+    "year": 2024,
+    "sample": true,
+    "look": "photo",
+    "photos": [
+      "/services/cover-graphics.webp"
+    ],
+    "title": {
+      "en": "A pick-up fleet in full wrap",
+      "ar": "تغليف كامل لأسطول مركبات"
+    },
+    "client": {
+      "en": "A contracting company",
+      "ar": "شركة مقاولات"
+    },
+    "place": {
+      "en": "Muscat",
+      "ar": "مسقط"
+    },
+    "line": {
+      "en": "Twelve vehicles, one look.",
+      "ar": "اثنتا عشرة مركبة بهوية واحدة."
+    }
+  },
+  {
+    "slug": "staff-caps",
+    "visible": true,
+    "service": "gifts-apparel",
+    "year": 2025,
+    "sample": true,
+    "look": "object",
+    "photos": [
+      "/subcategories/gifts-apparel/cap-trucker-navy.jpg",
+      "/gifts/cap.webp"
+    ],
+    "title": {
+      "en": "Branded caps for a staff day",
+      "ar": "قبعات مطبوعة ليوم الموظفين"
+    },
+    "client": {
+      "en": "A logistics firm",
+      "ar": "شركة لوجستية"
+    },
+    "place": {
+      "en": "Sohar",
+      "ar": "صحار"
+    },
+    "line": {
+      "en": "Embroidered fronts, three hundred caps.",
+      "ar": "تطريز أمامي لثلاثمئة قبعة."
+    }
+  },
+  {
+    "slug": "led-wall",
+    "visible": true,
+    "service": "led-screens",
+    "year": 2025,
+    "sample": true,
+    "look": "photo",
+    "photos": [
+      "/services/led-building.webp"
+    ],
+    "title": {
+      "en": "An outdoor screen on a retail tower",
+      "ar": "شاشة خارجية على برج تجاري"
+    },
+    "client": {
+      "en": "A retail tower",
+      "ar": "برج تجاري"
+    },
+    "place": {
+      "en": "Al Khuwair",
+      "ar": "الخوير"
+    },
+    "line": {
+      "en": "Bright enough for the midday sun.",
+      "ar": "سطوع يكفي لشمس الظهيرة."
+    }
+  },
+  {
+    "slug": "eid-gift-sets",
+    "visible": true,
+    "service": "gifts-apparel",
+    "year": 2024,
+    "sample": true,
+    "look": "object",
+    "photos": [
+      "/gifts/dallah-set.webp",
+      "/gifts/tumbler-duo.webp"
+    ],
+    "title": {
+      "en": "Eid gift sets for clients",
+      "ar": "هدايا العيد للعملاء"
+    },
+    "client": {
+      "en": "A law firm",
+      "ar": "مكتب محاماة"
+    },
+    "place": {
+      "en": "Madinat Sultan Qaboos",
+      "ar": "مدينة السلطان قابوس"
+    },
+    "line": {
+      "en": "Dallah sets and tumblers, boxed and branded.",
+      "ar": "دلال وأكواب في علب تحمل الشعار."
+    }
+  },
+  {
+    "slug": "conference-kit",
+    "visible": true,
+    "service": "gifts-apparel",
+    "year": 2024,
+    "sample": true,
+    "look": "object",
+    "photos": [
+      "/gifts/backpack.webp",
+      "/subcategories/gifts-apparel/tote-bag.jpg",
+      "/subcategories/gifts-apparel/notebook-cork.jpg"
+    ],
+    "title": {
+      "en": "Delegate kits for a conference",
+      "ar": "حقائب المشاركين في مؤتمر"
+    },
+    "client": {
+      "en": "An energy conference",
+      "ar": "مؤتمر للطاقة"
+    },
+    "place": {
+      "en": "Muscat",
+      "ar": "مسقط"
+    },
+    "line": {
+      "en": "Backpacks, totes and notebooks for six hundred delegates.",
+      "ar": "حقائب ظهر وحقائب قماشية ودفاتر لستمئة مشارك."
+    }
+  },
+  {
+    "slug": "sports-trophies",
+    "visible": true,
+    "service": "acrylic-awards",
+    "year": 2025,
+    "sample": true,
+    "look": "object",
+    "photos": [
+      "/subcategories/acrylic-awards/trophy-crop.webp"
+    ],
+    "title": {
+      "en": "Trophies for a sports day",
+      "ar": "كؤوس ليوم رياضي"
+    },
+    "client": {
+      "en": "A school",
+      "ar": "مدرسة"
+    },
+    "place": {
+      "en": "Seeb",
+      "ar": "السيب"
+    },
+    "line": {
+      "en": "Wood and marble, engraved for every winner.",
+      "ar": "خشب ورخام، محفورة باسم كل فائز."
+    }
+  },
+  {
+    "slug": "service-plaques",
+    "visible": true,
+    "service": "acrylic-awards",
+    "year": 2024,
+    "sample": true,
+    "look": "object",
+    "photos": [
+      "/subcategories/acrylic-awards/plaques-crop.webp"
+    ],
+    "title": {
+      "en": "Long-service plaques",
+      "ar": "دروع لسنوات الخدمة"
+    },
+    "client": {
+      "en": "A bank",
+      "ar": "بنك"
+    },
+    "place": {
+      "en": "Ruwi",
+      "ar": "روي"
+    },
+    "line": {
+      "en": "Acrylic and wood, one for every ten years.",
+      "ar": "أكريليك وخشب، درع لكل عشر سنوات."
+    }
+  }
+]
