@@ -1,0 +1,81 @@
+/* Column counts of the card grids, and the panel that closes a last row. Loaded after pages.css.
+   GridFill (src/components/light/GridFill.tsx) gives each .gfill its width for 2 to 5 columns (--s2 to --s5) and an
+   is-full-N class where N columns leave nothing to fill. One column never leaves a gap. */
+.gfill { display: none; }
+.gfill__in {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 100%;
+  min-height: 15rem;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--ink);
+}
+.gfill__in > img { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; }
+/* the shade belongs to the words: dark enough for white text on any photo, however many lines they take */
+.gfill__text {
+  display: grid;
+  justify-items: start;
+  gap: 0.4rem;
+  width: 100%;
+  padding: 4rem clamp(1rem, 2vw, 1.5rem) clamp(1rem, 2vw, 1.5rem);
+  background: linear-gradient(to top, rgb(11 15 23 / 0.9), rgb(11 15 23 / 0.68) calc(100% - 4rem), rgb(11 15 23 / 0));
+}
+.gfill :focus-visible { outline-color: var(--lime); }
+.gfill__tag { position: absolute; inset-block-start: 0.75rem; inset-inline-start: 0.75rem; background: var(--panel); }
+.gfill__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.3rem, 1.8vw, 1.7rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: #fff;
+}
+html[lang='ar'] .gfill__title { line-height: 1.35; letter-spacing: 0; }
+.gfill__line { margin: 0; color: #fff; font-size: 0.95rem; }
+.gfill .lproduct__quote { background: var(--panel); }
+.gfill .lproduct__quote:is(:hover, :focus-visible) { background: var(--lime); border-color: var(--lime); color: var(--ink); }
+:is(.lsvcs, .ltypes, .lproducts) > .gfill { padding: clamp(1rem, 2vw, 1.4rem); background: var(--panel); }
+
+/* service ranges and product types: 2, 3, then 4 columns; pieces and jobs: 2, 3, 4, then 5 */
+@media (min-width: 480px) {
+  :is(.lproducts, .lworks__grid) { grid-template-columns: repeat(2, 1fr); }
+  :is(.lproducts, .lworks__grid) > .gfill { display: block; grid-column: span var(--s2); }
+  :is(.lproducts, .lworks__grid) > .gfill.is-full-2 { display: none; }
+}
+@media (min-width: 640px) {
+  :is(.lsvcs--ranges, .ltypes) { grid-template-columns: repeat(2, 1fr); }
+  :is(.lsvcs--ranges, .ltypes) > .gfill { display: block; grid-column: span var(--s2); }
+  :is(.lsvcs--ranges, .ltypes) > .gfill.is-full-2 { display: none; }
+}
+@media (min-width: 760px) {
+  :is(.lproducts, .lworks__grid) { grid-template-columns: repeat(3, 1fr); }
+  :is(.lproducts, .lworks__grid) > .gfill { display: block; grid-column: span var(--s3); }
+  :is(.lproducts, .lworks__grid) > .gfill.is-full-2 { display: block; }
+  :is(.lproducts, .lworks__grid) > .gfill.is-full-3 { display: none; }
+}
+@media (min-width: 1000px) {
+  :is(.lsvcs--ranges, .ltypes) { grid-template-columns: repeat(3, 1fr); }
+  :is(.lsvcs--ranges, .ltypes) > .gfill { display: block; grid-column: span var(--s3); }
+  :is(.lsvcs--ranges, .ltypes) > .gfill.is-full-2 { display: block; }
+  :is(.lsvcs--ranges, .ltypes) > .gfill.is-full-3 { display: none; }
+  :is(.lproducts, .lworks__grid) { grid-template-columns: repeat(4, 1fr); }
+  :is(.lproducts, .lworks__grid) > .gfill { display: block; grid-column: span var(--s4); }
+  :is(.lproducts, .lworks__grid) > .gfill.is-full-3 { display: block; }
+  :is(.lproducts, .lworks__grid) > .gfill.is-full-4 { display: none; }
+}
+@media (min-width: 1500px) {
+  :is(.lsvcs--ranges, .ltypes) { grid-template-columns: repeat(4, 1fr); }
+  :is(.lsvcs--ranges, .ltypes) > .gfill { grid-column: span var(--s4); }
+  :is(.lsvcs--ranges, .ltypes) > .gfill.is-full-3 { display: block; }
+  :is(.lsvcs--ranges, .ltypes) > .gfill.is-full-4 { display: none; }
+  :is(.lproducts, .lworks__grid) { grid-template-columns: repeat(5, 1fr); }
+  :is(.lproducts, .lworks__grid) > .gfill { grid-column: span var(--s5); }
+  :is(.lproducts, .lworks__grid) > .gfill.is-full-4 { display: block; }
+  :is(.lproducts, .lworks__grid) > .gfill.is-full-5 { display: none; }
+}

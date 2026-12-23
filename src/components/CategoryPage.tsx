@@ -13,8 +13,11 @@ import { subCategoryProducts } from '@/data/sub-category-products';
 import { ranges as rangeInfo } from '@/data/ranges';
 import { rangePhotos } from '@/data/range-photos';
 import { serviceCover } from '@/data/service-media';
+import { fillPhoto } from '@/data/fill-photos';
 import { pickTiles, rangeTiles, serviceTiles } from '@/lib/head-tiles';
 import { Faq, Ground, JobsDialog, Kicker, LightPage, PageHead, Steps, type FanItem } from './light/parts';
+import { GridFill, fillLabels } from './light/GridFill';
+import { QuoteLink } from './light/QuoteLink';
 import { JobCard, cardLabels } from './light/JobCard';
 import { QuoteSection } from './QuoteSection';
 import { Shell } from './Shell';
@@ -54,6 +57,12 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
   const inCards = new Set(ranges.map((rg) => rg.art?.src));
   const more = subs.flatMap((sb) => rangeTiles(category, sb));
   const tiles = pickTiles(serviceTiles(category, S.render).filter((it, k) => k === 0 || !inCards.has(it.src)), more.filter((it) => !inCards.has(it.src)), more);
+  const fill = (count: number) => (
+    <GridFill count={count} photo={fillPhoto(category)} labels={fillLabels(m)}>
+      <QuoteLink service={category} brief={S.rangeBrief.replace('{name}', cat.name)}>{S.quoteShort} <span className="arrow" aria-hidden="true">→</span></QuoteLink>
+    </GridFill>
+  );
+
   return (
     <Shell locale={locale} routeKey="services" alt={`${hrefFor('services', otherLocale(locale))}${category}/`} waPage={{ service: cat.name }}>
       <LightPage locale={locale}>
@@ -78,6 +87,7 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
                 </a>
               </li>
             ))}
+            {fill(ranges.length)}
           </ol>
         </Ground>
 
@@ -85,7 +95,7 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
           <Ground on="cream" label="cat-jobs-t" className="lsub-jobs">
             <Kicker script={L.jobsScript} bold={L.jobsKicker} />
             <h2 id="cat-jobs-t" className="lsection-title">{S.jobsTitle}</h2>
-            <ul className="lworks__grid">{ownJobs.map((j) => <JobCard key={j.slug} job={j} locale={locale} labels={cardLabels(m)} />)}</ul>
+            <ul className="lworks__grid">{ownJobs.map((j) => <JobCard key={j.slug} job={j} locale={locale} labels={cardLabels(m)} />)}{fill(ownJobs.length)}</ul>
           </Ground>
         )}
         <Steps locale={locale} />

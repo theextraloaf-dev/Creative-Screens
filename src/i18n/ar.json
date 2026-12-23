@@ -1278,6 +1278,8 @@
     "openJob": "افتح صفحة العمل",
     "rangeBrief": "أهتم بـ: {name}",
     "workHead": { "titleBold": "أعمالنا،", "titleMuted": "صُنعت في مسقط." },
+    "fillTitle": "تحتاج شيئًا مختلفًا؟",
+    "fillLine": "أخبرنا بما تفكر فيه وسنرسل لك عرض سعر.",
     "illustration": "صورة توضيحية",
     "inMuscat": "في مسقط.",
     "yourWay": "على طريقتك.",

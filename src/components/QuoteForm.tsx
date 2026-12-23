@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useId, useRef, useState } from 'react';
+import { acrossRows } from '@/lib/even-grid';
 import { answerRows, sizeKeys, type FieldDef } from '@/lib/quote-fields';
 import { buildQuoteMessage, isEmailValid, isQuoteReady, mailtoHref } from '@/lib/quote-message';
 import type { Messages } from '@/i18n';
@@ -160,10 +161,11 @@ export function QuoteForm({ copy, services, whatsapp, email, preset = '', brief:
     }
   };
 
-  /* chips and sizes take a full row; the short fields sit two to a row */
+  /* chips and sizes take a full row; the short fields sit two to a row (a lone one runs across) */
   const wide = (fd: FieldDef) => fd.kind === 'chips' || fd.kind === 'size';
   const brief = projectFields.find((fd) => fd.key === 'artwork');
   const middle = projectFields.filter((fd) => fd.key !== 'artwork');
+  const across = acrossRows(middle.map(wide));
 
   return (
     <form className="qf" noValidate onSubmit={(e) => { e.preventDefault(); send('whatsapp'); }} aria-describedby={showError ? id('error') : undefined}>
@@ -213,7 +215,7 @@ export function QuoteForm({ copy, services, whatsapp, email, preset = '', brief:
           <>
             <p className="qf__hint" key={service}>{tailored.hint}</p>
             <div className="qf__grid" key={`${service}-fields`}>
-              {middle.map((fd) => <div key={fd.key} className={wide(fd) ? 'qf__cell qf__cell--wide' : 'qf__cell'}>{field(fd)}</div>)}
+              {middle.map((fd, i) => <div key={fd.key} className={across[i] ? 'qf__cell qf__cell--wide' : 'qf__cell'}>{field(fd)}</div>)}
             </div>
           </>
         ) : (

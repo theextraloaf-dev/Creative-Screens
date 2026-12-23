@@ -9,8 +9,10 @@ import { ranges } from '@/data/ranges';
 import { rangePhotos } from '@/data/range-photos';
 import { subCategories } from '@/data/sub-categories';
 import { subCategoryProducts } from '@/data/sub-category-products';
+import { fillPhoto } from '@/data/fill-photos';
 import { rangeHead } from '@/lib/head-tiles';
 import { Ground, LightPage, PageHead } from './light/parts';
+import { GridFill, fillLabels } from './light/GridFill';
 import { QuoteLink } from './light/QuoteLink';
 import { QuoteSection } from './QuoteSection';
 import { Shell } from './Shell';
@@ -33,6 +35,12 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
   const pieces = (subCategoryProducts[`${category}/${range}`] ?? []).map((pr) => ({ ...pr, label: locale === 'ar' && pr.nameAr ? pr.nameAr : pr.name }));
   const brief = (what: string) => S.rangeBrief.replace('{name}', what);
   const quote = S.quoteShort;
+
+  const fill = (count: number) => (
+    <GridFill count={count} photo={fillPhoto(category)} labels={fillLabels(m)}>
+      <QuoteLink service={category} brief={brief(`${cat.name}: ${name}`)}>{quote} <span className="arrow" aria-hidden="true">→</span></QuoteLink>
+    </GridFill>
+  );
 
   const prev = subs[(at - 1 + subs.length) % subs.length];
   const next = subs[(at + 1) % subs.length];
@@ -65,6 +73,7 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
                       </QuoteLink>
                     </li>
                   ))}
+                  {fill(types.length)}
                 </ol>
                 {types.some((ty) => ty.photo?.source) && (
                   <p className="ltypes__note">{S.stockNote} <a href={hrefFor('work', locale)}>{S.stockLink}</a></p>
@@ -85,6 +94,7 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
                       </QuoteLink>
                     </li>
                   ))}
+                  {fill(pieces.length)}
                 </ul>
               </section>
             )}

@@ -319,3 +319,19 @@ the key images as short push-in shots (intro-edit/tools/make_stills.py, original
 | event setup: backdrop and stage | [Pexels](https://www.pexels.com/photo/elegant-50th-birthday-celebration-decor-setup-34278805/) |
 | awards: long-service plaques | [Unsplash](https://unsplash.com/photos/row-of-green-awards-with-numbers-five-and-ten-FQ5Vr2vlBjg) |
 | gifts: flat-lay | composed from our own catalogue pieces (public/gifts); taken out again on 2026-12-15, the gifts beat is the team in branded shirts |
+
+## Panels that close a grid's last row (2026-12-23)
+
+Free Pexels photos, cropped to 1400 x 940, tagged "For illustration" on the page (src/data/fill-photos.ts).
+
+| service | file | source |
+|---|---|---|
+| gifts-apparel | /fill/gifts-apparel.webp | [Pexels](https://www.pexels.com/photo/white-gift-box-envelope-and-a-greeting-card-lying-on-a-table-19791005/): gift box and blank card |
+| graphics | /fill/graphics.webp | [Pexels](https://www.pexels.com/photo/a-person-wrapping-a-hood-10126663/): hands fitting film to a bonnet, no face |
+| print-stationery | /fill/print-stationery.webp | [Pexels](https://www.pexels.com/photo/display-of-color-samples-card-10275088/): fan of colour swatches; also used on Our Work for all jobs |
+| signage | /fill/signage.webp | [Pexels](https://www.pexels.com/photo/an-illuminated-text-signage-7317298/): neon sign reading "Lucky" |
+| flags-banners | /fill/flags-banners.webp | [Pexels](https://www.pexels.com/photo/blue-flags-on-poles-19468696/): two plain blue flags |
+| exhibitions-events | /fill/exhibitions-events.webp | [Pexels](https://www.pexels.com/photo/modern-industrial-interior-of-exhibition-hall-5505930/): empty hall |
+| event-setup | /fill/event-setup.webp | [Pexels](https://www.pexels.com/photo/two-empty-chairs-on-stage-under-spotlights-39027935/): lit empty stage |
+| led-screens | /fill/led-screens.webp | [Pexels](https://www.pexels.com/photo/close-up-shot-of-neon-lights-8344064/): blue LED strips |
+| acrylic-awards | /fill/acrylic-awards.webp | [Pexels](https://www.pexels.com/photo/golden-trophy-collection-displayed-in-a-row-29707905/): rows of trophies |

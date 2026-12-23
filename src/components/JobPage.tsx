@@ -5,9 +5,11 @@
 import { notFound } from 'next/navigation';
 import { jobs } from '@/data/jobs';
 import { hrefFor, messages, otherLocale, type Locale } from '@/i18n';
+import { fillPhoto } from '@/data/fill-photos';
 import { TILES, jobHead } from '@/lib/head-tiles';
 import { moreJobs } from '@/lib/jobs-gallery';
 import { Fan, Ground, JobsDialog, Kicker, LightPage, PageHead } from './light/parts';
+import { GridFill, fillLabels } from './light/GridFill';
 import { JobCard, cardLabels } from './light/JobCard';
 import { QuoteSection } from './QuoteSection';
 import { Shell } from './Shell';
@@ -28,6 +30,8 @@ export function JobPage({ locale, slug }: { locale: Locale; slug: string }) {
     { dt: S.labels.year, dd: <span className="ltr">{job.year}</span> },
   ];
 
+  const more = moreJobs(jobs, job.slug, 4);
+
   return (
     <Shell locale={locale} routeKey="work" alt={`${hrefFor('work', otherLocale(locale))}${job.slug}/`} waPage={{ service: svc?.name, job: c.title }}>
       <LightPage locale={locale}>
@@ -45,7 +49,12 @@ export function JobPage({ locale, slug }: { locale: Locale; slug: string }) {
         <Ground on="ochre" label="more-t" className="lsub-jobs lmore">
           <Kicker script={L.jobsScript} bold={L.jobsKicker} />
           <h2 id="more-t" className="lsection-title">{S.moreJobs}</h2>
-          <ul className="lworks__grid">{moreJobs(jobs, job.slug, 4).map((j) => <JobCard key={j.slug} job={j} locale={locale} labels={cardLabels(m)} />)}</ul>
+          <ul className="lworks__grid">
+            {more.map((j) => <JobCard key={j.slug} job={j} locale={locale} labels={cardLabels(m)} />)}
+            <GridFill count={more.length} photo={fillPhoto(job.service)} labels={fillLabels(m)}>
+              <a className="lproduct__quote" href="#quote">{S.quoteShort} <span className="arrow" aria-hidden="true">→</span></a>
+            </GridFill>
+          </ul>
         </Ground>
         <QuoteSection locale={locale} service={job.service} brief={S.askBrief.replace('{title}', c.title)} />
       </LightPage>

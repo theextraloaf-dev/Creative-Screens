@@ -1278,6 +1278,8 @@
     "openJob": "Open the job page",
     "rangeBrief": "I'm interested in: {name}",
     "workHead": { "titleBold": "Our work,", "titleMuted": "made in Muscat." },
+    "fillTitle": "Need something different?",
+    "fillLine": "Tell us what you have in mind and we'll send you a quote.",
     "illustration": "For illustration",
     "inMuscat": "in Muscat.",
     "yourWay": "your way.",
