@@ -521,6 +521,9 @@ html[dir='rtl'] .ag-value::before { transform-origin: right; }
 @media (min-width: 1100px) {
   .ag-svc { grid-template-columns: repeat(3, 1fr); }
   .ag-svc__item:last-child:nth-child(odd) { grid-column: auto; }
+  /* the last row is always full, however many services there are */
+  .ag-svc__item:last-child:nth-child(3n + 1) { grid-column: 1 / -1; }
+  .ag-svc__item:last-child:nth-child(3n + 2) { grid-column: span 2; }
 }
 .ag-svc__item { background: var(--panel); }
 .ag-svc__link {
@@ -591,7 +594,7 @@ html[dir='rtl'] .ag-value::before { transform-origin: right; }
   .ag-svc:has(> .ag-svc__item:nth-child(even) > .ag-svc__link:is(:hover, :focus-visible)) { grid-template-columns: 1fr 1.55fr; }
 }
 @media (hover: hover) and (pointer: fine) and (min-width: 1100px) {
-  .ag-svc:has(> .ag-svc__item:nth-child(3n+1) > .ag-svc__link:is(:hover, :focus-visible)) { grid-template-columns: 1.7fr 1fr 1fr; }
+  .ag-svc:has(> .ag-svc__item:nth-child(3n+1):not(:last-child) > .ag-svc__link:is(:hover, :focus-visible)) { grid-template-columns: 1.7fr 1fr 1fr; }
   .ag-svc:has(> .ag-svc__item:nth-child(3n+2) > .ag-svc__link:is(:hover, :focus-visible)) { grid-template-columns: 1fr 1.7fr 1fr; }
   .ag-svc:has(> .ag-svc__item:nth-child(3n) > .ag-svc__link:is(:hover, :focus-visible)) { grid-template-columns: 1fr 1fr 1.7fr; }
 }

@@ -1,4 +1,4 @@
-/* "Services": the page head (breadcrumb, big title, lead, the quote button and a row of our own pictures), the nine
+/* "Services": the page head (breadcrumb, big title, lead, the quote button and a row of our own pictures), the
    trades as the homepage's numbered cards (each leads to its page), the clients we have worked for, how an order works, the common questions, and the
    closing panel. Design: docs/superpowers/specs/2026-12-06-agency-grid-restyle-design.md */
 import { hrefFor, messages, type Locale } from '@/i18n';

@@ -17,132 +17,6 @@
     "gallery": [],
     "ranges": [
       {
-        "slug": "custom-gifts",
-        "name": {
-          "en": "Customised gifts",
-          "ar": "هدايا مصممة حسب الطلب"
-        },
-        "intro": {
-          "en": "Badges, medallions, keychains and magnets made from scratch around your logo or idea, in the shape, metal and finish you choose.",
-          "ar": "شارات وميداليات وسلاسل مفاتيح ومغناطيسات تُصنع من الصفر حول شعارك أو فكرتك، بالشكل والمعدن والتشطيب الذي تختاره."
-        },
-        "gallery": [
-          {
-            "src": "/subcategories/gifts-apparel/custom-keychains-set.webp"
-          },
-          {
-            "src": "/subcategories/gifts-apparel/medallions.webp"
-          },
-          {
-            "src": "/subcategories/gifts-apparel/metal-badges.webp"
-          },
-          {
-            "src": "/subcategories/gifts-apparel/figure-keychains.webp"
-          }
-        ],
-        "types": [
-          {
-            "slug": "metal-badges",
-            "name": {
-              "en": "Metal badges & pins",
-              "ar": "شارات ودبابيس معدنية"
-            },
-            "line": {
-              "en": "Your logo as a raised metal badge, in gold or another finish.",
-              "ar": "شعارك على شارة معدنية بارزة، بلون ذهبي أو بتشطيب آخر."
-            },
-            "photo": {
-              "src": "/subcategories/gifts-apparel/metal-badges.webp"
-            }
-          },
-          {
-            "slug": "medallions",
-            "name": {
-              "en": "Medallions in gift boxes",
-              "ar": "ميداليات في علب هدايا"
-            },
-            "line": {
-              "en": "Medallions with a raised design, in a velvet-style box with your logo inside the lid.",
-              "ar": "ميداليات بنقش بارز في علبة مخملية الملمس، وشعارك داخل الغطاء."
-            },
-            "photo": {
-              "src": "/subcategories/gifts-apparel/medallions.webp"
-            }
-          },
-          {
-            "slug": "metal-keychains",
-            "name": {
-              "en": "Metal keychains",
-              "ar": "سلاسل مفاتيح معدنية"
-            },
-            "line": {
-              "en": "Cut to any shape and filled with your brand colours.",
-              "ar": "تُقص بأي شكل وتُلوّن بألوان علامتك."
-            },
-            "photo": {
-              "src": "/subcategories/gifts-apparel/metal-keychains.webp"
-            }
-          },
-          {
-            "slug": "soft-keychains",
-            "name": {
-              "en": "Soft-touch keychains",
-              "ar": "سلاسل مفاتيح مرنة"
-            },
-            "line": {
-              "en": "Moulded in 3D, with your message on the side.",
-              "ar": "مجسمات ناعمة ثلاثية الأبعاد تحمل رسالتك."
-            },
-            "photo": {
-              "src": "/subcategories/gifts-apparel/soft-keychains.webp"
-            }
-          },
-          {
-            "slug": "figure-keychains",
-            "name": {
-              "en": "Character keychains",
-              "ar": "سلاسل مفاتيح بشخصيات"
-            },
-            "line": {
-              "en": "Small figures dressed for your team, trade or mascot.",
-              "ar": "مجسمات صغيرة بزي فريقك أو مهنتك أو شخصية علامتك."
-            },
-            "photo": {
-              "src": "/subcategories/gifts-apparel/figure-keychains.webp"
-            }
-          },
-          {
-            "slug": "fridge-magnets",
-            "name": {
-              "en": "Fridge magnets",
-              "ar": "مغناطيسات الثلاجة"
-            },
-            "line": {
-              "en": "Raised, colourful magnets in the shape of your product.",
-              "ar": "مغناطيسات بارزة وملونة على شكل منتجك."
-            },
-            "photo": {
-              "src": "/subcategories/gifts-apparel/fridge-magnets.webp"
-            }
-          },
-          {
-            "slug": "cut-metal",
-            "name": {
-              "en": "Cut metal pieces",
-              "ar": "قطع معدنية مقصوصة"
-            },
-            "line": {
-              "en": "Open, cut-out designs finished by hand to your drawing.",
-              "ar": "تصاميم مفرّغة تُقص وتُشطّب يدوياً حسب رسمك."
-            },
-            "photo": {
-              "src": "/subcategories/gifts-apparel/cut-metal.webp"
-            }
-          }
-        ],
-        "products": []
-      },
-      {
         "slug": "drinkware",
         "name": {
           "en": "Drinkware",
@@ -737,6 +611,175 @@
             }
           }
         ]
+      }
+    ]
+  },
+  {
+    "slug": "custom-gifts",
+    "visible": true,
+    "name": {
+      "en": "Customised Gifts",
+      "ar": "هدايا مصممة حسب الطلب"
+    },
+    "line": {
+      "en": "Badges, medallions, keychains and magnets made from scratch around your logo or idea, in the shape, metal and finish you choose.",
+      "ar": "شارات وميداليات وسلاسل مفاتيح ومغناطيسات تُصنع من الصفر حول شعارك أو فكرتك، بالشكل والمعدن والتشطيب الذي تختاره."
+    },
+    "photo": {
+      "src": "/services/cover-custom-gifts.webp",
+      "look": "photo"
+    },
+    "gallery": [
+      {
+        "src": "/subcategories/custom-gifts/keychains-set.webp"
+      },
+      {
+        "src": "/subcategories/custom-gifts/metal-badges.webp"
+      },
+      {
+        "src": "/subcategories/custom-gifts/figure-keychains.webp"
+      }
+    ],
+    "ranges": [
+      {
+        "slug": "badges-medallions",
+        "name": {
+          "en": "Badges & medallions",
+          "ar": "شارات وميداليات"
+        },
+        "intro": {
+          "en": "Raised, cut or boxed metal pieces for your team, guests and milestones.",
+          "ar": "قطع معدنية بارزة أو مفرّغة أو معلّبة لفريقك وضيوفك ومناسباتك."
+        },
+        "types": [
+          {
+            "slug": "metal-badges",
+            "name": {
+              "en": "Metal badges & pins",
+              "ar": "شارات ودبابيس معدنية"
+            },
+            "line": {
+              "en": "Your logo as a raised metal badge, in gold or another finish.",
+              "ar": "شعارك على شارة معدنية بارزة، بلون ذهبي أو بتشطيب آخر."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/metal-badges.webp"
+            }
+          },
+          {
+            "slug": "medallions",
+            "name": {
+              "en": "Medallions in gift boxes",
+              "ar": "ميداليات في علب هدايا"
+            },
+            "line": {
+              "en": "Medallions with a raised design, in a velvet-style box with your logo inside the lid.",
+              "ar": "ميداليات بنقش بارز في علبة مخملية الملمس، وشعارك داخل الغطاء."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/medallions.webp"
+            }
+          },
+          {
+            "slug": "cut-metal",
+            "name": {
+              "en": "Cut metal pieces",
+              "ar": "قطع معدنية مقصوصة"
+            },
+            "line": {
+              "en": "Open, cut-out designs finished by hand to your drawing.",
+              "ar": "تصاميم مفرّغة تُقص وتُشطّب يدوياً حسب رسمك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/cut-metal.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "keychains",
+        "name": {
+          "en": "Keychains",
+          "ar": "سلاسل مفاتيح"
+        },
+        "intro": {
+          "en": "Metal, soft-touch or character keychains, in the shape of your idea.",
+          "ar": "سلاسل مفاتيح معدنية أو مرنة أو بشخصيات، على شكل فكرتك."
+        },
+        "types": [
+          {
+            "slug": "metal-keychains",
+            "name": {
+              "en": "Metal keychains",
+              "ar": "سلاسل مفاتيح معدنية"
+            },
+            "line": {
+              "en": "Cut to any shape and filled with your brand colours.",
+              "ar": "تُقص بأي شكل وتُلوّن بألوان علامتك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/metal-keychains.webp"
+            }
+          },
+          {
+            "slug": "soft-keychains",
+            "name": {
+              "en": "Soft-touch keychains",
+              "ar": "سلاسل مفاتيح مرنة"
+            },
+            "line": {
+              "en": "Moulded in 3D, with your message on the side.",
+              "ar": "مجسمات ناعمة ثلاثية الأبعاد تحمل رسالتك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/soft-keychains.webp"
+            }
+          },
+          {
+            "slug": "figure-keychains",
+            "name": {
+              "en": "Character keychains",
+              "ar": "سلاسل مفاتيح بشخصيات"
+            },
+            "line": {
+              "en": "Small figures dressed for your team, trade or mascot.",
+              "ar": "مجسمات صغيرة بزي فريقك أو مهنتك أو شخصية علامتك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/figure-keychains.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "magnets",
+        "name": {
+          "en": "Fridge magnets",
+          "ar": "مغناطيسات الثلاجة"
+        },
+        "intro": {
+          "en": "Your product or logo as a magnet people keep in sight every day.",
+          "ar": "منتجك أو شعارك على مغناطيس يراه الناس كل يوم."
+        },
+        "types": [
+          {
+            "slug": "fridge-magnets",
+            "name": {
+              "en": "Fridge magnets",
+              "ar": "مغناطيسات الثلاجة"
+            },
+            "line": {
+              "en": "Raised, colourful magnets in the shape of your product.",
+              "ar": "مغناطيسات بارزة وملونة على شكل منتجك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/fridge-magnets.webp"
+            }
+          }
+        ],
+        "products": []
       }
     ]
   },

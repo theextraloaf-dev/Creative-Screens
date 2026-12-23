@@ -15,14 +15,13 @@ import { Ground, LightPage, PageHead } from './light/parts';
 import { EventStory } from './light/EventStory';
 import { GridFill, fillLabels } from './light/GridFill';
 import { QuoteLink } from './light/QuoteLink';
+import { TypesGrid } from './light/TypesGrid';
 import { QuoteSection } from './QuoteSection';
 import { Shell } from './Shell';
 
 /** Ranges whose first types are also told as a scroll story: one piece after another arrives as the reader scrolls. */
 const STORIES = new Set(['event-setup/event-branding']);
 const STORY_LENGTH = 6;
-
-const pad = (n: number) => String(n).padStart(2, '0');
 
 export function RangePage({ locale, category, range }: { locale: Locale; category: string; range: string }) {
   const m = messages(locale);
@@ -67,24 +66,7 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
             {types.length > 0 && (
               <section className="ltypes-sec" aria-labelledby="types-t">
                 <h2 id="types-t" className="lsection-title">{S.typesTitle}</h2>
-                <ol className="ltypes">
-                  {types.map((ty, i) => (
-                    <li key={ty.slug} className="ltype">
-                      <span className={`ltype__art${ty.photo ? '' : ' is-text'}`} aria-hidden={ty.photo ? undefined : true}>
-                        {ty.photo
-                          ? <img src={ty.photo.src} alt="" width="800" height="800" loading="lazy" decoding="async" />
-                          : <b className="ltr">{pad(i + 1)}</b>}
-                      </span>
-                      <span className="ltype__num ltr" aria-hidden="true">{pad(i + 1)}</span>
-                      <h3 className="ltype__name">{ty.name[locale]}</h3>
-                      <p className="ltype__line">{ty.line[locale]}</p>
-                      <QuoteLink service={category} brief={brief(`${name}: ${ty.name[locale]}`)} label={S.quoteFor.replace('{name}', ty.name[locale])}>
-                        {quote} <span className="arrow" aria-hidden="true">→</span>
-                      </QuoteLink>
-                    </li>
-                  ))}
-                  {fill(types.length)}
-                </ol>
+                <TypesGrid locale={locale} category={category} name={name} types={types} fill={fill(types.length)} />
                 {types.some((ty) => ty.photo?.source) && (
                   <p className="ltypes__note">{S.stockNote} <a href={hrefFor('work', locale)}>{S.stockLink}</a></p>
                 )}

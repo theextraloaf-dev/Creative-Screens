@@ -56,10 +56,12 @@ const neon = (over: Partial<Service> = {}): Service => ({
   ...over,
 });
 
+const SERVICES: number = JSON.parse(fs.readFileSync('../content/services.json', 'utf8')).length;
+
 test('a new database starts with the site as it is: nothing to publish, nothing missing', async () => {
   const s = await state();
   assert.equal(s.user, 'me@localhost');
-  assert.equal(s.content.services.length, 9);
+  assert.equal(s.content.services.length, SERVICES);
   assert.equal(s.content.clients[0].slug, JSON.parse(fs.readFileSync('../content/clients.json', 'utf8'))[0].slug, 'order kept');
   assert.deepEqual([s.changes, s.issues, s.published.id], [[], [], 1]);
 });
@@ -74,11 +76,11 @@ test('add a service, publish it, and the site build gets it', async () => {
   assert.deepEqual(s.changes, [{ kind: 'services', id: 'neon-signs', item: 'Neon signs', what: 'added' }]);
 
   const before = await call('GET', '/published/content.json', undefined, { headers: { authorization: 'Bearer build-key' } });
-  assert.equal(before.body.content.services.length, 9, 'a draft is not public');
+  assert.equal(before.body.content.services.length, SERVICES, 'a draft is not public');
   assert.deepEqual((await call('POST', '/api/publish')).body, { version: 2, deploy: 'started' });
   assert.equal(hookCalls, 1);
   const now = await call('GET', '/published/content.json', undefined, { headers: { authorization: 'Bearer build-key' } });
-  assert.deepEqual([now.body.version, now.body.content.services.length], [2, 10]);
+  assert.deepEqual([now.body.version, now.body.content.services.length], [2, SERVICES + 1]);
   assert.equal((await call('POST', '/api/publish')).status, 409, 'nothing new');
 });
 

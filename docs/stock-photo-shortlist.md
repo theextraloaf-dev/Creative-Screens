@@ -346,8 +346,8 @@ out of the picture, and have their metadata removed. They show our fitters and a
 | /video/svc/vehicle-finished.mp4 | own reel, WhatsApp Video 2026-12-12 at 2.46.19 PM: cleaning the panel, the finished side, the doors, the truck outside our shop |
 | /video/svc/vehicle-film.mp4 | own clip, 2.46.41 PM: smoothing the film on |
 | /video/svc/vehicle-ladder.mp4 | own clip, 2.46.44 PM: the same job from further back |
-| /subcategories/gifts-apparel/ metal-badges, medallions, cut-metal | own photo of gold badges and a boxed medallion, cropped |
-| /subcategories/gifts-apparel/ custom-keychains-set, metal-keychains, soft-keychains, figure-keychains, fridge-magnets | own photo of keychains and a magnet, cropped; the QR code in the set photo is blurred |
+| /subcategories/custom-gifts/ metal-badges, medallions, cut-metal; /services/cover-custom-gifts.webp | own photo of gold badges and a boxed medallion, cropped |
+| /subcategories/custom-gifts/ keychains-set, metal-keychains, soft-keychains, figure-keychains, fridge-magnets | own photo of keychains and a magnet, cropped; the QR code in the set photo is blurred |
 
 The event story (/services/event-setup/event-branding/) reuses stock photos already listed above, copied to
 /subcategories/event-setup/: entrance-arches (exhibitions-events), pylon-stands (signage, freestanding-wayfinding) and

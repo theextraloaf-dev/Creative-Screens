@@ -875,7 +875,6 @@
               "Bags",
               "Tech gifts",
               "Gift sets",
-              "Badges, keychains & magnets",
               "Something else"
             ],
             "short": "Product"
@@ -898,6 +897,66 @@
               "Not sure yet"
             ],
             "short": "Branding method"
+          },
+          {
+            "key": "sample",
+            "kind": "chips",
+            "label": "A sample first?",
+            "options": [
+              "Yes, please",
+              "No need"
+            ],
+            "short": "Sample first"
+          },
+          {
+            "key": "handover",
+            "kind": "chips",
+            "label": "Collect or deliver?",
+            "options": [
+              "I will collect",
+              "Please deliver"
+            ],
+            "short": "Collection"
+          }
+        ]
+      },
+      "custom-gifts": {
+        "hint": "Tell us your idea, how many, and the shape or finish you have in mind.",
+        "detailsPh": "The occasion, colours, any wording. A sketch or your logo can follow on WhatsApp.",
+        "where": "delivery",
+        "fields": [
+          {
+            "key": "type",
+            "kind": "chips",
+            "label": "What do you need?",
+            "options": [
+              "Metal badges & pins",
+              "Medallions",
+              "Keychains",
+              "Fridge magnets",
+              "Cut metal pieces",
+              "Something else"
+            ],
+            "short": "Product"
+          },
+          {
+            "key": "quantity",
+            "kind": "text",
+            "label": "Quantity",
+            "placeholder": "e.g. 250 pieces",
+            "short": "Quantity"
+          },
+          {
+            "key": "finish",
+            "kind": "chips",
+            "label": "What finish?",
+            "options": [
+              "Gold",
+              "Silver",
+              "Full colour",
+              "Not sure yet"
+            ],
+            "short": "Finish"
           },
           {
             "key": "sample",
@@ -1243,6 +1302,24 @@
       {
         "h": "We deliver and fit it.",
         "p": "Our crews bring it to you and fit it on site."
+      }
+    ],
+    "stepsOrdered": [
+      {
+        "h": "Tell us what you need.",
+        "p": "A photo, a size or a rough idea is enough to start."
+      },
+      {
+        "h": "We send a quote and a date.",
+        "p": "A clear price and a date you can plan around. No obligation."
+      },
+      {
+        "h": "We have it made to your design.",
+        "p": "Shaped, coloured and finished the way you approved it."
+      },
+      {
+        "h": "We get it to you.",
+        "p": "Delivered to you, or ready for you to collect."
       }
     ],
     "faqTitle": "Common questions",

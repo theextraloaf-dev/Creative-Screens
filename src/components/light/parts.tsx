@@ -178,8 +178,8 @@ export function PageHead({ locale, id, trail, label, lines, lead, more, quoteHre
 }
 
 /** "How an order works": the agency process cards, its button leading to this page's own quote form. */
-export function Steps({ locale }: { locale: Locale }) {
-  return <Process locale={locale} id="steps" href="#quote" />;
+export function Steps({ locale, ordered }: { locale: Locale; ordered?: boolean }) {
+  return <Process locale={locale} id="steps" href="#quote" ordered={ordered} />;
 }
 
 /** The common questions: the agency accordion (Sample-tagged until the client confirms the answers). */

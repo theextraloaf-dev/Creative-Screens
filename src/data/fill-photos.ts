@@ -6,4 +6,6 @@ const OWN = new Set(['gifts-apparel', 'graphics', 'print-stationery', 'signage',
 
 /** on pages about every service */
 export const FILL_ANY = '/fill/print-stationery.webp';
-export const fillPhoto = (service: string): string => (OWN.has(service) ? `/fill/${service}.webp` : serviceCover[service]?.src ?? FILL_ANY);
+/** services that share another's */
+const SHARED: Record<string, string> = { 'custom-gifts': 'gifts-apparel' };
+export const fillPhoto = (service: string): string => (SHARED[service] ? `/fill/${SHARED[service]}.webp` : OWN.has(service) ? `/fill/${service}.webp` : serviceCover[service]?.src ?? FILL_ANY);

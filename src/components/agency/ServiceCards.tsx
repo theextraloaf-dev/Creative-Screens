@@ -4,7 +4,7 @@ import { SectionHead } from './AgencyPage';
 
 const pad = (n: number) => String(n).padStart(2, '0');
 
-/* The nine services as tall columns across the screen, edge to edge with hairlines between: the service's name on a
+/* The services as tall columns across the screen, edge to edge with hairlines between: the service's name on a
    dark tag, a big faded number, and the first few things it makes over a ruled list. Hover, focus or (on touch
    screens) scrolling a column to the middle lifts a white cover off its picture: the text turns light, the
    service's one-line description and the arrow appear (src/styles/agency/home.css, src/scripts/agency/index.js).
