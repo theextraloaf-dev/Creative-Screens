@@ -30,6 +30,9 @@
   .ag-topbar { font-size: 0.64rem; letter-spacing: 0.04em; }
   .ag-topbar__mark { display: none; }
 }
+@media (max-width: 359px) {
+  .ag-topbar { padding-inline: 0.5rem; letter-spacing: 0; }
+}
 
 /* ---------- the loader: a black screen where the wordmark fills with lime from left to right as the count runs 00 to
    100 under it, both in the middle over a soft lime glow and a faint grid; the lime bar along the foot keeps pace.

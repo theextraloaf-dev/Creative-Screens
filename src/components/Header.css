@@ -24,6 +24,7 @@
   align-items: center;
   text-decoration: none;
   flex: none;
+  min-height: 44px;   /* the wordmark is only a few px tall: a full thumb's height to tap */
 }
 .hdr__wordmark {
   display: block;

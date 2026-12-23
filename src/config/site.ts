@@ -7,7 +7,10 @@ export const site = {
   // WhatsApp button and the quote form send here; the phone lines below stay as they are
   whatsapp: '96896152005',
   whatsappDisplay: '+968 9615 2005',
-  phoneDisplay: '+968 9578 1215 / 9578 1216',
+  phones: [
+    { display: '+968 9578 1215', tel: '+96895781215' },
+    { display: '9578 1216', tel: '+96895781216' },
+  ],
   email: 'sales@creativescreens.co',
   address: 'Al Wadi Al Kabir, Muscat, Sultanate of Oman',
   socials: {

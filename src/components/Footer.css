@@ -99,7 +99,15 @@
   -webkit-mask: url('/img/logo-wordmark.svg') no-repeat center / 100% 100%;
   mask: url('/img/logo-wordmark.svg') no-repeat center / 100% 100%;
 }
-/* phones: leave room for the sticky quote bar */
+/* phones: leave room for the sticky quote bar, and give every link a full thumb's height */
 @media (max-width: 899px) {
   .ftr { padding-block-end: 4.5rem; }
+  .ftr__pages { gap: 0; }
+  .ftr__pages a,
+  .ftr__lang,
+  .ftr__top { display: inline-flex; align-items: center; min-height: 44px; }
+  .ftr__top { gap: 0.35em; }
+  .ftr__list { gap: 0.5rem; }
+  .ftr__list dd { margin-block-start: 0; }
+  .ftr__list a { display: inline-block; padding-block: 0.65rem; }
 }

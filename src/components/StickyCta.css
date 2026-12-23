@@ -25,6 +25,14 @@
     padding-inline: 0.75rem;
     font-size: 0.9rem;
     box-shadow: none;
+    white-space: nowrap;
+  }
+  /* the Arabic WhatsApp label is as long as the quote one */
+  html[lang='ar'] .cta-bar {
+    grid-template-columns: 1fr 1fr;
+  }
+  html[lang='ar'] .cta-bar .ag-btn {
+    padding-inline: 0.4rem;
   }
   .wa-float {
     display: none;

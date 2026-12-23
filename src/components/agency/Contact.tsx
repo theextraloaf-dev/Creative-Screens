@@ -1,6 +1,7 @@
 import { site } from '@/config/site';
 import { messages, whatsappHref, type Locale } from '@/i18n';
 import { waGreeting } from '@/lib/quote-message';
+import { PhoneLinks } from '../PhoneLinks';
 import { QuoteForm } from '../QuoteForm';
 import '../QuoteForm.css';
 
@@ -17,7 +18,7 @@ export function Contact({ locale, service, brief }: { locale: Locale; service?: 
         <div className="ag-contact__info">
           <p className="ag-lead">{C.lead}</p>
           <dl>
-            <div><dt>{C.phone}</dt><dd className="ltr">{site.phoneDisplay}</dd></div>
+            <div><dt>{C.phone}</dt><dd><PhoneLinks /></dd></div>
             <div><dt>{C.whatsapp}</dt><dd><a className="ltr" href={whatsappHref(site.whatsapp, waGreeting(m.wa))} target="_blank" rel="noopener">{site.whatsappDisplay}</a></dd></div>
             <div><dt>{C.email}</dt><dd><a className="ltr" href={`mailto:${site.email}`}>{site.email}</a></dd></div>
             <div><dt>{C.address}</dt><dd>{site.address}</dd></div>

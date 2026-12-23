@@ -1046,6 +1046,9 @@ html:not(.motion) .ag-ticker__set { flex-wrap: wrap; row-gap: 0.4rem; }
 }
 .ag-contact__info dd { margin: 0.3rem 0 0; color: var(--ink); font-weight: 700; }
 .ag-contact__info a { color: inherit; }
+@media (max-width: 899px) {
+  .ag-contact__info a { display: inline-block; padding-block: 0.65rem; margin-block: -0.65rem; }   /* a thumb's height */
+}
 @media (min-width: 960px) { .ag-contact__info { position: sticky; inset-block-start: 6rem; } }
 
 /* Arabic: no uppercase or tracking (tokens.css), a little more air in the display lines */
