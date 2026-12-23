@@ -21,10 +21,9 @@ npm run build      # static export to out/, then the size report
   - `/` (the light homepage with the quote form);
   - `/services/` and `/services/<category>/`;
   - `/work/`, `/about/` and `/privacy/`;
-  - `/preview/` (a noindex copy of the homepage) and `/lab/` (noindex);
   - each under `/ar/` as well.
 - `src/components`: server components, each with its own `.css`. Markup keeps the `data-*` hooks the motion scripts use.
-- `src/behaviors`: small DOM behaviours (loader, menu, CTA bar, hero video, hotspot discovery), started from `Behaviors.tsx` after hydration.
+- `src/behaviors`: small DOM behaviours (loader, menu, CTA bar, analytics), started from `Behaviors.tsx` after hydration.
 - `src/components/light/parts.tsx`: the shared parts every page is built from (Erode, Kicker, Giant, Ground, ServicesPinned, JobsGallery, JobsDialog, ClosingPanel, ServicesMenu, LightPage). Their styles are in `src/styles/light.css`, and the palette is in `src/styles/tokens.css`.
 - `src/scripts/light/`: the light style's motion, loaded lazily by `motion.js` for anything inside `[data-light]`.
   - `reveals.js`, `gallery.js`: the reveals and the jobs gallery.
@@ -32,17 +31,15 @@ npm run build      # static export to out/, then the size report
   - `gallery-gl.js`: the lit WebGL jobs row (WebGL2; without it the gallery keeps its DOM cards).
   - `lightbox.js`, `menu.js`, `dialogs.js`: the dialogs, which also run with reduced motion.
   - Pinned sections are created in page order with `refreshPriority`.
-- **Subpages** (after biegajaca-sztuka.pl's): each opens with `PageHead` (breadcrumb with structured data, label, giant two-tone title, lead, the quote button, a row of four pictures chosen in `src/lib/head-tiles.ts`); a test on the built pages keeps them alike. Services: staggered cards, `Steps`, `Faq` (Sample answers until the client confirms them). A service page: its products, its jobs, the steps and questions, the quote form preset to that service, previous/next service. Work: filters with counts and a grid of `JobCard`s (ink strokes and Quick view under the pointer). Each job has its own page, `/work/<slug>/` (the same head with the job's photos, the facts, quote form preset with the job, More jobs); noindex while the jobs are samples.
+- **Subpages** (after biegajaca-sztuka.pl's): each opens with `PageHead` (breadcrumb with structured data, label, giant two-tone title, lead, the quote button, a row of four pictures chosen in `src/lib/head-tiles.ts`); a test on the built pages keeps them alike. Services opens with the film instead of the pictures, then staggered cards, `Steps`, `Faq` (Sample answers until the client confirms them). A service page: its products, its jobs, the steps and questions, the quote form preset to that service, previous/next service. Work: filters with counts and a grid of `JobCard`s (ink strokes and Quick view under the pointer). Each job has its own page, `/work/<slug>/` (the same head with the job's photos, the facts, quote form preset with the job, More jobs); noindex while the jobs are samples.
 - `content/`: everything the client can edit (services, jobs, clients, questions, home, settings) and the rules it must meet. `src/data/*.ts` and `src/i18n/compose.ts` turn it into the shapes the components read. Before a build, `scripts/pull-content.mjs` replaces it with the published version when `CONTENT_URL` is set.
 - `admin/`: the client admin, a Cloudflare Worker with its own package (`admin/README.md`).
 - The jobs in `content/work.json` are Sample placeholders built from the original site's images until the real jobs arrive.
 - `src/lib/jobs-gallery.ts`: the pure maths behind the gallery and edges (card and slide poses, slide target and snap, the reader's place through a resize, the eroded-edge shapes), tested in `src/lib/jobs.test.ts`.
-- `public/video/hero-light-*`: the homepage drone film (corniche), cropped and encoded from the client's file.
+- `public/video/intro-*`: our edited film of every service, the Services page's head (`src/components/agency/ServicesHead.tsx`). The second each service comes on screen is in `src/data/intro-film.ts`; change it if the film is recut.
 - `src/i18n`: the interface's own words and the route table. Contact details are in `content/settings.json`.
-- `3d/`: Blender sources from the earlier 3D versions.
-- `archive/`: retired versions, kept rather than deleted:
-  - `2026-11-20-diorama-v3-map-journey/` (the 3D map journey, with a frozen built site);
-  - `2026-11-20-old-site-pages/` (the old homepage sections and page styles).
+- `3d/hero/`: the Blender source of the homepage's scroll story.
+- Retired versions (the 3D map journey, the light preview, the motion lab) were removed on 2026-12-23; they are in git history at commit `14af9ad`.
 
 ## Rules baked in
 - Logical CSS properties only; the car is never mirrored; no per-letter animation, none in Arabic.

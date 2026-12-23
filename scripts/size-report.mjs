@@ -25,15 +25,13 @@ const lazy = jsFiles.filter((p) => !isEager(p)).reduce((a, p) => a + gz(p), 0);
 
 console.log('\nBuild size report (gzip)');
 console.log('------------------------');
-for (const page of ['index.html', 'ar/index.html', 'lab/index.html', 'ar/lab/index.html']) {
+for (const page of ['index.html', 'ar/index.html', 'services/index.html', 'ar/services/index.html']) {
   const p = join(dist, page);
   if (existsSync(p)) console.log(`HTML  ${page.padEnd(20)} ${kb(gz(p))}`);
 }
 console.log(`CSS   all                  ${kb(sum((p) => ext(p) === '.css'))}`);
 console.log(`JS    first load           ${kb(eager)}   ceiling 55 KB (GSAP + ScrollTrigger + SplitText + Lenis)`);
-console.log(`JS    lazy (world, stage, 3D) ${kb(lazy)}   loaded only where used; ceiling 40 KB`);
-const model = join(dist, 'models/car.json');
-if (existsSync(model)) console.log(`3D model (car.json)       ${kb(gz(model))}   fetched only when the stage is near; ceiling 80 KB`);
+console.log(`JS    lazy  ${kb(lazy)}   loaded only where used; ceiling 40 KB`);
 for (const p of jsFiles.sort((a, b) => gz(b) - gz(a)).slice(0, 6)) console.log(`        ${p.replace(dist, '').padEnd(62)} ${kb(gz(p))}`);
 const fonts = files.filter((p) => ['.woff2', '.woff'].includes(ext(p)));
 console.log(`Fonts all files (${fonts.length})      ${kb(fonts.reduce((a, p) => a + statSync(p).size, 0))}   upper bound; ceiling 250 KB per language set`);

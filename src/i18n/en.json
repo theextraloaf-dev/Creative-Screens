@@ -2,12 +2,10 @@
   "meta": {
     "homeTitle": "Printing & Signage Company in Muscat, Oman | Creative Screens",
     "homeDesc": "Printing, signs, vehicle wraps, LED screens, exhibition stands and corporate gifts from one team in Muscat, serving Oman since 2005. Get a quote on WhatsApp.",
-    "labTitle": "Motion lab | Creative Screens",
     "servicesTitle": "Printing, Signage & LED Services in Muscat | Creative Screens",
     "workTitle": "Our Work | Creative Screens",
     "aboutTitle": "About Creative Screens | Printing & Signage in Oman",
     "privacyTitle": "Privacy Policy | Creative Screens",
-    "previewTitle": "Preview | Creative Screens",
     "servicesDesc": "Every service in one place: printing, signage, LED screens, vehicle graphics, exhibition stands, events, gifts and awards for businesses across Oman.",
     "aboutDesc": "Signs, print, LED screens and corporate gifts for businesses in Oman since 2005, from one team with its own workshop in Al Wadi Al Kabir, Muscat."
   },
@@ -74,206 +72,6 @@
       "lead": "One workshop, nine trades. Pick what you need and see what is included."
     }
   },
-  "sequence": {
-    "title": "From artwork to finished vehicle",
-    "concept": "Concept illustration, not client work",
-    "static": "How a vehicle graphic is made",
-    "steps": [
-      {
-        "title": "Design",
-        "caption": "Your artwork, checked and prepared."
-      },
-      {
-        "title": "Print",
-        "caption": "Printed in-house, colour-matched."
-      },
-      {
-        "title": "Cut",
-        "caption": "Cut precisely to shape."
-      },
-      {
-        "title": "Apply",
-        "caption": "Applied smoothly, bubble-free."
-      }
-    ],
-    "proof": "Before / After: client photo pending",
-    "cta": "Get a quote for vehicle branding",
-    "notes": [
-      "Enquiry on WhatsApp",
-      "Truck drives in",
-      "Measured: 5,330 × 1,815 mm",
-      "Design proof on your truck",
-      "Approved",
-      "Logo traced to vector",
-      "Print & cut machine",
-      "Colour check",
-      "Print head pass",
-      "Registration marks",
-      "Contour cut",
-      "Weeding: waste removed",
-      "Transfer tape",
-      "Wrap panels applied",
-      "Logo on the door",
-      "Squeegee: no bubbles",
-      "Quality check",
-      "Handed over",
-      "Every panel, every view"
-    ],
-    "story": [
-      {
-        "title": "Brief",
-        "caption": "Your enquiry arrives and we measure the vehicle."
-      },
-      {
-        "title": "Design",
-        "caption": "A proof on your truck's own outline, approved by you."
-      },
-      {
-        "title": "Print",
-        "caption": "Printed in-house, colour-matched."
-      },
-      {
-        "title": "Cut",
-        "caption": "Cut precisely to shape and weeded."
-      },
-      {
-        "title": "Apply",
-        "caption": "Every panel wrapped, bubble-free."
-      },
-      {
-        "title": "Deliver",
-        "caption": "Checked, handed over, ready to drive."
-      }
-    ]
-  },
-  "anatomy": {
-    "hood": "Hood",
-    "windshield": "Windshield",
-    "roof": "Roof",
-    "glass": "Side glass",
-    "door": "Door panel",
-    "wheel": "Wheel",
-    "bumper": "Bumper",
-    "boot": "Boot lid",
-    "applied": "Applied graphic"
-  },
-  "layers": {
-    "backing": "Backing paper",
-    "adhesive": "Adhesive",
-    "vinyl": "Printed vinyl",
-    "laminate": "Overlaminate"
-  },
-  "stage3d": {
-    "note": "Generic sedan, illustrative. Layer names are placeholders."
-  },
-  "story": {
-    "chapters": [
-      {
-        "n": "01",
-        "title": "A brief comes",
-        "text": "You tell us what you need: a vehicle, a shopfront, an event, a run of gifts."
-      },
-      {
-        "n": "02",
-        "title": "We analyze",
-        "text": "We check the artwork, sizes and materials, and send you a clear quote."
-      },
-      {
-        "n": "03",
-        "title": "We print",
-        "text": "Large-format printing, cutting and finishing on our own production floor."
-      },
-      {
-        "n": "04",
-        "title": "We deliver",
-        "text": "Delivered or installed, ready to use."
-      }
-    ],
-    "ticket": {
-      "label": "Job ticket",
-      "no": "No.",
-      "stage": "Stage",
-      "next": "Next",
-      "stages": [
-        "Brief",
-        "Analysis",
-        "Production",
-        "Delivery"
-      ],
-      "stamps": [
-        "Received",
-        "Checked",
-        "Printed",
-        "Delivered"
-      ],
-      "last": "Your site",
-      "queue": "Job queue",
-      "done": "Done",
-      "time": "Typical time",
-      "times": [
-        "Same day*",
-        "Within 1 day*",
-        "2–5 days*",
-        "Same day*"
-      ],
-      "ctas": [
-        "Send your brief",
-        "Get your quote",
-        "Start your job",
-        "Request a quote"
-      ]
-    },
-    "intro": {
-      "eyebrow": "How it works",
-      "title": "Four steps from {brief to delivery}.",
-      "lead": "Scroll to follow one job through our workshop."
-    }
-  },
-  "wh": {
-    "brief": "Brief",
-    "artwork": "Artwork check",
-    "dimensions": "Dimensions",
-    "printer": "Wide-format printer",
-    "roll": "Vinyl roll",
-    "cmyk": "CMYK ink units",
-    "finishing": "Vinyl cutter",
-    "applied": "Applied graphic",
-    "dock": "Loading dock",
-    "press": "Offset press",
-    "laminator": "Laminator",
-    "hold": "Press and hold",
-    "found": "Found",
-    "of": "found",
-    "disc": {
-      "brief": "Every job starts as a brief: what, how many, where, by when.",
-      "artwork": "Artwork is checked for size, resolution and colour before anything is printed.",
-      "dimensions": "Sizes are confirmed on the drawing so the quote and the print match.",
-      "press": "The offset press prints stationery and brochures in volume.",
-      "cmyk": "Cyan, magenta, yellow and black: the four inks behind every colour.",
-      "printer": "The wide-format printer handles vinyl, banners and large graphics.",
-      "roll": "Vinyl on the roll, ready to be printed and cut to shape.",
-      "laminator": "Lamination protects the print from scuffs and sun.",
-      "finishing": "The vinyl cutter cuts each graphic to its outline.",
-      "applied": "Your finished graphic, applied to the vehicle. Illustration, not a client job.",
-      "dock": "Checked, packed and out the door: delivered or installed."
-    }
-  },
-  "sheet": {
-    "company": "Creative Screens",
-    "drawing": "Drawing",
-    "title": "Print works",
-    "no": "No.",
-    "scale": "Scale",
-    "nts": "NTS",
-    "station": "Station",
-    "sheetLabel": "Sheet",
-    "stations": [
-      "Brief intake",
-      "Analysis",
-      "Printing",
-      "Delivery"
-    ]
-  },
   "loader": {
     "label": "years of experience"
   },
@@ -325,24 +123,6 @@
     "job": "Hello, I'd like to ask about a job like \"{title}\"."
   },
   "placeholder": "Photo placeholder",
-  "lab": {
-    "title": "Motion lab",
-    "intro": "Every motion primitive in one place, in this language. Scroll to see each one play. Not indexed.",
-    "type": "Type and colour",
-    "buttons": "Buttons",
-    "reveal": "Reveal (rise, fade, inline)",
-    "text": "Text lines",
-    "blur": "Blur-in (short statements only)",
-    "clip": "Image clip reveal",
-    "count": "Count-up",
-    "stage": "Car sticker stage (skeleton)",
-    "years": "Years (placeholder, to confirm)",
-    "clients": "Clients (placeholder)",
-    "projects": "Projects (placeholder)",
-    "textSample": "Every job runs through our own production floor, from artwork to installation.",
-    "blurSample": "Made in Muscat, by one team.",
-    "reduced": "If your device is set to reduce motion, everything below shows in its final state."
-  },
   "why": {
     "eyebrow": "Why us",
     "title": "Built around your brief",
@@ -1359,7 +1139,10 @@
     "storyLabel": "How it comes together",
     "storyTitle": "Your event, piece by piece.",
     "rangeBrief": "I'm interested in: {name}",
-    "workHead": { "titleBold": "Our work,", "titleMuted": "made in Muscat." },
+    "workHead": {
+      "titleBold": "Our work,",
+      "titleMuted": "made in Muscat."
+    },
     "fillTitle": "Need something different?",
     "fillLine": "Tell us what you have in mind and we'll send you a quote.",
     "illustration": "For illustration",
@@ -1376,7 +1159,9 @@
     "stockNote": "These photos show the type of product, not our own jobs.",
     "stockLink": "See what we've made",
     "prevRange": "Previous range",
-    "nextRange": "Next range"
+    "nextRange": "Next range",
+    "filmPause": "Pause the film",
+    "filmPlay": "Play the film"
   },
   "home": {
     "backTop": "Back to top",
@@ -1385,12 +1170,51 @@
       "services": "Our services",
       "label": "Printing & signage in Muscat, Oman · since 2005",
       "print": "Print",
-      "nav": "The story, scene by scene", "skip": "Skip the story",
-      "wrap": {"word": "Wrap", "title": "Put it on the road", "line": "Vans, cars, trucks and boats, from door logos to full wraps.", "links": ["See vehicle graphics"]},
-      "fly": {"word": "Fly", "title": "Let it fly", "line": "Feather flags, pole flags, roll-ups and big banners, seen from across the street.", "links": ["See flags and banners"]},
-      "build": {"word": "Build", "title": "Give it a stage", "line": "Exhibition stands made in our workshop, and events set up before your guests arrive.", "links": ["Exhibition stands", "Event setup"]},
-      "shine": {"word": "Shine", "title": "Then light it up", "line": "LED screens, 3D letters and lightboxes that carry your name after dark.", "links": ["LED screens", "Signs"]},
-      "give": {"word": "Give", "title": "Hand it over", "line": "Mugs, caps, metal badges, keychains and acrylic awards, all with your name on them.", "links": ["Custom gifts", "Awards"]}
+      "nav": "The story, scene by scene",
+      "skip": "Skip the story",
+      "wrap": {
+        "word": "Wrap",
+        "title": "Put it on the road",
+        "line": "Vans, cars, trucks and boats, from door logos to full wraps.",
+        "links": [
+          "See vehicle graphics"
+        ]
+      },
+      "fly": {
+        "word": "Fly",
+        "title": "Let it fly",
+        "line": "Feather flags, pole flags, roll-ups and big banners, seen from across the street.",
+        "links": [
+          "See flags and banners"
+        ]
+      },
+      "build": {
+        "word": "Build",
+        "title": "Give it a stage",
+        "line": "Exhibition stands made in our workshop, and events set up before your guests arrive.",
+        "links": [
+          "Exhibition stands",
+          "Event setup"
+        ]
+      },
+      "shine": {
+        "word": "Shine",
+        "title": "Then light it up",
+        "line": "LED screens, 3D letters and lightboxes that carry your name after dark.",
+        "links": [
+          "LED screens",
+          "Signs"
+        ]
+      },
+      "give": {
+        "word": "Give",
+        "title": "Hand it over",
+        "line": "Mugs, caps, metal badges, keychains and acrylic awards, all with your name on them.",
+        "links": [
+          "Custom gifts",
+          "Awards"
+        ]
+      }
     },
     "trusted": "Trusted by brands across Oman",
     "about": {

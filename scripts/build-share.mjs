@@ -43,7 +43,6 @@ const EXTERNAL = {
   'gsap/SplitText': '{ SplitText: window.SplitText }',
   lenis: '{ default: window.Lenis }',
 };
-const SKIP_DYNAMIC = /\/(stage|journey|warehouse)\.js$/;   // 3D/diorama scenes: never on the agency pages
 
 function resolve(from, spec) {
   if (spec in EXTERNAL) return spec;
@@ -79,7 +78,6 @@ function addModule(file) {
   code = code.replace(/^import\s+['"]([^'"]+)['"];?/gm, (_, spec) => { const id = resolve(file, spec); addModule(id); return `__req(${JSON.stringify(id)});`; });
   code = code.replace(/\bimport\(\s*['"]([^'"]+)['"]\s*\)/g, (_, spec) => {
     const id = resolve(file, spec);
-    if (SKIP_DYNAMIC.test(id)) return `Promise.reject(new Error('not in the share build: ${spec}'))`;
     addModule(id);
     return `Promise.resolve().then(() => __req(${JSON.stringify(id)}))`;
   });
@@ -93,7 +91,7 @@ function addModule(file) {
   modules.set(file, `__defs[${JSON.stringify(file)}] = (exports) => {\n${code}\nObject.assign(exports, { ${exportsList.join(', ')} });\n};`);
 }
 
-const BEHAVIORS = ['loader', 'menu', 'ctaBar', 'heroVideo', 'toTop', 'slider'];
+const BEHAVIORS = ['loader', 'menu', 'ctaBar', 'toTop', 'slider'];
 BEHAVIORS.forEach((b) => addModule(`src/behaviors/${b}.ts`));
 addModule('src/scripts/light/dialogs.js');
 addModule('src/scripts/motion.js');

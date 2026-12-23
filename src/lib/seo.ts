@@ -47,7 +47,7 @@ export const localPath = (locale: Locale, path: string): string => (locale === '
 /** Finished jobs are kept out of search while they are samples; the list of them, while it holds nothing else. */
 export const realJobs = jobs.filter((j) => !j.sample);
 
-/** Every page meant for search, by its English path. The lab, the preview and the unfinished privacy page are not. */
+/** Every page meant for search, by its English path. The unfinished privacy page is not. */
 export function publicPaths(): string[] {
   const services = allServices.flatMap((s) => [
     `/services/${s.slug}/`,

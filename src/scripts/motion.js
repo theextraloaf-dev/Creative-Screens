@@ -24,8 +24,8 @@ function init() {
   lenis.on('scroll', ScrollTrigger.update);
   gsap.ticker.add((time) => lenis.raf(time * 1000));
   gsap.ticker.lagSmoothing(0);
-  // Keep Lenis's scroll limit in sync whenever ScrollTrigger recalculates (fonts, images, the 3D
-  // warehouse scene and the car stage all resize the page after first paint).
+  // Keep Lenis's scroll limit in sync whenever ScrollTrigger recalculates (fonts and images
+  // resize the page after first paint).
   ScrollTrigger.addEventListener('refresh', () => lenis.resize());
 
   const done = (el) => {
@@ -119,21 +119,6 @@ function init() {
       });
       ScrollTrigger.refresh();
     });
-  }
-
-  /* ---------- Sticky stage (car sticker sequence): loaded only where it exists ---------- */
-  if (document.querySelector('[data-stage]')) {
-    import('./stage.js').then((m) => m.initStage(gsap, ScrollTrigger));
-  }
-
-  /* ---------- How a job runs: step captions over the 3D print works (lazy) ---------- */
-  if (document.querySelector('[data-story] .chapter')) {
-    import('./journey.js').then((m) => m.initJourney(gsap, ScrollTrigger));
-  }
-
-  /* ---------- The print works: one persistent 3D warehouse the page scroll flies through (lazy) ---------- */
-  if (document.querySelector('[data-warehouse]')) {
-    import('./warehouse.js').then((m) => m.initWarehouse({ gsap, ScrollTrigger })).catch((e) => console.warn('Warehouse unavailable', e));
   }
 
   /* ---------- Agency homepage: loader, hero tile, counters, ticker, road (lazy) ---------- */

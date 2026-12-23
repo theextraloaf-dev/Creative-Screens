@@ -1,11 +1,11 @@
 /* The agency pages' motion (loaded lazily by motion.js when [data-agency] is on the page, so only when motion is
    allowed: with reduced motion or no JS the page is already in its final state). Plain scroll reveals and count-ups
    are motion.js's own ([data-reveal], [data-count]); this adds the agency style's own: titles that rise letter by
-   letter (word by word in Arabic, whose letters must stay joined), counters that roll their digits, the hero tile's
-   cross-fade and clip, the films and clips, the road across Oman, the service columns opening on touch screens, and
+   letter (word by word in Arabic, whose letters must stay joined), counters that roll their digits, the films and clips, the road across Oman, the service columns opening on touch screens, and
    the values band that drifts with the scroll and rests while off screen. */
 import { SplitText } from 'gsap/SplitText';
 import { hero } from './hero.js';
+import { servicesFilm } from './services-film.js';
 import { story } from './story.js';
 
 /** Plays a muted clip only while it is on screen; nothing loads until it is near. */
@@ -23,34 +23,6 @@ function playWhileVisible(v, src) {
   return () => io.disconnect();
 }
 
-/** The hero tile: one picture at a time, the next fading in every 4 s while the tile is on screen; a picture's clip
-    plays while that picture shows. */
-function heroTile() {
-  const tile = document.querySelector('[data-tiles]');
-  if (!tile) return () => {};
-  const pics = [...tile.querySelectorAll('[data-tile]')];
-  let i = 0, timer = 0, visible = true;
-  const show = (n) => {
-    pics.forEach((p, k) => {
-      p.classList.toggle('is-on', k === n);
-      const v = p.querySelector('video');
-      if (!v) return;
-      if (k === n && visible) { if (!v.getAttribute('src')) v.src = v.dataset.src; v.play().catch(() => {}); }
-      else if (!v.paused) v.pause();
-    });
-  };
-  pics.forEach((p) => p.querySelector('video')?.addEventListener('playing', (e) => e.target.classList.add('is-playing')));
-  const tick = () => { i = (i + 1) % pics.length; show(i); };
-  const io = new IntersectionObserver(([e]) => {
-    visible = e.isIntersecting;
-    clearInterval(timer);
-    if (visible && pics.length > 1) timer = setInterval(tick, 4000);
-    show(i);
-  }, { threshold: 0.1 });
-  io.observe(tile);
-  return () => { io.disconnect(); clearInterval(timer); };
-}
-
 /** The workshop film: the vertical cut on portrait phones, the three-panel cut otherwise (720p on smaller screens). */
 function film() {
   const v = document.querySelector('.ag-film video[data-autoplay]');
@@ -62,7 +34,7 @@ function film() {
 
 /** Short muted clips elsewhere (an inner page's head tiles): each plays only while on screen. */
 function clips() {
-  const vids = [...document.querySelectorAll('video[data-autoplay][data-src]')].filter((v) => !v.closest('[data-tiles]'));
+  const vids = [...document.querySelectorAll('video[data-autoplay][data-src]')];
   const undo = vids.map((v) => playWhileVisible(v, () => v.dataset.src));
   return () => undo.forEach((u) => u());
 }
@@ -351,6 +323,6 @@ export function initAgency({ gsap, ScrollTrigger, lenis }) {
   if (document.querySelector('[data-liquid]')) {
     import('./liquid.js').then((m) => { if (!gone) unLiquid = m.initLiquid({ gsap, lenis }); }).catch((e) => console.warn('Liquid photos unavailable', e));
   }
-  const undo = [() => { gone = true; unLiquid(); }, loaderHold({ lenis }), titles({ gsap }), rolls({ gsap, ScrollTrigger }), values({ ScrollTrigger }), vision({ gsap, ScrollTrigger }), story({ ScrollTrigger }), hero({ gsap, ScrollTrigger, lenis }), heroTile(), film(), clips(), road({ gsap, ScrollTrigger }), ticker({ ScrollTrigger }), servicePeek(), workScroll({ gsap, ScrollTrigger, lenis })];
+  const undo = [() => { gone = true; unLiquid(); }, loaderHold({ lenis }), titles({ gsap }), rolls({ gsap, ScrollTrigger }), values({ ScrollTrigger }), vision({ gsap, ScrollTrigger }), story({ ScrollTrigger }), hero({ gsap, ScrollTrigger, lenis }), servicesFilm(), film(), clips(), road({ gsap, ScrollTrigger }), ticker({ ScrollTrigger }), servicePeek(), workScroll({ gsap, ScrollTrigger, lenis })];
   return () => undo.forEach((u) => u());
 }

@@ -4,8 +4,6 @@
 // One entry per page; the same page in the other language is the language switch target.
 export const routes = {
   home: { en: '/', ar: '/ar/' },
-  lab: { en: '/lab/', ar: '/ar/lab/' },
-  preview: { en: '/preview/', ar: '/ar/preview/' },
   services: { en: '/services/', ar: '/ar/services/' },
   work: { en: '/work/', ar: '/ar/work/' },
   about: { en: '/about/', ar: '/ar/about/' },

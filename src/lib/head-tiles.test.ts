@@ -55,7 +55,7 @@ const inner = fs.existsSync('out')
 test('every inner page opens the same way: breadcrumb, label, two-tone title, line, quote button, pictures', { skip: !inner.length && 'no build' }, () => {
   const parts: [string, RegExp][] = [
     ['breadcrumb', /class="ag-crumbs"/], ['label', /class="ag-label/], ['two-tone title', /<h1[^>]*ag-page-head__title[\s\S]*?is-soft[\s\S]*?<\/h1>/],
-    ['line', /class="ag-lead"/], ['round quote button', /class="ag-btn ag-btn--dark"/], ['pictures', /class="ag-tiles /],
+    ['line', /class="ag-lead"/], ['round quote button', /class="ag-btn ag-btn--dark"/], ['pictures', /class="ag-tiles |class="ag-svh__film"/],
   ];
   const missing = inner.flatMap((f) => {
     const html = fs.readFileSync(`out/${f}`, 'utf8');

@@ -1,4 +1,4 @@
-/* The homepage (also served at /preview/), in the agency-grid style the client picked:
+/* The homepage in the agency-grid style the client picked:
    docs/superpowers/specs/2026-12-06-agency-grid-restyle-design.md. Sections: src/components/agency/; styles:
    src/styles/agency/home.css; motion: src/scripts/agency/index.js. */
 import type { Locale } from '@/i18n';
@@ -21,9 +21,9 @@ import { TrustedBy } from './agency/TrustedBy';
 import { VisionMission } from './agency/VisionMission';
 import { WorkPanels } from './agency/WorkPanels';
 
-export function HomePage({ locale, routeKey = 'home' }: { locale: Locale; routeKey?: 'home' | 'preview' }) {
+export function HomePage({ locale }: { locale: Locale }) {
   return (
-    <Shell locale={locale} routeKey={routeKey}>
+    <Shell locale={locale} routeKey="home">
       <StructuredData data={[websiteLd(), businessLd(locale)]} />
       {/* the loader (chrome.css) plays on every fresh load and reload of this page. It is skipped (html.ag-seen) only
           when the visitor came here from another page of the site, by a link or the back button. The check runs

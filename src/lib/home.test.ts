@@ -1,13 +1,10 @@
 import assert from 'node:assert/strict';
-import fs from 'node:fs';
-import path from 'node:path';
 import { test } from 'node:test';
 import en from '../i18n/en.json' with { type: 'json' };
 import ar from '../i18n/ar.json' with { type: 'json' };
 import { countTrades, generalQuestions } from '../i18n/defaults.ts';
 import { hl } from './highlight.ts';
 import { scriptJson } from './script-json.ts';
-import { heroTiles } from '../data/hero-tiles.ts';
 import { formatCount, homeStats } from './home.ts';
 
 test('home stats are the four confirmed numbers', () => {
@@ -19,15 +16,6 @@ test('counts are grouped with Latin digits in both languages', () => {
   assert.equal(formatCount(10000, 'en'), '10,000');
   assert.equal(formatCount(10000, 'ar'), '10,000');
   assert.equal(formatCount(21, 'ar'), '21');
-});
-
-test('every hero tile picture (and clip) exists, with alt text in both languages', () => {
-  assert.ok(heroTiles.length >= 3);
-  for (const t of heroTiles) {
-    assert.ok(fs.existsSync(path.join('public', t.src)), t.src);
-    if (t.video) assert.ok(fs.existsSync(path.join('public', t.video)), t.video);
-    assert.ok(t.alt.en && t.alt.ar && t.alt.en !== t.alt.ar, `${t.src}: alt in both languages`);
-  }
 });
 
 test('the Services page title counts the services truly', () => {

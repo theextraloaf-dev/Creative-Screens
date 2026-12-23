@@ -1,4 +1,30 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "redirects": [{ "source": "/ols/(.*)", "destination": "/services/", "permanent": true }]
+  "redirects": [
+    {
+      "source": "/ols/(.*)",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/preview/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/preview/:path*",
+      "destination": "/ar/",
+      "permanent": true
+    },
+    {
+      "source": "/lab/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/lab/:path*",
+      "destination": "/ar/",
+      "permanent": true
+    }
+  ]
 }

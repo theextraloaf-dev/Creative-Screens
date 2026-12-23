@@ -1,2 +1,7 @@
 # the old GoDaddy shop page (its only address besides the homepage)
 /ols/* /services/ 301
+# the old preview copy of the homepage, and the motion lab
+/preview/* / 301
+/ar/preview/* /ar/ 301
+/lab/* / 301
+/ar/lab/* /ar/ 301

@@ -9,13 +9,7 @@
     "start": "npx serve out",
     "size": "node scripts/size-report.mjs",
     "test": "node --test src/lib/*.test.ts content/*.test.ts scripts/*.test.ts",
-    "share": "node scripts/build-share.mjs",
-    "test:geo": "python -m unittest 3d/map/test_geo.py",
-    "diorama:data": "python 3d/map/fetch_data.py",
-    "diorama:street": "node scripts/blender.mjs 3d/build_street.py",
-    "diorama:map": "node scripts/blender.mjs 3d/build_map.py",
-    "diorama:export": "node scripts/blender.mjs 3d/bake_export.py",
-    "diorama:check": "node scripts/blender.mjs 3d/tests/check_street.py && node scripts/blender.mjs 3d/tests/check_map.py"
+    "share": "node scripts/build-share.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "5.3.0",

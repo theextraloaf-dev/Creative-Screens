@@ -1,0 +1,94 @@
+/* The Services page's head: the film across the screen, the page's title over it in white
+   (src/components/agency/ServicesHead.tsx). Logical properties throughout. */
+.ag-svh {
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: max(34rem, min(100svh - var(--ag-head-h, 6.5rem), 62rem));
+  padding-block: clamp(1.25rem, 3vw, 2.25rem);
+  border-block: 0;
+  background: var(--ink);
+  color: #f5f6f2;
+}
+.ag-svh__film { position: absolute; inset: 0; z-index: -1; margin: 0; }
+.ag-svh__film :is(img, video) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ag-svh__film video { opacity: 0; transition: opacity 0.6s; }
+.ag-svh__film video.is-playing { opacity: 1; }
+/* a scrim that keeps the white type readable over any shot */
+.ag-svh__film::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to top, rgb(11 15 23 / 0.86), rgb(11 15 23 / 0.55) 55%, rgb(11 15 23 / 0.2) 80%),
+    linear-gradient(to bottom, rgb(11 15 23 / 0.6), transparent 9rem);
+}
+.ag-svh :is(.ag-crumbs, .ag-crumbs a, .ag-crumbs [aria-current], .ag-label, .ag-page-head__title) { color: #f5f6f2; }
+.ag-svh .ag-crumbs > span[aria-hidden] { color: rgb(245 246 242 / 0.5); }
+.ag-svh .ag-page-head__title .is-soft { color: rgb(245 246 242 / 0.72); }
+.ag-svh .ag-lead { color: rgb(245 246 242 / 0.88); }
+.ag-svh .ag-btn--dark { border-color: rgb(255 255 255 / 0.3); }
+.ag-svh__text { margin-block-start: auto; }
+/* while the film shows its own logo card, the words make way */
+.ag-svh :is(.ag-label, .ag-page-head__title, .ag-lead) { transition: opacity 0.3s 0.15s; }
+.ag-svh.is-logo :is(.ag-label, .ag-page-head__title, .ag-lead) { opacity: 0; }
+
+/* the service on screen, its name on solid lime, flickering in at each cut; before it the pause button. Only while the
+   film can play */
+.ag-svh__foot { display: none; }
+html.motion .ag-svh__foot {
+  display: flex;
+  align-items: end;
+  gap: 1rem;
+  margin-block-start: clamp(1.5rem, 4svh, 3rem);
+}
+.ag-svh__beats { display: grid; flex: 1; pointer-events: none; }
+.ag-svh__beat {
+  grid-area: 1 / 1;
+  align-self: end;
+  max-width: 22em;
+  font-size: clamp(1.05rem, 2vw, 1.9rem);
+  visibility: hidden;
+}
+.ag-svh__beat b {
+  display: table;
+  margin-block-end: 0.35em;
+  padding: 0.45em 0.7em;
+  background: var(--ink);
+  color: var(--lime);
+  font-family: var(--font-mono);
+  font-size: max(0.65rem, 0.36em);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+.ag-svh__beat span {
+  padding: 0.08em 0.3em;
+  background: var(--lime);
+  color: var(--ink);
+  font-family: var(--font-display);
+  line-height: 1.25;
+  text-transform: uppercase;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+html[lang='ar'] .ag-svh__beat span { line-height: 1.6; }
+.ag-svh__beat.is-on { visibility: visible; animation: ag-svh-in 0.24s steps(1, end); }
+@keyframes ag-svh-in {
+  0%, 50% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+.ag-svh__pause {
+  flex: none;
+  order: -1; /* the WhatsApp button floats over the other corner */
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid rgb(255 255 255 / 0.4);
+  border-radius: 50%;
+  background: rgb(11 15 23 / 0.55);
+  color: #f5f6f2;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.ag-svh__pause:hover { background: var(--ink); }
+.ag-svh__pause:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }

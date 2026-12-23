@@ -9,7 +9,7 @@ export function initLoader(): void {
   const num = el?.querySelector<HTMLElement>('[data-loader-num]');
   const bar = el?.querySelector<HTMLElement>('[data-loader-bar]');
   if (!el || !num || !bar) {
-    // a page rendered without the loader (the diorama preview): release motion.js, which waits while loader-on is set
+    // a page rendered without the loader: release motion.js, which waits while loader-on is set
     d.classList.remove('loader-on');
     window.dispatchEvent(new Event('cs:loader-done'));
     return;

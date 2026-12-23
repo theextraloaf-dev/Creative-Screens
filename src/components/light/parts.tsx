@@ -1,7 +1,7 @@
 /* The inner pages' shared parts. Since the agency-grid restyle (docs/superpowers/specs/2026-12-06-agency-grid-restyle-design.md)
    they keep their old names and props but render agency markup: styles in src/styles/agency/pages.css, motion in
-   src/scripts/agency/. The old light homepage's own parts (Erode, ServicesPinned, JobsGallery) are archived in
-   archive/2026-12-06-light-preview/. */
+   src/scripts/agency/. The old light homepage's own parts (Erode, ServicesPinned, JobsGallery) are in git history
+   (archive/2026-12-06-light-preview/ at 14af9ad). */
 import { TILES, titleSize, type HeadTile } from '@/lib/head-tiles';
 import { Fragment, type CSSProperties, type ReactNode } from 'react';
 import { jobs } from '@/data/jobs';
