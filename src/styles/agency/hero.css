@@ -1,0 +1,252 @@
+/* The home hero (Hero.tsx): six scenes, one sheet. As it stands the scenes are one above the other, each a screen tall;
+   the script adds .is-live for the scroll version (src/scripts/agency/hero.js).
+   A scene's words sit beside its picture on wide screens and above it otherwise. The pictures hang from the bottom edge
+   in a box of their own shape (.ag-hero__shot), the same for the still pictures and the canvas, so they always line up. */
+.ag-hero {
+  position: relative;
+  --head: 68px;      /* the site's header, which stays on screen: the stage sticks under it (hero.js reads this) */
+  --screen: max(18rem, 100svh - var(--head));
+}
+.ag-hero__scene {
+  position: relative;
+  container-type: size;
+  height: var(--screen);
+  overflow: clip;
+}
+.ag-hero__scene { --at: 0; --giant: #e1e5e8; background: var(--bg); color: var(--ink); }
+.ag-hero__scene--wrap { --at: 1; --giant: #1b222e; background: var(--ink); color: #f5f6f2; }
+.ag-hero__scene--fly { --at: 2; --giant: #edf2f5; background: linear-gradient(#cfdce4, #e6edf0 62%, #eef2f3); }
+.ag-hero__scene--build { --at: 3; --giant: #cbd1d5; background: #dadee1; }
+.ag-hero__scene--shine { --at: 3; --giant: #141b27; background: var(--ink); color: #f5f6f2; }
+.ag-hero__scene--give { --at: 4; }
+.ag-hero__sheet, .ag-hero__nav, .ag-hero__live { display: none; }
+
+/* the pictures: phones and upright tablets first */
+.ag-hero__shot {
+  position: absolute;
+  inset-block-end: 0;
+  left: 50%;
+  height: 100cqh;
+  aspect-ratio: 1120 / 1820;
+  translate: -50% 0;
+}
+.ag-hero__shot :is(img, canvas) { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+/* a floor ends with its picture: let the shading fade out before the edge */
+.ag-hero__shot picture:not(.ag-hero__still) img { mask-image: linear-gradient(to right, transparent, #000 14%, #000 86%, transparent); }
+
+.ag-hero__scene--fly .ag-hero__shot picture:not(.ag-hero__still) img { mask-image: linear-gradient(to right, transparent, #000 13%, #000 80%, transparent); }
+/* so do the shadows drawn with the sheet */
+:is(.ag-hero__sheet .ag-hero__shot, .ag-hero__still img) { mask-image: linear-gradient(to right, transparent, #000 5%, #000 97%, transparent); }
+
+/* the word behind the picture */
+.ag-hero__giant {
+  position: absolute;
+  inset-block-start: 44cqh;
+  inset-inline: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: min(33cqw, 24cqh);
+  line-height: 0.8;
+  letter-spacing: -0.05em;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--giant);
+  translate: calc((var(--best) - var(--p, var(--best))) * 40cqw) 0;
+}
+html[lang='ar'] .ag-hero__giant { letter-spacing: 0; line-height: 1; }
+
+/* the words */
+.ag-hero__text {
+  position: absolute;
+  z-index: 2;
+  inset-block-start: 0;
+  inset-inline: 0;
+  padding: clamp(1rem, 3cqh, 2.5rem) var(--ag-pad, 1.25rem) 0;
+}
+.ag-hero__label { margin-block-end: clamp(0.5rem, 1.6cqh, 1.25rem); color: inherit; }
+.ag-hero .ag-hero__title { font-size: min(12.4cqw, 8.4cqh); line-height: 0.94; color: inherit; }
+html[lang='ar'] .ag-hero .ag-hero__title { line-height: 1.2; }
+.ag-hero__sub { max-width: 32rem; margin-block: clamp(0.6rem, 1.6cqh, 1.25rem); font-size: clamp(0.92rem, 2.3cqh, 1.15rem); line-height: 1.45; color: inherit; opacity: 0.82; }
+.ag-hero__btns { flex-wrap: wrap; }
+.ag-hero__line-btn { background: none; border: 1px solid currentColor; box-shadow: none; color: inherit; }
+.ag-hero__line-btn:hover { background: rgb(127 135 150 / 0.18); color: inherit; }
+@media (min-width: 600px) and (max-aspect-ratio: 1599/1000) {
+  .ag-hero__text { text-align: center; }
+  .ag-hero__sub { margin-inline: auto; }
+  .ag-hero__btns { justify-content: center; }
+}
+
+/* wide screens: words at the start, picture at the end. The picture's own left third is clear for the words; in Arabic
+   the whole picture shifts across, never mirrored, since there is lettering in it. */
+@media (min-aspect-ratio: 8/5) {
+  .ag-hero__shot {
+    left: auto;
+    right: 0;
+    width: min(max(100cqw, 177.8cqh), 211cqh);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    translate: none;
+  }
+  html[dir='rtl'] .ag-hero__shot { right: auto; left: 0; translate: -29% 0; }
+  .ag-hero__scene .ag-hero__shot picture:not(.ag-hero__still) img { mask-image: linear-gradient(to right, transparent, #000 10%, #000 100%); }
+  /* the stand and the gift box reach almost to the picture's end, so in Arabic, where that is mid-page, the fade is short */
+  html[dir='rtl'] .ag-hero__shot picture:not(.ag-hero__still) img { mask-image: linear-gradient(to right, #000 98.5%, transparent); }
+  html[dir='rtl'] .ag-hero__scene--fly .ag-hero__shot picture:not(.ag-hero__still) img { mask-image: linear-gradient(to right, #000 81%, transparent); }
+  :is(.ag-hero__sheet .ag-hero__shot, .ag-hero__still img) { mask-image: linear-gradient(to right, transparent, #000 7%); }
+  html[dir='rtl'] :is(.ag-hero__sheet .ag-hero__shot, .ag-hero__still img) { mask-image: linear-gradient(to right, #000 98.5%, transparent); }
+  .ag-hero__giant { inset-block-start: 6cqh; inset-inline: 32cqw auto; font-size: min(24.5cqw, 48cqh); text-align: start; }
+  .ag-hero__scene--wrap .ag-hero__giant { inset-inline-start: 60cqw; font-size: min(14.5cqw, 26cqh); }
+  html[dir='rtl'] .ag-hero__scene--wrap .ag-hero__giant { inset-inline-start: 32cqw; }
+  .ag-hero__scene:is(.ag-hero__scene--build, .ag-hero__scene--shine) .ag-hero__giant { inset-block-start: 2cqh; font-size: min(19cqw, 36cqh); }
+  .ag-hero__text {
+    inset-block: 0;
+    inset-inline: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: calc(30cqw + var(--ag-pad, 2.5rem));
+    padding-block: 1rem 3.5rem;      /* the first screen loses the top bar's height at the bottom */
+  }
+  .ag-hero .ag-hero__title { font-size: min(6.3cqw, 13cqh); }
+  .ag-hero__sub { max-width: min(24rem, 26cqw); }
+}
+/* a phone on its side: only the headline and the buttons fit */
+@media (min-aspect-ratio: 8/5) and (max-height: 480px) {
+  .ag-hero__label, .ag-hero__sub, .ag-hero__btns > :nth-child(3) { display: none; }
+  .ag-hero__btns { margin-block-start: 0.75rem; }
+}
+@media (min-aspect-ratio: 8/5) and (max-height: 380px) {
+  .ag-hero__scene--print .ag-hero__btns > :nth-child(2) { display: none; }
+}
+@media (max-width: 379px) {
+  .ag-hero__btns { gap: 0.5rem; }
+  .ag-hero .ag-hero__line-btn { padding-inline: 1.05rem; }      /* two buttons to a row on the narrowest phones */
+}
+/* a short phone: the last scene has the most buttons, and its picture says what the line does */
+@media (max-width: 599px) and (max-height: 720px) and (max-aspect-ratio: 1599/1000) {
+  .ag-hero__scene--give .ag-hero__sub { display: none; }
+  .ag-hero__scene--give .ag-hero__btns { margin-block-start: 0.6rem; }
+}
+
+/* scrolling: a tall section with a stage that sticks; the scenes and the sheet lie on it, each scene at its place (--at),
+   and the stage pans past them (--pan). Scenes off the stage show nothing, but their links keep their turn with the Tab
+   key: reaching one brings its scene up (hero.js). */
+.ag-hero.is-live { height: calc((var(--story) + 1) * var(--screen)); }
+.is-live .ag-hero__stage { position: sticky; inset-block-start: var(--head); height: var(--screen); overflow: clip; }
+.is-live .ag-hero__scene { position: absolute; inset: 0; height: auto; transform: translate3d(0, calc((var(--at) - var(--pan, 0)) * 100%), 0); }
+.is-live .is-away > :is(.ag-hero__shot, .ag-hero__giant) { visibility: hidden; }
+.is-live .ag-hero__scene--shine { opacity: var(--dark, 0); pointer-events: none; }
+.is-live .ag-hero__sheet { display: block; position: absolute; inset: 0; container-type: size; pointer-events: none; }
+.is-live .ag-hero__live { display: block; }
+.is-live .is-off { opacity: 0; }
+/* the still sheets give way to the canvas once it has a frame to show; the later ones would give the ending away. When
+   the story rests on a frame, its still, which is sharper on dense screens, stands in for the canvas. */
+.is-live .ag-hero__scene:not(.ag-hero__scene--print) .ag-hero__still,
+.is-ready .ag-hero__still { visibility: hidden; }
+.is-live .ag-hero__scene:not(.is-away) .ag-hero__still.is-sharp { visibility: visible; }
+.is-live.is-resting canvas { visibility: hidden; }
+.is-live .ag-hero__scene:not(.ag-hero__scene--print) .ag-hero__text > * { opacity: 0; translate: 0 1.5rem; pointer-events: none; transition: opacity 0.35s var(--ease-out), translate 0.7s var(--ease-out); }
+.is-live .ag-hero__scene:not(.ag-hero__scene--print).is-said .ag-hero__text > * { opacity: 1; translate: 0 0; pointer-events: auto; }
+
+/* where the story has got to: a line for each scene that fills as it plays, and a way past it all */
+.is-live .ag-hero__nav {
+  position: absolute;
+  z-index: 3;
+  inset-block-end: max(0.6rem, env(safe-area-inset-bottom));
+  inset-inline: calc(var(--ag-pad, 1.25rem) - 0.5rem);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding-inline: 1rem;
+  border-radius: 1.4rem;
+  background: rgb(243 244 245 / 0.88);      /* the sheet passes behind it, dark and light by turns */
+  color: var(--ink);
+  transition: color 0.4s, background-color 0.4s;
+}
+.is-night .ag-hero__nav { background: rgb(11 15 23 / 0.82); color: #f5f6f2; }
+.ag-hero__mark {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: 500 0.72rem/1 var(--font-mono);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-align: start;
+  cursor: pointer;
+}
+.ag-hero__mark i { display: block; height: 3px; background: linear-gradient(currentColor 0 0) no-repeat 0 / calc(var(--f, 0) * 100%) 100%, color-mix(in srgb, currentColor 22%, transparent); }
+html[dir='rtl'] .ag-hero__mark i { background-position: 100% 0; }
+.ag-hero__mark span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.ag-hero__skip { flex: none; display: inline-flex; align-items: center; min-height: 2.75rem; margin-inline-start: 0.6rem; color: inherit; font-size: 0.8rem; text-decoration: underline; text-underline-offset: 0.25em; }
+@media (min-width: 1000px) {
+  .is-live .ag-hero__nav { inset-inline-end: auto; gap: 0.75rem; }
+  .ag-hero__mark { flex: none; width: clamp(5.5rem, 7.6vw, 8.5rem); }
+  .ag-hero__mark span { position: static; display: block; width: auto; height: auto; margin-block-start: 0.55rem; clip-path: none; opacity: 0.72; transition: opacity 0.3s; }
+  .ag-hero__mark:is([aria-current], :hover) span { opacity: 1; }
+}
+
+/* glitch: two copies of each half of the headline (data-text), one lime and one pink, sliced and thrown sideways in the
+   entrance below; hidden at rest */
+.ag-hero__word { position: relative; display: block; }
+.ag-hero__word::before,
+.ag-hero__word::after { content: attr(data-text); position: absolute; inset: 0; opacity: 0; pointer-events: none; }
+.ag-hero__word::before { color: var(--lime); }
+.ag-hero__word::after { color: #ff2e63; }
+
+/* the entrance: the printer comes up as the black screen lifts, then the headline glitches in, each half 120 ms after the
+   other, and the line and buttons rise under it. On a fresh load it starts as the loader's wipe clears (chrome.css: the
+   wipe runs 1.85 s to 2.6 s); arriving from another page of the site, at once. CSS only, so it never waits for a script. */
+@media (prefers-reduced-motion: no-preference) {
+  .ag-hero { --hero-at: 0.05s; }
+  html.motion:not(.ag-seen) .ag-hero { --hero-at: 2.1s; }
+  html.motion .ag-hero__scene--print :is(.ag-hero__label, .ag-hero__sub, .ag-hero__btns) {
+    animation: ag-rise var(--dur-enter) var(--ease-out) both;
+    animation-delay: calc(var(--hero-at) + var(--i, 0) * 80ms);
+  }
+  html.motion .ag-hero__word,
+  html.motion .ag-hero__word::before,
+  html.motion .ag-hero__word::after {
+    animation: ag-glitch-in 0.7s linear both;
+    animation-delay: calc(var(--hero-at) + 0.15s + var(--i, 0) * 120ms);
+  }
+  html.motion .ag-hero__word::before { animation-name: ag-slice-a; }
+  html.motion .ag-hero__word::after { animation-name: ag-slice-b; }
+  html.motion .ag-hero__scene--print .ag-hero__shot { animation: ag-film-up 1.2s var(--ease-out) backwards; animation-delay: calc(var(--hero-at) - 0.3s); }
+  .ag-hero__label { --i: 0; }
+  .ag-hero__word:last-child { --i: 1; }
+  .ag-hero__sub { --i: 5; }
+  .ag-hero__btns { --i: 6; }
+}
+@keyframes ag-film-up { from { opacity: 0; } }
+/* jumps, not glides: each step holds until the next */
+@keyframes ag-glitch-in {
+  0% { opacity: 0; animation-timing-function: steps(1, end); }
+  12% { opacity: 1; translate: -10px 0; skew: -10deg 0; animation-timing-function: steps(1, end); }
+  22% { opacity: 0; animation-timing-function: steps(1, end); }
+  32% { opacity: 1; translate: 8px -2px; skew: 6deg 0; animation-timing-function: steps(1, end); }
+  44% { opacity: 0.45; translate: -3px 1px; skew: 0deg 0; animation-timing-function: steps(1, end); }
+  56% { opacity: 1; translate: 4px 0; animation-timing-function: steps(1, end); }
+  70%, 100% { opacity: 1; translate: 0 0; skew: 0deg 0; }
+}
+@keyframes ag-slice-a {
+  0%, 10% { opacity: 0; animation-timing-function: steps(1, end); }
+  12% { opacity: 1; clip-path: inset(8% 0 68% 0); translate: -18px 0; animation-timing-function: steps(1, end); }
+  26% { clip-path: inset(52% 0 22% 0); translate: 14px 0; animation-timing-function: steps(1, end); }
+  40% { clip-path: inset(30% 0 48% 0); translate: -9px 0; animation-timing-function: steps(1, end); }
+  54% { clip-path: inset(74% 0 6% 0); translate: 6px 0; animation-timing-function: steps(1, end); }
+  66%, 100% { opacity: 0; }
+}
+@keyframes ag-slice-b {
+  0%, 16% { opacity: 0; animation-timing-function: steps(1, end); }
+  18% { opacity: 1; clip-path: inset(60% 0 14% 0); translate: 16px 0; animation-timing-function: steps(1, end); }
+  32% { clip-path: inset(12% 0 70% 0); translate: -12px 0; animation-timing-function: steps(1, end); }
+  46% { clip-path: inset(40% 0 38% 0); translate: 8px 0; animation-timing-function: steps(1, end); }
+  60% { clip-path: inset(84% 0 0 0); translate: -5px 0; animation-timing-function: steps(1, end); }
+  70%, 100% { opacity: 0; }
+}

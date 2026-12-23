@@ -26,7 +26,13 @@ export function HomePage({ locale, routeKey = 'home' }: { locale: Locale; routeK
           when the visitor came here from another page of the site, by a link or the back button. The check runs
           inline, before paint, so a skipped loader never flashes. */}
       <script dangerouslySetInnerHTML={{ __html: "try{var d=document.documentElement,n=performance.getEntriesByType('navigation')[0],r=document.referrer;n&&n.type!=='reload'&&r&&new URL(r).origin===location.origin&&d.classList.add('ag-seen')}catch(e){}" }} />
-      <div className="ag-load" data-agency-load aria-hidden="true"><b /><span className="ag-load__num" /><span className="ag-load__bar" /></div>
+      <div className="ag-load" data-agency-load aria-hidden="true">
+        {[1, 2, 3, 4, 5].map((n) => <span key={n} className="ag-load__band" />)}
+        <div className="ag-load__in">
+          <div className="ag-load__mark">{[1, 2, 3, 4, 5, 6].map((n) => <b key={n} />)}<b className="ag-load__tear" /><b className="ag-load__tear ag-load__tear--lime" /></div>
+          <div className="ag-load__row"><span className="ag-load__bar" /><span className="ag-load__num" /></div>
+        </div>
+      </div>
       <AgencyPage locale={locale}>
         <Hero locale={locale} />
         <AboutNumbers locale={locale} />

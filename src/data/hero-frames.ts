@@ -1,0 +1,36 @@
+/* The home hero's pictures (public/hero/, rendered by 3d/hero/render.py): one lime sheet as numbered frames with clear
+   backgrounds, over still pictures of the six places it goes. Two sets: wide screens, and phones and upright tablets.
+   hero-story.json holds how many frames each part of the story has (render.py reads it too); hero-crops.json, written by
+   3d/hero/pack.py, where on the picture each cropped frame belongs. */
+import story from './hero-story.json' with { type: 'json' };
+
+export type HeroKind = 'wide' | 'tall';
+export type StoryPart = keyof typeof story;
+export type HeroStill = 'printer' | 'parked' | 'van' | 'flag' | 'hall' | 'stand' | 'shine' | 'box' | 'open';
+
+export const PARTS = Object.keys(story) as StoryPart[];
+export const COUNT: Readonly<Record<StoryPart, number>> = story;
+/** Each part's first frame. */
+export const FIRST = Object.fromEntries(PARTS.map((p, i) => [p, PARTS.slice(0, i).reduce((n, q) => n + story[q], 0)])) as Record<StoryPart, number>;
+export const FRAMES = PARTS.reduce((n, p) => n + story[p], 0);
+/** The frame a part ends on. */
+export const lastOf = (part: StoryPart): number => FIRST[part] + COUNT[part] - 1;
+
+/** The frame each scene rests on, which is also its still sheet when there is no motion. Scene 5's screen has none. */
+export const REST = { print: 0, wrap: lastOf('wrap'), fly: FIRST.wave, build: FIRST.lights, give: lastOf('open') } as const;
+
+export const HERO_SIZE: Record<HeroKind, { width: number; height: number }> = {
+  wide: { width: 1920, height: 1080 },
+  tall: { width: 1120, height: 1820 },
+};
+/** The still pictures also come this much larger, for big and dense screens. */
+export const SHARP = 1.5;
+/** Screens that get the wide set and the side-by-side layout; the same query is in src/styles/agency/hero.css. */
+export const HERO_WIDE = '(min-aspect-ratio: 8/5)';
+/** How wide the picture lies on the page, for picking a size; from .ag-hero__shot in hero.css. */
+export const HERO_SIZES: Record<HeroKind, string> = { wide: 'max(100vw, 165vh)', tall: '57vh' };
+
+const pad = (n: number): string => String(n).padStart(3, '0');
+export const stillSrc = (kind: HeroKind, name: HeroStill | number, sharp = false): string =>
+  `/hero/${kind}/${typeof name === 'number' ? `rest-${pad(name)}` : name}${sharp ? '-sharp' : ''}.webp`;
+export const frameSrc = (kind: HeroKind, n: number): string => `/hero/${kind}/${pad(n)}.avif`;

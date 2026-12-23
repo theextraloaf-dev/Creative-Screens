@@ -5,16 +5,17 @@
    cross-fade and clip, the films and clips, the road across Oman, the service columns opening on touch screens, and
    the values band that drifts with the scroll and rests while off screen. */
 import { SplitText } from 'gsap/SplitText';
+import { hero } from './hero.js';
 import { story } from './story.js';
 
 /** Plays a muted clip only while it is on screen; nothing loads until it is near. */
-function playWhileVisible(v, src, ready = Promise.resolve()) {
+function playWhileVisible(v, src) {
   let visible = false;
   const io = new IntersectionObserver(([e]) => {
     visible = e.isIntersecting;
     if (visible) {
       if (!v.getAttribute('src')) v.src = src();
-      ready.then(() => { if (visible) v.play().catch(() => {}); });
+      v.play().catch(() => {});
     } else if (!v.paused) v.pause();
   }, { rootMargin: '200px 0px', threshold: 0.01 });
   v.addEventListener('playing', () => v.classList.add('is-playing'));
@@ -57,70 +58,6 @@ function film() {
   const portrait = matchMedia('(max-aspect-ratio: 4/5)').matches;
   const small = innerWidth < 1100 || navigator.connection?.saveData;
   return playWhileVisible(v, () => (portrait ? v.dataset.srcTall : small ? v.dataset.srcMid : v.dataset.srcWide));
-}
-
-/** The hero's intro film: 720p on smaller screens or with data saving, 1080p otherwise. */
-function heroFilm() {
-  const v = document.querySelector('video[data-hero-film]');
-  if (!v) return () => {};
-  const small = innerWidth < 1100 || navigator.connection?.saveData;
-  const src = () => (small ? v.dataset.srcMid : v.dataset.srcWide);
-  // with the loader up (chrome.css), the film buffers while it counts and starts from its first frame once the
-  // black screen has wiped away
-  const load = document.querySelector('[data-agency-load]');
-  const wipe = load?.getAnimations().find((a) => a.animationName === 'ag-load-gone');
-  if (wipe && wipe.playState !== 'finished') { v.preload = 'auto'; v.src = src(); }
-  const undo = playWhileVisible(v, src, wipe ? wipe.finished.catch(() => {}) : undefined);
-  // the service tags: the one whose beat the film is in shows, none once the logo card is up
-  const beats = [...v.parentElement.querySelectorAll('[data-beat]')];
-  const logoAt = Number(v.dataset.logoAt);
-  const hero = v.closest('.ag-hero');
-  let on = null, frame = 0, first = true;
-  const sync = () => {
-    const t = v.currentTime;
-    const next = t >= logoAt ? null : beats.findLast((b) => t >= Number(b.dataset.beat)) ?? null;
-    if (next !== on) {
-      on?.classList.remove('is-on'); next?.classList.add('is-on'); on = next;
-      // the film's own logo card: the headline steps aside so the logo plays clean, and comes back as it loops
-      hero?.classList.toggle('is-logo', t >= logoAt);
-      // the headline glitches with every cut (not on the very first frame: its entrance glitch covers that)
-      if (!first) glitchWords();
-    }
-    first = false;
-    frame = v.paused ? 0 : requestAnimationFrame(sync);
-  };
-  v.addEventListener('playing', sync);
-  return () => { undo(); cancelAnimationFrame(frame); v.removeEventListener('playing', sync); hero?.classList.remove('is-logo'); };
-}
-
-/* The hero headline's glitch at a cut: each half jumps sideways, skews and flickers while its lime and pink copies
-   (home.css, ::before and ::after) flash in slices thrown either way. Web Animations, so it plays over the CSS entrance
-   without restarting it. Each step holds until the next (steps), like the film's own flicker cut-outs. */
-const HOLD = 'steps(1, end)';
-const shake = [
-  { translate: '0 0', skew: '0deg 0deg', opacity: 1, easing: HOLD },
-  { offset: 0.15, translate: '-9px 0', skew: '-8deg 0deg', opacity: 1, easing: HOLD },
-  { offset: 0.3, translate: '7px -2px', skew: '5deg 0deg', opacity: 0.55, easing: HOLD },
-  { offset: 0.45, translate: '-3px 1px', skew: '0deg 0deg', opacity: 1, easing: HOLD },
-  { offset: 0.6, translate: '0 0', opacity: 1 },
-  { translate: '0 0', skew: '0deg 0deg', opacity: 1 },
-];
-const slice = (dir) => [
-  { opacity: 1, clipPath: 'inset(10% 0 66% 0)', translate: `${-16 * dir}px 0`, easing: HOLD },
-  { offset: 0.2, opacity: 1, clipPath: 'inset(54% 0 20% 0)', translate: `${12 * dir}px 0`, easing: HOLD },
-  { offset: 0.4, opacity: 1, clipPath: 'inset(28% 0 50% 0)', translate: `${-8 * dir}px 0`, easing: HOLD },
-  { offset: 0.6, opacity: 1, clipPath: 'inset(78% 0 4% 0)', translate: `${5 * dir}px 0`, easing: HOLD },
-  { offset: 0.75, opacity: 0 },
-  { opacity: 0 },
-];
-function glitchWords() {
-  if (!document.documentElement.classList.contains('motion')) return;
-  document.querySelectorAll('.ag-hero__word').forEach((w, k) => {
-    const at = { duration: 420, delay: k * 70 };
-    w.animate(shake, at);
-    w.animate(slice(1), { ...at, pseudoElement: '::before' });
-    w.animate(slice(-1), { ...at, delay: at.delay + 40, pseudoElement: '::after' });
-  });
 }
 
 /** Short muted clips elsewhere (an inner page's head tiles): each plays only while on screen. */
@@ -414,6 +351,6 @@ export function initAgency({ gsap, ScrollTrigger, lenis }) {
   if (document.querySelector('[data-liquid]')) {
     import('./liquid.js').then((m) => { if (!gone) unLiquid = m.initLiquid({ gsap, lenis }); }).catch((e) => console.warn('Liquid photos unavailable', e));
   }
-  const undo = [() => { gone = true; unLiquid(); }, loaderHold({ lenis }), titles({ gsap }), rolls({ gsap, ScrollTrigger }), values({ ScrollTrigger }), vision({ gsap, ScrollTrigger }), story({ ScrollTrigger }), heroTile(), heroFilm(), film(), clips(), road({ gsap, ScrollTrigger }), ticker({ ScrollTrigger }), servicePeek(), workScroll({ gsap, ScrollTrigger, lenis })];
+  const undo = [() => { gone = true; unLiquid(); }, loaderHold({ lenis }), titles({ gsap }), rolls({ gsap, ScrollTrigger }), values({ ScrollTrigger }), vision({ gsap, ScrollTrigger }), story({ ScrollTrigger }), hero({ gsap, ScrollTrigger, lenis }), heroTile(), film(), clips(), road({ gsap, ScrollTrigger }), ticker({ ScrollTrigger }), servicePeek(), workScroll({ gsap, ScrollTrigger, lenis })];
   return () => undo.forEach((u) => u());
 }

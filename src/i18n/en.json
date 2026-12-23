@@ -1382,7 +1382,14 @@
     "hero": {
       "quote": "Get a quote",
       "services": "Our services",
-      "label": "Muscat, Oman · since 2005"
+      "label": "Muscat, Oman · since 2005",
+      "print": "Print",
+      "nav": "The story, scene by scene", "skip": "Skip the story",
+      "wrap": {"word": "Wrap", "title": "Put it on the road", "line": "Vans, cars, trucks and boats, from door logos to full wraps.", "links": ["See vehicle graphics"]},
+      "fly": {"word": "Fly", "title": "Let it fly", "line": "Feather flags, pole flags, roll-ups and big banners, seen from across the street.", "links": ["See flags and banners"]},
+      "build": {"word": "Build", "title": "Give it a stage", "line": "Exhibition stands made in our workshop, and events set up before your guests arrive.", "links": ["Exhibition stands", "Event setup"]},
+      "shine": {"word": "Shine", "title": "Then light it up", "line": "LED screens, 3D letters and lightboxes that carry your name after dark.", "links": ["LED screens", "Signs"]},
+      "give": {"word": "Give", "title": "Hand it over", "line": "Mugs, caps, metal badges, keychains and acrylic awards, all with your name on them.", "links": ["Custom gifts", "Awards"]}
     },
     "trusted": "Trusted by brands across Oman",
     "about": {

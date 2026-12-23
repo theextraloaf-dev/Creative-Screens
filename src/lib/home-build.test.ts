@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { test } from 'node:test';
 import copy from '../../content/home.json' with { type: 'json' };
+import { REST, stillSrc, type HeroStill } from '../data/hero-frames.ts';
 
 for (const page of ['out/index.html', 'out/ar/index.html']) {
   test(`${page}: the agency homepage, with true numbers and the real clients`, { skip: !fs.existsSync(page) && 'no build' }, () => {
@@ -24,6 +25,19 @@ for (const [page, locale] of [['out/index.html', 'en'], ['out/ar/index.html', 'a
     const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1] ?? '';
     const text = h1.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
     assert.equal(text, `${copy.headlineStart[locale]} ${copy.headlineEnd[locale]}`);
+  });
+  test(`${page}: the hero's six scenes stand on their own without JavaScript, and their links lead somewhere`, { skip: !fs.existsSync(page) && 'no build' }, () => {
+    const html = fs.readFileSync(page, 'utf8');
+    const hero = html.match(/<section class="ag-hero"[\s\S]*?<\/section>/)?.[0] ?? '';
+    for (const pic of ['printer', 'van', 'flag', 'stand', 'shine', 'open', ...Object.values(REST)]) {
+      for (const kind of ['wide', 'tall'] as const) assert.ok(hero.includes(stillSrc(kind, pic as HeroStill)), `${kind} ${pic}`);
+    }
+    assert.equal(hero.match(/data-hero-scene/g)?.length, 6);
+    assert.equal(hero.match(/<h2/g)?.length, 5, 'each scene after the first has its heading');
+    const links = [...hero.matchAll(/href="([^"#]+)/g)].map((m) => m[1]);
+    assert.ok(links.length >= 10, String(links.length));
+    for (const href of links) assert.ok(fs.existsSync(`out${href}index.html`), href);
+    assert.ok(html.includes('id="ag-about-t"'), 'the skip link has somewhere to go');
   });
 }
 

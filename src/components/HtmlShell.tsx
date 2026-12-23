@@ -11,6 +11,7 @@ import '@/styles/base.css';
 import '@/styles/agency/base.css';
 import '@/styles/agency/chrome.css';
 import '@/styles/agency/home.css';
+import '@/styles/agency/hero.css';
 import '@/styles/agency/pages.css';
 import '@/styles/agency/fill.css';
 import '@/styles/agency/story.css';
