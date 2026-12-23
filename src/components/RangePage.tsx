@@ -9,6 +9,7 @@ import { ranges } from '@/data/ranges';
 import { rangePhotos } from '@/data/range-photos';
 import { subCategories } from '@/data/sub-categories';
 import { subCategoryProducts } from '@/data/sub-category-products';
+import { rangeHead } from '@/lib/head-tiles';
 import { Ground, LightPage, PageHead } from './light/parts';
 import { QuoteLink } from './light/QuoteLink';
 import { QuoteSection } from './QuoteSection';
@@ -41,10 +42,7 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
       <LightPage locale={locale}>
         <PageHead locale={locale} id="range-title" className="lcat__head"
           trail={[{ label: m.nav.services, href: servicesHref }, { label: cat.name, href: serviceHref }, { label: name }]}
-          script={cat.name} lines={[name]} lead={info.intro[locale]}
-          count={types.length > 1 ? pad(types.length) : undefined}
-          cta={{ label: S.quoteFor.split('{name}')[0].replace(/[:\s]+$/, ''), topic: name, href: '#quote' }} />
-        {/* no row of pictures in the head: the types' own photos start straight under it */}
+          label={cat.name} lines={[`${name}${S.comma}`, S.yourWay]} lead={info.intro[locale]} quoteHref="#quote" tiles={rangeHead(category, range, S.render)} />
 
         <Ground on="ochre" from="cream" seed={33} className="lcat__body">
           <div className="lcat__layout">

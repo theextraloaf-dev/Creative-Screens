@@ -23,8 +23,8 @@ export function ServicesPage({ locale }: { locale: Locale }) {
   return (
     <Shell locale={locale} routeKey="services">
       <LightPage locale={locale}>
-        <PageHead locale={locale} id="svp-title" trail={[{ label: m.nav.services }]} bold={p.eyebrow}
-          lines={[p.titleBold, p.titleMuted]} lead={p.lead} cta={{ label: p.bottomCta, href: `${hrefFor('home', locale)}#quote` }} fan={FAN} />
+        <PageHead locale={locale} id="svp-title" trail={[{ label: m.nav.services }]} label={p.eyebrow}
+          lines={[p.titleBold, p.titleMuted]} lead={p.lead} quoteHref={`${hrefFor('home', locale)}#quote`} tiles={FAN} />
 
         <ServiceCards locale={locale} head={false} id="svp-list" cardHeading="h2" />
         <TrustedBy locale={locale} id="svp-trusted" />

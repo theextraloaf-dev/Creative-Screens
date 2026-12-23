@@ -1,15 +1,14 @@
-/* One finished job's own page (e.g. /work/staff-caps/), after biegajaca-sztuka.pl's work pages: the pictures stay
-   in view on one side while the other carries the breadcrumb, the Sample tag, the giant title, the facts (client,
-   place, service, year) and the job's line; then the quote form already set to this service with a first line of
-   brief ("Something like: ..."); then more jobs, its own service first. */
+/* One finished job's own page (e.g. /work/staff-caps/): the same head as every inner page, its row holding the job's
+   photos (the first tagged Sample until real jobs arrive; topped up from its service, tagged, when there are few); the facts (client, place, service, year) and any photos past
+   the fourth; more jobs, its own service first; then the quote form already set to this service with a first line of
+   brief ("Something like: ..."). */
 import { notFound } from 'next/navigation';
 import { jobs } from '@/data/jobs';
 import { hrefFor, messages, otherLocale, type Locale } from '@/i18n';
+import { TILES, jobHead } from '@/lib/head-tiles';
 import { moreJobs } from '@/lib/jobs-gallery';
-import { Ground, JobsDialog, Kicker, LightPage, Crumbs } from './light/parts';
-import { BtnChip } from './agency/BtnChip';
+import { Fan, Ground, JobsDialog, Kicker, LightPage, PageHead } from './light/parts';
 import { JobCard, cardLabels } from './light/JobCard';
-import { JobMedia } from './light/JobMedia';
 import { QuoteSection } from './QuoteSection';
 import { Shell } from './Shell';
 
@@ -32,19 +31,16 @@ export function JobPage({ locale, slug }: { locale: Locale; slug: string }) {
   return (
     <Shell locale={locale} routeKey="work" alt={`${hrefFor('work', otherLocale(locale))}${job.slug}/`} waPage={{ service: svc?.name, job: c.title }}>
       <LightPage locale={locale}>
-        <article className="ag-panel ljob" aria-labelledby="job-title">
-          <JobMedia job={job} labels={job.photos.map((_, i) => `${L.photos} ${i + 1} ${L.of} ${job.photos.length}`)} />
-          <div className="ljob__info">
-            <Crumbs locale={locale} trail={[{ label: S.workTitle, href: workHref }, { label: c.title }]} />
-            {job.sample && <span className="ag-sample">{L.sample}</span>}
-            <h1 id="job-title" className="ag-h2 ljob__title">{c.title}</h1>
-            <dl className="ljob__facts">
-              {facts.map((f) => <div key={f.dt}><dt>{f.dt}</dt><dd>{f.dd}</dd></div>)}
-            </dl>
-            <p className="ljob__line">{c.line}</p>
-            <a className="ag-btn ag-btn--dark" href="#quote"><BtnChip />{S.askTitle}</a>
-          </div>
-        </article>
+        <PageHead locale={locale} id="job-title" trail={[{ label: m.nav.work, href: workHref }, { label: c.title }]} label={svc?.name ?? m.nav.work}
+          lines={[`${c.title}${S.comma}`, `${c.place}.`]} lead={c.line} quoteHref="#quote" tiles={jobHead(job, { sample: L.sample, illustration: S.illustration, render: S.render })} />
+
+        <section className="ag-panel ljob" aria-label={c.title}>
+          {job.sample && <p className="sr-only">{L.sample}</p>}
+          <dl className="ljob__facts">
+            {facts.map((f) => <div key={f.dt}><dt>{f.dt}</dt><dd>{f.dd}</dd></div>)}
+          </dl>
+          {job.photos.length > TILES && <Fan items={job.photos.slice(TILES).map((src) => ({ src, look: job.look }))} />}
+        </section>
 
         <Ground on="ochre" label="more-t" className="lsub-jobs lmore">
           <Kicker script={L.jobsScript} bold={L.jobsKicker} />

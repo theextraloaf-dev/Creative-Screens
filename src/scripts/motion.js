@@ -141,20 +141,6 @@ function init() {
     import('./agency/index.js').then((m) => m.initAgency({ gsap, ScrollTrigger, lenis })).catch((e) => console.warn('Agency motion unavailable', e));
   }
 
-  /* ---------- Magnetic buttons: [data-magnet] leans toward the pointer (its arrow square a little further) ---------- */
-  if (matchMedia('(pointer: fine)').matches) {
-    document.querySelectorAll('[data-magnet]').forEach((el) => {
-      el.addEventListener('pointermove', (e) => {
-        const r = el.getBoundingClientRect();
-        const x = (e.clientX - (r.left + r.width / 2)) / (r.width / 2);
-        const y = (e.clientY - (r.top + r.height / 2)) / (r.height / 2);
-        el.style.setProperty('--mx', `${(x * 8).toFixed(1)}px`);
-        el.style.setProperty('--my', `${(y * 5).toFixed(1)}px`);
-      });
-      el.addEventListener('pointerleave', () => { el.style.setProperty('--mx', '0px'); el.style.setProperty('--my', '0px'); });
-    });
-  }
-
   if (!document.querySelector('[data-light]')) initCursor();
   window.addEventListener('load', () => ScrollTrigger.refresh());
   window.__motionReady = true;

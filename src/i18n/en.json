@@ -1047,8 +1047,7 @@
       "subLead": "Pick a range to see it",
       "allLabel": "All categories",
       "comingSoon": "Photos for this range are on the way. Tell us what you need and we'll quote it anyway.",
-      "cta": "Get a quote for this",
-      "bottomCta": "Get a quote"
+      "cta": "Get a quote for this"
     },
     "work": {
       "eyebrow": "Our work",
@@ -1060,7 +1059,8 @@
     },
     "about": {
       "eyebrow": "About us",
-      "title": "21 years of signs, print and branding, made {in-house} in Muscat.",
+      "titleBold": "21 years of signs, print and branding,",
+      "titleMuted": "made in-house in Muscat.",
       "intro": [
         "For 21 years we've helped businesses across Oman get noticed: the sign above the shop, the wrap on the van, the gift that stays on the desk.",
         "We plan it with you, make it in our Muscat workshop and fit it ourselves, so you deal with one team from first idea to finished job.",
@@ -1114,6 +1114,8 @@
     "privacy": {
       "eyebrow": "Privacy policy",
       "title": "Privacy policy",
+      "titleBold": "Privacy",
+      "titleMuted": "policy.",
       "lead": "Our privacy policy is being finalised and will appear here soon. In the meantime, our quote form doesn't store anything on this site."
     }
   },
@@ -1182,8 +1184,6 @@
     "menu": "Services",
     "menuOpen": "Open the services menu",
     "menuClose": "Close the services menu",
-    "photos": "Photos",
-    "of": "of",
     "routeScript": "Across",
     "routeBold": "Oman",
     "routeLines": [
@@ -1218,7 +1218,6 @@
   },
   "sub": {
     "home": "Home",
-    "workTitle": "Work",
     "jobsWord": "jobs",
     "all": "All",
     "filterLabel": "Show jobs for",
@@ -1249,7 +1248,6 @@
     "faqSample": "Sample answers",
     "whatTitle": "What we make",
     "jobsTitle": "Finished jobs",
-    "askTitle": "Want something like this?",
     "askBrief": "Something like: {title}",
     "labels": {
       "client": "Client",
@@ -1279,6 +1277,11 @@
     },
     "openJob": "Open the job page",
     "rangeBrief": "I'm interested in: {name}",
+    "workHead": { "titleBold": "Our work,", "titleMuted": "made in Muscat." },
+    "illustration": "For illustration",
+    "inMuscat": "in Muscat.",
+    "yourWay": "your way.",
+    "comma": ",",
     "quoteShort": "Get a quote",
     "render": "Design render",
     "typesTitle": "What we can make for you",

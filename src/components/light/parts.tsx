@@ -2,6 +2,7 @@
    they keep their old names and props but render agency markup: styles in src/styles/agency/pages.css, motion in
    src/scripts/agency/. The old light homepage's own parts (Erode, ServicesPinned, JobsGallery) are archived in
    archive/2026-12-06-light-preview/. */
+import { TILES, titleSize, type HeadTile } from '@/lib/head-tiles';
 import { Fragment, type ReactNode } from 'react';
 import { jobs } from '@/data/jobs';
 import { hrefFor, messages, type Locale } from '@/i18n';
@@ -131,64 +132,47 @@ export function Crumbs({ locale, trail }: { locale: Locale; trail: { label: stri
   );
 }
 
-/** A fan card: a picture, or a short muted loop (video) with the picture as its still; tag labels it (e.g. a render). */
-export type FanItem = { src: string; look?: 'photo' | 'object'; video?: string; tag?: string };
+export type FanItem = HeadTile;
 
 /** The head's pictures: a straight row of rounded tiles (photos fill their tile, catalogue pieces sit on white); a clip
     plays while it is on screen (src/scripts/agency/index.js; its still with reduced motion). */
 export function Fan({ items }: { items: FanItem[] }) {
   return (
-    <div className={`ag-tiles is-${Math.min(items.length, 4)}`} aria-hidden="true">
-      {items.slice(0, 4).map((it, i) => (
+    <div className={`ag-tiles is-${Math.min(items.length, TILES)}`} aria-hidden="true">
+      {items.map((it, i) => (
         <span key={`${it.src}-${i}`} className={`ag-tiles__tile is-${it.look ?? 'photo'}`} data-reveal="up" data-delay={i * 0.08}>
           {it.video
             ? <video muted loop playsInline preload="none" poster={it.src} data-autoplay data-src={it.video} />
             : <img src={it.src} alt="" decoding="async" />}
-          {it.tag && <span className="ag-sample ag-tiles__tag">{it.tag}</span>}
+          {it.tag && <span className={`ag-sample ag-tiles__tag${it.quiet ? ' is-quiet' : ''}`}>{it.tag}</span>}
         </span>
       ))}
     </div>
   );
 }
 
-/** A subpage's head: a white panel with the breadcrumb, the label, the big title (a listing adds its count, raised
-    after the last word), the lead, one action, and the row of picture tiles under it. */
-export function PageHead({ locale, id, trail, script, bold, lines, count, lead, cta, fan, className = '', children }: {
-  locale: Locale; id: string; trail: { label: string; href?: string }[]; script?: string; bold?: string; lines: string[];
-  count?: string; lead?: string; cta?: { label: string; href: string; topic?: string }; fan?: FanItem[]; fanFirst?: boolean; className?: string; children?: ReactNode;
+/** A subpage's head, the same on every inner page: the breadcrumb, the label, the big title in two tones (the first line
+    ink, the rest grey), the lead, the quote button, and the row of picture tiles under them. */
+export function PageHead({ locale, id, trail, label, lines, lead, more, quoteHref, tiles, className = '' }: {
+  locale: Locale; id: string; trail: { label: string; href?: string }[]; label: string; lines: [string, string];
+  lead: string; more?: string[]; quoteHref: string; tiles: HeadTile[]; className?: string;
 }) {
-  // a word of ten letters or more (PROMOTIONAL, INSTALLATION) sets the title a size down on the narrowest phones
-  const long = lines.join(' ').split(/\s+/).some((w) => w.length >= 10);
   return (
     <section className={`ag-panel ag-page-head ${className}`} aria-labelledby={id}>
       <Crumbs locale={locale} trail={trail} />
       <div className="ag-page-head__grid">
         <div>
-          {(script || bold) && <Kicker script={script} bold={bold} />}
-          <h1 id={id} className={`ag-h1 ag-page-head__title${long ? ' is-long' : ''}`}>
-            {lines.map((l, i) => (
-              <Fragment key={l}>
-                {i > 0 && ' '}
-                <span className={`ag-line${i > 0 ? ' is-soft' : ''}`}>
-                  {l}{count && i === lines.length - 1 && <sup className="ag-page-head__count ltr">{` ${count}`}</sup>}
-                </span>
-              </Fragment>
-            ))}
+          <Kicker bold={label} />
+          <h1 id={id} className={`ag-h1 ag-page-head__title${titleSize(lines)}`}>
+            <span className="ag-line">{lines[0]}</span>{' '}<span className="ag-line is-soft">{lines[1]}</span>
           </h1>
         </div>
-        {(lead || children || cta) && (
-          <div className="ag-page-head__side" data-reveal="up">
-            {lead && <p className="ag-lead">{lead}</p>}
-            {children}
-            {cta && (cta.topic
-              /* a quote for one service: a two-line block (a small "Get a quote for" over the service's name) so a long
-                 name sets as a title instead of wrapping inside a pill */
-              ? <a className="ag-quote" href={cta.href} data-magnet><span className="ag-quote__text"><small>{cta.label}</small><b><span data-text={cta.topic}>{cta.topic}</span></b></span><BtnChip /></a>
-              : <a className="ag-btn ag-btn--dark" href={cta.href}><BtnChip />{cta.label}</a>)}
-          </div>
-        )}
+        <div className="ag-page-head__side" data-reveal="up">
+          {[lead, ...(more ?? [])].map((para) => <p key={para} className="ag-lead">{para}</p>)}
+          <a className="ag-btn ag-btn--dark" href={quoteHref}><BtnChip />{messages(locale).sub.quoteShort}</a>
+        </div>
       </div>
-      {fan && fan.length > 0 && <Fan items={fan} />}
+      <Fan items={tiles.slice(0, TILES)} />
     </section>
   );
 }

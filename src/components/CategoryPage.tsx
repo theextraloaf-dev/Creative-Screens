@@ -12,7 +12,8 @@ import { subCategories } from '@/data/sub-categories';
 import { subCategoryProducts } from '@/data/sub-category-products';
 import { ranges as rangeInfo } from '@/data/ranges';
 import { rangePhotos } from '@/data/range-photos';
-import { serviceCover, serviceMedia } from '@/data/service-media';
+import { serviceCover } from '@/data/service-media';
+import { pickTiles, rangeTiles, serviceTiles } from '@/lib/head-tiles';
 import { Faq, Ground, JobsDialog, Kicker, LightPage, PageHead, Steps, type FanItem } from './light/parts';
 import { JobCard, cardLabels } from './light/JobCard';
 import { QuoteSection } from './QuoteSection';
@@ -51,19 +52,13 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
   // the head's pictures: the service's key image first, then its own footage, its jobs, and more of its own range
   // photos (types the cards below don't lead with); never a picture the cards already show, never another trade's
   const inCards = new Set(ranges.map((rg) => rg.art?.src));
-  const own: FanItem[] = (serviceMedia[category] ?? []).map((md) => ({ src: md.still, look: 'photo', video: md.video, tag: md.tag === 'render' ? S.render : undefined }));
-  const coverItem: FanItem[] = cover && !(cover.twin && own.length) ? [{ src: cover.src, look: cover.look, tag: cover.render ? S.render : undefined }] : [];
-  const more: FanItem[] = subs.flatMap((sb) => (rangeInfo[`${category}/${sb}`]?.types ?? [])
-    .map((ty) => rangePhotos[`${category}/${ty.slug}`]).filter(Boolean)
-    .map((ph) => ({ src: ph!.src, look: 'photo' as const })));
-  const fan: FanItem[] = [...coverItem, ...own, ...ownJobs.map((j) => ({ src: j.photos[0], look: j.look })), ...more]
-    .filter((it, k, all) => (k === 0 || !inCards.has(it.src)) && all.findIndex((o) => o.src === it.src) === k)
-    .slice(0, 4);
+  const more = subs.flatMap((sb) => rangeTiles(category, sb));
+  const tiles = pickTiles(serviceTiles(category, S.render).filter((it, k) => k === 0 || !inCards.has(it.src)), more.filter((it) => !inCards.has(it.src)), more);
   return (
     <Shell locale={locale} routeKey="services" alt={`${hrefFor('services', otherLocale(locale))}${category}/`} waPage={{ service: cat.name }}>
       <LightPage locale={locale}>
         <PageHead locale={locale} id="cat-title" className="lcat__head" trail={[{ label: m.nav.services, href: servicesHref }, { label: cat.name }]}
-          script={L.categoryScript} lines={[cat.name]} lead={cat.line} cta={{ label: S.quoteFor.split('{name}')[0].replace(/[:\s]+$/, ''), topic: cat.name, href: '#quote' }} fan={fan} />
+          label={L.categoryScript} lines={[cat.name, S.inMuscat]} lead={cat.line} quoteHref="#quote" tiles={tiles} />
 
         <Ground on="ochre" from="cream" seed={31} className="lcat__body">
           <div className="lcat__layout">

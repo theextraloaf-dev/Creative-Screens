@@ -31,12 +31,11 @@ const builtPages = (dir = 'out'): string[] => fs.existsSync(dir)
   ? fs.readdirSync(dir, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('index.html')).map((f) => `${dir}/${f}`)
   : [];
 
-test('every built title keeps a space between its lines and before its count (screen readers read it as text)', { skip: !fs.existsSync('out') && 'no build' }, () => {
+test('every built title keeps a space between its lines (screen readers read it as text)', { skip: !fs.existsSync('out') && 'no build' }, () => {
   const glued: string[] = [];
   for (const page of builtPages()) {
     const html = fs.readFileSync(page, 'utf8');
     if (/<\/span><span class="ag-line/.test(html)) glued.push(`${page}: lines`);
-    if (/<sup class="ag-page-head__count[^"]*">\S/.test(html)) glued.push(`${page}: count`);
   }
   assert.deepEqual(glued, []);
 });

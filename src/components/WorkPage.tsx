@@ -11,6 +11,9 @@ import { Ticker } from './agency/Ticker';
 import { cardLabels } from './light/JobCard';
 import { Shell } from './Shell';
 
+// the head's row: the team at work (the finished jobs follow straight below, so no repeats)
+const TILES = ['/services/about-team-fitting.webp', '/video/svc/print-stationery.webp', '/video/svc/signage.webp', '/video/svc/graphics.webp'].map((src) => ({ src }));
+
 export function WorkPage({ locale }: { locale: Locale }) {
   const m = messages(locale);
   const L = m.light;
@@ -19,8 +22,8 @@ export function WorkPage({ locale }: { locale: Locale }) {
   return (
     <Shell locale={locale} routeKey="work">
       <LightPage locale={locale}>
-        <PageHead locale={locale} id="wp-title" trail={[{ label: m.nav.work }]} bold={`${L.jobsScript} ${L.jobsKicker}`} lines={[S.workTitle]}
-          count={String(jobs.length).padStart(3, '0')} lead={L.workLead} />
+        <PageHead locale={locale} id="wp-title" trail={[{ label: m.nav.work }]} label={`${L.jobsScript} ${L.jobsKicker}`}
+          lines={[S.workHead.titleBold, S.workHead.titleMuted]} lead={L.workLead} quoteHref={`${hrefFor('home', locale)}#quote`} tiles={TILES} />
         <Ground on="ochre" from="cream" seed={41} className="lworks-sec">
           <WorksGrid locale={locale} services={m.services.items.map((s) => ({ slug: s.slug, name: s.name }))}
             labels={{ ...cardLabels(m), filterLabel: S.filterLabel, all: S.all }} />

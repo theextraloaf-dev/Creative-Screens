@@ -40,21 +40,9 @@ html[lang='ar'] .ag-crumbs { font-family: var(--font-body); letter-spacing: 0; t
   .ag-page-head__grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
 }
 .ag-page-head__title { font-size: clamp(2.6rem, 7.4vw, 7.25rem); }
-.ag-page-head__title.is-sentence { font-size: clamp(2rem, 4.6vw, 4.4rem); line-height: 1; }
-html[lang='ar'] .ag-page-head__title.is-sentence { line-height: 1.3; }
-.ag-page-head__title mark { background: none; color: #b3b8c2; }
-.labout__head .ag-page-head__title mark { white-space: nowrap; }   /* "in-house" never breaks at its hyphen */
+.ag-page-head__title.is-wordy { font-size: clamp(2.1rem, 5vw, 5rem); }   /* a long title keeps to about three lines */
 @media (max-width: 420px) {
   .ag-page-head__title.is-long { font-size: clamp(1.9rem, 10.4vw, 2.6rem); }
-}
-.ag-page-head__count {
-  margin-inline-start: 0.25em;
-  font-family: var(--font-mono);
-  font-size: 0.22em;
-  font-weight: 400;
-  letter-spacing: 0.04em;
-  vertical-align: super;
-  color: var(--body);
 }
 .ag-page-head__side {
   display: grid;
@@ -63,137 +51,7 @@ html[lang='ar'] .ag-page-head__title.is-sentence { line-height: 1.3; }
 }
 .ag-page-head__side .ag-lead + .ag-lead { margin-block-start: -0.5rem; }
 
-/* a service's quote button (PageHead with cta.topic): a dark block, "Get a quote for" small in lime over the service's
-   name set as a title, the lime arrow square at the far end. On hover lime fills it from the reading edge and the
-   square turns ink. */
-.ag-quote {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  display: grid;
-  grid-template-columns: 1fr auto;
-  align-items: center;
-  gap: 1.5rem;
-  width: min(100%, 26rem);
-  padding-block: 0.75rem;
-  padding-inline: 1.5rem 0.75rem;
-  border-radius: 16px;
-  background: linear-gradient(180deg, #232833, var(--ink));
-  color: #f5f6f2;
-  text-decoration: none;
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.08), 0 16px 32px -18px rgb(11 15 23 / 0.6);
-  transition: transform var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out), color 0.35s;
-}
-.ag-quote::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: var(--lime);
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 0.55s var(--ease-out);
-}
-html[dir='rtl'] .ag-quote::before { transform-origin: right; }
-.ag-quote__text { display: grid; gap: 0.35rem; min-width: 0; }
-.ag-quote small {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--lime);
-  transition: color 0.35s;
-}
-.ag-quote b {
-  font-family: var(--font-display);
-  font-size: clamp(1.2rem, 1.9vw, 1.55rem);
-  font-weight: 400;
-  line-height: 1.04;
-  letter-spacing: -0.01em;
-  text-transform: uppercase;
-}
-.ag-quote .ag-btn__chip { width: 3.5rem; height: 3.5rem; border-radius: 50%; transition: background 0.35s, color 0.35s; }
-.ag-quote .ag-btn__chip svg { width: 1.15rem; height: 1.15rem; transition: transform var(--dur-fast) var(--ease-out); }
-.ag-quote:hover { transform: translateY(-2px); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.08), 0 22px 40px -20px rgb(11 15 23 / 0.7); color: var(--ink); }
-.ag-quote:hover::before { transform: scaleX(1); }
-.ag-quote:hover small { color: var(--ink); }
-.ag-quote:hover .ag-btn__chip { background: var(--ink); color: var(--lime); }
-.ag-quote:hover .ag-btn__chip svg { transform: translateX(calc(4px * var(--dir))); }
-[dir='rtl'] .ag-quote:hover .ag-btn__chip svg { transform: scaleX(-1) translateX(4px); }
-.ag-quote:active { transform: translateY(0); }
-@media (max-width: 599px) { .ag-quote { width: 100%; } }
-.ag-quote b { display: block; overflow: hidden; }
-.ag-quote b > span { position: relative; display: block; }
-
-/* its motion (only with motion on):
-   arrival   the block wipes open from the reading edge, the small line and the name rise out of their masks, the
-             arrow square pops in with a spin;
-   idle      a light sheen crosses it every few seconds, the arrow nudges twice and a lime ring pings off the square;
-   hover     the name rolls up to a fresh copy, the arrow shoots out and comes back in, the block leans toward the
-             pointer (motion.js, [data-magnet]); pressing sinks it. */
-html.motion .ag-quote {
-  translate: var(--mx, 0px) var(--my, 0px);
-  transition: transform var(--dur-fast) var(--ease-out), translate 0.45s var(--ease-out), box-shadow var(--dur-fast) var(--ease-out), color 0.35s;
-  animation: ag-quote-open 0.9s var(--ease-out) 0.35s both;
-}
-html.motion[dir='rtl'] .ag-quote { animation-name: ag-quote-open-rtl; }
-html.motion .ag-quote small { animation: ag-quote-rise 0.7s var(--ease-out) 0.75s both; }
-html.motion .ag-quote b > span {
-  animation: ag-quote-up 0.8s var(--ease-out) 0.82s both;
-  transition: transform 0.55s var(--ease-out);
-}
-html.motion .ag-quote b > span::after {
-  content: attr(data-text);
-  position: absolute;
-  inset-inline: 0;
-  inset-block-start: 100%;
-}
-html.motion .ag-quote .ag-btn__chip { position: relative; animation: ag-quote-pop 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) 1s both; }
-html.motion .ag-quote .ag-btn__chip::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border: 2px solid var(--lime);
-  border-radius: inherit;
-  opacity: 0;
-  animation: ag-quote-ping 2.6s var(--ease-out) 2.2s infinite;
-}
-html.motion .ag-quote .ag-btn__chip svg { animation: ag-quote-nudge 5s var(--ease-out) 2.2s infinite; }
-html.motion[dir='rtl'] .ag-quote .ag-btn__chip svg { animation-name: ag-quote-nudge-rtl; }
-html.motion .ag-quote::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background: linear-gradient(105deg, transparent 35%, rgb(255 255 255 / 0.16) 50%, transparent 65%);
-  transform: translateX(-100%);
-  animation: ag-quote-sheen 5s ease-in-out 2.2s infinite;
-}
-/* hover */
-html.motion .ag-quote:hover { transform: none; }
-html.motion .ag-quote:hover b > span { transform: translateY(-100%); }
-html.motion .ag-quote:hover small { transform: translateX(calc(4px * var(--dir))); }
-html.motion .ag-quote small { transition: color 0.35s, transform 0.45s var(--ease-out); }
-html.motion .ag-quote:hover .ag-btn__chip svg { animation: ag-quote-through 0.55s var(--ease-out); transform: none; }
-html.motion[dir='rtl'] .ag-quote:hover .ag-btn__chip svg { animation-name: ag-quote-through-rtl; transform: scaleX(-1); }
-html.motion .ag-quote:hover::after,
-html.motion .ag-quote:hover .ag-btn__chip::after { animation: none; opacity: 0; }
-html.motion .ag-quote:active { transform: scale(0.97); transition-duration: 0.1s; }
-
-@keyframes ag-quote-open { from { clip-path: inset(0 100% 0 0 round 16px); } to { clip-path: inset(0 0 0 0 round 16px); } }
-@keyframes ag-quote-open-rtl { from { clip-path: inset(0 0 0 100% round 16px); } to { clip-path: inset(0 0 0 0 round 16px); } }
-@keyframes ag-quote-rise { from { opacity: 0; transform: translateY(8px); } }
-@keyframes ag-quote-up { from { transform: translateY(105%); } }
-@keyframes ag-quote-pop { from { transform: scale(0) rotate(-90deg); } }
-@keyframes ag-quote-ping { 0% { opacity: 0.7; transform: scale(1); } 60%, 100% { opacity: 0; transform: scale(1.32); } }
-@keyframes ag-quote-sheen { 0%, 62% { transform: translateX(-100%); } 90%, 100% { transform: translateX(100%); } }
-@keyframes ag-quote-nudge { 0%, 70%, 80%, 90%, 100% { transform: none; } 75%, 85% { transform: translateX(5px); } }
-@keyframes ag-quote-nudge-rtl { 0%, 70%, 80%, 90%, 100% { transform: scaleX(-1); } 75%, 85% { transform: scaleX(-1) translateX(5px); } }
-@keyframes ag-quote-through { 0% { transform: none; } 45% { transform: translateX(160%); opacity: 0; } 46% { transform: translateX(-160%); opacity: 0; } 100% { transform: none; opacity: 1; } }
-@keyframes ag-quote-through-rtl { 0% { transform: scaleX(-1); } 45% { transform: scaleX(-1) translateX(160%); opacity: 0; } 46% { transform: scaleX(-1) translateX(-160%); opacity: 0; } 100% { transform: scaleX(-1); opacity: 1; } }
-
-/* the head's pictures: a straight row of rounded tiles */
+/* ---------------------------------------------------------------- the head's row of pictures */
 .ag-tiles {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -224,6 +82,8 @@ html.motion .ag-quote:active { transform: scale(0.97); transition-duration: 0.1s
 .ag-tiles__tile:hover video { transform: scale(1.04); }
 .ag-tiles__tile.is-object img { object-fit: contain; padding: 8%; }
 .ag-tiles__tag { position: absolute; inset-block-start: 0.75rem; inset-inline-start: 0.75rem; }
+.ag-tiles__tag.is-quiet { background: var(--panel); }   /* a picture that is not this job */
+@media (max-width: 699px) { .ag-tiles__tag { inset-block-start: 0.4rem; inset-inline-start: 0.4rem; padding: 0.15rem 0.4rem; font-size: 0.6rem; } }
 
 /* ---------------------------------------------------------------- section titles inside a panel */
 .lsection-title {
@@ -522,49 +382,17 @@ html[lang='ar'] .lwork__title { line-height: 1.4; }
 .lwork__meta { margin: 0; font-size: 0.85rem; }
 
 /* ---------------------------------------------------------------- a job's own page */
-.ljob { display: grid; gap: clamp(2rem, 4vw, 4rem); align-items: start; }
-@media (min-width: 960px) {
-  .ljob { grid-template-columns: 1.15fr 1fr; }
-  .ljob__media { position: sticky; inset-block-start: calc(var(--hdr-h, 68px) + 1.5rem); }
-}
-.ljob__main {
-  margin: 0;
-  aspect-ratio: 4 / 5;
-  border-radius: 18px;
-  overflow: hidden;
-  background: var(--bg);
-  border: 1px solid var(--line);
-}
-.ljob__main img { width: 100%; height: 100%; object-fit: cover; }
-.ljob__main.is-object img { object-fit: contain; padding: 8%; }
-.ljob__thumbs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-block-start: 0.75rem; }
-.ljob__thumb {
-  width: 4.5rem;
-  aspect-ratio: 1;
-  padding: 0;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  overflow: hidden;
-  background: var(--bg);
-  cursor: pointer;
-  opacity: 0.6;
-  transition: opacity var(--dur-fast), border-color var(--dur-fast);
-}
-.ljob__thumb:hover { opacity: 1; }
-.ljob__thumb.is-on { opacity: 1; border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink); }
-.ljob__thumb img { width: 100%; height: 100%; object-fit: cover; }
-.ljob__info { display: grid; justify-items: start; gap: 1.25rem; }
-.ljob__info .ag-crumbs { margin-block-end: 0.5rem; }
-.ljob__title { font-size: clamp(2.2rem, 4.8vw, 4.4rem); }
+.ljob { padding-block: clamp(1.25rem, 2.5vw, 2rem); }
 .ljob__facts {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 1px;
   width: 100%;
-  margin: 0.5rem 0 0;
+  margin: 0;
   background: var(--line);
   border: 1px solid var(--line);
 }
+@media (min-width: 960px) { .ljob__facts { grid-template-columns: repeat(4, 1fr); } }
 .ljob__facts div { padding: 1rem 1.1rem; background: var(--panel); }
 .ljob__facts dt {
   font-family: var(--font-mono);
@@ -574,7 +402,7 @@ html[lang='ar'] .lwork__title { line-height: 1.4; }
 }
 .ljob__facts dd { margin: 0.3rem 0 0; color: var(--ink); font-weight: 700; }
 .ljob__facts a { color: inherit; }
-.ljob__line { margin: 0; font-size: 1.1rem; line-height: 1.6; max-width: 34rem; }
+.ljob .ag-tiles { margin-block-start: clamp(1.25rem, 2.5vw, 2rem); }
 @media (max-width: 420px) { .ljob__facts { grid-template-columns: 1fr; } }
 
 /* ---------------------------------------------------------------- previous / next (a service, a range) */
@@ -754,7 +582,7 @@ html[lang='ar'] .lbox__title { line-height: 1.35; }
 }
 
 /* catalogue pieces are shot on white: their tiles are white too */
-:is(.ag-tiles__tile, .lsvcs__art, .lproduct__art, .lwork.is-object .lwork__media, .ljob__main):has(img.is-object),
+:is(.ag-tiles__tile, .lsvcs__art, .lproduct__art, .lwork.is-object .lwork__media):has(img.is-object),
 .ag-tiles__tile.is-object { background: var(--panel); }
 
 /* ---------------------------------------------------------------- motion: titles, rolling digits, the values band

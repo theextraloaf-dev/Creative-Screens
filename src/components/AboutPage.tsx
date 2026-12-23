@@ -2,8 +2,8 @@
    and a row of our own pictures), the statement with the confirmed numbers, the workshop film, vision and mission,
    the values as numbered cards, the clients we have worked for, and the closing panel.
    Design: docs/superpowers/specs/2026-12-06-agency-grid-restyle-design.md */
-import { hl, messages, type Locale } from '@/i18n';
-import { ClosingPanel, Crumbs, Fan, Kicker, LightPage, WorkshopFilm } from './light/parts';
+import { hrefFor, messages, type Locale } from '@/i18n';
+import { ClosingPanel, LightPage, PageHead, WorkshopFilm } from './light/parts';
 import { AboutNumbers } from './agency/AboutNumbers';
 import { SectionHead } from './agency/AgencyPage';
 import { TrustedBy } from './agency/TrustedBy';
@@ -27,19 +27,8 @@ export function AboutPage({ locale }: { locale: Locale }) {
   return (
     <Shell locale={locale} routeKey="about">
       <LightPage locale={locale}>
-        <section className="ag-panel ag-page-head labout__head" aria-labelledby="ap-title">
-          <Crumbs locale={locale} trail={[{ label: m.nav.about }]} />
-          <div className="ag-page-head__grid">
-            <div>
-              <Kicker bold={p.eyebrow} />
-              <h1 id="ap-title" className="ag-h2 ag-page-head__title is-sentence" dangerouslySetInnerHTML={{ __html: hl(p.title) }} />
-            </div>
-            <div className="ag-page-head__side" data-reveal="up">
-              {p.intro.slice(1).map((para, i) => <p key={i} className="ag-lead">{para}</p>)}
-            </div>
-          </div>
-          <Fan items={FAN} />
-        </section>
+        <PageHead locale={locale} id="ap-title" trail={[{ label: m.nav.about }]} label={p.eyebrow}
+          lines={[p.titleBold, p.titleMuted]} lead={p.intro[1]} more={p.intro.slice(2)} quoteHref={`${hrefFor('home', locale)}#quote`} tiles={FAN} />
 
         <AboutNumbers locale={locale} link={false} id="ap-numbers" />
         <WorkshopFilm locale={locale} id="ap-film" />
