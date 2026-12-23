@@ -7,6 +7,8 @@ z.config({ jitless: true });
 
 const SHORT = 160;
 const LONG = 1200;
+/** a range page's head shows four pictures */
+export const RANGE_PHOTOS = 4;
 
 const text = (max: number) => z.string().max(max);
 const bi = (max: number) => z.strictObject({ en: text(max), ar: text(max) });
@@ -28,7 +30,8 @@ const productPhoto = z.strictObject({ src: imagePath, look });
 
 const rangeType = z.strictObject({ slug, name: bi(SHORT), line: bi(LONG), photo: typePhoto.optional() });
 const product = z.strictObject({ slug, name: bi(SHORT), photo: productPhoto.optional() });
-const range = z.strictObject({ slug, name: bi(SHORT), intro: bi(LONG), types: z.array(rangeType).max(60), products: z.array(product).max(120) });
+/** `gallery`: the range's own photos and clips, first in its page's head */
+const range = z.strictObject({ slug, name: bi(SHORT), intro: bi(LONG), gallery: z.array(galleryPhoto).max(RANGE_PHOTOS).optional(), types: z.array(rangeType).max(60), products: z.array(product).max(120) });
 
 const service = z.strictObject({
   slug, visible: z.boolean(), name: bi(SHORT), line: bi(LONG),

@@ -12,10 +12,15 @@ import { subCategoryProducts } from '@/data/sub-category-products';
 import { fillPhoto } from '@/data/fill-photos';
 import { rangeHead } from '@/lib/head-tiles';
 import { Ground, LightPage, PageHead } from './light/parts';
+import { EventStory } from './light/EventStory';
 import { GridFill, fillLabels } from './light/GridFill';
 import { QuoteLink } from './light/QuoteLink';
 import { QuoteSection } from './QuoteSection';
 import { Shell } from './Shell';
+
+/** Ranges whose first types are also told as a scroll story: one piece after another arrives as the reader scrolls. */
+const STORIES = new Set(['event-setup/event-branding']);
+const STORY_LENGTH = 6;
 
 const pad = (n: number) => String(n).padStart(2, '0');
 
@@ -51,6 +56,11 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
         <PageHead locale={locale} id="range-title" className="lcat__head"
           trail={[{ label: m.nav.services, href: servicesHref }, { label: cat.name, href: serviceHref }, { label: name }]}
           label={cat.name} lines={[`${name}${S.comma}`, S.yourWay]} lead={info.intro[locale]} quoteHref="#quote" tiles={rangeHead(category, range, S.render)} />
+
+        {STORIES.has(`${category}/${range}`) && (
+          <EventStory label={S.storyLabel} title={S.storyTitle} stockTag={S.illustration}
+            items={types.flatMap((ty) => (ty.photo ? [{ slug: ty.slug, name: ty.name[locale], line: ty.line[locale], src: ty.photo.src, stock: !!ty.photo.source }] : [])).slice(0, STORY_LENGTH)} />
+        )}
 
         <Ground on="ochre" from="cream" seed={33} className="lcat__body">
           <div className="lcat__layout">

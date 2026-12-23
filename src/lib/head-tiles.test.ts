@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import { test } from 'node:test';
 import { subCategories } from '../data/sub-categories.ts';
 import { jobs } from '../data/jobs.ts';
+import { rangeMedia } from '../data/service-media.ts';
 import { jobHead, pickTiles, rangeHead, rangeTiles, titleSize } from './head-tiles.ts';
 
 test('a head shows at most four pictures, each once, in the order given', () => {
@@ -15,9 +16,15 @@ test('every range fills its row, leading with its own picture', () => {
   for (const [service, list] of Object.entries(subCategories)) for (const range of list) {
     const tiles = rangeHead(service, range, 'Render');
     assert.equal(tiles.length, 4, `${service}/${range}`);
-    const own = rangeTiles(service, range)[0];
-    if (own) assert.equal(tiles[0].src, own.src, `${service}/${range}`);
+    const first = rangeMedia[`${service}/${range}`]?.[0].still ?? rangeTiles(service, range)[0]?.src;
+    if (first) assert.equal(tiles[0].src, first, `${service}/${range}`);
   }
+});
+
+test('the vehicle page opens with our own clips of the job, each with its still', () => {
+  const clips = rangeHead('graphics', 'fleet-wraps', 'Render').filter((t) => t.video?.startsWith('/video/svc/vehicle-'));
+  assert.equal(clips.length, 3);
+  for (const t of clips) assert.ok(fs.existsSync(`public${t.video}`) && fs.existsSync(`public${t.src}`), t.src);
 });
 
 test("a job's row shows its own photos first; every other picture says what it is", () => {

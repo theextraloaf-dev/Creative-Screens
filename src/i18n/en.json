@@ -875,6 +875,7 @@
               "Bags",
               "Tech gifts",
               "Gift sets",
+              "Badges, keychains & magnets",
               "Something else"
             ],
             "short": "Product"
@@ -1276,6 +1277,8 @@
       "cta": "Tell us about it"
     },
     "openJob": "Open the job page",
+    "storyLabel": "How it comes together",
+    "storyTitle": "Your event, piece by piece.",
     "rangeBrief": "I'm interested in: {name}",
     "workHead": { "titleBold": "Our work,", "titleMuted": "made in Muscat." },
     "fillTitle": "Need something different?",

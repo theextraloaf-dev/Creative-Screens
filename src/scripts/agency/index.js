@@ -5,6 +5,7 @@
    cross-fade and clip, the films and clips, the road across Oman, the service columns opening on touch screens, and
    the values band that drifts with the scroll and rests while off screen. */
 import { SplitText } from 'gsap/SplitText';
+import { story } from './story.js';
 
 /** Plays a muted clip only while it is on screen; nothing loads until it is near. */
 function playWhileVisible(v, src, ready = Promise.resolve()) {
@@ -413,6 +414,6 @@ export function initAgency({ gsap, ScrollTrigger, lenis }) {
   if (document.querySelector('[data-liquid]')) {
     import('./liquid.js').then((m) => { if (!gone) unLiquid = m.initLiquid({ gsap, lenis }); }).catch((e) => console.warn('Liquid photos unavailable', e));
   }
-  const undo = [() => { gone = true; unLiquid(); }, loaderHold({ lenis }), titles({ gsap }), rolls({ gsap, ScrollTrigger }), values({ ScrollTrigger }), vision({ gsap, ScrollTrigger }), heroTile(), heroFilm(), film(), clips(), road({ gsap, ScrollTrigger }), ticker({ ScrollTrigger }), servicePeek(), workScroll({ gsap, ScrollTrigger, lenis })];
+  const undo = [() => { gone = true; unLiquid(); }, loaderHold({ lenis }), titles({ gsap }), rolls({ gsap, ScrollTrigger }), values({ ScrollTrigger }), vision({ gsap, ScrollTrigger }), story({ ScrollTrigger }), heroTile(), heroFilm(), film(), clips(), road({ gsap, ScrollTrigger }), ticker({ ScrollTrigger }), servicePeek(), workScroll({ gsap, ScrollTrigger, lenis })];
   return () => undo.forEach((u) => u());
 }

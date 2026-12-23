@@ -2,7 +2,7 @@
 import { jobs, type Job } from '../data/jobs.ts';
 import { rangePhotos } from '../data/range-photos.ts';
 import { ranges } from '../data/ranges.ts';
-import { serviceCover, serviceMedia } from '../data/service-media.ts';
+import { rangeMedia, serviceCover, serviceMedia, type ServiceMedia } from '../data/service-media.ts';
 import { subCategories } from '../data/sub-categories.ts';
 import { subCategoryProducts } from '../data/sub-category-products.ts';
 
@@ -19,10 +19,13 @@ const LONG_WORD = 10;
 export const pickTiles = (...groups: HeadTile[][]): HeadTile[] =>
   groups.flat().filter((it, k, all) => all.findIndex((o) => o.src === it.src) === k).slice(0, TILES);
 
+const mediaTile = (renderLabel: string) => (m: ServiceMedia): HeadTile =>
+  ({ src: m.still, look: 'photo', video: m.video, tag: m.tag === 'render' ? renderLabel : undefined });
+
 /** A service's own pictures: its key image (unless its clip shows the same scene), its footage, its finished jobs. */
 export function serviceTiles(service: string, renderLabel: string): HeadTile[] {
   const cover = serviceCover[service];
-  const footage = (serviceMedia[service] ?? []).map((m): HeadTile => ({ src: m.still, look: 'photo', video: m.video, tag: m.tag === 'render' ? renderLabel : undefined }));
+  const footage = (serviceMedia[service] ?? []).map(mediaTile(renderLabel));
   return [
     ...(cover && !(cover.twin && footage.length) ? [{ src: cover.src, look: cover.look, tag: cover.render ? renderLabel : undefined }] : []),
     ...footage,
@@ -39,11 +42,12 @@ export const rangeTiles = (service: string, range: string): HeadTile[] => [
   ...(subCategoryProducts[`${service}/${range}`] ?? []).map((p): HeadTile => ({ src: p.image, look: p.look ?? 'object' })),
 ];
 
-/** A range's page leads with the range itself, then its service (the same photos follow straight below, so not all four). */
+/** A range's page leads with its own photos and clips where it has them, then the range itself, then its service (the same photos follow straight below, so not all four). */
 export function rangeHead(service: string, range: string, renderLabel: string): HeadTile[] {
   const own = rangeTiles(service, range);
   const siblings = (subCategories[service] ?? []).filter((r) => r !== range).flatMap((r) => rangeTiles(service, r));
-  return pickTiles(own.slice(0, 1), serviceTiles(service, renderLabel), own.slice(1), siblings);
+  const gallery = (rangeMedia[`${service}/${range}`] ?? []).map(mediaTile(renderLabel));
+  return pickTiles(gallery, own.slice(0, 1), serviceTiles(service, renderLabel), own.slice(1), siblings);
 }
 
 /** A finished job's row: its own photos, and where it has fewer than four, pictures from its service, each tagged as

@@ -12,7 +12,7 @@ const SECTIONS: Partial<Record<Kind, string[]>> = {
   home: ['Top strip', 'Opening headline'],
   settings: ['Phone and email', 'Address and hours', 'Social media'],
 };
-const RANGE_SECTIONS = ['The basics', 'Types', 'Products'];
+const RANGE_SECTIONS = ['The basics', 'Photos', 'Types', 'Products'];
 
 const jump = (title: string) => {
   const card = document.querySelector<HTMLElement>(`[data-section="${title}"]`);
