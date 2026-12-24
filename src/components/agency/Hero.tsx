@@ -1,13 +1,13 @@
 import type { CSSProperties, ReactNode } from 'react';
-import { FIRST, HERO_SIZE, HERO_SIZES, HERO_WIDE, REST, SHARP, lastOf, stillSrc, type HeroKind, type HeroStill } from '@/data/hero-frames';
+import { FINISH, FIRST, HERO_SIZE, HERO_SIZES, HERO_WIDE, REST, SHARP, stillSrc, type HeroKind, type HeroStill } from '@/data/hero-frames';
 import { ranges } from '@/data/ranges';
 import { allServices } from '@/data/services';
 import { hrefFor, messages, type Locale } from '@/i18n';
 import { SCENE_AT, STORY } from '@/lib/hero-scroll';
 import { BtnChip } from './BtnChip';
 
-/* The hero: one lime sheet, six places. A printer feeds it out, it wraps a van, flies as a flag, pulls tight as the back
-   wall of an exhibition stand, shows an LED screen when the lights go down, and wraps a box of gifts. The stage sticks
+/* The hero: one lime sheet, six places. A printer feeds it out, it wraps a van, which drives off; it flies as a flag, pulls tight as the screen
+   of an exhibition booth, whips off it when the lights go down, and wraps a box of gifts. The stage sticks
    while the page scrolls and src/scripts/agency/hero.js plays the sheet's frames on one canvas over all of them; styles
    in src/styles/agency/hero.css, timing in src/lib/hero-scroll.ts, pictures rendered by 3d/hero/render.py. Without motion
    or JavaScript the six scenes simply stand one above the other, each with its sheet as a still picture.
@@ -60,11 +60,11 @@ const LIVE = 'ag-hero__live'; // only there while the story runs, and not fetche
 
 /** The scenes after the first: their pictures, and the services their buttons lead to. */
 const SCENES = [
-  { key: 'wrap', links: ['graphics/fleet-wraps'], pictures: <><Picture name="van" /><Picture name={REST.wrap} className={STILL} /></> },
-  { key: 'fly', links: ['flags-banners'], pictures: <><Picture name="flag" /><Picture name={REST.fly} className={STILL} /></> },
+  { key: 'wrap', links: ['graphics/fleet-wraps'], pictures: <><Picture name="van" className={LIVE} to={FIRST.drive - FINISH - 1} /><Picture name={REST.wrap} className={STILL} /></> },
+  { key: 'fly', links: ['flags-banners'], pictures: <><Picture name="hills" className="ag-hero__hills" /><Picture name="flag" /><Picture name={REST.fly} className={STILL} /></> },
   {
     key: 'build', links: ['exhibitions-events', 'event-setup'],
-    pictures: <><Picture name="hall" className={LIVE} to={lastOf('build')} /><Picture name="stand" from={FIRST.lights} /><Picture name={REST.build} className={STILL} /></>,
+    pictures: <><Picture name="hall" className={LIVE} to={FIRST.build - 1} /><Picture name="stand" from={FIRST.lights} /><Picture name={REST.build} className={STILL} /></>,
   },
   { key: 'shine', links: ['led-screens', 'signage'], pictures: <Picture name="shine" /> },
   {

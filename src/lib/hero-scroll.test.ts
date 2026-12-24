@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { test } from 'node:test';
 import crops from '../data/hero-crops.json' with { type: 'json' };
-import { COUNT, FIRST, FRAMES, HERO_SIZE, PARTS, REST, frameSrc, lastOf, stillSrc, type HeroStill } from '../data/hero-frames.ts';
-import { REACH, SCENE_AT, STORY, framesAround, heroAt, nearestLoaded, nextToLoad, wave } from './hero-scroll.ts';
+import { BEYOND, COUNT, FINISH, FIRST, FRAMES, HERO_SIZE, PARTS, REST, frameSrc, lastOf, stillSrc, type HeroStill } from '../data/hero-frames.ts';
+import { REACH, SCENE_AT, STORY, backdrop, driveOn, framesAround, heroAt, nearestLoaded, nextToLoad, wave } from './hero-scroll.ts';
 
 const steps = (n: number): number[] => Array.from({ length: n + 1 }, (_, i) => i / n);
 
@@ -50,7 +50,24 @@ test('once past the flag, scrolling moves the sheet on at once', () => {
   assert.ok((still[still.length - 1] - still[0]) * STORY < 0.56, 'the wave takes its half screen and no more');
 });
 
-test('the story is under ten screens long', () => assert.ok(STORY < 10.3 && STORY > 7, String(STORY)));
+test('the story is about ten screens long', () => assert.ok(STORY < 10.5 && STORY > 7, String(STORY)));
+
+test('the van drives off before the page pans to the flag, a good part of a screen of scrolling after its words', () => {
+  const driving = steps(4000).filter((p) => { const { frame } = heroAt(p); return frame >= FIRST.drive && frame <= lastOf('drive'); });
+  assert.ok(driving.length > 0);
+  for (const p of driving) assert.deepEqual([Math.round(heroAt(p).pan), heroAt(p).act], [1, 1]);
+  assert.ok((driving[driving.length - 1] - driving[0]) * STORY > 0.8, 'slow enough to watch the wheels turn');
+});
+
+test('the van always clears the screen edge: where the page goes on past the picture it is slid on too', () => {
+  const last = lastOf('drive');
+  assert.equal(driveOn(last, 1920, 2040), 0, 'already past the edge');
+  assert.equal(driveOn(last, 2477, 2040), 437, 'its last bit of shadow is just off the page');
+  assert.equal(driveOn(FIRST.drive - 1, 2477, 2040), 0, 'it stands still until it drives');
+  assert.equal(driveOn(FIRST.fly, 2477, 2040), 0, 'and the sheet after it is where it was drawn');
+  const way = Array.from({ length: COUNT.drive }, (_, i) => driveOn(FIRST.drive + i, 2477, 2040));
+  way.forEach((x, i) => assert.ok(x > (way[i - 1] ?? 0), `on and on, never back: ${i}`));
+});
 
 test('odd progress is safe', () => {
   assert.deepEqual(heroAt(-1), heroAt(0));
@@ -96,16 +113,40 @@ test('a frame that has not arrived falls back to the nearest that has, but never
   assert.deepEqual(framesAround(FRAMES - 1, 2, FRAMES), [FRAMES - 1, FRAMES - 2, FRAMES - 3]);
 });
 
+test('the renderer and the page agree on how the van is drawn', () => {
+  const [, beyond, finish] = fs.readFileSync('3d/hero/render.py', 'utf8').match(/^AWAY, BEYOND, FINISH = .*, (\d+), (\d+)$/m) ?? [];
+  assert.deepEqual([Number(beyond), Number(finish)], [BEYOND, FINISH]);
+  for (const kind of ['wide', 'tall'] as const) {
+    const [x, , w] = crops[kind][lastOf('drive')];
+    assert.ok(x > HERO_SIZE[kind].width / 2 && w > 100, `${kind}: the van is still drawn as it leaves, far to the right: ${x}, ${w}`);
+  }
+});
+
 test('every picture the hero asks for is there, in both shapes, and each set stays light', () => {
   assert.equal(PARTS.reduce((n, p) => n + COUNT[p], 0), FRAMES);
-  const stills: HeroStill[] = ['printer', 'parked', 'van', 'flag', 'hall', 'stand', 'shine', 'box', 'open'];
-  const size = (f: string): number => fs.statSync(`public${f}`).size;
+  const stills: HeroStill[] = ['printer', 'parked', 'van', 'hills', 'flag', 'hall', 'stand', 'shine', 'box', 'open'];
+  const size = (f: string): number => fs.statSync(`public${f.split('?')[0]}`).size;
+  assert.ok(FINISH < COUNT.wrap);
   for (const kind of ['wide', 'tall'] as const) {
     for (const s of [...stills, ...Object.values(REST)]) for (const sharp of [false, true]) assert.ok(size(stillSrc(kind, s, sharp)) > 0);
     const frames = Array.from({ length: FRAMES }, (_, n) => size(frameSrc(kind, n)));
     const mb = frames.reduce((a, b) => a + b, 0) / 1e6;
     assert.ok(mb < (kind === 'wide' ? 7.5 : 5.5), `${kind}: ${mb.toFixed(1)} MB`);
     assert.equal(crops[kind].length, FRAMES);
-    for (const [x, y, w, h] of crops[kind]) assert.ok(x >= 0 && y >= 0 && w > 0 && h > 0 && x + w <= HERO_SIZE[kind].width && y + h <= HERO_SIZE[kind].height);
+    const { width, height } = HERO_SIZE[kind];
+    crops[kind].forEach(([x, y, w, h], n) => {
+      const right = n >= FIRST.drive && n <= lastOf('drive') ? width + BEYOND : width;      // only the van goes on past the picture
+      assert.ok(x >= 0 && y >= 0 && w > 0 && h > 0 && x + w <= right && y + h <= height, `${kind} ${n}`);
+    });
   }
+});
+
+test('what is drawn whole has nothing behind it, and until it has arrived the place is not left empty', () => {
+  const bare = FIRST.build - 1;
+  assert.equal(backdrop(FIRST.build, FIRST.build), FIRST.build, 'the stand is drawn, so its empty platform goes');
+  for (let n = FIRST.build; n <= lastOf('build'); n++) assert.equal(backdrop(null, n), bare, `frame ${n} has not arrived: the empty platform stays`);
+  assert.equal(backdrop(null, FIRST.lights), FIRST.lights, 'the finished stand is a still');
+  assert.equal(backdrop(null, REST.wrap), FIRST.drive - FINISH - 1, 'the plain van stays until the finished one has arrived');
+  assert.equal(backdrop(null, 3), 3);
+  assert.equal(backdrop(5, 9), 5, 'the pictures go with the frame that is drawn, not with the one on its way');
 });

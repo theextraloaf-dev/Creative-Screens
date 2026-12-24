@@ -5,12 +5,11 @@ wall (wall) and wraps the gift box (wrapping again). Between scenes it falls (fa
 scene's camera to the next is seamless."""
 from studio import *
 import numpy as np
+import van_shape as V
+from sheet_size import FLAG, FLAG_DROOP, V0, V1, VAN_W, VAN_X0, VAN_X1, VAN_Z0, WALL
 
-ROWS, COLS = 240, 60
+ROWS, COLS = 360, 180
 PRINT_W = 1.95                       # its width on the printer, metres
-VAN_X0, VAN_X1 = -2.34, .42          # where it sits along the van
-VAN_W = VAN_X1 - VAN_X0
-V0, V1 = .40, 1.50                   # the stretch of artwork that is cut off (the artwork repeats every 1.0)
 PRINT_L, VAN_L = (V1 - V0) * PRINT_W, (V1 - V0) * VAN_W
 A = np.linspace(0, 1, COLS + 1)
 smooth = lambda x: (lambda c: c * c * (3 - 2 * c))(np.clip(x, 0, 1))
@@ -33,12 +32,13 @@ def _turning(nt, path):
 def turn(m, t): m.node_tree.nodes['turn'].inputs[1].default_value = float(t) * 1.01      # 0: the first item's words, 1: the next one's
 def glow(m): return m.node_tree.nodes['Principled BSDF'].inputs['Emission Strength']     # lit from behind, on the stand
 
+NOTCH = V.ARCH_R + .012
 def notch(m):
     """Cuts the wheel arch out of the sheet: clear inside a circle measured on the artwork. Returns the radius' socket: in
     the air on to the flagpole the sheet heals."""
     nt = m.node_tree; N = nt.nodes.new; uv = N('ShaderNodeUVMap'); sc = N('ShaderNodeVectorMath'); sc.operation = 'MULTIPLY_ADD'
-    sc.inputs[1].default_value = (VAN_W, VAN_W, 0); sc.inputs[2].default_value = (-(-1.62 - VAN_X0), -V0 * VAN_W + .23, 0)
-    ln = N('ShaderNodeVectorMath'); ln.operation = 'LENGTH'; gt = N('ShaderNodeMath'); gt.operation = 'GREATER_THAN'; gt.inputs[1].default_value = .478
+    sc.inputs[1].default_value = (VAN_W, VAN_W, 0); sc.inputs[2].default_value = (-(V.WHEELS[0] - VAN_X0), -V0 * VAN_W + VAN_Z0 - V.WHEEL_R, 0)
+    ln = N('ShaderNodeVectorMath'); ln.operation = 'LENGTH'; gt = N('ShaderNodeMath'); gt.operation = 'GREATER_THAN'; gt.inputs[1].default_value = NOTCH
     nt.links.new(uv.outputs[0], sc.inputs[0]); nt.links.new(sc.outputs[0], ln.inputs[0]); nt.links.new(ln.outputs['Value'], gt.inputs[0])
     nt.links.new(gt.outputs[0], nt.nodes['Principled BSDF'].inputs['Alpha']); return gt.inputs[1]
 
@@ -77,15 +77,13 @@ def hanging(top, bottom, t=0):
     return spread(resample(HANG, s), -PRINT_W / 2, PRINT_W / 2, -.02 * np.sin(A * 7 + a * 3 + t * 5) * a, .012 * np.sin(A * 9 + 1 + t * 4) * np.maximum(0, a - .5))
 
 def _surface():
-    z = np.linspace(.60, 2.12, 80); y = -.97 * (1 - .05 * np.maximum(0, z - .4)) - .012
-    r = .135; t = np.linspace(0, np.pi / 2, 24)[1:]
-    side = np.stack([y, z], 1); arc = np.stack([y[-1] + r * (1 - np.cos(t)), 2.12 + r * np.sin(t)], 1)
-    return np.vstack([side, arc, [[1.6, 2.255]]])
+    line = V.section(-1.1, VAN_Z0, .009, pressings=False); return np.vstack([line, [[1.6, line[-1, 1]]]])
 SURF = _surface()
 
-def wrapping(t, surf=SURF, x0=VAN_X0, x1=VAN_X1, k=1, full=1.0):
+def wrapping(t, surf=SURF, x0=VAN_X0, x1=VAN_X1, k=1, full=1.0, press=None):
     """t 0: hanging in the air above the side; 1: smoothed up the side and over the top. The van's by default; for another
-    body give its profile and k, its size against the van's. `full`: how much of the artwork's height is there."""
+    body give its profile and k, its size against the van's. `full`: how much of the artwork's height is there. `press`
+    says how far a place on the side stands proud: where the sheet has been smoothed down it takes that shape too."""
     L = VAN_L * full; u = np.linspace(0, L, ROWS + 1); du = u[1]
     on = resample(surf / k, u); d = np.gradient(on, du, axis=0); ths = np.arctan2(d[:, 0], d[:, 1])   # 0 is up, pi/2 is across the roof
     c = L * float(smooth((t - .16) / .84)); i = min(int(round(c / du)), ROWS); f = np.maximum(0, u - c)
@@ -95,6 +93,10 @@ def wrapping(t, surf=SURF, x0=VAN_X0, x1=VAN_X1, k=1, full=1.0):
     step = np.cumsum(np.stack([np.sin(th), np.cos(th)], 1)[i:] * du, 0); out[i:] = np.array([y, z]) + step - step[0]
     lift = 1 - float(smooth(t / .24)); g = smooth(f / .9)[:, None]
     out = out + np.array([-.6, 1.0]) * lift
+    if press is not None:
+        down = smooth((c - u) / .16)[:, None] * (1 - lift); x = x0 + (x1 - x0) * A
+        out = np.broadcast_to(out[:, None], (ROWS + 1, COLS + 1, 2)).copy(); out[..., 0] -= down * press(x[None], out[..., 1])
+        return np.stack([np.broadcast_to(x, out.shape[:2]), out[..., 0] + g * .08 * np.sin(A * 5 + f[:, None] * 2 + t * 6), out[..., 1] + g * .03 * np.sin(A * 6 + t * 5)], 2)
     return spread(out * k, x0, x1, k * g * .08 * np.sin(A * 5 + f[:, None] * 2 + t * 6), k * g * .03 * np.sin(A * 6 + t * 5))
 
 I = np.linspace(0, 1, ROWS + 1)[:, None]
@@ -109,13 +111,11 @@ def sweep(t, a, b, delay, spread_=.55, bump=(0, 0, 0), start=0, end=0):
     q = np.clip((t - delay * spread_) / (1 - spread_), 0, 1); g = ease(q, start, end)[..., None]
     return a + (b - a) * g + np.array(bump) * np.sin(np.pi * q)[..., None]
 
-FLAG = (-1.42, 1.90, 2.90, 1.74)      # the flag: x of the pole's edge, bottom z, width when flat, height
 def flag(phase, wind=1):
     x0, z0, w, h = FLAG; p = 2 * np.pi * phase; q = A ** .85
     y = wind * q * (.20 * np.sin(A * 7.4 - p + I * .9) + .07 * np.sin(A * 14.2 - 2 * p + I * 1.7))
-    return grid(x0 + A * w * .95 + .02 * q * np.sin(A * 14.8 - 2 * p), y - .12 * A, z0 + I * h - .16 * A ** 1.6 + .035 * q * np.sin(A * 6 - p + 1))
+    return grid(x0 + A * w * .95 + .02 * q * np.sin(A * 14.8 - 2 * p), y - .12 * A, z0 + I * h - (FLAG_DROOP - .04) * A ** 1.6 + .035 * q * np.sin(A * 6 - p + 1))
 
-WALL = (-1.8, .52, .42, 3.6, 2.16)    # the stand's back wall: x, y, z, width, height
 def wall(slack=0):
     x, y, z, w, h = WALL; belly = np.sin(np.pi * A) * np.sin(np.pi * I)
     return grid(x + A * w, y - slack * (.34 * belly + .06 * np.sin(A * 9 + I * 4) * (1 - I)), z + I * h)

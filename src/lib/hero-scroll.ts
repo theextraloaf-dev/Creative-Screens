@@ -1,6 +1,6 @@
 /* The home hero's timing (Hero.tsx, src/scripts/agency/hero.js): how far the scroll is through the story decides which
    frame of the sheet shows, how far the page has panned, whether the lights are down and whose words are up. */
-import { COUNT, FIRST, FRAMES, lastOf, type StoryPart } from '../data/hero-frames.ts';
+import { COUNT, FINISH, FIRST, FRAMES, REST, lastOf, type StoryPart } from '../data/hero-frames.ts';
 
 export interface HeroState {
   frame: number;
@@ -15,7 +15,7 @@ export interface HeroState {
 /** The scroll in order, in screens: a part of the story to play, or a rest on the frame it ended with. */
 const SCROLL: readonly (readonly [StoryPart | 'rest', number])[] = [
   ['feed', 0.8], ['fall', 0.55], ['wrap', 0.8], ['rest', 0.35],
-  ['peel', 0.35], ['fly', 0.5], ['catch', 0.4], ['wave', 0.5],
+  ['drive', 1], ['fly', 0.5], ['catch', 0.4], ['wave', 0.5],
   ['go', 0.5], ['build', 0.9], ['rest', 0.35],
   ['lights', 0.4], ['rest', 0.15], ['drop', 0.4], ['rest', 0.45],
   ['down', 0.55], ['box', 0.65], ['open', 0.8], ['rest', 0.35],
@@ -40,6 +40,13 @@ function frameAt(progress: number): number {
   if (i < 1) return i < 0 ? FRAMES - 1 : 0;
   const [p0, f0] = KEYS[i - 1], [p1, f1] = KEYS[i];
   return f0 + ((f1 - f0) * (progress - p0)) / (p1 - p0);
+}
+
+/** How far to slide the van on, in the picture's pixels, so that it always leaves by the screen's own edge. `edge`: where
+    that is; `rear`: where the van's last frame begins. It gathers speed as the drawn van does (render.py). */
+export function driveOn(frame: number, edge: number, rear: number): number {
+  if (frame > lastOf('drive')) return 0;
+  return Math.max(0, edge - rear) * clamp01((frame - FIRST.drive + 1) / COUNT.drive) ** 1.3;
 }
 
 const FLIGHTS = ['fall', 'fly', 'go', 'down'] as const;
@@ -75,6 +82,14 @@ export function wave(phase: number | null, frame: number, seconds: number): { ph
   if (phase === null || !near) return { phase: null, frame };
   const next = phase + seconds * WAVE_FPS * 5;
   return next >= COUNT.wave || phase === 0 ? { phase: null, frame } : { phase: next, frame: FIRST.wave + Math.floor(next) };
+}
+
+/** The frame whose still pictures lie behind the canvas. The finished van, and the stand while it is set up, are drawn
+    whole with nothing behind them; until such a frame has arrived, what was there before stays: the plain van, the empty platform. */
+export function backdrop(drawn: number | null, frame: number): number {
+  if (drawn !== null) return drawn;
+  if (frame <= REST.wrap) return Math.min(frame, FIRST.drive - FINISH - 1);
+  return frame >= FIRST.build && frame <= lastOf('build') ? FIRST.build - 1 : frame;
 }
 
 /** How far a stand-in may be from the frame it stands in for: further off, the sheet would be in the wrong place. */
