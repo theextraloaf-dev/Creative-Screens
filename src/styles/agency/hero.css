@@ -13,12 +13,11 @@
   height: var(--screen);
   overflow: clip;
 }
-.ag-hero__scene { --at: 0; --giant: #e1e5e8; background: var(--bg); color: var(--ink); }
-.ag-hero__scene--wrap { --at: 1; --giant: #1b222e; background: var(--ink); color: #f5f6f2; }
-.ag-hero__scene--fly { --at: 2; --giant: #edf2f5; background: linear-gradient(#cfdce4, #e6edf0 62%, #eef2f3); }
-.ag-hero__scene--build { --at: 3; --giant: #cbd1d5; background: #dadee1; }
-.ag-hero__scene--shine { --at: 3; --giant: #141b27; background: var(--ink); color: #f5f6f2; }
-.ag-hero__scene--give { --at: 4; }
+.ag-hero__scene { --giant: #e1e5e8; background: var(--bg); color: var(--ink); }
+.ag-hero__scene--wrap { --giant: #1b222e; background: var(--ink); color: #f5f6f2; }
+.ag-hero__scene--fly { --giant: #edf2f5; background: linear-gradient(#cfdce4, #e6edf0 62%, #eef2f3); }
+.ag-hero__scene--build { --giant: #cbd1d5; background: #dadee1; }
+.ag-hero__scene--shine { --giant: #141b27; background: var(--ink); color: #f5f6f2; }
 .ag-hero__sheet, .ag-hero__nav, .ag-hero__live { display: none; }
 
 /* the pictures: phones and upright tablets first */
@@ -58,7 +57,6 @@
   text-transform: uppercase;
   white-space: nowrap;
   color: var(--giant);
-  translate: calc((var(--best) - var(--p, var(--best))) * 40cqw) 0;
 }
 html[lang='ar'] .ag-hero__giant { letter-spacing: 0; line-height: 1; }
 
@@ -143,14 +141,19 @@ html[lang='ar'] .ag-hero .ag-hero__title { line-height: 1.2; }
   .ag-hero__scene--give .ag-hero__btns { margin-block-start: 0.6rem; }
 }
 
-/* scrolling: a tall section with a stage that sticks; the scenes and the sheet lie on it, each scene at its place (--at),
-   and the stage pans past them (--pan). Scenes off the stage show nothing, but their links keep their turn with the Tab
+/* the later scenes' pictures are fetched when they are due (hero-pictures.js), so the first ones have the connection to themselves */
+html.motion .ag-hero__scene:not(.ag-hero__scene--print) picture:not(.is-due) { display: none; }
+
+/* scrolling: a tall section with a stage that sticks; the scenes and the sheet lie on it, and the script slides each scene
+   past, drifts its big word and brings up the night (hero.js). Scenes off the stage show nothing, but their links keep their turn with the Tab
    key: reaching one brings its scene up (hero.js). */
 .ag-hero.is-live { height: calc((var(--story) + 1) * var(--screen)); }
 .is-live .ag-hero__stage { position: sticky; inset-block-start: var(--head); height: var(--screen); overflow: clip; }
-.is-live .ag-hero__scene { position: absolute; inset: 0; height: auto; transform: translate3d(0, calc((var(--at) - var(--pan, 0)) * 100%), 0); }
+.is-live .ag-hero__scene { position: absolute; inset: 0; height: auto; }
+/* a layer of its own: otherwise every picture in front of the word is drawn again each time it moves */
+.is-live .ag-hero__giant { will-change: translate; }
 .is-live .is-away > :is(.ag-hero__shot, .ag-hero__giant) { visibility: hidden; }
-.is-live .ag-hero__scene--shine { opacity: var(--dark, 0); pointer-events: none; }
+.is-live .ag-hero__scene--shine { opacity: 0; pointer-events: none; }
 .is-live .ag-hero__sheet { display: block; position: absolute; inset: 0; container-type: size; pointer-events: none; }
 .is-live .ag-hero__live { display: block; }
 .is-live .is-off { opacity: 0; }

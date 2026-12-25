@@ -83,6 +83,12 @@ const fragment = /* glsl */ `
 `;
 
 const clamp01 = (n) => Math.min(1, Math.max(0, n));
+/** How full a picture is: it fills between entering at the bottom of the screen and reaching 30% up it. */
+const fillAt = (top) => clamp01((innerHeight - top) / (innerHeight * 0.7));
+
+/** A picture ready for the 3D library. Taken from its file (already in the browser's cache), it is unpacked off the page's
+    own thread; from the picture element it would hold up the scroll. */
+const unpack = async (src) => createImageBitmap(await (await fetch(src)).blob(), { imageOrientation: 'flipY' });
 
 export function initLiquid({ gsap, lenis }) {
   const frames = [...document.querySelectorAll('[data-liquid]')];
@@ -105,6 +111,7 @@ export function initLiquid({ gsap, lenis }) {
   scene.add(quad);
   const dpr = Math.min(devicePixelRatio || 1, 2);
   let glW = 0, glH = 0;
+  let gone = false;
 
   // the page's scroll speed (Lenis, px per frame) and each slider's swipe speed, eased so the bend settles softly
   let pageVel = 0;
@@ -133,15 +140,19 @@ export function initLiquid({ gsap, lenis }) {
       }),
     };
     el.append(canvas);
-    el.classList.add('is-liquid'); // the canvas takes over from here: the picture fills in as it scrolls into view
-    const load = () => {
-      const tex = new Texture(img);
+    const load = async () => {
+      const bitmap = await unpack(img.currentSrc).catch(() => null);
+      if (!bitmap || gone) { bitmap?.close(); return; } // the plain picture stays
+      const tex = new Texture(bitmap);
+      tex.flipY = false; // the bitmap already is
       tex.colorSpace = NoColorSpace;
       tex.generateMipmaps = false;
       tex.needsUpdate = true;
       it.mat.uniforms.uTex.value = tex;
       it.mat.uniforms.uTexSize.value.set(img.naturalWidth, img.naturalHeight);
+      it.reveal = fillAt(el.getBoundingClientRect().top); // one already on screen does not fill again
       it.ready = true;
+      el.classList.add('is-liquid'); // the canvas takes over from here: the picture fills in as it scrolls into view
     };
     img.loading = 'eager';
     if (img.complete && img.naturalWidth) load();
@@ -180,12 +191,10 @@ export function initLiquid({ gsap, lenis }) {
   const tick = (time) => {
     smoothVel += (clamp01(Math.abs(pageVel) / 60) * Math.sign(pageVel) - smoothVel) * 0.12;
     pageVel *= 0.9; // Lenis only reports while it scrolls; let the last reading fade
-    const vh = innerHeight;
     for (const it of items) {
       if (!it.visible || !it.ready) continue;
       const r = it.el.getBoundingClientRect();
-      // fills between entering at the bottom of the screen and reaching 30% up it
-      const target = clamp01((vh - r.top) / (vh * 0.7));
+      const target = fillAt(r.top);
       it.reveal += (target - it.reveal) * 0.09;
       if (Math.abs(target - it.reveal) < 0.0005) it.reveal = target;
       it.hover += (it.hoverTo - it.hover) * 0.08;
@@ -225,6 +234,7 @@ export function initLiquid({ gsap, lenis }) {
   gsap.ticker.add(tick);
 
   return () => {
+    gone = true;
     gsap.ticker.remove(tick);
     lenis?.off('scroll', onScroll);
     ro.disconnect();
@@ -235,6 +245,7 @@ export function initLiquid({ gsap, lenis }) {
       it.el.removeEventListener('pointerleave', it.onLeave);
       it.el.classList.remove('is-liquid');
       it.canvas.remove();
+      it.mat.uniforms.uTex.value?.image.close();
       it.mat.uniforms.uTex.value?.dispose();
       it.mat.dispose();
     });

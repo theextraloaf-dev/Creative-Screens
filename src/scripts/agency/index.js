@@ -140,22 +140,26 @@ function servicePeek() {
   return () => { io.disconnect(); items.forEach((el) => el.classList.remove('is-open')); };
 }
 
-/** The values band: its rows run on their own (CSS) and drift further, in opposite directions, as the page scrolls
-    past; they rest while the band is off screen. */
+/** The bands that run on their own (CSS): the client logos and the values. They rest while off screen. */
+function restOffScreen() {
+  const io = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle('is-off', !e.isIntersecting)));
+  document.querySelectorAll('.ag-trusted, .ag-ticker').forEach((el) => io.observe(el));
+  return () => io.disconnect();
+}
+
+/** The values band drifts further, its rows in opposite directions, as the page scrolls past. */
 function ticker({ ScrollTrigger }) {
   const band = document.querySelector('.ag-ticker');
   if (!band) return () => {};
   const rows = [...band.querySelectorAll('[data-ticker]')];
-  const io = new IntersectionObserver(([e]) => band.classList.toggle('is-off', !e.isIntersecting));
-  io.observe(band);
   const st = ScrollTrigger.create({
     trigger: band,
     start: 'top bottom',
     end: 'bottom top',
     scrub: 0.4,
-    onUpdate: ({ progress }) => rows.forEach((r) => r.style.setProperty('--shift', `${((progress - 0.5) * 240 * Number(r.dataset.dir || 1)).toFixed(1)}px`)),
+    onUpdate: ({ progress }) => rows.forEach((r) => { r.style.translate = `${((progress - 0.5) * 240 * Number(r.dataset.dir || 1)).toFixed(1)}px 0`; }),
   });
-  return () => { io.disconnect(); st.kill(); };
+  return () => { st.kill(); rows.forEach((r) => { r.style.translate = ''; }); };
 }
 
 /** While the loader's black screen is up (chrome.css), the page holds still at the top: smooth scroll stops and
@@ -274,7 +278,7 @@ function workScroll({ gsap, ScrollTrigger, lenis }) {
       sec.style.setProperty('--travel', `${travel}px`);
     };
     const set = (p) => {
-      track.style.setProperty('--x', `${((rtl ? 1 : -1) * p * travel).toFixed(1)}px`);
+      track.style.transform = `translate3d(${((rtl ? 1 : -1) * p * travel).toFixed(1)}px, 0, 0)`;
       if (count) count.textContent = String(Math.round(p * last) + 1).padStart(2, '0');
       bar?.style.setProperty('--p', ((p * last + 1) / slides.length).toFixed(3));
       if (prev) prev.disabled = p < 0.02;
@@ -310,19 +314,35 @@ function workScroll({ gsap, ScrollTrigger, lenis }) {
       track.removeEventListener('focusin', onFocus);
       sec.classList.remove('is-hscroll');
       sec.style.removeProperty('--travel');
-      track.style.removeProperty('--x');
+      track.style.transform = '';
     };
   });
   return () => mm.revert();
 }
 
-export function initAgency({ gsap, ScrollTrigger, lenis }) {
-  // the liquid photos load on their own (Three.js is only fetched on a page that has them)
-  let unLiquid = () => {};
+/** Calls `load` once, when one of these elements is within two screens of showing. */
+function whenNear(selector, load) {
+  const io = new IntersectionObserver((es) => {
+    if (!es.some((e) => e.isIntersecting)) return;
+    io.disconnect();
+    load();
+  }, { rootMargin: '200% 0px' });
+  document.querySelectorAll(selector).forEach((el) => io.observe(el));
+  return () => io.disconnect();
+}
+
+/** The liquid photos (liquid.js), fetched with Three.js only once a reader is getting near one: it is the site's
+    largest script, and the first screen does not need it. */
+function liquid({ gsap, lenis }) {
+  let undo = () => {};
   let gone = false;
-  if (document.querySelector('[data-liquid]')) {
-    import('./liquid.js').then((m) => { if (!gone) unLiquid = m.initLiquid({ gsap, lenis }); }).catch((e) => console.warn('Liquid photos unavailable', e));
-  }
-  const undo = [() => { gone = true; unLiquid(); }, loaderHold({ lenis }), titles({ gsap }), rolls({ gsap, ScrollTrigger }), values({ ScrollTrigger }), vision({ gsap, ScrollTrigger }), story({ ScrollTrigger }), hero({ gsap, ScrollTrigger, lenis }), servicesFilm(), film(), clips(), road({ gsap, ScrollTrigger }), ticker({ ScrollTrigger }), servicePeek(), workScroll({ gsap, ScrollTrigger, lenis })];
+  const unwatch = whenNear('[data-liquid]', () => {
+    import('./liquid.js').then((m) => { if (!gone) undo = m.initLiquid({ gsap, lenis }); }).catch((e) => console.warn('Liquid photos unavailable', e));
+  });
+  return () => { gone = true; unwatch(); undo(); };
+}
+
+export function initAgency({ gsap, ScrollTrigger, lenis }) {
+  const undo = [liquid({ gsap, lenis }), loaderHold({ lenis }), titles({ gsap }), rolls({ gsap, ScrollTrigger }), values({ ScrollTrigger }), vision({ gsap, ScrollTrigger }), story({ ScrollTrigger }), hero({ gsap, ScrollTrigger, lenis }), servicesFilm(), film(), clips(), road({ gsap, ScrollTrigger }), restOffScreen(), ticker({ ScrollTrigger }), servicePeek(), workScroll({ gsap, ScrollTrigger, lenis })];
   return () => undo.forEach((u) => u());
 }

@@ -25,9 +25,9 @@
     0 12px 30px -14px rgb(11 15 23 / 0.62);
   --glass-sheen: linear-gradient(105deg, transparent 30%, rgb(255 255 255 / 0.6) 50%, transparent 70%);
 
-  --font-display: 'Space Grotesk Variable', 'Arial Narrow', system-ui, sans-serif;
-  --font-body: 'Manrope Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-mono: 'DM Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --font-display: 'Space Grotesk Variable', 'Space Grotesk stand-in', system-ui, sans-serif;
+  --font-body: 'Manrope Variable', 'Manrope stand-in', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'DM Mono', 'DM Mono stand-in', ui-monospace, 'SF Mono', Menlo, monospace;
   --lh-body: 1.55;
   --lh-display: 1.08;
 

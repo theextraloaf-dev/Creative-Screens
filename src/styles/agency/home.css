@@ -85,8 +85,9 @@ html:not(.motion) .ag-trusted .lclients__toggle { display: none; }
   }
 }
 html.motion .ag-marquee__belt { animation: ag-belt calc(var(--n) * 2.6s) linear infinite; }
-/* keeps moving under the pointer; only the pause button stops it */
-.ag-trusted.is-paused .ag-marquee__belt { animation-play-state: paused; }
+/* keeps moving under the pointer; only the pause button stops it, and being off screen (restOffScreen in
+   src/scripts/agency/index.js) */
+.ag-trusted:is(.is-paused, .is-off) .ag-marquee__belt { animation-play-state: paused; }
 @keyframes ag-belt { to { transform: translateX(-50%); } }
 /* right to left the belt hangs from the right edge, so it slides right (a reversed direction would lose to the
    shorthand above and leave the strip empty) */
@@ -927,7 +928,7 @@ html[lang='ar'] .ag-ticker li { line-height: 1.2; }
 
 /* ---------------------------------------------------------------- our work, side-scrolling (wide screens with motion; the script
    adds .is-hscroll and --travel, the distance the panels move): the section is one screen plus that distance tall, its
-   stage sticks to the top, and the scroll slides the panels along (--x). The panels run out to the screen's edges. */
+   stage sticks to the top, and the scroll slides the panels along (workScroll in index.js). The panels run out to the screen's edges. */
 .ag-work.is-hscroll { height: calc(100svh + var(--travel, 0px)); padding-block: 0; }
 .ag-work.is-hscroll .ag-work__stage {
   position: sticky;
@@ -943,7 +944,6 @@ html[lang='ar'] .ag-ticker li { line-height: 1.2; }
 .ag-work.is-hscroll .ag-slider__track {
   overflow: visible;
   scroll-snap-type: none;
-  transform: translate3d(var(--x, 0px), 0, 0);
   will-change: transform;
 }
 /* the head, panel and arrows share one screen: tighter spacing, and on shorter screens a smaller headline and panel */

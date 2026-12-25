@@ -3,7 +3,7 @@ import { FINISH, FIRST, HERO_SIZE, HERO_SIZES, HERO_WIDE, REST, SHARP, stillSrc,
 import { ranges } from '@/data/ranges';
 import { allServices } from '@/data/services';
 import { hrefFor, messages, type Locale } from '@/i18n';
-import { SCENE_AT, STORY } from '@/lib/hero-scroll';
+import { STORY } from '@/lib/hero-scroll';
 import { BtnChip } from './BtnChip';
 
 /* The hero: one lime sheet, six places. A printer feeds it out, it wraps a van, which drives off; it flies as a flag, pulls tight as the screen
@@ -38,16 +38,15 @@ function Picture({ name, className, first = false, from, to }: PictureProps) {
 }
 
 interface SceneProps {
-  index: number;
   kind: string;
   word: string;
   pictures: ReactNode;
   children: ReactNode;
 }
 
-function Scene({ index, kind, word, pictures, children }: SceneProps) {
+function Scene({ kind, word, pictures, children }: SceneProps) {
   return (
-    <div className={`ag-hero__scene ag-hero__scene--${kind}`} data-hero-scene style={{ '--best': SCENE_AT[index].toFixed(4) } as CSSProperties}>
+    <div className={`ag-hero__scene ag-hero__scene--${kind}`} data-hero-scene>
       <span className="ag-hero__giant" aria-hidden="true">{word}</span>
       <div className="ag-hero__shot" aria-hidden="true">{pictures}</div>
       <div className="ag-hero__text">{children}</div>
@@ -89,7 +88,7 @@ export function Hero({ locale }: { locale: Locale }) {
           ))}
           <a className="ag-hero__skip" href="#ag-about-t">{H.skip}</a>
         </nav>
-        <Scene index={0} kind="print" word={H.print} pictures={<>
+        <Scene kind="print" word={H.print} pictures={<>
           <Picture name="printer" first />
           <Picture name={REST.print} className={STILL} first />
           <Picture name="parked" className={LIVE} from={FIRST.fall} />
@@ -106,7 +105,7 @@ export function Hero({ locale }: { locale: Locale }) {
           </div>
         </Scene>
         {SCENES.map(({ key, links, pictures }, i) => (
-          <Scene key={key} index={i + 1} kind={key} word={H[key].word} pictures={pictures}>
+          <Scene key={key} kind={key} word={H[key].word} pictures={pictures}>
             <p className="ag-label ag-hero__label">0{i + 2} / {H[key].word}</p>
             <h2 className="ag-hero__title ag-h1">{H[key].title}</h2>
             <p className="ag-lead ag-hero__sub">{H[key].line}</p>

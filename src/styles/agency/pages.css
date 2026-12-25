@@ -641,12 +641,9 @@ html.motion :is(.ag-head .ag-h2, .lsection-title, .ag-close__title, .ag-contact_
 }
 @keyframes ag-slide { from { transform: translateY(24px); } }
 .ag-w { white-space: nowrap; }   /* a word's letters never wrap apart */
-.ag-ch { will-change: transform, opacity; }
 
 /* a running counter (index.js rolls): fixed-width figures so the digits don't shimmy as they change */
 .ag-run { font-variant-numeric: tabular-nums; }
-
-.ag-ticker__row { translate: var(--shift, 0px) 0; }
 
 /* ---------------------------------------------------------------- back to top: a ring that fills as the page is read */
 .ag-totop {
