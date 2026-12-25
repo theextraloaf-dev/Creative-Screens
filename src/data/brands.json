@@ -1,0 +1,1213 @@
+[
+  {
+    "slug": "cross",
+    "name": "Cross",
+    "heading": {
+      "en": "Cross Pens & Leather Gifts",
+      "ar": "أقلام Cross وهدايا جلدية"
+    },
+    "line": {
+      "en": "Fine pens and small leather goods from an American maker founded in 1846.",
+      "ar": "أقلام فاخرة ومنتجات جلدية صغيرة من صانع أمريكي تأسس عام 1846."
+    },
+    "about": {
+      "en": "A Cross pen in its box is a classic way to thank a director, a client or a colleague who is retiring. Pair it with a card holder, a wallet or an A5 folio in the same leather, and ask us about adding a name or your logo.",
+      "ar": "قلم Cross في علبته طريقة كلاسيكية لشكر مدير أو عميل أو زميل يتقاعد. نسّقه مع حافظة بطاقات أو محفظة أو ملف A5 من الجلد نفسه، واسألنا عن إضافة اسم أو شعارك."
+    },
+    "ranges": [
+      "gift-sets",
+      "wallets",
+      "office-writing",
+      "travel"
+    ],
+    "products": [
+      {
+        "slug": "pen-peerless",
+        "name": {
+          "en": "Peerless Pen — Black",
+          "ar": "قلم بيرلس، أسود"
+        }
+      },
+      {
+        "slug": "set-pen-card-holder",
+        "name": {
+          "en": "Pen & Leather Card Holder Set",
+          "ar": "طقم قلم وحافظة بطاقات جلدية"
+        }
+      },
+      {
+        "slug": "wallet-bifold-two-tone",
+        "name": {
+          "en": "Two-Tone Leather Bifold Wallet",
+          "ar": "محفظة جلدية بلونين"
+        }
+      },
+      {
+        "slug": "wallet-rfid-tan",
+        "name": {
+          "en": "RFID Card Wallet — Mocha",
+          "ar": "محفظة بطاقات بحماية RFID، موكا"
+        }
+      },
+      {
+        "slug": "wallet-ladies-mocha",
+        "name": {
+          "en": "Ladies’ Leather Wallet — Mocha",
+          "ar": "محفظة جلدية نسائية، موكا"
+        }
+      },
+      {
+        "slug": "card-holder-zip-mocha",
+        "name": {
+          "en": "Zip Card Holder — Mocha",
+          "ar": "حافظة بطاقات بسحاب، موكا"
+        }
+      },
+      {
+        "slug": "passport-cover-navy",
+        "name": {
+          "en": "Leather Passport Cover — Navy",
+          "ar": "غلاف جواز سفر جلدي، كحلي"
+        }
+      },
+      {
+        "slug": "luggage-tag-mocha",
+        "name": {
+          "en": "Leather Luggage Tag — Mocha",
+          "ar": "بطاقة أمتعة جلدية، موكا"
+        }
+      },
+      {
+        "slug": "folio-a5-navy",
+        "name": {
+          "en": "A5 Folio Organizer — Navy",
+          "ar": "منظم أوراق A5، كحلي"
+        }
+      },
+      {
+        "slug": "essentials-pouch",
+        "name": {
+          "en": "Essentials Pouch",
+          "ar": "حقيبة صغيرة للأساسيات"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "moleskine",
+    "name": "Moleskine",
+    "heading": {
+      "en": "Moleskine Notebooks",
+      "ar": "دفاتر Moleskine"
+    },
+    "line": {
+      "en": "The notebook with rounded corners, an elastic band and a pocket at the back.",
+      "ar": "الدفتر ذو الزوايا المستديرة والحزام المطاطي والجيب الخلفي."
+    },
+    "about": {
+      "en": "People who like to write by hand often already know a Moleskine. Choose large or pocket size, a hard cover in black, red or blue, or a boxed set with a pen. A pressed logo on the cover keeps the look simple.",
+      "ar": "كثير ممن يحبون الكتابة بخط اليد يعرفون دفاتر Moleskine. اختر المقاس الكبير أو مقاس الجيب، بغلاف صلب أسود أو أحمر أو أزرق، أو طقماً في علبة مع قلم. الشعار المضغوط على الغلاف يحافظ على بساطة الشكل."
+    },
+    "ranges": [
+      "office-writing",
+      "gift-sets",
+      "wallets"
+    ],
+    "products": [
+      {
+        "slug": "moleskine-red",
+        "name": {
+          "en": "Classic Notebook, Large — Scarlet Red",
+          "ar": "دفتر كلاسيك كبير، أحمر"
+        }
+      },
+      {
+        "slug": "moleskine-black",
+        "name": {
+          "en": "Classic Notebook, Large — Black",
+          "ar": "دفتر كلاسيك كبير، أسود"
+        }
+      },
+      {
+        "slug": "moleskine-reef",
+        "name": {
+          "en": "Classic Notebook, Large — Reef Blue",
+          "ar": "دفتر كلاسيك كبير، أزرق مرجاني"
+        }
+      },
+      {
+        "slug": "moleskine-sapphire",
+        "name": {
+          "en": "Classic Notebook, Large — Sapphire Blue",
+          "ar": "دفتر كلاسيك كبير، أزرق ياقوتي"
+        }
+      },
+      {
+        "slug": "moleskine-pocket",
+        "name": {
+          "en": "Pocket Notebook — Black",
+          "ar": "دفتر جيب، أسود"
+        }
+      },
+      {
+        "slug": "moleskine-smart-set",
+        "name": {
+          "en": "Smart Writing Set",
+          "ar": "طقم الكتابة الذكي"
+        }
+      },
+      {
+        "slug": "moleskine-pen-set",
+        "name": {
+          "en": "Notebook & Cross Pen Set",
+          "ar": "طقم دفتر وقلم كروس"
+        }
+      },
+      {
+        "slug": "moleskine-wallet",
+        "name": {
+          "en": "Leather Wallet in a Box",
+          "ar": "محفظة جلدية في علبة"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "xd-design",
+    "name": "XD Design",
+    "heading": {
+      "en": "XD Design Backpacks",
+      "ar": "حقائب XD Design"
+    },
+    "line": {
+      "en": "Anti-theft backpacks from the Netherlands, with the zips hidden against your back.",
+      "ar": "حقائب ظهر مضادة للسرقة من هولندا، بسحابات مخفية نحو الظهر."
+    },
+    "about": {
+      "en": "The Bobby backpack has its main zip on the side that faces you, so nobody can open it in a queue or on a bus. The Bizz turns from a backpack into a briefcase. Both have room for a laptop and suit staff who travel.",
+      "ar": "سحاب حقيبة Bobby الرئيسي في الجهة الملاصقة لظهرك، فلا يستطيع أحد فتحها في طابور أو حافلة. وتتحول Bizz من حقيبة ظهر إلى حقيبة عمل. كلتاهما تتسع للابتوب وتناسب الموظفين كثيري التنقل."
+    },
+    "ranges": [
+      "bags-travel",
+      "travel",
+      "technology"
+    ],
+    "products": [
+      {
+        "slug": "backpack-anti-theft-grey",
+        "name": {
+          "en": "Anti-Theft Backpack — Grey",
+          "ar": "حقيبة ظهر مضادة للسرقة، رمادي"
+        }
+      },
+      {
+        "slug": "backpack-anti-theft-navy",
+        "name": {
+          "en": "Anti-Theft Backpack — Navy",
+          "ar": "حقيبة ظهر مضادة للسرقة، كحلي"
+        }
+      },
+      {
+        "slug": "backpack-anti-theft-red",
+        "name": {
+          "en": "Anti-Theft Backpack — Red",
+          "ar": "حقيبة ظهر مضادة للسرقة، أحمر"
+        }
+      },
+      {
+        "slug": "backpack-anti-theft-green",
+        "name": {
+          "en": "Anti-Theft Backpack — Green",
+          "ar": "حقيبة ظهر مضادة للسرقة، أخضر"
+        }
+      },
+      {
+        "slug": "backpack-anti-theft-blue",
+        "name": {
+          "en": "Anti-Theft Backpack — Blue",
+          "ar": "حقيبة ظهر مضادة للسرقة، أزرق"
+        }
+      },
+      {
+        "slug": "backpack-briefcase",
+        "name": {
+          "en": "Backpack & Briefcase in One",
+          "ar": "حقيبة ظهر وحقيبة عمل في واحدة"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "stormtech",
+    "name": "Stormtech",
+    "heading": {
+      "en": "Stormtech Jackets",
+      "ar": "جاكيتات Stormtech"
+    },
+    "line": {
+      "en": "Technical jackets from Canada, made for wind, rain and long days outside.",
+      "ar": "جاكيتات تقنية من كندا، صُممت للريح والمطر والأيام الطويلة في الخارج."
+    },
+    "about": {
+      "en": "A jacket is the uniform piece people wear after work too. Softshells suit evening shifts, the quilted jacket packs warmth without weight, and the wind jacket is light enough for a boat trip. Send us your team's sizes, men's and women's.",
+      "ar": "الجاكيت هو قطعة الزي التي يرتديها الناس بعد العمل أيضاً. السوفت شل يناسب المناوبات المسائية، والمبطن يدفئ دون وزن، وجاكيت الرياح خفيف يناسب رحلة بحرية. أرسل لنا مقاسات فريقك للرجال والنساء."
+    },
+    "ranges": [
+      "uniforms"
+    ],
+    "products": [
+      {
+        "slug": "jacket-softshell-men",
+        "name": {
+          "en": "Men’s Softshell Jacket",
+          "ar": "جاكيت سوفت شل رجالي"
+        }
+      },
+      {
+        "slug": "jacket-softshell-women",
+        "name": {
+          "en": "Women’s Softshell Jacket",
+          "ar": "جاكيت سوفت شل نسائي"
+        }
+      },
+      {
+        "slug": "jacket-quilted",
+        "name": {
+          "en": "Men’s Quilted Jacket",
+          "ar": "جاكيت مبطن رجالي"
+        }
+      },
+      {
+        "slug": "jacket-wind",
+        "name": {
+          "en": "Light Wind Jacket",
+          "ar": "جاكيت خفيف للرياح"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "ocean-bottle",
+    "name": "Ocean Bottle",
+    "heading": {
+      "en": "Ocean Bottles",
+      "ar": "قوارير Ocean Bottle"
+    },
+    "line": {
+      "en": "Steel bottles that help pay for collecting plastic before it reaches the sea.",
+      "ar": "قوارير ستيل تساهم في تمويل جمع البلاستيك قبل وصوله إلى البحر."
+    },
+    "about": {
+      "en": "Ocean Bottle says each bottle sold funds the collection of ocean-bound plastic equal in weight to 1,000 plastic bottles. It opens at two points, a small one for drinking and a wide one for ice and cleaning. A good fit for companies with a sustainability goal.",
+      "ar": "تقول Ocean Bottle إن كل قارورة تُباع تموّل جمع بلاستيك متجه إلى المحيط يعادل وزن 1,000 قارورة بلاستيكية. تُفتح من مكانين، فتحة صغيرة للشرب وواسعة للثلج والتنظيف. تناسب الشركات التي لديها أهداف استدامة."
+    },
+    "ranges": [
+      "drinkware",
+      "sustainable"
+    ],
+    "products": [
+      {
+        "slug": "ocean-bottle-1l",
+        "name": {
+          "en": "Ocean Bottle 1L — Ocean Blue",
+          "ar": "أوشن بوتل 1 لتر، أزرق"
+        }
+      },
+      {
+        "slug": "ocean-bottle-750",
+        "name": {
+          "en": "Ocean Bottle 750ml — Sandstone",
+          "ar": "أوشن بوتل 750 مل، رملي"
+        }
+      },
+      {
+        "slug": "ocean-bottle-500",
+        "name": {
+          "en": "Ocean Bottle — Sandstone",
+          "ar": "أوشن بوتل، رملي"
+        }
+      },
+      {
+        "slug": "ocean-bottle-go",
+        "name": {
+          "en": "GO by Ocean Bottle — Ocean Blue",
+          "ar": "جو من أوشن بوتل، أزرق"
+        }
+      },
+      {
+        "slug": "ocean-bottle-brew",
+        "name": {
+          "en": "BREW by Ocean Bottle — Rock",
+          "ar": "برو من أوشن بوتل، رمادي فاتح"
+        }
+      },
+      {
+        "slug": "ocean-bottle-set",
+        "name": {
+          "en": "Ocean Bottle 3-in-1 Set",
+          "ar": "طقم أوشن بوتل 3 في 1"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "skross",
+    "name": "SKROSS",
+    "heading": {
+      "en": "SKROSS Travel Adapters",
+      "ar": "محولات سفر SKROSS"
+    },
+    "line": {
+      "en": "World travel adapters and travel pieces, designed in Switzerland.",
+      "ar": "محولات سفر عالمية وقطع للسفر، صُممت في سويسرا."
+    },
+    "about": {
+      "en": "One SKROSS adapter covers the sockets of most countries, with a slider for each type of plug. The travel pieces go with it: a luggage belt with a TSA lock, a passport wallet and an office bag. Together they make a set for people who fly for work.",
+      "ar": "محول SKROSS واحد يناسب مقابس معظم الدول، بمنزلق لكل نوع من القوابس. وتكمله قطع السفر: حزام أمتعة بقفل TSA ومحفظة جواز وحقيبة مكتب. تشكّل معاً طقماً لمن يسافرون للعمل."
+    },
+    "ranges": [
+      "travel",
+      "technology",
+      "bags-travel"
+    ],
+    "products": [
+      {
+        "slug": "skross-adapter",
+        "name": {
+          "en": "World Travel Adapter with USB",
+          "ar": "محول سفر عالمي مع USB"
+        }
+      },
+      {
+        "slug": "luggage-belt",
+        "name": {
+          "en": "Luggage Belt with TSA Lock",
+          "ar": "حزام أمتعة بقفل TSA"
+        }
+      },
+      {
+        "slug": "skross-office-bag",
+        "name": {
+          "en": "Executive Office Bag",
+          "ar": "حقيبة مكتب تنفيذية"
+        }
+      },
+      {
+        "slug": "skross-clutch",
+        "name": {
+          "en": "Executive Clutch Bag",
+          "ar": "حقيبة يد تنفيذية"
+        }
+      },
+      {
+        "slug": "travel-set-passport",
+        "name": {
+          "en": "Passport Holder & Tag Set",
+          "ar": "طقم حافظة جواز وبطاقة أمتعة"
+        }
+      },
+      {
+        "slug": "skross-passport-wallet",
+        "name": {
+          "en": "Ambassador Passport Wallet",
+          "ar": "محفظة جواز سفر أمباسادور"
+        }
+      },
+      {
+        "slug": "skross-bottle",
+        "name": {
+          "en": "PRO Smart Water Bottle",
+          "ar": "قارورة ماء ذكية برو"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "hans-larsen",
+    "name": "Hans Larsen",
+    "heading": {
+      "en": "Hans Larsen Drinkware",
+      "ar": "أدوات شرب Hans Larsen"
+    },
+    "line": {
+      "en": "Double-wall bottles, tumblers, mugs and dallahs in strong, simple colours.",
+      "ar": "قوارير وكؤوس وأكواب مزدوجة الجدار ودلال بألوان واضحة وبسيطة."
+    },
+    "about": {
+      "en": "This is the brand to choose when everyone in the company needs a bottle or a mug. The shapes come in several colours, so each department can have its own. The dallah sets bring the same finish to Arabic coffee.",
+      "ar": "هذه هي العلامة المناسبة حين يحتاج كل موظف إلى قارورة أو كوب. تأتي الأشكال بعدة ألوان فيمكن لكل قسم أن يكون له لونه. وأطقم الدلال تحمل التشطيب نفسه إلى القهوة العربية."
+    },
+    "ranges": [
+      "drinkware",
+      "culture-gifts",
+      "home-living"
+    ],
+    "products": [
+      {
+        "slug": "bottle-push-lid-black",
+        "name": {
+          "en": "Push-Lid Bottle — Black",
+          "ar": "قارورة بغطاء ضغط، أسود"
+        }
+      },
+      {
+        "slug": "tumbler-sip-sand",
+        "name": {
+          "en": "Sip-Lid Tumbler — Sand",
+          "ar": "كأس حراري بشفاطة، رملي"
+        }
+      },
+      {
+        "slug": "tumbler-sip-navy",
+        "name": {
+          "en": "Sip-Lid Tumbler — Navy",
+          "ar": "كأس حراري بشفاطة، كحلي"
+        }
+      },
+      {
+        "slug": "flask-carry-navy",
+        "name": {
+          "en": "Carry-Handle Flask — Navy",
+          "ar": "ترمس بمقبض حمل، كحلي"
+        }
+      },
+      {
+        "slug": "mug-coffee-black",
+        "name": {
+          "en": "Double-Wall Coffee Mug — Black",
+          "ar": "كوب قهوة مزدوج الجدار، أسود"
+        }
+      },
+      {
+        "slug": "bottle-straw-navy",
+        "name": {
+          "en": "Straw Bottle — Navy",
+          "ar": "قارورة بشفاطة، كحلي"
+        }
+      },
+      {
+        "slug": "dallah-black",
+        "name": {
+          "en": "Dallah with 2 Cups — Black",
+          "ar": "دلة مع فنجانين، أسود"
+        }
+      },
+      {
+        "slug": "blender-portable",
+        "name": {
+          "en": "Portable Blender",
+          "ar": "خلاط محمول"
+        }
+      },
+      {
+        "slug": "lunch-box-glass",
+        "name": {
+          "en": "Glass Lunch Box with Cutlery",
+          "ar": "علبة طعام زجاجية مع أدوات مائدة"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "change-collection",
+    "name": "CHANGE Collection",
+    "heading": {
+      "en": "CHANGE Collection Gifts",
+      "ar": "هدايا CHANGE Collection"
+    },
+    "line": {
+      "en": "Bags, bottles, notebooks and tech made with certified recycled materials.",
+      "ar": "حقائب وقوارير ودفاتر وأجهزة مصنوعة من مواد معاد تدويرها ومعتمدة."
+    },
+    "about": {
+      "en": "CHANGE uses recycled fabric, plastic and steel, with the recycled content checked under published standards such as GRS and RCS. It is an easy way to keep a gift budget and a sustainability report in agreement.",
+      "ar": "تستخدم CHANGE أقمشة وبلاستيك وستيل معاد تدويرها، مع التحقق من نسبتها وفق معايير منشورة مثل GRS وRCS. طريقة سهلة ليتوافق بند الهدايا مع تقرير الاستدامة."
+    },
+    "ranges": [
+      "sustainable",
+      "technology",
+      "drinkware",
+      "bags-travel"
+    ],
+    "products": [
+      {
+        "slug": "change-duffel",
+        "name": {
+          "en": "Recycled Duffel Bag",
+          "ar": "حقيبة سفر من مواد معاد تدويرها"
+        }
+      },
+      {
+        "slug": "headphones-bamboo",
+        "name": {
+          "en": "Headphones with Bamboo Detail",
+          "ar": "سماعات رأس بلمسة من الخيزران"
+        }
+      },
+      {
+        "slug": "speaker-bamboo",
+        "name": {
+          "en": "Speaker with Bamboo Top",
+          "ar": "مكبر صوت بسطح من الخيزران"
+        }
+      },
+      {
+        "slug": "powerbank-bamboo",
+        "name": {
+          "en": "Bamboo Wireless Power Bank",
+          "ar": "بطارية متنقلة لاسلكية من الخيزران"
+        }
+      },
+      {
+        "slug": "mug-recycled-teal",
+        "name": {
+          "en": "Recycled Steel Mug — Aqua",
+          "ar": "كوب من الستيل المعاد تدويره، أزرق مخضر"
+        }
+      },
+      {
+        "slug": "bottle-recycled-grey",
+        "name": {
+          "en": "Recycled Steel Bottle — Grey",
+          "ar": "قارورة من الستيل المعاد تدويره، رمادي"
+        }
+      },
+      {
+        "slug": "change-laptop-case",
+        "name": {
+          "en": "Laptop Case & Workstation — Navy",
+          "ar": "حافظة لابتوب ومحطة عمل، كحلي"
+        }
+      },
+      {
+        "slug": "change-notebook",
+        "name": {
+          "en": "Cactus-Leather Notebook",
+          "ar": "دفتر من جلد الصبار"
+        }
+      },
+      {
+        "slug": "cable-multi",
+        "name": {
+          "en": "6-in-1 Charging Cable",
+          "ar": "كابل شحن 6 في 1"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "change-zero",
+    "name": "CHANGE ZERO",
+    "heading": {
+      "en": "CHANGE ZERO Gift Sets",
+      "ar": "أطقم CHANGE ZERO"
+    },
+    "line": {
+      "en": "Recycled gift sets and desk pieces with a calculated carbon footprint.",
+      "ar": "أطقم هدايا وقطع مكتبية من مواد معاد تدويرها، ببصمة كربونية محسوبة."
+    },
+    "about": {
+      "en": "CHANGE ZERO comes with a carbon figure worked out for each product with an environmental consultancy. The boxed welcome and thank-you sets hold a notebook, pen and everyday pieces in one colour, ready for a new joiner's desk.",
+      "ar": "تأتي CHANGE ZERO برقم للبصمة الكربونية محسوب لكل منتج مع شركة استشارات بيئية. تضم أطقم الترحيب والشكر دفتراً وقلماً وقطعاً يومية بلون واحد، جاهزة لمكتب الموظف الجديد."
+    },
+    "ranges": [
+      "gift-sets",
+      "sustainable",
+      "desk-items"
+    ],
+    "products": [
+      {
+        "slug": "set-welcome-green",
+        "name": {
+          "en": "5-Piece Welcome Set — Green",
+          "ar": "طقم ترحيب 5 قطع، أخضر"
+        }
+      },
+      {
+        "slug": "set-thank-you-navy",
+        "name": {
+          "en": "5-Piece Thank-You Set — Navy",
+          "ar": "طقم شكر 5 قطع، كحلي"
+        }
+      },
+      {
+        "slug": "set-notebook-usb-green",
+        "name": {
+          "en": "Notebook, Pen & USB Set — Green",
+          "ar": "طقم دفتر وقلم وذاكرة USB، أخضر"
+        }
+      },
+      {
+        "slug": "set-hydration-green",
+        "name": {
+          "en": "2-in-1 Bottle Gift Set — Green",
+          "ar": "طقم قوارير 2 في 1، أخضر"
+        }
+      },
+      {
+        "slug": "charger-station-grey",
+        "name": {
+          "en": "3-in-1 Charging Station — Grey",
+          "ar": "محطة شحن 3 في 1، رمادي"
+        }
+      },
+      {
+        "slug": "zero-office-bag",
+        "name": {
+          "en": "Ocean Series 15-inch Office Bag",
+          "ar": "حقيبة مكتب 15 بوصة من سلسلة أوشن"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "santhome",
+    "name": "Santhome",
+    "heading": {
+      "en": "Santhome Bags & Caps",
+      "ar": "حقائب وقبعات Santhome"
+    },
+    "line": {
+      "en": "Business backpacks, cabin trolleys, caps and folios with a tidy, modern look.",
+      "ar": "حقائب ظهر للأعمال وحقائب مقصورة وقبعات وملفات بمظهر عصري مرتب."
+    },
+    "about": {
+      "en": "Santhome covers a business trip from door to door: an expanding backpack, a cabin trolley, a folio with a power bank inside and a cap for the site visit. Everything has a clear flat area for your logo.",
+      "ar": "ترافق Santhome رحلة العمل من الباب إلى الباب: حقيبة ظهر قابلة للتوسيع وحقيبة مقصورة وملف بداخله بطارية متنقلة وقبعة لزيارة الموقع. وفي كل قطعة مساحة مستوية لشعارك."
+    },
+    "ranges": [
+      "bags-travel",
+      "headwear",
+      "travel",
+      "office-writing",
+      "outdoor-recreation"
+    ],
+    "products": [
+      {
+        "slug": "backpack-business",
+        "name": {
+          "en": "Business Backpack — Black",
+          "ar": "حقيبة ظهر للأعمال، أسود"
+        }
+      },
+      {
+        "slug": "cap-seamless-navy",
+        "name": {
+          "en": "Seamless Cap — Navy",
+          "ar": "قبعة بدون خياطة ظاهرة، كحلي"
+        }
+      },
+      {
+        "slug": "cap-seamless-green",
+        "name": {
+          "en": "Seamless Cap — Green",
+          "ar": "قبعة بدون خياطة ظاهرة، أخضر"
+        }
+      },
+      {
+        "slug": "trolley-cabin",
+        "name": {
+          "en": "Cabin Trolley — Black",
+          "ar": "حقيبة سفر بعجلات، أسود"
+        }
+      },
+      {
+        "slug": "trolley-folding",
+        "name": {
+          "en": "Folding Cabin Trolley",
+          "ar": "حقيبة سفر بعجلات قابلة للطي"
+        }
+      },
+      {
+        "slug": "folio-powerbank",
+        "name": {
+          "en": "Folio with Power Bank — Navy",
+          "ar": "ملف أعمال مع بطارية متنقلة، كحلي"
+        }
+      },
+      {
+        "slug": "multitool-wood",
+        "name": {
+          "en": "Wooden 13-in-1 Multitool",
+          "ar": "أداة متعددة الاستخدامات 13 في 1"
+        }
+      },
+      {
+        "slug": "id-holder-reel",
+        "name": {
+          "en": "ID Card Holder with Reel",
+          "ar": "حافظة بطاقة تعريف مع بكرة"
+        }
+      },
+      {
+        "slug": "umbrella-sun",
+        "name": {
+          "en": "UV-Protection Umbrella — White",
+          "ar": "مظلة بحماية من الشمس، أبيض"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "circular-co",
+    "name": "Circular&Co.",
+    "heading": {
+      "en": "Circular&Co. Reusable Cups",
+      "ar": "أكواب Circular&Co."
+    },
+    "line": {
+      "en": "Reusable coffee cups made from used paper cups and other waste materials.",
+      "ar": "أكواب قهوة قابلة لإعادة الاستخدام، مصنوعة من أكواب ورقية مستعملة ومواد أخرى."
+    },
+    "about": {
+      "en": "The lid opens and closes with a press, so the cup goes in a bag without leaking. Choose 8oz for an espresso drink or 12oz for a filter coffee, then pick the lid colour nearest to your brand. The steel version keeps drinks hot for longer.",
+      "ar": "يُفتح الغطاء ويُغلق بضغطة، فيوضع الكوب في الحقيبة دون تسرّب. اختر 8 أونصات لمشروبات الإسبريسو أو 12 للقهوة المقطرة، ثم لون الغطاء الأقرب إلى علامتك. نسخة الستيل تحفظ الحرارة مدة أطول."
+    },
+    "ranges": [
+      "drinkware",
+      "sustainable"
+    ],
+    "products": [
+      {
+        "slug": "circular-cup-8-aqua",
+        "name": {
+          "en": "Circular Cup 8oz — Chalk & Aquamarine",
+          "ar": "كوب سيركيولار 8 أونصة، أبيض وفيروزي"
+        }
+      },
+      {
+        "slug": "circular-cup-8-green",
+        "name": {
+          "en": "Circular Cup 8oz — Cream & Green",
+          "ar": "كوب سيركيولار 8 أونصة، كريمي وأخضر"
+        }
+      },
+      {
+        "slug": "circular-cup-8-storm",
+        "name": {
+          "en": "Circular Cup 8oz — Chalk & Storm",
+          "ar": "كوب سيركيولار 8 أونصة، أبيض ورمادي"
+        }
+      },
+      {
+        "slug": "circular-cup-12-blue",
+        "name": {
+          "en": "Circular Cup 12oz — Black & Blue",
+          "ar": "كوب سيركيولار 12 أونصة، أسود وأزرق"
+        }
+      },
+      {
+        "slug": "circular-now-cup",
+        "name": {
+          "en": "Circular NOW Cup 12oz",
+          "ar": "كوب سيركيولار ناو 12 أونصة"
+        }
+      },
+      {
+        "slug": "circular-cup-steel",
+        "name": {
+          "en": "Circular Steel Cup 12oz",
+          "ar": "كوب سيركيولار من الستيل 12 أونصة"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "memorii",
+    "name": "Memorii",
+    "heading": {
+      "en": "Memorii Tech Gifts",
+      "ar": "هدايا Memorii التقنية"
+    },
+    "line": {
+      "en": "Speakers, chargers, lamps and smart wearables for the desk and the road.",
+      "ar": "مكبرات صوت وشواحن ومصابيح وأجهزة ذكية للمكتب والطريق."
+    },
+    "about": {
+      "en": "Memorii is where to look for something new: glasses that translate, a band that follows heart rate and recovery, a power bank strong enough for a laptop. A good choice for a prize or a launch, when the gift should start a conversation.",
+      "ar": "في Memorii تجد الجديد: نظارة تترجم، وسوار يتابع نبض القلب والتعافي، وبطارية متنقلة تكفي للابتوب. خيار جيد لجائزة أو إطلاق منتج حين تريد هدية تفتح حديثاً."
+    },
+    "ranges": [
+      "technology",
+      "desk-items",
+      "wellness"
+    ],
+    "products": [
+      {
+        "slug": "speaker-wireless-beige",
+        "name": {
+          "en": "Wireless Speaker — Beige",
+          "ar": "مكبر صوت لاسلكي، بيج"
+        }
+      },
+      {
+        "slug": "table-lamp-white",
+        "name": {
+          "en": "Rechargeable Table Lamp",
+          "ar": "مصباح طاولة قابل للشحن"
+        }
+      },
+      {
+        "slug": "charger-station-black",
+        "name": {
+          "en": "3-in-1 Charging Station — Black",
+          "ar": "محطة شحن 3 في 1، أسود"
+        }
+      },
+      {
+        "slug": "smart-glasses",
+        "name": {
+          "en": "Translating Smart Glasses",
+          "ar": "نظارة ذكية للترجمة"
+        }
+      },
+      {
+        "slug": "fitness-band",
+        "name": {
+          "en": "Smart Fitness Band",
+          "ar": "سوار لياقة ذكي"
+        }
+      },
+      {
+        "slug": "powerbank-laptop",
+        "name": {
+          "en": "20,000mAh Laptop Power Bank",
+          "ar": "بطارية متنقلة للابتوب 20,000 مللي أمبير"
+        }
+      },
+      {
+        "slug": "powerbank-stand",
+        "name": {
+          "en": "Wireless Power Bank with Stand",
+          "ar": "بطارية متنقلة لاسلكية مع حامل"
+        }
+      },
+      {
+        "slug": "fan-rechargeable-white",
+        "name": {
+          "en": "Rechargeable Fan — White",
+          "ar": "مروحة قابلة للشحن، أبيض"
+        }
+      },
+      {
+        "slug": "laptop-stand",
+        "name": {
+          "en": "Folding Laptop Stand",
+          "ar": "حامل لابتوب قابل للطي"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "eco-neutral",
+    "name": "eco-neutral",
+    "heading": {
+      "en": "eco-neutral Gifts",
+      "ar": "هدايا eco-neutral"
+    },
+    "line": {
+      "en": "Cork, bamboo, jute and seed paper turned into things for the desk, the kitchen and children.",
+      "ar": "فلين وخيزران وجوت وورق بذور في قطع للمكتب والمطبخ والأطفال."
+    },
+    "about": {
+      "en": "Natural materials do the talking here. Serving boards and cork organizers take an engraved logo, the plant kit and seed-paper calendar grow after use, and the soft toys are made with recycled fabric. No two pieces of wood look exactly the same.",
+      "ar": "المواد الطبيعية هي ما يميزها. ألواح التقديم ومنظمات الفلين تحمل شعاراً محفوراً، وطقم الزراعة وتقويم ورق البذور ينبتان بعد الاستخدام، والدمى من أقمشة معاد تدويرها. ولا تتطابق قطعتان من الخشب تماماً."
+    },
+    "ranges": [
+      "sustainable",
+      "home-living",
+      "kids-gifts",
+      "desk-items"
+    ],
+    "products": [
+      {
+        "slug": "board-serving",
+        "name": {
+          "en": "Serving Board with 2 Knives",
+          "ar": "لوح تقديم مع سكينين"
+        }
+      },
+      {
+        "slug": "board-bamboo",
+        "name": {
+          "en": "Bamboo Board with Knife",
+          "ar": "لوح من الخيزران مع سكين"
+        }
+      },
+      {
+        "slug": "desk-organizer-cork",
+        "name": {
+          "en": "Cork Desk Organizer",
+          "ar": "منظم مكتب من الفلين"
+        }
+      },
+      {
+        "slug": "plant-kit",
+        "name": {
+          "en": "Plant Grow Kit",
+          "ar": "طقم زراعة نبتة"
+        }
+      },
+      {
+        "slug": "notebook-cork-spiral-black",
+        "name": {
+          "en": "Cork Spiral Notebook — Black",
+          "ar": "دفتر حلزوني من الفلين، أسود"
+        }
+      },
+      {
+        "slug": "calendar-plantable",
+        "name": {
+          "en": "Plantable Seed-Paper Calendar",
+          "ar": "تقويم من ورق البذور القابل للزراعة"
+        }
+      },
+      {
+        "slug": "pencil-case-cork",
+        "name": {
+          "en": "Cork Pencil Case",
+          "ar": "مقلمة من الفلين"
+        }
+      },
+      {
+        "slug": "tote-cotton-black",
+        "name": {
+          "en": "Recycled Cotton Bag — Black",
+          "ar": "حقيبة من القطن المعاد تدويره، أسود"
+        }
+      },
+      {
+        "slug": "teddy-bear",
+        "name": {
+          "en": "Teddy Bear with T-Shirt",
+          "ar": "دب محشو بقميص"
+        }
+      },
+      {
+        "slug": "puzzle-set",
+        "name": {
+          "en": "Wooden Puzzle Set",
+          "ar": "طقم ألغاز خشبية"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "uma",
+    "name": "UMA",
+    "heading": {
+      "en": "UMA Pens",
+      "ar": "أقلام UMA"
+    },
+    "line": {
+      "en": "Metal and plastic pens from a German maker in the Black Forest.",
+      "ar": "أقلام معدنية وبلاستيكية من صانع ألماني في الغابة السوداء."
+    },
+    "about": {
+      "en": "UMA makes pens for companies, so there is a clear place for your logo on each one. Order plastic or recycled pens by the box for an exhibition, or the mesh and stone-finish metal pens for a meeting room. Gift boxes hold one or two.",
+      "ar": "تصنع UMA الأقلام للشركات، ولذلك في كل قلم مكان واضح لشعارك. اطلب الأقلام البلاستيكية أو المعاد تدويرها بالعلبة للمعارض، أو الأقلام المعدنية بملمس الشبك والحجر لغرفة الاجتماعات. تتسع علب الهدايا لقلم أو قلمين."
+    },
+    "ranges": [
+      "office-writing",
+      "promotional",
+      "gift-sets"
+    ],
+    "products": [
+      {
+        "slug": "pen-mesh-ball",
+        "name": {
+          "en": "Mesh Metal Ballpoint",
+          "ar": "قلم حبر جاف معدني شبكي"
+        }
+      },
+      {
+        "slug": "pen-mesh-roller",
+        "name": {
+          "en": "Mesh Metal Rollerball",
+          "ar": "قلم رولر معدني شبكي"
+        }
+      },
+      {
+        "slug": "pen-vip-gum",
+        "name": {
+          "en": "VIP Soft-Touch Metal Pen",
+          "ar": "قلم معدني بملمس ناعم"
+        }
+      },
+      {
+        "slug": "pen-lumos-stone",
+        "name": {
+          "en": "Lumos Stone Pen — Grey",
+          "ar": "قلم لوموس ستون، رمادي"
+        }
+      },
+      {
+        "slug": "pen-happy-recycled",
+        "name": {
+          "en": "Recycled Plastic Pen — Black",
+          "ar": "قلم من البلاستيك المعاد تدويره، أسود"
+        }
+      },
+      {
+        "slug": "pen-happy-orange",
+        "name": {
+          "en": "Plastic Pen — Orange",
+          "ar": "قلم بلاستيكي، برتقالي"
+        }
+      },
+      {
+        "slug": "pen-gift-set",
+        "name": {
+          "en": "Set of 2 Mesh Pens in a Box",
+          "ar": "طقم قلمين في علبة"
+        }
+      },
+      {
+        "slug": "pen-box",
+        "name": {
+          "en": "Pen Gift Box",
+          "ar": "علبة هدايا للأقلام"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "giftology",
+    "name": "Giftology",
+    "heading": {
+      "en": "Giftology Corporate Gifts",
+      "ar": "هدايا Giftology للشركات"
+    },
+    "line": {
+      "en": "A wide range: bags, notebooks, mugs, lamps and boxed sets.",
+      "ar": "تشكيلة واسعة: حقائب ودفاتر وأكواب ومصابيح وأطقم في علب."
+    },
+    "about": {
+      "en": "Start here if you want one look across many gifts. The backpack, notebook, bottle and pen come in matching navy, black, tan and grey, so you can build your own set for new staff, a conference or a year-end thank you.",
+      "ar": "ابدأ من هنا إن أردت مظهراً واحداً لهدايا كثيرة. حقيبة الظهر والدفتر والقارورة والقلم بألوان متناسقة من الكحلي والأسود والبني الفاتح والرمادي، فتكوّن طقمك الخاص للموظفين الجدد أو المؤتمر أو شكر نهاية العام."
+    },
+    "ranges": [
+      "gift-sets",
+      "bags-travel",
+      "office-writing",
+      "desk-items",
+      "womens-gifts"
+    ],
+    "products": [
+      {
+        "slug": "backpack-expandable-navy",
+        "name": {
+          "en": "Expandable Backpack — Navy",
+          "ar": "حقيبة ظهر قابلة للتوسيع، كحلي"
+        }
+      },
+      {
+        "slug": "duffel-sports-black",
+        "name": {
+          "en": "Sports Duffel Bag — Black",
+          "ar": "حقيبة سفر رياضية، أسود"
+        }
+      },
+      {
+        "slug": "mug-twist-steel",
+        "name": {
+          "en": "Twist Mug — Gunmetal",
+          "ar": "كوب حراري مموج، رمادي معدني"
+        }
+      },
+      {
+        "slug": "bottle-speaker-navy",
+        "name": {
+          "en": "Bottle with Speaker — Navy",
+          "ar": "قارورة مع مكبر صوت، كحلي"
+        }
+      },
+      {
+        "slug": "notebook-magnet-tan",
+        "name": {
+          "en": "Magnetic Notebook — Tan",
+          "ar": "دفتر بإغلاق مغناطيسي، بني فاتح"
+        }
+      },
+      {
+        "slug": "desk-lamp-black",
+        "name": {
+          "en": "6-in-1 Desk Lamp — Black",
+          "ar": "مصباح مكتب 6 في 1، أسود"
+        }
+      },
+      {
+        "slug": "set-notebook-pen-navy",
+        "name": {
+          "en": "Notebook & Pen Set — Navy",
+          "ar": "طقم دفتر وقلم، كحلي"
+        }
+      },
+      {
+        "slug": "beauty-bag-beige",
+        "name": {
+          "en": "Beauty Bag — Beige",
+          "ar": "حقيبة مكياج، بيج"
+        }
+      },
+      {
+        "slug": "laptop-bag-navy",
+        "name": {
+          "en": "15-inch Laptop Bag — Navy",
+          "ar": "حقيبة لابتوب 15 بوصة، كحلي"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "swiss-peak",
+    "name": "Swiss Peak",
+    "heading": {
+      "en": "Swiss Peak Flasks",
+      "ar": "ترامس Swiss Peak"
+    },
+    "line": {
+      "en": "Vacuum flasks, pens and desk trays in plain black.",
+      "ar": "ترامس وأقلام وصوانٍ للمكتب باللون الأسود."
+    },
+    "about": {
+      "en": "A copper-plated inner wall keeps drinks in the Elite flasks hot for about 8 hours and cold for 24. The one-litre size is made for a camping weekend, the half-litre for a desk. Black pieces look their best with an engraved logo.",
+      "ar": "الجدار الداخلي المطلي بالنحاس في ترامس Elite يحفظ المشروب ساخناً نحو 8 ساعات وبارداً 24 ساعة. مقاس اللتر لعطلة تخييم، ونصف اللتر للمكتب. القطع السوداء تبدو أجمل بشعار محفور."
+    },
+    "ranges": [
+      "drinkware",
+      "outdoor-recreation",
+      "desk-items"
+    ],
+    "products": [
+      {
+        "slug": "swiss-flask-1l",
+        "name": {
+          "en": "Elite Vacuum Flask 1L",
+          "ar": "ترمس إيليت 1 لتر"
+        }
+      },
+      {
+        "slug": "swiss-flask-05l",
+        "name": {
+          "en": "Elite Vacuum Flask 0.5L",
+          "ar": "ترمس إيليت 0.5 لتر"
+        }
+      },
+      {
+        "slug": "storage-tray",
+        "name": {
+          "en": "Folding Magnetic Tray",
+          "ar": "صينية مغناطيسية قابلة للطي"
+        }
+      },
+      {
+        "slug": "swiss-pen",
+        "name": {
+          "en": "Storm Dual-Tip Pen",
+          "ar": "قلم ستورم برأسين"
+        }
+      }
+    ]
+  }
+]

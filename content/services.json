@@ -31,8 +31,112 @@
           "en": "Mugs, tumblers and bottles with your logo, printed or engraved, that people use every day.",
           "ar": "أكواب وكؤوس حرارية وقوارير بشعارك، مطبوعة أو محفورة، يستخدمها الناس كل يوم."
         },
+        "about": {
+          "en": "Steel with a double wall keeps coffee hot and the outside cool to the touch. A tumbler with a lid suits a desk or a car, a loop or carry handle suits the gym, and a mug set makes an easy gift for clients. Engraving never washes off, printing gives you full colour. Tell us how many, the colour and where the logo should sit.",
+          "ar": "الستيل مزدوج الجدار يبقي القهوة ساخنة والسطح الخارجي بارداً عند اللمس. الكأس ذو الغطاء يناسب المكتب أو السيارة، والحلقة أو المقبض يناسبان النادي، وطقم الأكواب هدية سهلة للعملاء. الحفر لا يزول بالغسيل، والطباعة تمنحك الألوان كاملة. أخبرنا بالعدد واللون ومكان الشعار."
+        },
+        "cover": "/gifts/groups/drinkware.webp",
         "types": [],
         "products": [
+          {
+            "slug": "bottle-push-lid-navy",
+            "name": {
+              "en": "Push-Lid Bottle — Navy",
+              "ar": "قارورة بغطاء ضغط، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/bottle-push-lid-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "tumbler-sip-sand",
+            "name": {
+              "en": "Sip-Lid Tumbler — Sand",
+              "ar": "كأس حراري بشفاطة، رملي"
+            },
+            "photo": {
+              "src": "/gifts/items/tumbler-sip-sand.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "mug-coffee-black",
+            "name": {
+              "en": "Double-Wall Coffee Mug — Black",
+              "ar": "كوب قهوة مزدوج الجدار، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/mug-coffee-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "flask-carry-black",
+            "name": {
+              "en": "Carry-Handle Flask — Black",
+              "ar": "ترمس بمقبض حمل، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/flask-carry-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "bottle-straw-navy",
+            "name": {
+              "en": "Straw Bottle — Navy",
+              "ar": "قارورة بشفاطة، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/bottle-straw-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "mug-twist-steel",
+            "name": {
+              "en": "Twist Mug — Gunmetal",
+              "ar": "كوب حراري مموج، رمادي معدني"
+            },
+            "photo": {
+              "src": "/gifts/items/mug-twist-steel.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "bottle-speaker-navy",
+            "name": {
+              "en": "Bottle with Speaker — Navy",
+              "ar": "قارورة مع مكبر صوت، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/bottle-speaker-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "blender-portable",
+            "name": {
+              "en": "Portable Blender",
+              "ar": "خلاط محمول"
+            },
+            "photo": {
+              "src": "/gifts/items/blender-portable.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "mug-coffee-navy",
+            "name": {
+              "en": "Double-Wall Coffee Mug — Navy",
+              "ar": "كوب قهوة مزدوج الجدار، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/mug-coffee-navy.webp",
+              "look": "object"
+            }
+          },
           {
             "slug": "tumbler-glass",
             "name": {
@@ -263,21 +367,265 @@
               "src": "/gifts/bottle-temp-display.webp",
               "look": "object"
             }
+          },
+          {
+            "slug": "mugs-ceramic-cork",
+            "name": {
+              "en": "Ceramic Mugs — Cork Base",
+              "ar": "أكواب سيراميك — قاعدة فلين"
+            },
+            "photo": {
+              "src": "/gifts/items/mugs-ceramic-cork.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "mug-glass-bamboo",
+            "name": {
+              "en": "Double-Wall Glass Mug — Bamboo Lid",
+              "ar": "كوب زجاجي مزدوج الجدار — غطاء خيزران"
+            },
+            "photo": {
+              "src": "/gifts/items/mug-glass-bamboo.webp",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "gift-sets",
+        "name": {
+          "en": "Gift Sets",
+          "ar": "أطقم الهدايا"
+        },
+        "intro": {
+          "en": "Matching pieces in one box: notebooks, pens, bottles and card holders, ready to hand over.",
+          "ar": "قطع متناسقة في علبة واحدة: دفاتر وأقلام وقوارير وحافظات بطاقات، جاهزة للتقديم."
+        },
+        "about": {
+          "en": "A set does the choosing for you: the colours match and the box is part of the gift. A welcome set with a notebook, bottle and pen suits a new joiner on the first day, a pen with a leather card holder suits a senior client, and a smaller two-piece set suits a conference. Decide if the logo goes on every piece or only on the lid and the notebook.",
+          "ar": "الطقم يختار عنك: الألوان متناسقة والعلبة جزء من الهدية. طقم الترحيب مع دفتر وقارورة وقلم يناسب الموظف الجديد في يومه الأول، والقلم مع حافظة جلدية يناسب عميلاً مهماً، وطقم من قطعتين يناسب المؤتمرات. قرّر هل يوضع الشعار على كل قطعة أم على الغطاء والدفتر فقط."
+        },
+        "cover": "/gifts/groups/gift-sets.webp",
+        "types": [],
+        "products": [
+          {
+            "slug": "set-welcome-green",
+            "name": {
+              "en": "5-Piece Welcome Set — Green",
+              "ar": "طقم ترحيب 5 قطع، أخضر"
+            },
+            "photo": {
+              "src": "/gifts/items/set-welcome-green.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "set-pen-card-holder",
+            "name": {
+              "en": "Pen & Leather Card Holder Set",
+              "ar": "طقم قلم وحافظة بطاقات جلدية"
+            },
+            "photo": {
+              "src": "/gifts/items/set-pen-card-holder.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "set-notebook-keychain-tan",
+            "name": {
+              "en": "Notebook, Pen & Keychain Set — Tan",
+              "ar": "طقم دفتر وقلم وسلسلة مفاتيح، بني فاتح"
+            },
+            "photo": {
+              "src": "/gifts/items/set-notebook-keychain-tan.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "set-notebook-pen-navy",
+            "name": {
+              "en": "Notebook & Pen Set — Navy",
+              "ar": "طقم دفتر وقلم، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/set-notebook-pen-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "set-hydration-green",
+            "name": {
+              "en": "2-in-1 Bottle Gift Set — Green",
+              "ar": "طقم قوارير 2 في 1، أخضر"
+            },
+            "photo": {
+              "src": "/gifts/items/set-hydration-green.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "set-bottle-notebook-black",
+            "name": {
+              "en": "4-Piece Set with Bottle — Black",
+              "ar": "طقم 4 قطع مع قارورة، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/set-bottle-notebook-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "set-thank-you-navy",
+            "name": {
+              "en": "5-Piece Thank-You Set — Navy",
+              "ar": "طقم شكر 5 قطع، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/set-thank-you-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "set-notebook-usb-green",
+            "name": {
+              "en": "Notebook, Pen & USB Set — Green",
+              "ar": "طقم دفتر وقلم وذاكرة USB، أخضر"
+            },
+            "photo": {
+              "src": "/gifts/items/set-notebook-usb-green.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "pen-gift-set",
+            "name": {
+              "en": "Set of 2 Mesh Pens in a Box",
+              "ar": "طقم قلمين في علبة"
+            },
+            "photo": {
+              "src": "/gifts/items/pen-gift-set.webp",
+              "look": "object"
+            }
           }
         ]
       },
       {
         "slug": "bags-travel",
         "name": {
-          "en": "Bags & Travel",
-          "ar": "الحقائب والسفر"
+          "en": "Bags",
+          "ar": "الحقائب"
         },
         "intro": {
           "en": "Backpacks, totes and pouches your delegates, staff and clients will be glad to carry.",
           "ar": "حقائب ظهر وحقائب قماشية وأكياس يسعد المشاركون والموظفون والعملاء بحملها."
         },
+        "about": {
+          "en": "Match the bag to the day: a padded backpack or laptop bag for the office, a duffel for the gym, a canvas tote for a conference, a drawstring bag for a sports day. Logos are printed on flat fabric, embroidered on thicker panels, or added as a small metal or leather badge. If it carries a laptop, tell us the screen size.",
+          "ar": "اختر الحقيبة حسب اليوم: حقيبة ظهر مبطنة أو حقيبة لابتوب للمكتب، وحقيبة رياضية للنادي، وحقيبة قماشية للمؤتمر، وحقيبة برباط ليوم رياضي. يُطبع الشعار على القماش المستوي أو يُطرّز على الأجزاء السميكة أو يُضاف كشارة معدنية أو جلدية صغيرة. إن كانت للابتوب فأخبرنا بمقاس الشاشة."
+        },
+        "cover": "/gifts/groups/bags-travel.webp",
         "types": [],
         "products": [
+          {
+            "slug": "backpack-expandable-navy",
+            "name": {
+              "en": "Expandable Backpack — Navy",
+              "ar": "حقيبة ظهر قابلة للتوسيع، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/backpack-expandable-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "backpack-anti-theft-green",
+            "name": {
+              "en": "Anti-Theft Backpack — Green",
+              "ar": "حقيبة ظهر مضادة للسرقة، أخضر"
+            },
+            "photo": {
+              "src": "/gifts/items/backpack-anti-theft-green.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "backpack-business",
+            "name": {
+              "en": "Business Backpack — Black",
+              "ar": "حقيبة ظهر للأعمال، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/backpack-business.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "duffel-sports-black",
+            "name": {
+              "en": "Sports Duffel Bag — Black",
+              "ar": "حقيبة سفر رياضية، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/duffel-sports-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "laptop-bag-navy",
+            "name": {
+              "en": "15-inch Laptop Bag — Navy",
+              "ar": "حقيبة لابتوب 15 بوصة، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/laptop-bag-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "laptop-sleeve-black",
+            "name": {
+              "en": "Laptop Sleeve — Black",
+              "ar": "حافظة لابتوب، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/laptop-sleeve-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "crossbody-travel-navy",
+            "name": {
+              "en": "Crossbody Travel Bag — Navy",
+              "ar": "حقيبة سفر بحزام كتف، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/crossbody-travel-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "tote-canvas",
+            "name": {
+              "en": "Canvas Tote with Green Handles",
+              "ar": "حقيبة قماشية بمقابض خضراء"
+            },
+            "photo": {
+              "src": "/gifts/items/tote-canvas.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "drawstring-navy",
+            "name": {
+              "en": "Drawstring Bag — Navy",
+              "ar": "حقيبة برباط، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/drawstring-navy.webp",
+              "look": "object"
+            }
+          },
           {
             "slug": "backpack",
             "name": {
@@ -332,6 +680,17 @@
               "src": "/subcategories/gifts-apparel/drawstring-bag.jpg",
               "look": "object"
             }
+          },
+          {
+            "slug": "jute-bag-black",
+            "name": {
+              "en": "Jute Bag — Black Pocket",
+              "ar": "حقيبة جوت — جيب أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/jute-bag-black.webp",
+              "look": "object"
+            }
           }
         ]
       },
@@ -345,8 +704,57 @@
           "en": "Caps embroidered or printed for your team and your events.",
           "ar": "قبعات مطرّزة أو مطبوعة لفريقك وفعالياتك."
         },
+        "about": {
+          "en": "Embroidery gives a cap a raised logo that lasts through many washes, and printing suits fine lines and colour blends. Seamless front panels leave more room for a wide logo. An adjustable strap fits most adults, so you can order one size for a whole team. Pick a cap colour that contrasts with the logo, so it shows in photos from a distance.",
+          "ar": "التطريز يمنح القبعة شعاراً بارزاً يدوم مع الغسيل، والطباعة تناسب الخطوط الدقيقة وتدرّج الألوان. الواجهة دون خياطة تترك مساحة أوسع لشعار عريض. الحزام القابل للتعديل يناسب معظم البالغين فيمكنك طلب مقاس واحد للفريق كله. اختر لوناً يتباين مع الشعار ليظهر في الصور من بعيد."
+        },
+        "cover": "/gifts/groups/headwear.webp",
         "types": [],
         "products": [
+          {
+            "slug": "cap-seamless-black",
+            "name": {
+              "en": "Seamless Cap — Black",
+              "ar": "قبعة بدون خياطة ظاهرة، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/cap-seamless-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "cap-seamless-navy",
+            "name": {
+              "en": "Seamless Cap — Navy",
+              "ar": "قبعة بدون خياطة ظاهرة، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/cap-seamless-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "cap-seamless-green",
+            "name": {
+              "en": "Seamless Cap — Green",
+              "ar": "قبعة بدون خياطة ظاهرة، أخضر"
+            },
+            "photo": {
+              "src": "/gifts/items/cap-seamless-green.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "cap-seamless-sand",
+            "name": {
+              "en": "Seamless Cap — Sand",
+              "ar": "قبعة بدون خياطة ظاهرة، رملي"
+            },
+            "photo": {
+              "src": "/gifts/items/cap-seamless-sand.webp",
+              "look": "object"
+            }
+          },
           {
             "slug": "cap",
             "name": {
@@ -403,6 +811,11 @@
           "en": "Polo shirts, T-shirts, shirts and jackets with your logo, for your team and your events.",
           "ar": "قمصان بولو وتيشيرتات وقمصان وجاكيتات بشعارك، لفريقك وفعالياتك."
         },
+        "about": {
+          "en": "Polo shirts are the usual choice for shops, site teams and events: tidy with a collar and cool enough for summer. A softshell or quilted jacket suits evening work and trips to the mountains. Give us a list of sizes, men's and women's, with a few extra for people who join later, and keep the logo on the left chest with a larger one on the back if needed.",
+          "ar": "قمصان البولو هي الخيار المعتاد للمحلات وفرق المواقع والفعاليات: مرتبة بياقتها وخفيفة في الصيف. جاكيت السوفت شل أو المبطن يناسب العمل مساءً والرحلات إلى الجبال. أعطنا قائمة بالمقاسات للرجال والنساء مع بضع قطع إضافية لمن ينضم لاحقاً، وضع الشعار على يسار الصدر وشعاراً أكبر على الظهر عند الحاجة."
+        },
+        "cover": "/gifts/groups/uniforms.webp",
         "types": [
           {
             "slug": "team-uniforms",
@@ -420,7 +833,151 @@
             }
           }
         ],
-        "products": []
+        "products": [
+          {
+            "slug": "tshirt-white",
+            "name": {
+              "en": "T-shirt — White",
+              "ar": "تيشيرت — أبيض"
+            },
+            "photo": {
+              "src": "/gifts/items/tshirt-white.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "tshirt-round-neck",
+            "name": {
+              "en": "Round-Neck T-shirts — 3 Colours",
+              "ar": "تيشيرتات بياقة دائرية — 3 ألوان"
+            },
+            "photo": {
+              "src": "/gifts/items/tshirt-round-neck.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "hoodie-pullover",
+            "name": {
+              "en": "Pullover Hoodies",
+              "ar": "هوديات بلا سحاب"
+            },
+            "photo": {
+              "src": "/gifts/items/hoodie-pullover.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "hoodie-zip",
+            "name": {
+              "en": "Zip Hoodies",
+              "ar": "هوديات بسحاب"
+            },
+            "photo": {
+              "src": "/gifts/items/hoodie-zip.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "apron-cotton",
+            "name": {
+              "en": "Cotton Aprons",
+              "ar": "مرايل قطنية"
+            },
+            "photo": {
+              "src": "/gifts/items/apron-cotton.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "vest-safety",
+            "name": {
+              "en": "Reflective Safety Vest",
+              "ar": "سترة سلامة عاكسة"
+            },
+            "photo": {
+              "src": "/gifts/items/vest-safety.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "polo-green",
+            "name": {
+              "en": "Polo Shirt — Green",
+              "ar": "قميص بولو، أخضر"
+            },
+            "photo": {
+              "src": "/gifts/items/polo-green.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "polo-orange",
+            "name": {
+              "en": "Polo Shirt — Orange",
+              "ar": "قميص بولو، برتقالي"
+            },
+            "photo": {
+              "src": "/gifts/items/polo-orange.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "polo-maroon",
+            "name": {
+              "en": "Polo Shirt — Maroon",
+              "ar": "قميص بولو، عنابي"
+            },
+            "photo": {
+              "src": "/gifts/items/polo-maroon.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "jacket-softshell-men",
+            "name": {
+              "en": "Men’s Softshell Jacket",
+              "ar": "جاكيت سوفت شل رجالي"
+            },
+            "photo": {
+              "src": "/gifts/items/jacket-softshell-men.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "jacket-softshell-women",
+            "name": {
+              "en": "Women’s Softshell Jacket",
+              "ar": "جاكيت سوفت شل نسائي"
+            },
+            "photo": {
+              "src": "/gifts/items/jacket-softshell-women.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "jacket-quilted",
+            "name": {
+              "en": "Men’s Quilted Jacket",
+              "ar": "جاكيت مبطن رجالي"
+            },
+            "photo": {
+              "src": "/gifts/items/jacket-quilted.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "jacket-wind",
+            "name": {
+              "en": "Light Wind Jacket",
+              "ar": "جاكيت خفيف للرياح"
+            },
+            "photo": {
+              "src": "/gifts/items/jacket-wind.webp",
+              "look": "object"
+            }
+          }
+        ]
       },
       {
         "slug": "technology",
@@ -432,8 +989,112 @@
           "en": "Speakers, earbuds, chargers and adapters with your brand on them: gifts people actually use.",
           "ar": "مكبرات صوت وسماعات وشواحن ومحوّلات تحمل علامتك: هدايا يستخدمها الناس فعلاً."
         },
+        "about": {
+          "en": "The tech people keep is the tech they use each day: a power bank for a long drive, a charging station by the bed, a speaker for the weekend. Look at the capacity of a power bank in mAh, and remember that airlines limit large ones to hand luggage. Logos are printed or laser-engraved, and on some pieces they light up.",
+          "ar": "التقنية التي يحتفظ بها الناس هي ما يستخدمونه كل يوم: بطارية متنقلة لطريق طويل، ومحطة شحن بجانب السرير، ومكبر صوت لعطلة نهاية الأسبوع. انتبه إلى سعة البطارية بالمللي أمبير، وتذكّر أن شركات الطيران تشترط حمل الكبيرة منها في حقيبة اليد. يُطبع الشعار أو يُحفر بالليزر، ويضيء في بعض القطع."
+        },
+        "cover": "/gifts/groups/technology.webp",
         "types": [],
         "products": [
+          {
+            "slug": "speaker-wireless-beige",
+            "name": {
+              "en": "Wireless Speaker — Beige",
+              "ar": "مكبر صوت لاسلكي، بيج"
+            },
+            "photo": {
+              "src": "/gifts/items/speaker-wireless-beige.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "headphones-bamboo",
+            "name": {
+              "en": "Headphones with Bamboo Detail",
+              "ar": "سماعات رأس بلمسة من الخيزران"
+            },
+            "photo": {
+              "src": "/gifts/items/headphones-bamboo.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "charger-station-black",
+            "name": {
+              "en": "3-in-1 Charging Station — Black",
+              "ar": "محطة شحن 3 في 1، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/charger-station-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "powerbank-magnetic-navy",
+            "name": {
+              "en": "Magnetic Power Bank — Navy",
+              "ar": "بطارية متنقلة مغناطيسية، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/powerbank-magnetic-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "powerbank-laptop",
+            "name": {
+              "en": "20,000mAh Laptop Power Bank",
+              "ar": "بطارية متنقلة للابتوب 20,000 مللي أمبير"
+            },
+            "photo": {
+              "src": "/gifts/items/powerbank-laptop.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "fitness-band",
+            "name": {
+              "en": "Smart Fitness Band",
+              "ar": "سوار لياقة ذكي"
+            },
+            "photo": {
+              "src": "/gifts/items/fitness-band.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "smart-glasses",
+            "name": {
+              "en": "Translating Smart Glasses",
+              "ar": "نظارة ذكية للترجمة"
+            },
+            "photo": {
+              "src": "/gifts/items/smart-glasses.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "cable-multi",
+            "name": {
+              "en": "6-in-1 Charging Cable",
+              "ar": "كابل شحن 6 في 1"
+            },
+            "photo": {
+              "src": "/gifts/items/cable-multi.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "speaker-wireless-black",
+            "name": {
+              "en": "Wireless Speaker — Black",
+              "ar": "مكبر صوت لاسلكي، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/speaker-wireless-black.webp",
+              "look": "object"
+            }
+          },
           {
             "slug": "speaker",
             "name": {
@@ -477,6 +1138,50 @@
               "src": "/subcategories/gifts-apparel/powerbank.jpg",
               "look": "object"
             }
+          },
+          {
+            "slug": "usb-metal",
+            "name": {
+              "en": "Metal USB Drives",
+              "ar": "ذاكرة USB معدنية"
+            },
+            "photo": {
+              "src": "/gifts/items/usb-metal.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "usb-bamboo",
+            "name": {
+              "en": "Bamboo Swivel USB",
+              "ar": "ذاكرة USB من الخيزران"
+            },
+            "photo": {
+              "src": "/gifts/items/usb-bamboo.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "usb-swivel",
+            "name": {
+              "en": "Swivel USB Drives",
+              "ar": "ذاكرة USB دوّارة"
+            },
+            "photo": {
+              "src": "/gifts/items/usb-swivel.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "usb-leather",
+            "name": {
+              "en": "Leather USB Keychain",
+              "ar": "ذاكرة USB بسلسلة جلدية"
+            },
+            "photo": {
+              "src": "/gifts/items/usb-leather.webp",
+              "look": "object"
+            }
           }
         ]
       },
@@ -490,8 +1195,123 @@
           "en": "Notebooks and desk pieces for the office and conferences, keeping your brand close at hand.",
           "ar": "دفاتر وأدوات مكتبية للمكتب والمؤتمرات، تبقي علامتك قريبة دائماً."
         },
+        "about": {
+          "en": "A notebook and pen are the gift nobody has to think about: useful in the first meeting and on the desk for months. Soft covers take a pressed logo that you can feel, metal plates take an engraved one, and a page at the front can carry your message. A5 fits most bags. Choose lined pages for notes or plain ones for sketches.",
+          "ar": "الدفتر والقلم هدية لا تحتاج إلى تفكير: مفيدة في أول اجتماع وتبقى على المكتب أشهراً. الأغلفة الناعمة تحمل شعاراً مضغوطاً تشعر به، والألواح المعدنية تحمل شعاراً محفوراً، ويمكن لصفحة في المقدمة أن تحمل رسالتك. مقاس A5 يناسب معظم الحقائب. اختر صفحات مسطّرة للملاحظات أو بيضاء للرسم."
+        },
+        "cover": "/gifts/groups/office-writing.webp",
         "types": [],
         "products": [
+          {
+            "slug": "notebook-magnet-navy",
+            "name": {
+              "en": "Magnetic Notebook — Navy",
+              "ar": "دفتر بإغلاق مغناطيسي، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/notebook-magnet-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "notebook-magnet-green",
+            "name": {
+              "en": "Magnetic Notebook — Green",
+              "ar": "دفتر بإغلاق مغناطيسي، أخضر"
+            },
+            "photo": {
+              "src": "/gifts/items/notebook-magnet-green.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "notebook-magnet-tan",
+            "name": {
+              "en": "Magnetic Notebook — Tan",
+              "ar": "دفتر بإغلاق مغناطيسي، بني فاتح"
+            },
+            "photo": {
+              "src": "/gifts/items/notebook-magnet-tan.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "notepad-pen-grey",
+            "name": {
+              "en": "Notepad with Pen & Sticky Notes — Grey",
+              "ar": "مفكرة مع قلم وأوراق لاصقة، رمادي"
+            },
+            "photo": {
+              "src": "/gifts/items/notepad-pen-grey.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "folio-a5-black",
+            "name": {
+              "en": "A5 Folio Organizer — Black",
+              "ar": "منظم أوراق A5، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/folio-a5-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "folio-powerbank",
+            "name": {
+              "en": "Folio with Power Bank — Navy",
+              "ar": "ملف أعمال مع بطارية متنقلة، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/folio-powerbank.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "notebook-cork-spiral-black",
+            "name": {
+              "en": "Cork Spiral Notebook — Black",
+              "ar": "دفتر حلزوني من الفلين، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/notebook-cork-spiral-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "pen-metal-navy",
+            "name": {
+              "en": "Metal Pen — Navy",
+              "ar": "قلم معدني، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/pen-metal-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "pen-metal-tan",
+            "name": {
+              "en": "Metal Pen — Tan",
+              "ar": "قلم معدني، بني فاتح"
+            },
+            "photo": {
+              "src": "/gifts/items/pen-metal-tan.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "pen-peerless",
+            "name": {
+              "en": "Peerless Pen — Black",
+              "ar": "قلم بيرلس، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/pen-peerless.webp",
+              "look": "object"
+            }
+          },
           {
             "slug": "notebook",
             "name": {
@@ -528,6 +1348,684 @@
         ]
       },
       {
+        "slug": "desk-items",
+        "name": {
+          "en": "Desk Items",
+          "ar": "أدوات المكتب"
+        },
+        "intro": {
+          "en": "Lamps, chargers, organizers and calendars that sit on the desk and keep your name in view.",
+          "ar": "مصابيح وشواحن ومنظمات وتقاويم تبقى على المكتب وتُبقي اسمك أمام العين."
+        },
+        "about": {
+          "en": "Desk gifts are seen every working day, so choose something that earns its place. A lamp with a charging pad clears two cables, a cork organizer keeps pens and clips together, and a stand lifts a laptop to eye level. A calendar is a good year-end gift when it arrives before January. Place the logo where it faces the visitor, not only the owner.",
+          "ar": "هدايا المكتب تُرى كل يوم عمل، فاختر ما يستحق مكانه. مصباح مع قاعدة شحن يغني عن سلكين، ومنظم من الفلين يجمع الأقلام والمشابك، وحامل يرفع اللابتوب إلى مستوى العين. التقويم هدية جيدة لنهاية العام إن وصل قبل يناير. ضع الشعار حيث يراه الزائر لا صاحب المكتب فقط."
+        },
+        "cover": "/gifts/groups/desk-items.webp",
+        "types": [],
+        "products": [
+          {
+            "slug": "desk-lamp-black",
+            "name": {
+              "en": "6-in-1 Desk Lamp — Black",
+              "ar": "مصباح مكتب 6 في 1، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/desk-lamp-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "clock-charger",
+            "name": {
+              "en": "Alarm Clock & Wireless Charger",
+              "ar": "منبه رقمي وشاحن لاسلكي"
+            },
+            "photo": {
+              "src": "/gifts/items/clock-charger.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "charger-station-grey",
+            "name": {
+              "en": "3-in-1 Charging Station — Grey",
+              "ar": "محطة شحن 3 في 1، رمادي"
+            },
+            "photo": {
+              "src": "/gifts/items/charger-station-grey.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "desk-organizer-cork",
+            "name": {
+              "en": "Cork Desk Organizer",
+              "ar": "منظم مكتب من الفلين"
+            },
+            "photo": {
+              "src": "/gifts/items/desk-organizer-cork.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "calendar-plantable",
+            "name": {
+              "en": "Plantable Seed-Paper Calendar",
+              "ar": "تقويم من ورق البذور القابل للزراعة"
+            },
+            "photo": {
+              "src": "/gifts/items/calendar-plantable.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "laptop-stand",
+            "name": {
+              "en": "Folding Laptop Stand",
+              "ar": "حامل لابتوب قابل للطي"
+            },
+            "photo": {
+              "src": "/gifts/items/laptop-stand.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "phone-wallet-stand",
+            "name": {
+              "en": "Phone Card Holder with Stand",
+              "ar": "حافظة بطاقات للهاتف مع حامل"
+            },
+            "photo": {
+              "src": "/gifts/items/phone-wallet-stand.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "table-lamp-white",
+            "name": {
+              "en": "Rechargeable Table Lamp",
+              "ar": "مصباح طاولة قابل للشحن"
+            },
+            "photo": {
+              "src": "/gifts/items/table-lamp-white.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "sticky-notes",
+            "name": {
+              "en": "Sugarcane-Paper Sticky Notes",
+              "ar": "أوراق لاصقة من ورق قصب السكر"
+            },
+            "photo": {
+              "src": "/gifts/items/sticky-notes.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "storage-tray",
+            "name": {
+              "en": "Folding Magnetic Tray",
+              "ar": "صينية مغناطيسية قابلة للطي"
+            },
+            "photo": {
+              "src": "/gifts/items/storage-tray.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "clock-bamboo-grey",
+            "name": {
+              "en": "Bamboo Clock with Charger",
+              "ar": "ساعة خيزران مع شاحن"
+            },
+            "photo": {
+              "src": "/gifts/items/clock-bamboo-grey.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "clock-weather",
+            "name": {
+              "en": "Bamboo Digital Clock",
+              "ar": "ساعة رقمية من الخيزران"
+            },
+            "photo": {
+              "src": "/gifts/items/clock-weather.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "balance-balls",
+            "name": {
+              "en": "Balance Balls",
+              "ar": "كرات التوازن"
+            },
+            "photo": {
+              "src": "/gifts/items/balance-balls.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "coasters-cork",
+            "name": {
+              "en": "Cork Coasters",
+              "ar": "قواعد أكواب من الفلين"
+            },
+            "photo": {
+              "src": "/gifts/items/coasters-cork.webp",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "wallets",
+        "name": {
+          "en": "Wallets & Card Holders",
+          "ar": "المحافظ وحافظات البطاقات"
+        },
+        "intro": {
+          "en": "Slim card holders, bifold wallets and RFID wallets in leather and soft finishes.",
+          "ar": "حافظات بطاقات نحيفة ومحافظ قابلة للطي ومحافظ بحماية RFID، من الجلد والخامات الناعمة."
+        },
+        "about": {
+          "en": "A wallet is personal, so it suits people you know well: a long-serving colleague, a partner, a guest of honour. An RFID lining blocks scanners from reading contactless cards. Leather looks best with a pressed logo and no colour, and a name or initials makes it a gift for one person only. Slim holders for four to six cards fit a front pocket.",
+          "ar": "المحفظة هدية شخصية تناسب من تعرفهم جيداً: زميل خدم طويلاً أو شريك أو ضيف شرف. بطانة RFID تمنع أجهزة المسح من قراءة البطاقات اللاتلامسية. الجلد يبدو أجمل بشعار مضغوط دون لون، والاسم أو الأحرف الأولى تجعلها هدية لشخص واحد. الحافظات النحيفة لأربع إلى ست بطاقات تناسب الجيب الأمامي."
+        },
+        "cover": "/gifts/groups/wallets.webp",
+        "types": [],
+        "products": [
+          {
+            "slug": "wallet-rfid-tan",
+            "name": {
+              "en": "RFID Card Wallet — Mocha",
+              "ar": "محفظة بطاقات بحماية RFID، موكا"
+            },
+            "photo": {
+              "src": "/gifts/items/wallet-rfid-tan.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "wallet-rfid-navy",
+            "name": {
+              "en": "RFID Card Wallet — Navy",
+              "ar": "محفظة بطاقات بحماية RFID، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/wallet-rfid-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "wallet-rfid-black",
+            "name": {
+              "en": "RFID Card Wallet — Black",
+              "ar": "محفظة بطاقات بحماية RFID، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/wallet-rfid-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "wallet-bifold-two-tone",
+            "name": {
+              "en": "Two-Tone Leather Bifold Wallet",
+              "ar": "محفظة جلدية بلونين"
+            },
+            "photo": {
+              "src": "/gifts/items/wallet-bifold-two-tone.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "wallet-ladies-mocha",
+            "name": {
+              "en": "Ladies’ Leather Wallet — Mocha",
+              "ar": "محفظة جلدية نسائية، موكا"
+            },
+            "photo": {
+              "src": "/gifts/items/wallet-ladies-mocha.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "card-holder-zip-mocha",
+            "name": {
+              "en": "Zip Card Holder — Mocha",
+              "ar": "حافظة بطاقات بسحاب، موكا"
+            },
+            "photo": {
+              "src": "/gifts/items/card-holder-zip-mocha.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "card-holder-keyring-navy",
+            "name": {
+              "en": "Card Holder with Key Ring — Navy",
+              "ar": "حافظة بطاقات مع حلقة مفاتيح، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/card-holder-keyring-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "wallet-clip-navy",
+            "name": {
+              "en": "Leather Clip Wallet — Navy",
+              "ar": "محفظة جلدية بمشبك، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/wallet-clip-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "card-holder-leather-mocha",
+            "name": {
+              "en": "Leather Card Holder — Mocha",
+              "ar": "حافظة بطاقات جلدية، موكا"
+            },
+            "photo": {
+              "src": "/gifts/items/card-holder-leather-mocha.webp",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "travel",
+        "name": {
+          "en": "Travel",
+          "ar": "السفر"
+        },
+        "intro": {
+          "en": "Cabin trolleys, passport covers, adapters and blankets for people who are often on the move.",
+          "ar": "حقائب مقصورة وأغلفة جوازات ومحولات وبطانيات لمن يسافرون كثيراً."
+        },
+        "about": {
+          "en": "Travel gifts suit a delegation, a sales team or a prize draw. A cabin trolley makes the biggest impression, and airlines set their own size limits, so check the one your guests fly with. A leather tag and a passport cover weigh almost nothing to post. A universal adapter covers most countries and gets lent around the office.",
+          "ar": "هدايا السفر تناسب الوفود وفرق المبيعات والسحوبات. حقيبة المقصورة تترك أكبر أثر، ولكل شركة طيران حدودها للمقاسات فتحقق من الشركة التي يسافر معها ضيوفك. بطاقة الأمتعة الجلدية وغلاف الجواز خفيفان جداً للإرسال بالبريد. والمحول العالمي يصلح لمعظم الدول ويتنقل بين مكاتب الزملاء."
+        },
+        "cover": "/gifts/groups/travel.webp",
+        "types": [],
+        "products": [
+          {
+            "slug": "trolley-cabin",
+            "name": {
+              "en": "Cabin Trolley — Black",
+              "ar": "حقيبة سفر بعجلات، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/trolley-cabin.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "travel-adapter-black",
+            "name": {
+              "en": "Universal Travel Adapter",
+              "ar": "محول سفر عالمي"
+            },
+            "photo": {
+              "src": "/gifts/items/travel-adapter-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "travel-blanket",
+            "name": {
+              "en": "Travel Blanket with Pouch",
+              "ar": "بطانية سفر مع كيس"
+            },
+            "photo": {
+              "src": "/gifts/items/travel-blanket.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "passport-cover-navy",
+            "name": {
+              "en": "Leather Passport Cover — Navy",
+              "ar": "غلاف جواز سفر جلدي، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/passport-cover-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "luggage-tag-mocha",
+            "name": {
+              "en": "Leather Luggage Tag — Mocha",
+              "ar": "بطاقة أمتعة جلدية، موكا"
+            },
+            "photo": {
+              "src": "/gifts/items/luggage-tag-mocha.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "luggage-belt",
+            "name": {
+              "en": "Luggage Belt with TSA Lock",
+              "ar": "حزام أمتعة بقفل TSA"
+            },
+            "photo": {
+              "src": "/gifts/items/luggage-belt.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "essentials-pouch",
+            "name": {
+              "en": "Essentials Pouch",
+              "ar": "حقيبة صغيرة للأساسيات"
+            },
+            "photo": {
+              "src": "/gifts/items/essentials-pouch.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "set-travel-navy",
+            "name": {
+              "en": "Travel Kit in a Box — Navy",
+              "ar": "طقم سفر في علبة، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/set-travel-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "trolley-folding",
+            "name": {
+              "en": "Folding Cabin Trolley",
+              "ar": "حقيبة سفر بعجلات قابلة للطي"
+            },
+            "photo": {
+              "src": "/gifts/items/trolley-folding.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "travel-set-passport",
+            "name": {
+              "en": "Passport Holder & Tag Set",
+              "ar": "طقم حافظة جواز وبطاقة أمتعة"
+            },
+            "photo": {
+              "src": "/gifts/items/travel-set-passport.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "luggage-tag-white",
+            "name": {
+              "en": "Luggage Tag — White",
+              "ar": "بطاقة أمتعة — أبيض"
+            },
+            "photo": {
+              "src": "/gifts/items/luggage-tag-white.webp",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "womens-gifts",
+        "name": {
+          "en": "Women's Gifts",
+          "ar": "هدايا نسائية"
+        },
+        "intro": {
+          "en": "Beauty bags, mirrors, fans and jade sets, chosen for Omani Women's Day, Mother's Day and thank-you gifts.",
+          "ar": "حقائب تجميل ومرايا ومراوح وأطقم يشم، ليوم المرأة العُمانية وعيد الأم وهدايا الشكر."
+        },
+        "about": {
+          "en": "Omani Women's Day on 17 October is the date most companies plan for, so start in September. A beauty bag with a mirror and a hand fan inside makes a full gift without a large box. Soft colours such as beige, sand and rose suit a small tone-on-tone logo. If you are giving one to every woman in the company, order a few extra for guests.",
+          "ar": "يوم المرأة العُمانية في 17 أكتوبر هو الموعد الذي تستعد له معظم الشركات، فابدأ في سبتمبر. حقيبة تجميل بداخلها مرآة ومروحة يدوية هدية كاملة دون علبة كبيرة. الألوان الهادئة مثل البيج والرملي والوردي يناسبها شعار صغير بلون قريب. إن كنت ستهدي كل موظفة فاطلب بضع قطع إضافية للضيفات."
+        },
+        "cover": "/gifts/groups/womens-gifts.webp",
+        "types": [],
+        "products": [
+          {
+            "slug": "beauty-bag-beige",
+            "name": {
+              "en": "Beauty Bag — Beige",
+              "ar": "حقيبة مكياج، بيج"
+            },
+            "photo": {
+              "src": "/gifts/items/beauty-bag-beige.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "jade-set",
+            "name": {
+              "en": "Jade Roller, Gua Sha & Mirror Set",
+              "ar": "طقم رولر يشم وغواشا ومرآة"
+            },
+            "photo": {
+              "src": "/gifts/items/jade-set.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "wash-bag-beige",
+            "name": {
+              "en": "Wash Bag — Beige",
+              "ar": "حقيبة أدوات العناية، بيج"
+            },
+            "photo": {
+              "src": "/gifts/items/wash-bag-beige.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "mirror-compact",
+            "name": {
+              "en": "Compact Mirror",
+              "ar": "مرآة جيب"
+            },
+            "photo": {
+              "src": "/gifts/items/mirror-compact.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "hand-fan",
+            "name": {
+              "en": "Folding Hand Fan",
+              "ar": "مروحة يدوية قابلة للطي"
+            },
+            "photo": {
+              "src": "/gifts/items/hand-fan.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "wallet-ladies-mocha",
+            "name": {
+              "en": "Ladies’ Leather Wallet — Mocha",
+              "ar": "محفظة جلدية نسائية، موكا"
+            },
+            "photo": {
+              "src": "/gifts/items/wallet-ladies-mocha.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "cosmetics-bag-navy",
+            "name": {
+              "en": "Cosmetics Bag — Navy",
+              "ar": "حقيبة مستحضرات تجميل، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/cosmetics-bag-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "laptop-sleeve-beige",
+            "name": {
+              "en": "Laptop Sleeve — Beige",
+              "ar": "حافظة لابتوب، بيج"
+            },
+            "photo": {
+              "src": "/gifts/items/laptop-sleeve-beige.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "jade-roller",
+            "name": {
+              "en": "Jade Face Roller with Pouch",
+              "ar": "رولر يشم للوجه مع كيس"
+            },
+            "photo": {
+              "src": "/gifts/items/jade-roller.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "tumbler-sip-sand",
+            "name": {
+              "en": "Sip-Lid Tumbler — Sand",
+              "ar": "كأس حراري بشفاطة، رملي"
+            },
+            "photo": {
+              "src": "/gifts/items/tumbler-sip-sand.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "pouches-cosmetic",
+            "name": {
+              "en": "Cosmetic Pouches",
+              "ar": "حقائب تجميل صغيرة"
+            },
+            "photo": {
+              "src": "/gifts/items/pouches-cosmetic.webp",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "wellness",
+        "name": {
+          "en": "Health & Wellness",
+          "ar": "الصحة والعافية"
+        },
+        "intro": {
+          "en": "Oud candles, massage tools, eye masks and cooling towels that help people slow down.",
+          "ar": "شموع عود وأدوات مساج وأقنعة عين ومناشف مبردة تساعد على الاسترخاء."
+        },
+        "about": {
+          "en": "A wellness gift says rest, which is why it works after a busy season or a big project. Oud is a scent people here already love. A cooling towel only needs water and suits a walking challenge or a summer site team. Mix two or three small pieces in one box, add a short card, and keep the logo quiet so it feels like a present.",
+          "ar": "هدية العافية تقول: خذ قسطاً من الراحة، ولذلك تناسب نهاية موسم مزدحم أو مشروع كبير. العود رائحة يحبها الناس هنا أصلاً. المنشفة المبردة لا تحتاج إلا إلى الماء وتناسب تحدي المشي أو فرق المواقع في الصيف. اجمع قطعتين أو ثلاثاً في علبة مع بطاقة قصيرة، واجعل الشعار هادئاً."
+        },
+        "cover": "/gifts/groups/wellness.webp",
+        "types": [],
+        "products": [
+          {
+            "slug": "candle-oud-ceramic",
+            "name": {
+              "en": "Oud Candle in Ceramic",
+              "ar": "شمعة عود في وعاء خزفي"
+            },
+            "photo": {
+              "src": "/gifts/items/candle-oud-ceramic.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "candle-diffuser-set",
+            "name": {
+              "en": "Candle & Diffuser Set",
+              "ar": "طقم شمعة ومعطر جو"
+            },
+            "photo": {
+              "src": "/gifts/items/candle-diffuser-set.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "massage-gun",
+            "name": {
+              "en": "Massage Gun",
+              "ar": "جهاز مساج"
+            },
+            "photo": {
+              "src": "/gifts/items/massage-gun.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "eye-mask-gel",
+            "name": {
+              "en": "Cooling Gel Eye Mask",
+              "ar": "قناع عين جل مبرد"
+            },
+            "photo": {
+              "src": "/gifts/items/eye-mask-gel.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "jade-roller",
+            "name": {
+              "en": "Jade Face Roller with Pouch",
+              "ar": "رولر يشم للوجه مع كيس"
+            },
+            "photo": {
+              "src": "/gifts/items/jade-roller.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "fitness-band",
+            "name": {
+              "en": "Smart Fitness Band",
+              "ar": "سوار لياقة ذكي"
+            },
+            "photo": {
+              "src": "/gifts/items/fitness-band.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "candle-oud-black",
+            "name": {
+              "en": "Oud Candle with Metal Lid",
+              "ar": "شمعة عود بغطاء معدني"
+            },
+            "photo": {
+              "src": "/gifts/items/candle-oud-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "towel-cooling",
+            "name": {
+              "en": "Cooling Towel",
+              "ar": "منشفة مبردة"
+            },
+            "photo": {
+              "src": "/gifts/items/towel-cooling.webp",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
         "slug": "home-living",
         "name": {
           "en": "Home & Living",
@@ -537,8 +2035,112 @@
           "en": "Gifts for the home, with a quiet touch of your brand.",
           "ar": "هدايا للمنزل بلمسة هادئة من علامتك."
         },
+        "about": {
+          "en": "A gift for the home is shared by the whole family. Serving boards look good on the table and take a laser-engraved name in the wood, a glass lunch box goes to work and back, and a candle suits almost anyone. These pieces fit Eid, a new-home greeting or a hotel welcome. Ask for a sleeve or ribbon in your colours around the box.",
+          "ar": "هدية المنزل تتشاركها العائلة كلها. ألواح التقديم جميلة على المائدة ويُحفر الاسم في خشبها بالليزر، وعلبة الطعام الزجاجية ترافق صاحبها إلى العمل، والشمعة تناسب الجميع تقريباً. تصلح هذه القطع للعيد أو للتهنئة بمنزل جديد أو للترحيب في الفنادق. اطلب شريطاً أو غلافاً بألوانك حول العلبة."
+        },
+        "cover": "/gifts/groups/home-living.webp",
         "types": [],
         "products": [
+          {
+            "slug": "board-serving",
+            "name": {
+              "en": "Serving Board with 2 Knives",
+              "ar": "لوح تقديم مع سكينين"
+            },
+            "photo": {
+              "src": "/gifts/items/board-serving.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "board-bamboo",
+            "name": {
+              "en": "Bamboo Board with Knife",
+              "ar": "لوح من الخيزران مع سكين"
+            },
+            "photo": {
+              "src": "/gifts/items/board-bamboo.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "lunch-box-glass",
+            "name": {
+              "en": "Glass Lunch Box with Cutlery",
+              "ar": "علبة طعام زجاجية مع أدوات مائدة"
+            },
+            "photo": {
+              "src": "/gifts/items/lunch-box-glass.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "ice-cubes-steel",
+            "name": {
+              "en": "Steel Ice Cubes",
+              "ar": "مكعبات ثلج من الستيل"
+            },
+            "photo": {
+              "src": "/gifts/items/ice-cubes-steel.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "cutlery-steel",
+            "name": {
+              "en": "Steel Cutlery Set",
+              "ar": "طقم أدوات مائدة من الستيل"
+            },
+            "photo": {
+              "src": "/gifts/items/cutlery-steel.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "candle-oud-ceramic",
+            "name": {
+              "en": "Oud Candle in Ceramic",
+              "ar": "شمعة عود في وعاء خزفي"
+            },
+            "photo": {
+              "src": "/gifts/items/candle-oud-ceramic.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "table-lamp-white",
+            "name": {
+              "en": "Rechargeable Table Lamp",
+              "ar": "مصباح طاولة قابل للشحن"
+            },
+            "photo": {
+              "src": "/gifts/items/table-lamp-white.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "dallah-black",
+            "name": {
+              "en": "Dallah with 2 Cups — Black",
+              "ar": "دلة مع فنجانين، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/dallah-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "candle-diffuser-set",
+            "name": {
+              "en": "Candle & Diffuser Set",
+              "ar": "طقم شمعة ومعطر جو"
+            },
+            "photo": {
+              "src": "/gifts/items/candle-diffuser-set.webp",
+              "look": "object"
+            }
+          },
           {
             "slug": "coasters-cork",
             "name": {
@@ -571,29 +2173,59 @@
               "src": "/subcategories/gifts-apparel/games-box.jpg",
               "look": "object"
             }
-          }
-        ]
-      },
-      {
-        "slug": "outdoor-recreation",
-        "name": {
-          "en": "Outdoor & Recreation",
-          "ar": "الأنشطة الخارجية"
-        },
-        "intro": {
-          "en": "Things for the beach, the desert and the weekend, with your brand along for the trip.",
-          "ar": "أغراض للشاطئ والصحراء وعطلة نهاية الأسبوع، ترافقها علامتك في كل رحلة."
-        },
-        "types": [],
-        "products": [
+          },
           {
-            "slug": "frisbee-navy",
+            "slug": "wall-clock-bamboo",
             "name": {
-              "en": "Foldable Frisbee — Navy",
-              "ar": "قرص طائر كحلي قابل للطي"
+              "en": "Bamboo Wall Clock",
+              "ar": "ساعة حائط من الخيزران"
             },
             "photo": {
-              "src": "/subcategories/gifts-apparel/frisbee-navy.jpg",
+              "src": "/gifts/items/wall-clock-bamboo.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "wall-clock-white",
+            "name": {
+              "en": "Wall Clock — White",
+              "ar": "ساعة حائط — أبيض"
+            },
+            "photo": {
+              "src": "/gifts/items/wall-clock-white.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "coasters-bamboo",
+            "name": {
+              "en": "Bamboo Coaster Set",
+              "ar": "طقم قواعد أكواب من الخيزران"
+            },
+            "photo": {
+              "src": "/gifts/items/coasters-bamboo.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "lunch-glass",
+            "name": {
+              "en": "Glass Lunch Box — Bamboo Lid",
+              "ar": "علبة طعام زجاجية — غطاء خيزران"
+            },
+            "photo": {
+              "src": "/gifts/items/lunch-glass.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "lunch-steel",
+            "name": {
+              "en": "Steel Lunch Box with Cutlery",
+              "ar": "علبة طعام ستيل مع أدوات مائدة"
+            },
+            "photo": {
+              "src": "/gifts/items/lunch-steel.webp",
               "look": "object"
             }
           }
@@ -609,8 +2241,79 @@
           "en": "Dallah sets and gifts with a local touch, made for welcoming guests and celebrating Eid.",
           "ar": "دلال وهدايا بلمسة محلية، لاستقبال الضيوف والاحتفال بالعيد."
         },
+        "about": {
+          "en": "Coffee is how a guest is welcomed in Oman, so a dallah with its cups says it without words. It suits a visiting delegation, a signing ceremony or an Eid gift for a partner. An oud candle or a camel toy is a lighter way to send something local home with a visitor. The box can carry your logo and a line in Arabic, so the piece itself stays plain.",
+          "ar": "القهوة هي ترحيب عُمان بضيوفها، والدلة مع فناجينها تقول ذلك دون كلام. تناسب الوفود الزائرة ومراسم التوقيع وهدايا العيد للشركاء. وشمعة العود أو دمية الجمل طريقة أخف ليحمل الزائر شيئاً محلياً معه. يمكن للعلبة أن تحمل شعارك وعبارة بالعربية فتبقى القطعة نفسها بسيطة."
+        },
+        "cover": "/gifts/groups/culture-gifts.webp",
         "types": [],
         "products": [
+          {
+            "slug": "dallah-navy",
+            "name": {
+              "en": "Dallah with 2 Cups — Blue",
+              "ar": "دلة مع فنجانين، أزرق"
+            },
+            "photo": {
+              "src": "/gifts/items/dallah-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "dallah-black",
+            "name": {
+              "en": "Dallah with 2 Cups — Black",
+              "ar": "دلة مع فنجانين، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/dallah-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "coffee-cups-box",
+            "name": {
+              "en": "Set of 2 Arabian Coffee Cups",
+              "ar": "طقم فنجانين للقهوة العربية"
+            },
+            "photo": {
+              "src": "/gifts/items/coffee-cups-box.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "candle-oud-black",
+            "name": {
+              "en": "Oud Candle with Metal Lid",
+              "ar": "شمعة عود بغطاء معدني"
+            },
+            "photo": {
+              "src": "/gifts/items/candle-oud-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "candle-oud-ceramic",
+            "name": {
+              "en": "Oud Candle in Ceramic",
+              "ar": "شمعة عود في وعاء خزفي"
+            },
+            "photo": {
+              "src": "/gifts/items/candle-oud-ceramic.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "camel-toy",
+            "name": {
+              "en": "Camel Toy with Blanket",
+              "ar": "جمل محشو بغطاء"
+            },
+            "photo": {
+              "src": "/gifts/items/camel-toy.webp",
+              "look": "object"
+            }
+          },
           {
             "slug": "dallah-set",
             "name": {
@@ -641,6 +2344,786 @@
             },
             "photo": {
               "src": "/subcategories/gifts-apparel/camel-plush.jpg",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "sadu-notebook",
+            "name": {
+              "en": "Sadu Pattern Notebook",
+              "ar": "دفتر بنقشة السدو"
+            },
+            "photo": {
+              "src": "/gifts/items/sadu-notebook.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "sadu-set",
+            "name": {
+              "en": "Sadu Pattern Gift Set",
+              "ar": "طقم هدايا بنقشة السدو"
+            },
+            "photo": {
+              "src": "/gifts/items/sadu-set.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "sadu-bottle",
+            "name": {
+              "en": "Sadu Pattern Glass Bottle",
+              "ar": "قارورة زجاجية بنقشة السدو"
+            },
+            "photo": {
+              "src": "/gifts/items/sadu-bottle.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "sadu-powerbank",
+            "name": {
+              "en": "Sadu Pattern Power Bank",
+              "ar": "بطارية متنقلة بنقشة السدو"
+            },
+            "photo": {
+              "src": "/gifts/items/sadu-powerbank.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "sadu-pens",
+            "name": {
+              "en": "Sadu Pattern Pens",
+              "ar": "أقلام بنقشة السدو"
+            },
+            "photo": {
+              "src": "/gifts/items/sadu-pens.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "coffee-pot-set",
+            "name": {
+              "en": "Coffee Pot & Cups Set",
+              "ar": "طقم دلة وفناجين"
+            },
+            "photo": {
+              "src": "/gifts/items/coffee-pot-set.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "bakhoor-jars",
+            "name": {
+              "en": "Bakhoor Jars",
+              "ar": "علب بخور"
+            },
+            "photo": {
+              "src": "/gifts/items/bakhoor-jars.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "incense-burner",
+            "name": {
+              "en": "Wooden Incense Holder",
+              "ar": "حامل بخور خشبي"
+            },
+            "photo": {
+              "src": "/gifts/items/incense-burner.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "prayer-mat-set",
+            "name": {
+              "en": "Prayer Mat & Tasbih",
+              "ar": "سجادة صلاة ومسبحة"
+            },
+            "photo": {
+              "src": "/gifts/items/prayer-mat-set.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "dhow-gold",
+            "name": {
+              "en": "Golden Dhow Keepsake",
+              "ar": "مجسم سفينة شراعية ذهبية"
+            },
+            "photo": {
+              "src": "/gifts/items/dhow-gold.webp",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "outdoor-recreation",
+        "name": {
+          "en": "Outdoor & Recreation",
+          "ar": "الأنشطة الخارجية"
+        },
+        "intro": {
+          "en": "Things for the beach, the desert and the weekend, with your brand along for the trip.",
+          "ar": "أغراض للشاطئ والصحراء وعطلة نهاية الأسبوع، ترافقها علامتك في كل رحلة."
+        },
+        "about": {
+          "en": "Think of a Friday in the wadi: a cooler bag, a flask, a torch and a tool that opens everything. These gifts suit staff trips, camping clubs and safety campaigns. A first aid kit or a tape measure is useful to site teams all year. Dark fabric hides dust better than light, and an engraved logo on metal survives sand, sun and water.",
+          "ar": "تخيّل يوم جمعة في الوادي: حقيبة تبريد وترمس ومصباح وأداة تفتح كل شيء. تناسب هذه الهدايا رحلات الموظفين ونوادي التخييم وحملات السلامة. حقيبة الإسعافات أو شريط القياس مفيدان لفرق المواقع طوال العام. القماش الداكن يخفي الغبار أفضل من الفاتح، والشعار المحفور على المعدن يصمد أمام الرمل والشمس والماء."
+        },
+        "cover": "/gifts/groups/outdoor-recreation.webp",
+        "types": [],
+        "products": [
+          {
+            "slug": "cooler-bag",
+            "name": {
+              "en": "Cooler Bag",
+              "ar": "حقيبة تبريد"
+            },
+            "photo": {
+              "src": "/gifts/items/cooler-bag.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "multitool-black",
+            "name": {
+              "en": "Folding Multitool with Pouch",
+              "ar": "أداة متعددة الاستخدامات مع كيس"
+            },
+            "photo": {
+              "src": "/gifts/items/multitool-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "pickleball-set",
+            "name": {
+              "en": "Pickleball Paddle Set",
+              "ar": "طقم مضارب بيكل بول"
+            },
+            "photo": {
+              "src": "/gifts/items/pickleball-set.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "torch",
+            "name": {
+              "en": "Pocket Torch",
+              "ar": "مصباح جيب"
+            },
+            "photo": {
+              "src": "/gifts/items/torch.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "first-aid-kit",
+            "name": {
+              "en": "First Aid Kit",
+              "ar": "حقيبة إسعافات أولية"
+            },
+            "photo": {
+              "src": "/gifts/items/first-aid-kit.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "fan-rechargeable-black",
+            "name": {
+              "en": "Rechargeable Fan — Black",
+              "ar": "مروحة قابلة للشحن، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/fan-rechargeable-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "bottle-sports-white",
+            "name": {
+              "en": "Sports Bottle — White",
+              "ar": "قارورة رياضية، أبيض"
+            },
+            "photo": {
+              "src": "/gifts/items/bottle-sports-white.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "multitool-wood",
+            "name": {
+              "en": "Wooden 13-in-1 Multitool",
+              "ar": "أداة متعددة الاستخدامات 13 في 1"
+            },
+            "photo": {
+              "src": "/gifts/items/multitool-wood.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "tape-measure",
+            "name": {
+              "en": "Tape Measure & Screwdriver Kit",
+              "ar": "طقم شريط قياس ومفكات"
+            },
+            "photo": {
+              "src": "/gifts/items/tape-measure.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "umbrella-sun",
+            "name": {
+              "en": "UV-Protection Umbrella — White",
+              "ar": "مظلة بحماية من الشمس، أبيض"
+            },
+            "photo": {
+              "src": "/gifts/items/umbrella-sun.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "flask-carry-navy",
+            "name": {
+              "en": "Carry-Handle Flask — Navy",
+              "ar": "ترمس بمقبض حمل، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/flask-carry-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "towel-cooling",
+            "name": {
+              "en": "Cooling Towel",
+              "ar": "منشفة مبردة"
+            },
+            "photo": {
+              "src": "/gifts/items/towel-cooling.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "frisbee-navy",
+            "name": {
+              "en": "Foldable Frisbee — Navy",
+              "ar": "قرص طائر كحلي قابل للطي"
+            },
+            "photo": {
+              "src": "/subcategories/gifts-apparel/frisbee-navy.jpg",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "kids-gifts",
+        "name": {
+          "en": "Children's Gifts",
+          "ar": "هدايا الأطفال"
+        },
+        "intro": {
+          "en": "Soft toys, wooden games, puzzles and colouring sets with your logo on the shirt, the bag or the box.",
+          "ar": "دمى ناعمة وألعاب خشبية وألغاز وأطقم تلوين، وشعارك على القميص أو الكيس أو العلبة."
+        },
+        "about": {
+          "en": "Children's gifts bring the whole family to your stand, your school or your open day. A bear wears your logo on its T-shirt, and a wooden game keeps a table busy while parents talk. Tell us the age group, because small parts are not for children under three. Colouring sets are the easiest to give out in large numbers.",
+          "ar": "هدايا الأطفال تجلب العائلة كلها إلى جناحك أو مدرستك أو يومك المفتوح. الدب يرتدي شعارك على قميصه، واللعبة الخشبية تشغل الطاولة بينما يتحدث الأهل. أخبرنا بالفئة العمرية لأن القطع الصغيرة لا تناسب من هم دون الثالثة. وأطقم التلوين هي الأسهل توزيعاً بأعداد كبيرة."
+        },
+        "cover": "/gifts/groups/kids-gifts.webp",
+        "types": [],
+        "products": [
+          {
+            "slug": "teddy-bear",
+            "name": {
+              "en": "Teddy Bear with T-Shirt",
+              "ar": "دب محشو بقميص"
+            },
+            "photo": {
+              "src": "/gifts/items/teddy-bear.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "camel-toy",
+            "name": {
+              "en": "Camel Toy with Blanket",
+              "ar": "جمل محشو بغطاء"
+            },
+            "photo": {
+              "src": "/gifts/items/camel-toy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "tower-game",
+            "name": {
+              "en": "Wooden Tower Game",
+              "ar": "لعبة البرج الخشبي"
+            },
+            "photo": {
+              "src": "/gifts/items/tower-game.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "colour-pencil-set",
+            "name": {
+              "en": "Colour Pencil & Crayon Set",
+              "ar": "طقم أقلام تلوين وشمع"
+            },
+            "photo": {
+              "src": "/gifts/items/colour-pencil-set.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "tic-tac-toe",
+            "name": {
+              "en": "Wooden Tic-Tac-Toe",
+              "ar": "لعبة إكس أو الخشبية"
+            },
+            "photo": {
+              "src": "/gifts/items/tic-tac-toe.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "puzzle-set",
+            "name": {
+              "en": "Wooden Puzzle Set",
+              "ar": "طقم ألغاز خشبية"
+            },
+            "photo": {
+              "src": "/gifts/items/puzzle-set.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "balancing-rocks",
+            "name": {
+              "en": "Balancing Rocks Game",
+              "ar": "لعبة موازنة الأحجار"
+            },
+            "photo": {
+              "src": "/gifts/items/balancing-rocks.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "pencil-case-cork",
+            "name": {
+              "en": "Cork Pencil Case",
+              "ar": "مقلمة من الفلين"
+            },
+            "photo": {
+              "src": "/gifts/items/pencil-case-cork.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "game-domino",
+            "name": {
+              "en": "Domino Set",
+              "ar": "لعبة دومينو"
+            },
+            "photo": {
+              "src": "/gifts/items/game-domino.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "yoyo-wood",
+            "name": {
+              "en": "Wooden Yo-Yo",
+              "ar": "يويو خشبي"
+            },
+            "photo": {
+              "src": "/gifts/items/yoyo-wood.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "falcon-plush",
+            "name": {
+              "en": "Falcon Soft Toy",
+              "ar": "دمية صقر"
+            },
+            "photo": {
+              "src": "/gifts/items/falcon-plush.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "puzzle-heart",
+            "name": {
+              "en": "Heart Puzzle — White",
+              "ar": "بازل قلب — أبيض"
+            },
+            "photo": {
+              "src": "/gifts/items/puzzle-heart.webp",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "sustainable",
+        "name": {
+          "en": "Sustainable Gifts",
+          "ar": "هدايا مستدامة"
+        },
+        "intro": {
+          "en": "Jute, cork, bamboo and recycled materials in bags, notebooks, cups and tech.",
+          "ar": "جوت وفلين وخيزران ومواد معاد تدويرها في حقائب ودفاتر وأكواب وأجهزة."
+        },
+        "about": {
+          "en": "The most sustainable gift is one that replaces something people throw away: a cup instead of paper cups, a jute bag instead of plastic. Cork and bamboo show the grain, so an engraved logo looks better than a printed one. A plantable pencil or seed-paper calendar grows after use. Recycled content differs from one product to the next, so ask us about the one you like.",
+          "ar": "أكثر الهدايا استدامة هي ما يغني عن شيء يُرمى: كوب بدل الأكواب الورقية، وحقيبة جوت بدل البلاستيك. الفلين والخيزران يُظهران عروق المادة فيبدو الشعار المحفور أجمل من المطبوع. القلم القابل للزراعة وتقويم ورق البذور ينبتان بعد الاستخدام. تختلف نسبة المواد المعاد تدويرها من منتج إلى آخر، فاسألنا عمّا يعجبك."
+        },
+        "cover": "/gifts/groups/sustainable.webp",
+        "types": [],
+        "products": [
+          {
+            "slug": "tote-jute",
+            "name": {
+              "en": "Jute & Canvas Bag",
+              "ar": "حقيبة من الجوت والقماش"
+            },
+            "photo": {
+              "src": "/gifts/items/tote-jute.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "notebook-cork-spiral-black",
+            "name": {
+              "en": "Cork Spiral Notebook — Black",
+              "ar": "دفتر حلزوني من الفلين، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/notebook-cork-spiral-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "plant-kit",
+            "name": {
+              "en": "Plant Grow Kit",
+              "ar": "طقم زراعة نبتة"
+            },
+            "photo": {
+              "src": "/gifts/items/plant-kit.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "pencil-plantable",
+            "name": {
+              "en": "Plantable Ghaf Seed Pencil",
+              "ar": "قلم رصاص ببذور الغاف القابلة للزراعة"
+            },
+            "photo": {
+              "src": "/gifts/items/pencil-plantable.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "speaker-bamboo",
+            "name": {
+              "en": "Speaker with Bamboo Top",
+              "ar": "مكبر صوت بسطح من الخيزران"
+            },
+            "photo": {
+              "src": "/gifts/items/speaker-bamboo.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "powerbank-bamboo",
+            "name": {
+              "en": "Bamboo Wireless Power Bank",
+              "ar": "بطارية متنقلة لاسلكية من الخيزران"
+            },
+            "photo": {
+              "src": "/gifts/items/powerbank-bamboo.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "mug-recycled-teal",
+            "name": {
+              "en": "Recycled Steel Mug — Aqua",
+              "ar": "كوب من الستيل المعاد تدويره، أزرق مخضر"
+            },
+            "photo": {
+              "src": "/gifts/items/mug-recycled-teal.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "bottle-recycled-grey",
+            "name": {
+              "en": "Recycled Steel Bottle — Grey",
+              "ar": "قارورة من الستيل المعاد تدويره، رمادي"
+            },
+            "photo": {
+              "src": "/gifts/items/bottle-recycled-grey.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "pencil-case-cork",
+            "name": {
+              "en": "Cork Pencil Case",
+              "ar": "مقلمة من الفلين"
+            },
+            "photo": {
+              "src": "/gifts/items/pencil-case-cork.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "tote-cotton-black",
+            "name": {
+              "en": "Recycled Cotton Bag — Black",
+              "ar": "حقيبة من القطن المعاد تدويره، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/tote-cotton-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "bag-jute",
+            "name": {
+              "en": "Jute Shopping Bag",
+              "ar": "حقيبة تسوق من الجوت"
+            },
+            "photo": {
+              "src": "/gifts/items/bag-jute.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "circular-cup-8-aqua",
+            "name": {
+              "en": "Circular Cup 8oz — Chalk & Aquamarine",
+              "ar": "كوب سيركيولار 8 أونصة، أبيض وفيروزي"
+            },
+            "photo": {
+              "src": "/gifts/items/circular-cup-8-aqua.webp",
+              "look": "object"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "promotional",
+        "name": {
+          "en": "Giveaways",
+          "ar": "التوزيعات الدعائية"
+        },
+        "intro": {
+          "en": "Pens, keychains, caps, umbrellas and drawstring bags to hand out at events and campaigns.",
+          "ar": "أقلام وسلاسل مفاتيح وقبعات ومظلات وحقائب برباط للتوزيع في الفعاليات والحملات."
+        },
+        "about": {
+          "en": "For a giveaway, count the people first and the budget second: a lower price per piece usually comes with a larger number. Pens and keychains fit in a hand and a pocket, and umbrellas and fans are used on the spot in the sun. A bag carries everything else you hand out. One colour and a phone number or QR code is enough on a small item.",
+          "ar": "في التوزيعات احسب عدد الناس أولاً ثم الميزانية: يقل سعر القطعة عادة مع زيادة العدد. الأقلام وسلاسل المفاتيح تناسب اليد والجيب، والمظلات والمراوح تُستخدم فوراً تحت الشمس. والحقيبة تحمل كل ما توزعه. لون واحد مع رقم هاتف أو رمز QR يكفي على قطعة صغيرة."
+        },
+        "cover": "/gifts/groups/promotional.webp",
+        "types": [],
+        "products": [
+          {
+            "slug": "drawstring-navy",
+            "name": {
+              "en": "Drawstring Bag — Navy",
+              "ar": "حقيبة برباط، كحلي"
+            },
+            "photo": {
+              "src": "/gifts/items/drawstring-navy.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "umbrella-white",
+            "name": {
+              "en": "Automatic Umbrella — White",
+              "ar": "مظلة أوتوماتيكية، أبيض"
+            },
+            "photo": {
+              "src": "/gifts/items/umbrella-white.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "pen-happy-orange",
+            "name": {
+              "en": "Plastic Pen — Orange",
+              "ar": "قلم بلاستيكي، برتقالي"
+            },
+            "photo": {
+              "src": "/gifts/items/pen-happy-orange.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "pen-happy-recycled",
+            "name": {
+              "en": "Recycled Plastic Pen — Black",
+              "ar": "قلم من البلاستيك المعاد تدويره، أسود"
+            },
+            "photo": {
+              "src": "/gifts/items/pen-happy-recycled.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "keychain-bamboo-square",
+            "name": {
+              "en": "Bamboo Keychain — Rectangle",
+              "ar": "سلسلة مفاتيح من الخيزران، مستطيلة"
+            },
+            "photo": {
+              "src": "/gifts/items/keychain-bamboo-square.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "keychain-bamboo-round",
+            "name": {
+              "en": "Bamboo Keychain — Round",
+              "ar": "سلسلة مفاتيح من الخيزران، دائرية"
+            },
+            "photo": {
+              "src": "/gifts/items/keychain-bamboo-round.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "fan-rechargeable-white",
+            "name": {
+              "en": "Rechargeable Fan — White",
+              "ar": "مروحة قابلة للشحن، أبيض"
+            },
+            "photo": {
+              "src": "/gifts/items/fan-rechargeable-white.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "bottle-sports-white",
+            "name": {
+              "en": "Sports Bottle — White",
+              "ar": "قارورة رياضية، أبيض"
+            },
+            "photo": {
+              "src": "/gifts/items/bottle-sports-white.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "cable-lanyard",
+            "name": {
+              "en": "Lanyard Charging Cable",
+              "ar": "كابل شحن بشكل حبل رقبة"
+            },
+            "photo": {
+              "src": "/gifts/items/cable-lanyard.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "id-holder-reel",
+            "name": {
+              "en": "ID Card Holder with Reel",
+              "ar": "حافظة بطاقة تعريف مع بكرة"
+            },
+            "photo": {
+              "src": "/gifts/items/id-holder-reel.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "cap-seamless-green",
+            "name": {
+              "en": "Seamless Cap — Green",
+              "ar": "قبعة بدون خياطة ظاهرة، أخضر"
+            },
+            "photo": {
+              "src": "/gifts/items/cap-seamless-green.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "button-round",
+            "name": {
+              "en": "Button Badges",
+              "ar": "شارات دبوس دائرية"
+            },
+            "photo": {
+              "src": "/gifts/items/button-round.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "wristbands-event",
+            "name": {
+              "en": "Event Wristbands",
+              "ar": "أساور فعاليات"
+            },
+            "photo": {
+              "src": "/gifts/items/wristbands-event.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "wristband-silicone",
+            "name": {
+              "en": "Silicone Wristband",
+              "ar": "سوار سيليكون"
+            },
+            "photo": {
+              "src": "/gifts/items/wristband-silicone.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "stress-balls",
+            "name": {
+              "en": "Stress Balls",
+              "ar": "كرات ضغط"
+            },
+            "photo": {
+              "src": "/gifts/items/stress-balls.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "stress-cubes",
+            "name": {
+              "en": "Stress Cubes",
+              "ar": "مكعبات ضغط"
+            },
+            "photo": {
+              "src": "/gifts/items/stress-cubes.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "key-strap",
+            "name": {
+              "en": "Metal & Strap Keychains",
+              "ar": "سلاسل مفاتيح معدنية بشريط"
+            },
+            "photo": {
+              "src": "/gifts/items/key-strap.webp",
               "look": "object"
             }
           }
@@ -701,6 +3184,48 @@
               "src": "/subcategories/custom-gifts/id-cards.webp",
               "render": true
             }
+          },
+          {
+            "slug": "lanyards",
+            "name": {
+              "en": "Lanyards",
+              "ar": "شرائط التعليق"
+            },
+            "line": {
+              "en": "Flat, cord or cotton lanyards in your colour, with your logo along the strap.",
+              "ar": "شرائط مسطحة أو حبلية أو قطنية بلونك، وشعارك على امتداد الشريط."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/lanyards.webp"
+            }
+          },
+          {
+            "slug": "card-holders",
+            "name": {
+              "en": "ID card holders",
+              "ar": "حافظات البطاقات"
+            },
+            "line": {
+              "en": "Clear, metal-framed or leather-look holders that keep every card clean.",
+              "ar": "حافظات شفافة أو بإطار معدني أو بملمس جلدي تحفظ البطاقات نظيفة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/card-holders.webp"
+            }
+          },
+          {
+            "slug": "badge-reels",
+            "name": {
+              "en": "Badge reels",
+              "ar": "بكرات البطاقات"
+            },
+            "line": {
+              "en": "Pull-out reels that clip to a belt or pocket, with your logo on the front.",
+              "ar": "بكرات تُثبّت على الحزام أو الجيب وتمتد عند الحاجة، وشعارك على واجهتها."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/badge-reels.webp"
+            }
           }
         ],
         "products": []
@@ -757,6 +3282,34 @@
             "photo": {
               "src": "/subcategories/custom-gifts/cut-metal.webp"
             }
+          },
+          {
+            "slug": "name-badges",
+            "name": {
+              "en": "Name badges",
+              "ar": "شارات الأسماء"
+            },
+            "line": {
+              "en": "Metal and insert badges with your logo and each person’s name.",
+              "ar": "شارات معدنية أو ببطاقة داخلية، تحمل شعارك واسم كل موظف."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/name-badges.webp"
+            }
+          },
+          {
+            "slug": "button-badges",
+            "name": {
+              "en": "Button badges",
+              "ar": "شارات دبوس"
+            },
+            "line": {
+              "en": "Round badges printed with your design, in small, medium and large.",
+              "ar": "شارات دائرية مطبوعة بتصميمك، بمقاسات صغيرة ومتوسطة وكبيرة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/button-badges.webp"
+            }
           }
         ],
         "products": []
@@ -812,6 +3365,20 @@
             },
             "photo": {
               "src": "/subcategories/custom-gifts/figure-keychains.webp"
+            }
+          },
+          {
+            "slug": "wood-keychains",
+            "name": {
+              "en": "Wood, cork & strap keychains",
+              "ar": "سلاسل مفاتيح خشب وفلين وشريط"
+            },
+            "line": {
+              "en": "Bamboo, cork or a coloured strap, with your logo engraved or printed.",
+              "ar": "خيزران أو فلين أو شريط ملوّن، وشعارك محفوراً أو مطبوعاً."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/wood-keychains.webp"
             }
           }
         ],
@@ -883,6 +3450,10 @@
         "intro": {
           "en": "Frosted film, window stickers and lettering for your glass: for privacy, for your brand, or for both.",
           "ar": "فيلم مصنفر وملصقات زجاج وحروف لنوافذك: للخصوصية أو لإبراز علامتك أو للاثنين معاً."
+        },
+        "about": {
+          "en": "Frosted film gives a meeting room or clinic privacy and still lets the daylight in. One-way vision shows your print to the street while people inside can see out, as long as it is brighter outside. To get a price, measure the glass itself, not the frame, count the panes, and tell us if the film goes on the inside or the outside.",
+          "ar": "يمنح الفيلم المثلّج غرفة الاجتماعات أو العيادة خصوصية ويُبقي ضوء النهار. أما الفيلم أحادي الرؤية فيُظهر تصميمك للشارع ويرى من في الداخل ما في الخارج، ما دام الخارج أكثر إضاءة. لنحسب السعر، قِس الزجاج نفسه لا الإطار، واذكر عدد الألواح، وهل يُلصق الفيلم من الداخل أم من الخارج."
         },
         "types": [
           {
@@ -994,6 +3565,10 @@
           "en": "Printed wallpaper, murals and lettering for offices, shops, cafés and homes.",
           "ar": "ورق جدران مطبوع وجداريات وكتابة على الجدران للمكاتب والمحلات والمقاهي والمنازل."
         },
+        "about": {
+          "en": "A smooth, clean, fully dry wall holds a print best, so fresh paint should cure before anything goes on it. Wallpaper suits a whole wall, cut lettering suits a quote or a name, and a framed canvas is easy to move later. Send the width and height, a photo of the wall, and note any sockets, switches or doors in the way.",
+          "ar": "يثبت التصميم أفضل على جدار أملس ونظيف وجاف تماماً، لذا ينبغي أن يجف الطلاء الجديد كلياً قبل التركيب. ورق الجدران يناسب الجدار الكامل، والحروف المقصوصة تناسب عبارة أو اسماً، واللوحة القماشية المؤطرة يسهل نقلها لاحقاً. أرسل العرض والارتفاع وصورة للجدار، واذكر أي مقابس أو مفاتيح أو أبواب في طريق التصميم."
+        },
         "types": [
           {
             "slug": "wall-lettering",
@@ -1071,6 +3646,10 @@
           "en": "Floor stickers that guide, queue and sell, laminated to take busy foot traffic.",
           "ar": "ملصقات أرضيات ترشد وتنظّم الطوابير وتبيع، مغلّفة لتتحمّل حركة الأقدام الكثيفة."
         },
+        "about": {
+          "en": "Floor stickers work hardest where people already stop and look down: at a till, a lift, an entrance or a queue. Each one needs a textured, anti-slip laminate on top, and a stronger adhesive if it goes outside. Tell us what the floor is made of, such as tile, carpet, concrete or wood, because that decides which material will hold.",
+          "ar": "تنجح ملصقات الأرضيات حيث يتوقف الناس وينظرون إلى الأسفل: عند المحاسبة أو المصعد أو المدخل أو طابور الانتظار. تحتاج كل قطعة إلى طبقة علوية خشنة مانعة للانزلاق، وإلى لاصق أقوى إن كانت في الخارج. أخبرنا بنوع الأرضية، بلاط أو سجاد أو خرسانة أو خشب، فهو ما يحدد المادة المناسبة."
+        },
         "types": [
           {
             "slug": "direction-stickers",
@@ -1132,6 +3711,10 @@
         "intro": {
           "en": "Vehicle branding that turns every drive into an advert: from door logos to full wraps on cars, vans, trucks and boats.",
           "ar": "ملصقات وتغليف سيارات تجعل كل مشوار إعلاناً لك: من شعارات الأبواب إلى التغليف الكامل للسيارات والشاحنات والقوارب."
+        },
+        "about": {
+          "en": "A door logo and phone number is the quickest way to brand a car, a half wrap covers the part people see most in traffic, and a full wrap changes the whole vehicle. Car magnets come off again at the weekend. Send the make, model and year with a photo of each side, and keep the message short: a name, what you do and a number.",
+          "ar": "شعار على الباب مع رقم الهاتف هو أسرع طريقة لوضع علامتك على السيارة، والتغليف النصفي يغطي أكثر جزء يراه الناس في الطريق، والتغليف الكامل يغيّر المركبة كلها. أما المغناطيس فيُنزع متى شئت. أرسل النوع والطراز وسنة الصنع مع صورة لكل جانب، واجعل الرسالة قصيرة: الاسم وما تقدمه ورقم."
         },
         "types": [
           {
@@ -1264,6 +3847,10 @@
         "intro": {
           "en": "Business cards, letterheads, envelopes and folders with your name on them, printed on good paper and matched across the whole set.",
           "ar": "بطاقات عمل (بزنس كارد) وأوراق رسمية وأظرف وملفات باسمك، مطبوعة على ورق جيد ومتناسقة في المجموعة كلها."
+        },
+        "about": {
+          "en": "Order the whole set together and the colour and paper will match from card to envelope. A heavier card feels more solid in the hand, while a letterhead should stay light enough to go through an office printer. Send your logo as a vector file (PDF, AI or SVG) if you have one, and check every phone number before you approve the proof.",
+          "ar": "اطلب المجموعة كاملة معاً ليتطابق اللون والورق من البطاقة إلى الظرف. البطاقة السميكة تبدو أمتن في اليد، أما الورق الرسمي فيجب أن يبقى خفيفاً ليمر في طابعة المكتب. أرسل شعارك بصيغة مفتوحة (PDF أو AI أو SVG) إن توفرت، وراجع كل رقم هاتف قبل اعتماد البروفة."
         },
         "types": [
           {
@@ -1407,6 +3994,10 @@
           "en": "Brochures, flyers, catalogues and menus that tell people what you sell: folded, stapled or bound, from fifty copies to thousands.",
           "ar": "بروشورات وفلايرات وكتالوجات وقوائم طعام تعرّف الناس بما تبيعه: مطوية أو مدبّسة أو مجلّدة، من خمسين نسخة إلى الآلاف."
         },
+        "about": {
+          "en": "A flyer says one thing, a folded brochure tells a short story, and a catalogue lets people browse. Stapled books need a page count that divides by four; thicker ones are glued on the spine. For menus, ask about a laminated or wipe-clean finish. Tell us the finished size, the number of pages and how many copies you need.",
+          "ar": "المنشور يقول شيئاً واحداً، والمطوية تروي قصة قصيرة، والكتالوج يدعو الناس إلى التصفح. الكتيبات المدبّسة تحتاج إلى عدد صفحات يقبل القسمة على أربعة، والأسمك منها تُلصق من الكعب. للقوائم، اسأل عن تغليف يسهل مسحه. أخبرنا بالمقاس النهائي وعدد الصفحات وعدد النسخ."
+        },
         "types": [
           {
             "slug": "brochures",
@@ -1484,6 +4075,10 @@
         "intro": {
           "en": "Stickers cut to any shape, on paper, vinyl or clear film, as singles or on rolls for your packing line.",
           "ar": "استكرات وملصقات بأي شكل، على ورق أو فينيل أو فيلم شفاف، مفردة أو على لفات لخط التعبئة لديك."
+        },
+        "about": {
+          "en": "Paper labels are fine for dry boxes. Bottles, jars and anything that meets water, oil or a fridge need vinyl or clear film. Rolls suit a packing line or a label gun, sheets suit packing by hand, and domed stickers have a raised, glossy top. Tell us what the label sticks to, its size, and which way it should come off the roll.",
+          "ar": "الملصقات الورقية تكفي للعلب الجافة، أما الزجاجات والبرطمانات وكل ما يلامس الماء أو الزيت أو الثلاجة فيحتاج إلى فينيل أو فيلم شفاف. اللفات تناسب خطوط التعبئة، والأفرخ تناسب التعبئة اليدوية، والملصقات المقببة لها سطح بارز لامع. أخبرنا على ماذا سيُلصق، ومقاسه، واتجاه خروجه من اللفة."
         },
         "types": [
           {
@@ -1579,6 +4174,10 @@
           "en": "Invoice books, receipt books and vouchers, numbered in duplicate or triplicate, and the stamps to go with them.",
           "ar": "دفاتر فواتير وإيصالات وسندات مرقّمة بنسختين أو ثلاث، والأختام التي ترافقها."
         },
+        "about": {
+          "en": "Duplicate books give you and the customer a copy each; triplicate adds one for the accounts file. Think about what has to be on every page: company name, CR and VAT numbers, contact details and the first serial number to print. Self-inking stamps are quick for daily use, while embossing and wax suit certificates and invitations.",
+          "ar": "الدفاتر المزدوجة تمنحك وتمنح العميل نسخة لكل منكما، والثلاثية تضيف نسخة لملف الحسابات. فكّر فيما يجب أن يظهر في كل صفحة: اسم الشركة والسجل التجاري والرقم الضريبي وبيانات التواصل وأول رقم تسلسلي. الأختام ذاتية الحبر سريعة للاستخدام اليومي، والختم البارز والشمع يناسبان الشهادات والدعوات."
+        },
         "types": [
           {
             "slug": "invoice-books",
@@ -1657,6 +4256,10 @@
           "en": "Small printed pieces that bring customers through your door: coupons, cards and tags for doors, tables and counters.",
           "ar": "مطبوعات صغيرة تجلب العملاء إلى بابك: قسائم وبطاقات ومعلّقات للأبواب والطاولات والكاونترات."
         },
+        "about": {
+          "en": "Small print works when it asks for one action: bring this card, scan this code, come before this date. Numbered tickets are easy to check at the door, table tents sit at eye level while people wait, and door hangers reach a whole street. Leave a clear space around a QR code and test it on your own phone before printing.",
+          "ar": "تنجح المطبوعات الصغيرة حين تطلب شيئاً واحداً: أحضر هذه البطاقة، امسح هذا الرمز، تعال قبل هذا التاريخ. التذاكر المرقّمة يسهل التحقق منها عند الباب، وبطاقات الطاولات تبقى أمام أعين المنتظرين، ومعلّقات الأبواب تصل إلى حي كامل. اترك مساحة فارغة حول رمز QR وجرّبه بهاتفك قبل الطباعة."
+        },
         "types": [
           {
             "slug": "coupons",
@@ -1734,6 +4337,10 @@
         "intro": {
           "en": "Printed boxes, paper bags and sleeves in your brand, so what you sell looks its best.",
           "ar": "بوكسات وعلب وأكياس ورقية وأغلفة مطبوعة بهويتك، تُظهر منتجاتك في أجمل صورة."
+        },
+        "about": {
+          "en": "Start from the product: its length, width, height and weight decide the board and the shape of the box. Kraft paper gives a natural look and takes dark ink well, white board shows full-colour photos, and a printed sleeve is a simple way to brand a plain box you already use. A sample of the product helps us get the fit right.",
+          "ar": "ابدأ من المنتج: طوله وعرضه وارتفاعه ووزنه تحدد نوع الكرتون وشكل العلبة. ورق الكرافت يعطي مظهراً طبيعياً ويناسب الأحبار الداكنة، والكرتون الأبيض يُظهر الصور الملونة، والغلاف المطبوع طريقة سهلة لإضافة علامتك إلى علبة عادية تستخدمها. وجود عينة من المنتج يساعدنا على ضبط المقاس."
         },
         "types": [
           {
@@ -1823,6 +4430,10 @@
         "intro": {
           "en": "The sign over your door is the first thing customers see. We build it lit or unlit, and fit it for you.",
           "ar": "اللوحة فوق بابك أول ما يراه عملاؤك. نصنعها مضيئة أو بلا إضاءة، ونركّبها لك."
+        },
+        "about": {
+          "en": "Lit letters keep working after sunset, which is when many shops in Oman are busiest. Front-lit faces read from far away, a halo behind the letters looks softer, and flex-face boards cover a wide front for less. A shop sign usually needs a permit from the municipality, so check the rules for your street early. Send a photo of the front with its width.",
+          "ar": "تواصل الحروف المضيئة عملها بعد الغروب، وهو أكثر الأوقات ازدحاماً في كثير من محلات عُمان. الإضاءة الأمامية تُقرأ من بعيد، والهالة خلف الحروف أنعم، ولوحات الفليكس تغطي واجهة عريضة بتكلفة أقل. تحتاج لوحة المحل عادة إلى تصريح من البلدية، فتحقق من اشتراطات شارعك مبكراً. أرسل صورة للواجهة مع عرضها."
         },
         "types": [
           {
@@ -1979,6 +4590,10 @@
           "en": "Letters that stand off the wall and get noticed. We'll help you choose a material that suits your look and budget.",
           "ar": "حروف بارزة تلفت الأنظار. نساعدك في اختيار الخامة التي تناسب مظهرك وميزانيتك."
         },
+        "about": {
+          "en": "Acrylic gives clean edges and any colour, metal looks sharp and lasts outdoors, foam letters are light enough for an indoor wall, and wood feels warm in a café or reception. As a rule of thumb, taller letters are read from further away, so think about where people stand. Tell us the wall material and whether the letters will be lit.",
+          "ar": "الأكريليك يعطي حوافاً نظيفة وأي لون تريده، والمعدن أنيق ويدوم في الخارج، وحروف الفوم خفيفة تناسب الجدران الداخلية، والخشب يضفي دفئاً على مقهى أو استقبال. كلما زاد ارتفاع الحرف قُرئ من مسافة أبعد، ففكّر أين يقف الناس. أخبرنا بمادة الجدار وهل ستكون الحروف مضيئة."
+        },
         "types": [
           {
             "slug": "acrylic-letters",
@@ -2057,6 +4672,10 @@
           "en": "Lit panels for menus, offers and brand walls, bright day and night, with faces that are easy to update.",
           "ar": "ألواح مضيئة للقوائم والعروض وجدران العلامة مضيئة ليلاً ونهاراً، بواجهات يسهل تحديثها."
         },
+        "about": {
+          "en": "Fabric faces slide into a slim frame and are changed in minutes, which suits seasonal offers. Flex faces stand up to weather and large sizes, acrylic gives a crisp, solid look, and poster boxes open at the front for a new print. Decide how often the picture will change and where the nearest power point is before you choose.",
+          "ar": "الواجهات القماشية تُركّب في إطار نحيف وتُغيَّر في دقائق، وهذا يناسب العروض الموسمية. الفليكس يتحمل الطقس والمقاسات الكبيرة، والأكريليك يعطي مظهراً واضحاً ومتيناً، وصناديق الملصقات تُفتح من الأمام لتبديل المطبوع. قبل أن تختار، حدّد كم مرة ستتغير الصورة وأين أقرب مصدر كهرباء."
+        },
         "types": [
           {
             "slug": "flex-lightbox",
@@ -2133,6 +4752,10 @@
         "intro": {
           "en": "Signs that guide visitors from the entrance to the right door.",
           "ar": "لوحات ترشد زوارك من المدخل إلى الباب الصحيح."
+        },
+        "about": {
+          "en": "Good signs answer a visitor's question at the exact point where they stop to ask it. Walk the route from the car park to the desk and note every turn. Use the same colours, arrows and wording throughout, put Arabic and English on every sign, and keep a directory easy to update, because tenants and departments move.",
+          "ar": "اللوحة الجيدة تجيب عن سؤال الزائر في المكان الذي يتوقف فيه ليسأل. امشِ الطريق من الموقف إلى الاستقبال وسجّل كل منعطف. استخدم الألوان والأسهم والصياغة نفسها في كل مكان، وضع العربية والإنجليزية على كل لوحة، واجعل دليل المبنى سهل التحديث لأن المستأجرين والأقسام يتغيرون."
         },
         "types": [
           {
@@ -2211,6 +4834,10 @@
           "en": "Small signs people read up close: on a door, a gate or a desk.",
           "ar": "لوحات صغيرة تُقرأ عن قرب: على باب أو بوابة أو مكتب."
         },
+        "about": {
+          "en": "A name plate is read from an arm's length away, so the small details show. Brushed metal and wood suit a gate or a front door, acrylic suits an office corridor, and a holder with a slide-in strip saves reprinting when people change desks. Send the exact spelling in both languages, the size, and how you want it fixed: screws, tape or a stand.",
+          "ar": "تُقرأ لوحة الاسم من مسافة ذراع، لذا تظهر التفاصيل الصغيرة. المعدن المصقول والخشب يناسبان البوابة أو باب المنزل، والأكريليك يناسب ممر المكتب، والحامل ذو الشريط القابل للتبديل يوفّر إعادة الطباعة عند تغيّر الموظفين. أرسل الاسم الصحيح باللغتين والمقاس وطريقة التثبيت: براغٍ أو لاصق أو قاعدة."
+        },
         "types": [
           {
             "slug": "office-name-plates",
@@ -2273,6 +4900,10 @@
           "en": "Labels for equipment and doors, and the safety signs every site needs.",
           "ar": "ملصقات للمعدات والأبواب، ولوحات السلامة التي يحتاجها كل موقع."
         },
+        "about": {
+          "en": "Safety colours carry meaning: red for prohibition and fire equipment, yellow for warnings, blue for things people must do, green for exits and first aid. Metal labels stay readable on machines that get hot, wet or cleaned often. Give us a list of the places and the message for each, and we can match the sizes to how far away people will read them.",
+          "ar": "لألوان السلامة معانٍ: الأحمر للمنع ومعدات الحريق، والأصفر للتحذير، والأزرق لما يجب فعله، والأخضر للمخارج والإسعافات الأولية. الملصقات المعدنية تبقى مقروءة على الآلات التي تسخن أو تبتل أو تُنظَّف كثيراً. أعطنا قائمة بالأماكن والرسالة لكل منها، لنطابق المقاسات مع مسافة القراءة."
+        },
         "types": [
           {
             "slug": "equipment-labels",
@@ -2334,6 +4965,10 @@
         "intro": {
           "en": "Signs that stand on their own and go where you go. No drilling needed.",
           "ar": "لوحات تقف بذاتها وتنتقل معك أينما ذهبت، دون حاجة إلى ثقب."
+        },
+        "about": {
+          "en": "An A-board folds flat at closing time and shows a message on both sides, an easel suits a menu or a welcome sign indoors, and a pipe stand holds a larger panel. If it stands outside, wind matters: a heavier base or a low, wide frame keeps it upright. Keep the pavement clear for people with pushchairs and wheelchairs.",
+          "ar": "لوحة A تُطوى عند الإغلاق وتعرض رسالتك من الجهتين، والحامل الخشبي يناسب قائمة طعام أو لوحة ترحيب في الداخل، والحامل المعدني يحمل لوحاً أكبر. إن كانت في الخارج فانتبه للريح: القاعدة الأثقل أو الإطار المنخفض العريض يبقيها ثابتة. واترك الرصيف سالكاً لعربات الأطفال والكراسي المتحركة."
         },
         "types": [
           {
@@ -2421,6 +5056,10 @@
           "en": "Tall printed flags that move in the wind and catch the eye outside your shop or event.",
           "ar": "أعلام مطبوعة طويلة تتمايل مع الريح وتلفت الأنظار أمام محلك أو فعاليتك."
         },
+        "about": {
+          "en": "Sail and teardrop flags keep their print open even when there is no wind, because the pole bends the fabric tight. Choose the base for the ground: a spike for sand and grass, a cross base with a water bag for paving, a heavy plate for a shop floor. Two or three in a row are seen sooner than one. Print colour to the edge and keep words large.",
+          "ar": "تُبقي أعلام الشراع والدمعة التصميم مشدوداً حتى دون ريح لأن العمود ينحني ويشد القماش. اختر القاعدة حسب الأرض: وتد للرمل والعشب، وقاعدة متقاطعة مع كيس ماء للأرصفة، ولوح ثقيل لأرضية المحل. علمان أو ثلاثة في صف يلفتون النظر أسرع من واحد. اجعل اللون ممتداً حتى الحافة والكلمات كبيرة."
+        },
         "types": [
           {
             "slug": "sail-flags",
@@ -2498,6 +5137,10 @@
         "intro": {
           "en": "Flags for buildings, desks, crowds and national days, printed or sewn.",
           "ar": "أعلام للمباني والمكاتب والجماهير والأعياد الوطنية، مطبوعة أو مخيطة."
+        },
+        "about": {
+          "en": "Knitted polyester moves in a light breeze and dries fast, which suits a flag that stays up all year. A hoisting flag is usually about a quarter of the pole's height in length. Table flags suit a signing or a delegation, hand flags suit a crowd on National Day, and bunting fills a street or a hall. Order early in November, when everyone needs flags.",
+          "ar": "البوليستر المحبوك يتحرك مع النسيم ويجف بسرعة، وهذا يناسب العلم المرفوع طوال العام. طول علم السارية يكون عادة نحو ربع ارتفاعها. أعلام الطاولة تناسب التوقيعات والوفود، وأعلام اليد تناسب الجماهير في اليوم الوطني، وحبال الأعلام تملأ شارعاً أو قاعة. اطلب مبكراً قبل نوفمبر حين يحتاج الجميع إلى الأعلام."
         },
         "types": [
           {
@@ -2609,6 +5252,10 @@
           "en": "Banner stands that go up in a minute and pack into a bag, ready for your next event.",
           "ar": "حوامل بنرات تُنصب في دقيقة وتُحفظ في حقيبة، جاهزة لفعاليتك القادمة."
         },
+        "about": {
+          "en": "A roll-up stands in under a minute and the print is protected inside its base. Put your main message in the top third, where people see it over a crowd, and leave the bottom few centimetres empty. X-banners are lighter to carry, pop-out banners lie on grass or sand, and totems stay in place for longer. Most prints can be replaced in the same stand.",
+          "ar": "يقف الرول أب في أقل من دقيقة ويبقى المطبوع محمياً داخل قاعدته. ضع رسالتك الرئيسية في الثلث العلوي حيث يراها الناس فوق الزحام، واترك أسفل اللوحة ببضعة سنتيمترات فارغاً. ستاند X أخف في الحمل، والبنرات المنبثقة توضع على العشب أو الرمل، والتوتم يبقى مدة أطول. ويمكن تبديل معظم المطبوعات مع الإبقاء على الستاند."
+        },
         "types": [
           {
             "slug": "rollup-banners",
@@ -2686,6 +5333,10 @@
         "intro": {
           "en": "Large banners for building fronts, fences and events, hemmed and eyeleted so they're ready to hang.",
           "ar": "بنرات كبيرة لواجهات المباني والأسوار والفعاليات، بحواف مخيطة وحلقات لتكون جاهزة للتعليق."
+        },
+        "about": {
+          "en": "PVC is strong and suits months outdoors, mesh lets the wind through on fences and scaffolding, and fabric folds small and shows no glare in photos. Eyelets along every side spread the pull, so the corners do not tear. Measure the space between the fixing points, tell us what the banner hangs from, and use only a few words in a large size.",
+          "ar": "PVC متين ويناسب البقاء أشهراً في الخارج، والشبك يمرّر الريح على الأسوار والسقالات، والقماش يُطوى بحجم صغير ولا يلمع في الصور. الحلقات على كل الجوانب توزّع الشد فلا تتمزق الزوايا. قِس المسافة بين نقاط التثبيت، وأخبرنا على ماذا سيُعلَّق البنر، واكتفِ بكلمات قليلة بحجم كبير."
         },
         "types": [
           {
@@ -2795,6 +5446,10 @@
           "en": "A stand that brings visitors to you, whatever the size: from a shell-scheme corner to a full custom booth.",
           "ar": "جناح يجذب الزوار إليك مهما كان حجمه: من زاوية في جناح جاهز إلى جناح كامل حسب الطلب."
         },
+        "about": {
+          "en": "Ask the organiser for the stand number, the open sides, the height limit and the build times before any design starts, because these shape everything else. Shell-scheme graphics fit panels the hall already supplies, modular frames pack up for the next show, and a custom build gives you storage and a real meeting area. Leave the front open so people can step in.",
+          "ar": "اطلب من المنظّم رقم الجناح والجوانب المفتوحة والارتفاع المسموح وأوقات التركيب قبل بدء أي تصميم، فهي تحدد كل ما بعدها. مطبوعات الجناح الجاهز تناسب ألواح القاعة، والهياكل القابلة للفك تُستخدم في المعرض التالي، والتصميم الخاص يمنحك مخزناً ومكاناً حقيقياً للاجتماع. اترك الواجهة مفتوحة ليدخل الناس."
+        },
         "types": [
           {
             "slug": "shell-scheme",
@@ -2872,6 +5527,10 @@
         "intro": {
           "en": "Custom pieces built in our workshop for your stand, store or event.",
           "ar": "قطع حسب الطلب نصنعها في ورشتنا لجناحك أو متجرك أو فعاليتك."
+        },
+        "about": {
+          "en": "A counter needs room behind it for one person and somewhere to hide bags, a kiosk needs power and a shutter that locks, and plinths should lift a product to about waist or chest height. If the piece will travel, ask for it to come apart and to fit through a normal door. Send the floor space, what it has to hold and a picture of something you like.",
+          "ar": "يحتاج الكاونتر إلى مساحة خلفه لشخص واحد ومكان لإخفاء الحقائب، ويحتاج الكشك إلى كهرباء وباب يُقفل، وينبغي أن ترفع القواعد المنتج إلى مستوى الخصر أو الصدر. إن كانت القطعة ستتنقل فاطلب أن تُفكّ وأن تمر من باب عادي. أرسل المساحة المتاحة وما ستحمله وصورة لشيء يعجبك."
         },
         "types": [
           {
@@ -2964,6 +5623,10 @@
           "en": "The wall behind your stand or stage: printed fabric or panels on a frame, lit or unlit, with your brand across it.",
           "ar": "الجدار خلف جناحك أو مسرحك: قماش أو ألواح مطبوعة على إطار، مضيئة أو بلا إضاءة، تحمل علامتك."
         },
+        "about": {
+          "en": "On a photo wall, repeat a small logo in rows so it appears beside every face, whatever the crop. Stretch fabric is easy to carry and has no glare under spotlights, while a backlit wall glows from edge to edge and needs a power point nearby. Plan for the people: a wall about three metres wide holds a group of five or six.",
+          "ar": "في جدار التصوير، كرّر شعاراً صغيراً في صفوف ليظهر بجانب كل وجه مهما كان قص الصورة. القماش المشدود سهل الحمل ولا يلمع تحت الأضواء، والجدار المضيء من الخلف يتوهج من الحافة إلى الحافة ويحتاج إلى كهرباء قريبة. احسب عدد الأشخاص: جدار بعرض ثلاثة أمتار تقريباً يتسع لخمسة أو ستة."
+        },
         "types": [
           {
             "slug": "fabric-backdrops",
@@ -2990,6 +5653,10 @@
             "line": {
               "en": "Fabric walls lit from behind, bright on a busy show floor.",
               "ar": "جدران قماشية مضاءة من الخلف، واضحة وسط زحام المعرض."
+            },
+            "photo": {
+              "src": "/subcategories/exhibitions-events/backlit-backdrops.webp",
+              "render": true
             }
           },
           {
@@ -3001,6 +5668,10 @@
             "line": {
               "en": "Step-and-repeat walls for launches, press and photos.",
               "ar": "جدران شعارات متكررة للإطلاقات والصحافة والتصوير."
+            },
+            "photo": {
+              "src": "/subcategories/exhibitions-events/logo-walls.webp",
+              "render": true
             }
           }
         ],
@@ -3035,6 +5706,10 @@
         "intro": {
           "en": "The wall behind the stage, the stage itself and the photo spot your guests will love.",
           "ar": "الجدار خلف المسرح، والمسرح نفسه، وركن التصوير الذي سيحبه ضيوفك."
+        },
+        "about": {
+          "en": "Work back from the last row: the title on the backdrop should be readable from there, above the heads of the speakers. Keep the lower part plain, as sofas and lecterns will cover it. A curved wall wraps the stage and films well, and a backlit one needs less stage lighting. Ask the venue for the ceiling height, loading door and access times.",
+          "ar": "ابدأ من الصف الأخير: يجب أن يُقرأ العنوان من هناك وفوق رؤوس المتحدثين. اترك الجزء السفلي بسيطاً لأن الأرائك والمنصة ستغطيه. الجدار المنحني يحيط بالمسرح ويبدو جيداً في التصوير، والمضيء من الخلف يحتاج إلى إضاءة أقل. اسأل القاعة عن ارتفاع السقف وباب التحميل وأوقات الدخول."
         },
         "types": [
           {
@@ -3129,6 +5804,10 @@
         "intro": {
           "en": "Everything with your event's name on it, from the entrance arch to the backdrop and the photo corner.",
           "ar": "كل ما يحمل اسم فعاليتك، من قوس المدخل إلى الخلفية وركن التصوير."
+        },
+        "about": {
+          "en": "Follow your guest: the arch they walk under, the sign that points to registration, the table they stop at and the corner where they take a photo. One colour and one line repeated in each place ties the event together. Give us the running order and a floor plan if there is one, and choose early what you want to keep and use again next year.",
+          "ar": "اتبع خطوات ضيفك: البوابة التي يمر تحتها، واللوحة التي تدله على التسجيل، والطاولة التي يتوقف عندها، والركن الذي يلتقط فيه صورة. لون واحد وعبارة واحدة يتكرران في كل مكان يربطان الفعالية ببعضها. أعطنا برنامج الفعالية ومخطط المكان إن وُجد، وحدّد مبكراً ما تريد الاحتفاظ به للعام القادم."
         },
         "types": [
           {
@@ -3339,6 +6018,10 @@
           "en": "Bright, sharp screens for inside and out, sized to your wall and to how far away people will be watching.",
           "ar": "شاشات ساطعة وواضحة للداخل والخارج، بمقاس جدارك والمسافة التي يُشاهد منها الناس."
         },
+        "about": {
+          "en": "Pixel pitch is the distance between two lights, in millimetres. A rough guide is one metre of viewing distance for each millimetre, so a meeting room needs a fine pitch and a roadside billboard does not. Outdoor screens are much brighter and sealed against dust and rain. Tell us the wall size, how far away people stand and what you will play.",
+          "ar": "المسافة بين النقاط الضوئية تُقاس بالملليمتر. القاعدة التقريبية متر واحد من مسافة المشاهدة لكل ملليمتر، لذا تحتاج غرفة الاجتماعات إلى مسافة دقيقة بخلاف لوحة على الطريق. الشاشات الخارجية أشد سطوعاً ومحكمة ضد الغبار والمطر. أخبرنا بمقاس الجدار وبُعد المشاهدين وما الذي ستعرضه."
+        },
         "types": [
           {
             "slug": "indoor-led-walls",
@@ -3416,6 +6099,10 @@
           "en": "Screens that bend, wrap and take shapes a flat wall can't, for spaces people remember.",
           "ar": "شاشات تنحني وتلتف وتأخذ أشكالاً لا يقدر عليها الجدار المسطّح، لمساحات لا تُنسى."
         },
+        "about": {
+          "en": "Soft modules bend around columns and corners, so a screen can follow the building instead of hanging on it. A 3D scene on two sides of a corner looks deep from one main viewing point, which means the film has to be made for that exact spot. Bring the drawings of the space early: curves, access for service and power are easier to plan before the fit-out.",
+          "ar": "الوحدات المرنة تنحني حول الأعمدة والزوايا، فتتبع الشاشة شكل المبنى بدل أن تُعلَّق عليه. المشهد ثلاثي الأبعاد على جانبي زاوية يبدو عميقاً من نقطة مشاهدة رئيسية واحدة، ولذلك يُصنع المحتوى لتلك النقطة تحديداً. أحضر مخططات المكان مبكراً، فالانحناءات ومنافذ الصيانة والكهرباء أسهل تخطيطاً قبل التشطيب."
+        },
         "types": [
           {
             "slug": "curved-flexible",
@@ -3461,6 +6148,10 @@
         "intro": {
           "en": "LED screens to rent for a day or a season. We deliver, set up and run them, so you can focus on the event.",
           "ar": "شاشات عرض للتأجير ليوم أو لموسم. نوصلها ونركّبها ونشغّلها، لتتفرّغ أنت لفعاليتك."
+        },
+        "about": {
+          "en": "For a rented screen, five things set the price: its size, the number of days, indoors or outdoors, whether it hangs or stands on the ground, and how easily a truck can reach it. Send your films a day or two ahead in the screen's own shape, not a standard TV shape, so nothing is cut off or stretched on the night.",
+          "ar": "خمسة أمور تحدد سعر الشاشة المستأجرة: مقاسها، وعدد الأيام، وهل هي داخلية أم خارجية، وهل تُعلَّق أم تقف على الأرض، وسهولة وصول الشاحنة. أرسل مقاطعك قبل يوم أو يومين بأبعاد الشاشة نفسها لا بأبعاد التلفاز، كي لا يُقص شيء أو يتمدد ليلة الفعالية."
         },
         "types": [
           {
@@ -3523,6 +6214,10 @@
           "en": "Small LED signs for messages you want to change often.",
           "ar": "لوحات LED صغيرة للرسائل التي تريد تغييرها باستمرار."
         },
+        "about": {
+          "en": "A scrolling board suits news that changes often: opening hours, a queue number, a price or a prayer time. Short lines are read more easily than long ones, because people pass in a few seconds. One colour is clear and simple, full colour can show a logo. Check that the board shows Arabic letters joined correctly before you buy.",
+          "ar": "اللوحة المتحركة تناسب الأخبار المتغيرة: ساعات العمل أو رقم الدور أو السعر أو وقت الصلاة. السطور القصيرة أسهل قراءة من الطويلة لأن الناس يمرون في ثوانٍ. اللون الواحد واضح وبسيط، والألوان الكاملة تُظهر الشعار. تأكد أن اللوحة تعرض الحروف العربية متصلة بشكل صحيح قبل الشراء."
+        },
         "types": [
           {
             "slug": "scrolling-boards",
@@ -3568,6 +6263,10 @@
         "intro": {
           "en": "We visit the site, supply the screen, fix it in place and keep it running for you.",
           "ar": "نعاين الموقع ونورّد الشاشة ونثبّتها ونحافظ على تشغيلها لك."
+        },
+        "about": {
+          "en": "Before a screen goes up, someone has to check three things on site: what the wall or frame can carry, where the power comes from, and how a technician will reach the back or front later. It helps to keep a few spare modules from the same batch, so a repaired patch matches the rest in colour. A gentle clean keeps the picture even.",
+          "ar": "قبل تركيب الشاشة يجب التحقق من ثلاثة أمور في الموقع: ما يتحمله الجدار أو الهيكل، ومصدر الكهرباء، وكيف سيصل الفني إلى الخلف أو الأمام لاحقاً. من المفيد الاحتفاظ ببضع وحدات احتياطية من الدفعة نفسها ليتطابق لون الجزء المُصلَح مع بقية الشاشة. والتنظيف اللطيف يحافظ على صورة متجانسة."
         },
         "types": [
           {
@@ -3618,6 +6317,10 @@
         "intro": {
           "en": "Acrylic cut and engraved on our own laser: clean edges, any shape, any colour.",
           "ar": "أكريليك يُقصّ ويُحفر بالليزر في ورشتنا: حواف نظيفة وأي شكل وأي لون."
+        },
+        "about": {
+          "en": "The laser leaves acrylic with a polished edge, so most pieces need no more finishing. Engraving shows as a frosted white mark on clear sheet. Thin sheet suits signs and tags, thicker sheet suits blocks and stands that hold weight. A vector drawing (DXF, AI or SVG) cuts exactly as drawn, and a sketch with measurements is enough to begin.",
+          "ar": "يترك الليزر حافة الأكريليك مصقولة، فلا تحتاج معظم القطع إلى تشطيب إضافي. يظهر النقش أبيض مثلّجاً على اللوح الشفاف. الألواح الرقيقة تناسب اللافتات والبطاقات، والسميكة تناسب القطع والحوامل التي تحمل وزناً. الرسم المفتوح (DXF أو AI أو SVG) يُقص كما هو، ورسم يدوي بالمقاسات يكفي للبدء."
         },
         "types": [
           {
@@ -3681,6 +6384,11 @@
           "en": "Plaques to say thank you for long service, a job well done or a grand opening, engraved with names and dates.",
           "ar": "دروع لتقول شكراً على سنوات الخدمة أو عمل متقن أو افتتاح كبير، محفورة بالأسماء والتواريخ."
         },
+        "about": {
+          "en": "Keep the words on a plaque short: who, what for, and when. Wood with a metal plate looks traditional and suits long service, clear acrylic looks modern and takes full-colour logos, and an opening plaque needs a size that reads well in a photo. Check names and titles in both languages with the person's office before we engrave.",
+          "ar": "اجعل كلمات الدرع قصيرة: لمن، ولماذا، ومتى. الخشب مع لوح معدني كلاسيكي ويناسب سنوات الخدمة، والأكريليك الشفاف عصري ويحمل الشعارات الملونة، ولوحة الافتتاح تحتاج إلى مقاس يُقرأ جيداً في الصورة. راجع الأسماء والألقاب باللغتين مع مكتب الشخص المكرَّم قبل أن ننقشها."
+        },
+        "cover": "/gifts/groups/plaques.webp",
         "types": [
           {
             "slug": "acrylic-plaques",
@@ -3709,13 +6417,88 @@
               "ar": "ألواح خشبية تحمل لوحة معدنية محفورة."
             },
             "photo": {
-              "src": "/subcategories/acrylic-awards/wood-plaques.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/a-person-holding-a-plaque-7005062/"
+              "src": "/subcategories/acrylic-awards/wood-metal-plaques.webp"
             }
           }
         ],
         "products": [
+          {
+            "slug": "plaque-plate-wood",
+            "name": {
+              "en": "Wooden Plaque with Metal Plate",
+              "ar": "درع خشبي بلوحة معدنية"
+            },
+            "photo": {
+              "src": "/gifts/items/plaque-plate-wood.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "plaque-medallion",
+            "name": {
+              "en": "Black & Gold Medallion Plaque",
+              "ar": "درع أسود وذهبي بميدالية"
+            },
+            "photo": {
+              "src": "/gifts/items/plaque-medallion.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "plaque-crystal-shield",
+            "name": {
+              "en": "Crystal Shield",
+              "ar": "درع كريستال"
+            },
+            "photo": {
+              "src": "/gifts/items/plaque-crystal-shield.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "plaque-shield-wood",
+            "name": {
+              "en": "Shield Wooden Plaque — 2 Sizes",
+              "ar": "درع خشبي — مقاسان"
+            },
+            "photo": {
+              "src": "/gifts/items/plaque-shield-wood.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "plaque-stand-wood",
+            "name": {
+              "en": "Wooden Plaque with Stand",
+              "ar": "درع خشبي مع حامل"
+            },
+            "photo": {
+              "src": "/gifts/items/plaque-stand-wood.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "plaque-ornate-wood",
+            "name": {
+              "en": "Wooden Plaque with Ornate Plate",
+              "ar": "درع خشبي بلوحة مزخرفة"
+            },
+            "photo": {
+              "src": "/gifts/items/plaque-ornate-wood.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "plaque-leather",
+            "name": {
+              "en": "Two-Tone Leather Plaque",
+              "ar": "درع جلدي بلونين"
+            },
+            "photo": {
+              "src": "/gifts/items/plaque-leather.webp",
+              "look": "object"
+            }
+          },
           {
             "slug": "plaques",
             "name": {
@@ -3739,6 +6522,11 @@
           "en": "Trophies and medals for sports days, staff awards and competitions.",
           "ar": "كؤوس وميداليات للأيام الرياضية وجوائز الموظفين والمسابقات."
         },
+        "about": {
+          "en": "Crystal is heavy and catches the light, which suits a gala night. Acrylic can be any shape and colour, so it can follow your logo. Medals suit school days and races, where everyone goes home with one. Count the categories and places first, add one or two spares, and send the names as a typed list so they can be copied without mistakes.",
+          "ar": "الكريستال ثقيل ويعكس الضوء، وهذا يناسب حفلاً رسمياً. الأكريليك يأخذ أي شكل ولون فيمكنه أن يتبع شعارك. الميداليات تناسب الأيام المدرسية والسباقات حيث يعود الجميع بواحدة. احسب الفئات والمراكز أولاً، وأضف قطعة أو اثنتين احتياطاً، وأرسل الأسماء في قائمة مطبوعة لتُنقل دون أخطاء."
+        },
+        "cover": "/gifts/groups/trophies.webp",
         "types": [
           {
             "slug": "crystal-trophies",
@@ -3751,9 +6539,7 @@
               "ar": "جوائز كريستال وزجاج محفورة في علبة هدايا."
             },
             "photo": {
-              "src": "/subcategories/acrylic-awards/crystal-trophies.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/a-glass-block-with-the-words-thank-you-on-it-qEwSmpYhYng"
+              "src": "/subcategories/acrylic-awards/crystal-awards.webp"
             }
           },
           {
@@ -3791,6 +6577,193 @@
         ],
         "products": [
           {
+            "slug": "trophy-cups",
+            "name": {
+              "en": "Metal Cup Trophies — Gold, Silver, Bronze",
+              "ar": "كؤوس معدنية — ذهبي وفضي وبرونزي"
+            },
+            "photo": {
+              "src": "/gifts/items/trophy-cups.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "award-star",
+            "name": {
+              "en": "Star Crystal Award — Wooden Base",
+              "ar": "جائزة كريستال نجمة — قاعدة خشبية"
+            },
+            "photo": {
+              "src": "/gifts/items/award-star.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "trophy-star-crystal",
+            "name": {
+              "en": "Star Crystal Trophy",
+              "ar": "كأس كريستال نجمة"
+            },
+            "photo": {
+              "src": "/gifts/items/trophy-star-crystal.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "award-moon-wood",
+            "name": {
+              "en": "Moon Award — Crystal & Wood",
+              "ar": "جائزة هلال — كريستال وخشب"
+            },
+            "photo": {
+              "src": "/gifts/items/award-moon-wood.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "trophy-globe",
+            "name": {
+              "en": "Crystal Globe Trophy",
+              "ar": "كأس كرة أرضية كريستال"
+            },
+            "photo": {
+              "src": "/gifts/items/trophy-globe.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "award-wave-wood",
+            "name": {
+              "en": "Wave Award — Crystal & Wood",
+              "ar": "جائزة موجة — كريستال وخشب"
+            },
+            "photo": {
+              "src": "/gifts/items/award-wave-wood.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "medals-metal",
+            "name": {
+              "en": "Metal Medals — Gold, Silver, Bronze",
+              "ar": "ميداليات معدنية — ذهبي وفضي وبرونزي"
+            },
+            "photo": {
+              "src": "/gifts/items/medals-metal.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "award-ring-marble",
+            "name": {
+              "en": "Ring Award — Crystal & Marble",
+              "ar": "جائزة حلقة — كريستال ورخام"
+            },
+            "photo": {
+              "src": "/gifts/items/award-ring-marble.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "award-peak-black",
+            "name": {
+              "en": "Peak Crystal Award — Black Base",
+              "ar": "جائزة كريستال قمة — قاعدة سوداء"
+            },
+            "photo": {
+              "src": "/gifts/items/award-peak-black.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "trophy-cup-gold",
+            "name": {
+              "en": "Metal Cup Trophy — Gold",
+              "ar": "كأس معدنية — ذهبية"
+            },
+            "photo": {
+              "src": "/gifts/items/trophy-cup-gold.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "award-diamond-marble",
+            "name": {
+              "en": "Diamond Crystal Award — Marble Base",
+              "ar": "جائزة كريستال ألماسة — قاعدة رخام"
+            },
+            "photo": {
+              "src": "/gifts/items/award-diamond-marble.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "award-blue-arc",
+            "name": {
+              "en": "Blue Arc Crystal Award — 3 Sizes",
+              "ar": "جائزة كريستال بقوس أزرق — 3 مقاسات"
+            },
+            "photo": {
+              "src": "/gifts/items/award-blue-arc.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "trophy-diamond-wood",
+            "name": {
+              "en": "Wooden Trophy with Crystal",
+              "ar": "كأس خشبية مع كريستال"
+            },
+            "photo": {
+              "src": "/gifts/items/trophy-diamond-wood.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "award-flame-marble",
+            "name": {
+              "en": "Flame Crystal Award — Marble Base",
+              "ar": "جائزة كريستال شعلة — قاعدة رخام"
+            },
+            "photo": {
+              "src": "/gifts/items/award-flame-marble.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "award-tower-marble",
+            "name": {
+              "en": "Tower Crystal Award — Green Marble",
+              "ar": "جائزة كريستال برج — رخام أخضر"
+            },
+            "photo": {
+              "src": "/gifts/items/award-tower-marble.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "trophy-star-wood",
+            "name": {
+              "en": "Star Wooden Trophy",
+              "ar": "كأس خشبية بنجمة"
+            },
+            "photo": {
+              "src": "/gifts/items/trophy-star-wood.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "award-red-wave",
+            "name": {
+              "en": "Tower Crystal Award — Red",
+              "ar": "جائزة كريستال برج — أحمر"
+            },
+            "photo": {
+              "src": "/gifts/items/award-red-wave.webp",
+              "look": "object"
+            }
+          },
+          {
             "slug": "trophies",
             "name": {
               "en": "Beech Wood & Marble Award",
@@ -3813,6 +6786,11 @@
           "en": "Clear stands that show off your menus, brochures, signs and products.",
           "ar": "حوامل شفافة تُبرز قوائمك ومطوياتك ولوحاتك ومنتجاتك."
         },
+        "about": {
+          "en": "Measure what the stand will hold, not the space it sits in: an A5 menu, a stack of thirty brochures, a perfume bottle. Slanted holders are read by people standing at a counter, upright ones by people sitting at a table. Risers in three heights make a small shelf look full. Wipe acrylic with a soft cloth and water, never with glass spray.",
+          "ar": "قِس ما سيحمله الحامل لا المساحة التي سيوضع فيها: قائمة A5 أو ثلاثون مطوية أو زجاجة عطر. الحوامل المائلة يقرؤها الواقف عند الكاونتر، والقائمة يقرؤها الجالس على الطاولة. ثلاث قواعد بارتفاعات مختلفة تجعل الرف الصغير يبدو ممتلئاً. امسح الأكريليك بقماش ناعم وماء، ولا تستخدم منظف الزجاج."
+        },
+        "cover": "/gifts/groups/display-stands.webp",
         "types": [
           {
             "slug": "brochure-holders",
@@ -3861,7 +6839,85 @@
             }
           }
         ],
-        "products": []
+        "products": [
+          {
+            "slug": "stand-roll-foot",
+            "name": {
+              "en": "Table Sign Holder — Metal Foot",
+              "ar": "حامل لوحات للطاولة — قاعدة معدنية"
+            },
+            "photo": {
+              "src": "/gifts/items/stand-roll-foot.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "stand-block-acrylic",
+            "name": {
+              "en": "Sign Holder — Black Base",
+              "ar": "حامل لوحات — قاعدة سوداء"
+            },
+            "photo": {
+              "src": "/gifts/items/stand-block-acrylic.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "stand-brochure-pocket",
+            "name": {
+              "en": "Clear Brochure Holder",
+              "ar": "حامل مطويات شفاف"
+            },
+            "photo": {
+              "src": "/gifts/items/stand-brochure-pocket.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "stand-l-acrylic",
+            "name": {
+              "en": "Slanted Sign Holder — 4 Sizes",
+              "ar": "حامل لوحات مائل — 4 مقاسات"
+            },
+            "photo": {
+              "src": "/gifts/items/stand-l-acrylic.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "stand-t-acrylic",
+            "name": {
+              "en": "Upright Sign Holder — 4 Sizes",
+              "ar": "حامل لوحات قائم — 4 مقاسات"
+            },
+            "photo": {
+              "src": "/gifts/items/stand-t-acrylic.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "stand-post-table",
+            "name": {
+              "en": "Table Display — Metal Posts",
+              "ar": "عارض طاولة — أعمدة معدنية"
+            },
+            "photo": {
+              "src": "/gifts/items/stand-post-table.webp",
+              "look": "object"
+            }
+          },
+          {
+            "slug": "stand-name-desk",
+            "name": {
+              "en": "Desk Name Plates",
+              "ar": "لوحات أسماء للمكتب"
+            },
+            "photo": {
+              "src": "/gifts/items/stand-name-desk.webp",
+              "look": "object"
+            }
+          }
+        ]
       }
     ]
   }

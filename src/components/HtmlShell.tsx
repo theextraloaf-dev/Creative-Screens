@@ -18,6 +18,7 @@ import '@/styles/agency/pages.css';
 import '@/styles/agency/fill.css';
 import '@/styles/agency/story.css';
 import '@/styles/agency/services-head.css';
+import '@/styles/agency/brands.css';
 import { dirOf, type Locale } from '@/i18n';
 
 export const viewport: Viewport = {

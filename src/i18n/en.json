@@ -1108,7 +1108,6 @@
     "faqTitle": "Common questions",
     "faqSample": "Sample answers",
     "whatTitle": "What we make",
-    "jobsTitle": "Finished jobs",
     "askBrief": "Something like: {title}",
     "labels": {
       "client": "Client",
@@ -1162,7 +1161,21 @@
     "prevRange": "Previous range",
     "nextRange": "Next range",
     "filmPause": "Pause the film",
-    "filmPlay": "Play the film"
+    "filmPlay": "Play the film",
+    "aboutTitle": "Good to know",
+    "brandsLabel": "Our brands",
+    "brandsTitle": "Premium brands, with your logo beside theirs.",
+    "brandsHeading": "Premium Gift Brands",
+    "brandsLead": "Names your guests already know, from pens and notebooks to bags and bottles. Pick a brand to see what we can get for you.",
+    "brandsWord": "Brands",
+    "brandPieces": "Pick a piece",
+    "brandsIn": "Brands in this section",
+    "brandRanges": "Find {name} in",
+    "otherBrands": "More brands",
+    "allBrands": "See all our brands",
+    "prevBrand": "Previous brand",
+    "nextBrand": "Next brand",
+    "groupAlt": "A selection from our range: {name}"
   },
   "home": {
     "backTop": "Back to top",
@@ -1286,5 +1299,14 @@
       "address": "Workshop"
     },
     "workAll": "See all work"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "lines": [
+      "Wrong turn,",
+      "right city."
+    ],
+    "lead": "This page has moved or never existed. Start again from the homepage, or tell us what you were looking for.",
+    "home": "Go to the homepage"
   }
 }

@@ -28,7 +28,7 @@ export function ServiceCards({ locale, head = true, id = 'services', cardHeading
               <a href={`${base}${s.slug}/`} className="ag-svc__link">
                 {cover && (
                   <span className="ag-svc__pic" aria-hidden="true">
-                    <img src={cover.src} alt="" loading="lazy" decoding="async" />
+                    <img src={cover.src} alt={s.name} loading="lazy" decoding="async" />
                   </span>
                 )}
                 <span className="ag-svc__top">

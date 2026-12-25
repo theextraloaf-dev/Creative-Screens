@@ -5,6 +5,7 @@
 export const routes = {
   home: { en: '/', ar: '/ar/' },
   services: { en: '/services/', ar: '/ar/services/' },
+  brands: { en: '/brands/', ar: '/ar/brands/' },
   work: { en: '/work/', ar: '/ar/work/' },
   about: { en: '/about/', ar: '/ar/about/' },
   privacy: { en: '/privacy/', ar: '/ar/privacy/' },

@@ -30,8 +30,9 @@ const productPhoto = z.strictObject({ src: imagePath, look });
 
 const rangeType = z.strictObject({ slug, name: bi(SHORT), line: bi(LONG), photo: typePhoto.optional() });
 const product = z.strictObject({ slug, name: bi(SHORT), photo: productPhoto.optional() });
-/** `gallery`: the range's own photos and clips, first in its page's head */
-const range = z.strictObject({ slug, name: bi(SHORT), intro: bi(LONG), gallery: z.array(galleryPhoto).max(RANGE_PHOTOS).optional(), types: z.array(rangeType).max(60), products: z.array(product).max(120) });
+/** `cover`: one picture for the whole range, on its card and first on its page. `about`: a longer text further down its page.
+    `gallery`: the range's own photos and clips, next in its page's head */
+const range = z.strictObject({ slug, name: bi(SHORT), intro: bi(LONG), about: bi(LONG).optional(), cover: imagePath.optional(), gallery: z.array(galleryPhoto).max(RANGE_PHOTOS).optional(), types: z.array(rangeType).max(60), products: z.array(product).max(120) });
 
 /** `about`: a longer text for the service's own page, in place of its short line */
 const service = z.strictObject({

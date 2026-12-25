@@ -19,7 +19,7 @@ export function TypesGrid({ locale, category, name, types, fill, from = 0, headi
         <li key={ty.slug} className="ltype">
           <span className={`ltype__art${ty.photo ? '' : ' is-text'}`} aria-hidden={ty.photo ? undefined : true}>
             {ty.photo
-              ? <img src={ty.photo.src} alt="" width="800" height="800" loading="lazy" decoding="async" />
+              ? <img src={ty.photo.src} alt={ty.name[locale]} width="800" height="800" loading="lazy" decoding="async" />
               : <b className="ltr">{pad(from + i + 1)}</b>}
             {ty.photo?.render && <span className="ag-sample ltype__tag">{S.render}</span>}
           </span>

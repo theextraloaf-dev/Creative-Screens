@@ -3,8 +3,8 @@ import fs from 'node:fs';
 import { test } from 'node:test';
 import { subCategories } from '../data/sub-categories.ts';
 import { jobs } from '../data/jobs.ts';
-import { rangeMedia } from '../data/service-media.ts';
-import { jobHead, pickTiles, rangeHead, rangeTiles, titleSize } from './head-tiles.ts';
+import { rangeCovers, rangeMedia, serviceCover, serviceMedia } from '../data/service-media.ts';
+import { jobHead, oneOfEach, pickTiles, rangeHead, rangeTiles, serviceTiles, titleSize } from './head-tiles.ts';
 
 test('a head shows at most four pictures, each once, in the order given', () => {
   const t = (src: string) => ({ src });
@@ -12,11 +12,17 @@ test('a head shows at most four pictures, each once, in the order given', () => 
   assert.deepEqual(pickTiles([], []), []);
 });
 
+test('a service row takes one picture from each range before a second from any', () => {
+  const firsts = subCategories.signage.map((r) => rangeTiles('signage', r, 'Render')[0].src);
+  assert.deepEqual(oneOfEach('signage', 'Render').slice(0, firsts.length).map((t) => t.src), firsts);
+  assert.deepEqual(oneOfEach('nope', 'Render'), []);
+});
+
 test('every range fills its row, leading with its own picture', () => {
   for (const [service, list] of Object.entries(subCategories)) for (const range of list) {
     const tiles = rangeHead(service, range, 'Render');
     assert.equal(tiles.length, 4, `${service}/${range}`);
-    const first = rangeMedia[`${service}/${range}`]?.[0].still ?? rangeTiles(service, range, 'Render')[0]?.src;
+    const first = rangeCovers[`${service}/${range}`] ?? rangeMedia[`${service}/${range}`]?.[0].still ?? rangeTiles(service, range, 'Render')[0]?.src;
     if (first) assert.equal(tiles[0].src, first, `${service}/${range}`);
   }
 });
@@ -45,6 +51,16 @@ test("a job's row shows its own photos first; every other picture says what it i
     assert.ok(tiles.every((t) => job.photos.includes(t.src) !== [labels.illustration, labels.render].includes(t.tag ?? '')), job.slug);
   }
   assert.equal(jobHead(booth, labels)[1].tag, labels.render, 'a design visual never passes for a photo');
+});
+
+test('a service or range page never opens with a job photo: only the job and work pages show those', () => {
+  const ofJobs = new Set(jobs.flatMap((j) => j.photos));
+  for (const [service, list] of Object.entries(subCategories)) {
+    // the service's own cover, footage and range pictures may stand in a job too: those are the service's
+    const own = new Set([serviceCover[service]?.src, ...(serviceMedia[service] ?? []).map((m) => m.still), ...list.flatMap((r) => rangeTiles(service, r, 'Render')).map((t) => t.src)]);
+    const heads = [serviceTiles(service, 'Render'), ...list.map((r) => rangeHead(service, r, 'Render'))].flat();
+    assert.deepEqual(heads.map((t) => t.src).filter((src) => ofJobs.has(src) && !own.has(src)), [], service);
+  }
 });
 
 test('long titles are set a size down', () => {

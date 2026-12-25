@@ -1,0 +1,26 @@
+/* The gift brands as cards (BrandsGrid.tsx) and the "good to know" note on range and brand pages (GoodToKnow.tsx).
+   The cards are the service ranges' own (.lsvcs, pages.css), two to a row on a phone and four on a computer, so the
+   16 brands always fill their rows. */
+.lbrands { grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 1000px) { .lbrands { grid-template-columns: repeat(4, 1fr); } }
+.lbrands-sec { scroll-margin-top: 2rem; }
+.lbrands-sec__lead { max-width: 60ch; margin: 0 0 clamp(1.5rem, 3vw, 2.5rem); }
+
+/* a logo stands in for the brand's name; its box is one height, whatever the logo's shape */
+.lbrand__logo { display: flex; align-items: center; height: 3.25rem; margin: 0; }
+.lbrand__logo img { max-width: min(100%, 9.5rem); max-height: 100%; width: auto; height: auto; object-fit: contain; }
+.lbrand__logo.is-big { height: auto; align-self: start; }
+.lbrand__logo.is-big img { max-width: min(100%, 15rem); max-height: 6.5rem; }
+
+/* a phone has room for the picture and the logo; the words are on the brand's page */
+@media (max-width: 639.98px) {
+  .lbrands .lsvcs__card { gap: 0.25rem; padding: 0.75rem; }
+  .lbrands :is(.lsvcs__line, .lsvcs__more) { display: none; }
+  .lbrands .lbrand__logo img { max-width: min(100%, 7rem); }
+}
+
+/* a title (or logo) beside one paragraph */
+.lnote { display: grid; gap: 1rem; margin-block-start: clamp(3rem, 6vw, 5rem); padding-block-start: 2rem; border-block-start: 1px solid var(--line); }
+.lnote .lsection-title { margin: 0; }
+.lnote p { max-width: 68ch; margin: 0; font-size: clamp(1rem, 1.2vw, 1.15rem); line-height: 1.65; }
+@media (min-width: 900px) { .lnote { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: clamp(2rem, 5vw, 5rem); } }

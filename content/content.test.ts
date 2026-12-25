@@ -113,3 +113,21 @@ test('changes: added, edited, removed and reordered, whatever the key order', ()
   const draft: Content = { ...live, services: [...live.services, newService()], clients: [second, first, ...rest.slice(1)], home: { ...live.home, topBar: { en: 'New', ar: 'جديد' } } };
   assert.deepEqual(changes(draft, live).map((c) => [c.kind, c.what]), [['services', 'added'], ['clients', 'removed'], ['clients', 'reordered'], ['home', 'edited']]);
 });
+
+test("a range's group picture and longer text are optional, and the text is never in one language only", () => {
+  const c = seed(), s = newService();
+  const range = (over: object): Service => newService({ ranges: [{ ...s.ranges[0], ...over }] });
+  const messages = (over: object) => publishIssues({ ...c, services: [...c.services, range(over)] }).map((i) => [i.range, i.message]);
+  assert.ok(entrySchemas.services.safeParse(range({ cover: '/gifts/groups/drinkware.webp', about: { en: 'x', ar: 'س' } })).success);
+  assert.ok(!entrySchemas.services.safeParse(range({ cover: 'https://evil.example/a.webp' })).success);
+  assert.deepEqual(messages({}), []);
+  assert.deepEqual(messages({ about: { en: '', ar: '' } }), []);
+  assert.deepEqual(messages({ about: { en: 'Bent by hand.', ar: '' } }), [[0, 'Letters: longer text is missing in Arabic']]);
+});
+
+test('no range lists a product twice, and every product is named in both languages', () => {
+  for (const s of seed().services) for (const r of s.ranges) {
+    assert.equal(new Set(r.products.map((p) => p.slug)).size, r.products.length, `${s.slug}/${r.slug}: a product twice`);
+    for (const p of r.products) assert.ok(p.name.en && p.name.ar, `${s.slug}/${r.slug}/${p.slug}`);
+  }
+});

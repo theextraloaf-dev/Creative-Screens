@@ -1,10 +1,11 @@
 import type { Metadata } from 'next';
+import { brandService, brands } from '@/data/brands';
 import { jobs } from '@/data/jobs';
 import { ranges } from '@/data/ranges';
 import { subCategories } from '@/data/sub-categories';
 import { messages, type Locale } from '@/i18n';
 import { metadataAt } from '@/lib/meta';
-import { pageDescription, serviceTitle } from '@/lib/seo';
+import { pageDescription, placeTitle, serviceTitle } from '@/lib/seo';
 
 export function categoryMetadata(locale: Locale, category: string): Metadata {
   const cat = messages(locale).services.items.find((s) => s.slug === category);
@@ -22,6 +23,17 @@ export function rangeMetadata(locale: Locale, category: string, range: string): 
     title: serviceTitle(locale, category, range, cat.makes[at]),
     description: pageDescription(locale, ranges[`${category}/${range}`]?.intro[locale] || cat.line),
   });
+}
+
+export function brandMetadata(locale: Locale, slug: string): Metadata {
+  const brand = brands.find((b) => b.slug === slug);
+  if (!brand) return {};
+  return metadataAt(`/brands/${slug}/`, locale, { title: placeTitle(locale, brand.heading[locale]), description: pageDescription(locale, brand.line[locale]), noindex: !brandService });
+}
+
+export function brandsMetadata(locale: Locale): Metadata {
+  const S = messages(locale).sub;
+  return metadataAt('/brands/', locale, { title: placeTitle(locale, S.brandsHeading), description: pageDescription(locale, S.brandsLead), noindex: !brandService });
 }
 
 /** A sample job stays out of search until the client's real one replaces it. */

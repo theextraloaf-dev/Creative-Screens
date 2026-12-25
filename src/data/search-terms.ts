@@ -1,6 +1,7 @@
 /* What people type when they look for each service, used for page titles in search results ("… in Muscat, Oman")
    and for the main heading of each service page ("… in Muscat."). Chosen from Google's own suggestions for Oman (checked 2026-12-23).
    Key: a service's slug, or `${service}/${range}`. A service added in the admin has no entry here and uses its own name.
+   The gift sections added on 2026-12-25 (desk items to sustainable) are our own wording, not yet checked there.
    Keep the English under 34 letters so the place and the company name still fit; name only what the page offers. */
 import type { Bi } from '../../content/schema.ts';
 
@@ -15,6 +16,15 @@ export const searchTerms: Readonly<Record<string, Bi>> = {
   'gifts-apparel/home-living': { en: 'Branded Home Gifts', ar: 'هدايا منزلية بالشعار' },
   'gifts-apparel/outdoor-recreation': { en: 'Branded Outdoor Gifts', ar: 'هدايا للرحلات بالشعار' },
   'gifts-apparel/culture-gifts': { en: 'Eid & Cultural Corporate Gifts', ar: 'هدايا العيد والهدايا التراثية' },
+  'gifts-apparel/gift-sets': { en: 'Corporate Gift Sets & Boxes', ar: 'أطقم وبوكسات هدايا للشركات' },
+  'gifts-apparel/desk-items': { en: 'Branded Desk Accessories', ar: 'إكسسوارات مكتب بالشعار' },
+  'gifts-apparel/wallets': { en: 'Branded Wallets & Card Holders', ar: 'محافظ وحافظات بطاقات بالشعار' },
+  'gifts-apparel/travel': { en: 'Branded Travel Gifts', ar: 'هدايا سفر بالشعار' },
+  'gifts-apparel/womens-gifts': { en: 'Corporate Gifts for Women', ar: 'هدايا نسائية للشركات' },
+  'gifts-apparel/wellness': { en: 'Wellness & Self-Care Gifts', ar: 'هدايا العناية والاسترخاء' },
+  'gifts-apparel/kids-gifts': { en: 'Branded Gifts for Children', ar: 'هدايا أطفال بالشعار' },
+  'gifts-apparel/sustainable': { en: 'Eco-Friendly Corporate Gifts', ar: 'هدايا صديقة للبيئة للشركات' },
+  'gifts-apparel/promotional': { en: 'Promotional Giveaways', ar: 'توزيعات دعائية للفعاليات' },
   'custom-gifts': { en: 'Custom Keychains & Metal Badges', ar: 'ميداليات وشارات معدنية حسب الطلب' },
   graphics: { en: 'Digital Printing & Vinyl Graphics', ar: 'طباعة رقمية وملصقات فينيل' },
   'graphics/window-film': { en: 'Window Film & Window Stickers', ar: 'ملصقات زجاج وفيلم مثلّج' },

@@ -23,13 +23,14 @@ test('every public page names itself, its twin, and carries a title, description
     const heading = (html.match(/<h1[\s\S]*?<\/h1>/)?.[0] ?? '').replace(/<[^>]+>/g, '');
     if (!p.includes('custom-gifts')) assert.ok(heading.includes(locale === 'ar' ? 'مسقط' : 'Muscat'), `${path}: the main heading names the city`);
     assert.ok(html.includes(`property="og:url" content="${site.url}${path}"`), `${path} og:url`);
-    assert.ok(html.includes('/img/share.jpg'), `${path} share picture`);
+    const picture = head(html, /property="og:image" content="([^"]+)"/).replace(site.url, '');
+    assert.ok(picture && fs.existsSync(`out${picture}`), `${path} share picture: ${picture}`);
+    if (/^\/(services|brands)\/./.test(p)) assert.notEqual(picture, '/img/share.jpg', `${path}: its own picture`);
     const title = head(html, /<title>([^<]+)/), description = head(html, /name="description" content="([^"]+)"/);
     assert.ok(!titles.has(title), `title twice: ${title}`);
     assert.ok(!descriptions.has(description), `description twice: ${description}`);
     titles.add(title); descriptions.add(description);
   }
-  assert.ok(fs.existsSync('out/img/share.jpg'));
 });
 
 test('structured data is valid JSON on every public page', { skip }, () => {

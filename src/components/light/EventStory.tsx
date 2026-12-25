@@ -21,7 +21,7 @@ export function EventStory({ label, title, items }: EventStoryProps) {
             {items.map((it, i) => (
               <li key={it.slug} className="ag-story__item" data-story-item>
                 <div className="ag-story__pic">
-                  <img src={it.src} alt="" width="800" height="800" loading="lazy" decoding="async" />
+                  <img src={it.src} alt={it.name} width="800" height="800" loading="lazy" decoding="async" />
                   {it.tag && <span className="ag-sample ag-story__tag">{it.tag}</span>}
                 </div>
                 <div className="ag-story__text">

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { site, isStaging } from '@/config/site';
 import { hrefFor, type Locale, type RouteKey } from '@/i18n';
 import { SHARE_IMAGE, localPath } from '@/lib/seo';
+import { shareImage } from '@/lib/share-pictures';
 
 interface PageMeta {
   title: string;
@@ -14,6 +15,7 @@ interface PageMeta {
 export function metadataAt(path: string, locale: Locale, { title, description, noindex = false }: PageMeta): Metadata {
   const hidden = noindex || isStaging;
   const url = localPath(locale, path);
+  const picture = shareImage(path);
   return {
     metadataBase: new URL(site.url),
     title,
@@ -25,9 +27,9 @@ export function metadataAt(path: string, locale: Locale, { title, description, n
     },
     openGraph: {
       type: 'website', siteName: site.name, title, description, url,
-      locale: locale === 'ar' ? 'ar_OM' : 'en_GB', images: [{ ...SHARE_IMAGE, alt: site.name }],
+      locale: locale === 'ar' ? 'ar_OM' : 'en_GB', images: [{ ...SHARE_IMAGE, url: picture, alt: title }],
     },
-    twitter: { card: 'summary_large_image', title, description, images: [SHARE_IMAGE.url] },
+    twitter: { card: 'summary_large_image', title, description, images: [picture] },
   };
 }
 

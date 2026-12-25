@@ -1,8 +1,8 @@
 /* The row of four pictures under a page's big title: which ones, in which order. Used by the inner pages' heads. */
-import { jobs, type Job } from '../data/jobs.ts';
+import type { Job } from '../data/jobs.ts';
 import { rangePhotos } from '../data/range-photos.ts';
 import { ranges } from '../data/ranges.ts';
-import { rangeMedia, serviceCover, serviceMedia, type ServiceMedia } from '../data/service-media.ts';
+import { rangeCovers, rangeMedia, serviceCover, serviceMedia, type ServiceMedia } from '../data/service-media.ts';
 import { subCategories } from '../data/sub-categories.ts';
 import { subCategoryProducts } from '../data/sub-category-products.ts';
 
@@ -22,14 +22,13 @@ export const pickTiles = (...groups: HeadTile[][]): HeadTile[] =>
 const mediaTile = (renderLabel: string) => (m: ServiceMedia): HeadTile =>
   ({ src: m.still, look: 'photo', video: m.video, tag: m.tag === 'render' ? renderLabel : undefined });
 
-/** A service's own pictures: its key image (unless its clip shows the same scene), its footage, its finished jobs. */
+/** A service's own pictures: its key image (unless its clip shows the same scene), its footage. Jobs' photos stay on the job and work pages, where they are labelled. */
 export function serviceTiles(service: string, renderLabel: string): HeadTile[] {
   const cover = serviceCover[service];
   const footage = (serviceMedia[service] ?? []).map(mediaTile(renderLabel));
   return [
     ...(cover && !(cover.twin && footage.length) ? [{ src: cover.src, look: cover.look, tag: cover.render ? renderLabel : undefined }] : []),
     ...footage,
-    ...jobs.filter((j) => j.service === service).map((j): HeadTile => ({ src: j.photos[0], look: j.look })),
   ];
 }
 
@@ -42,11 +41,21 @@ export const rangeTiles = (service: string, range: string, renderLabel: string):
   ...(subCategoryProducts[`${service}/${range}`] ?? []).map((p): HeadTile => ({ src: p.image, look: p.look ?? 'object' })),
 ];
 
-/** A range's page leads with its own photos and clips where it has them, then the range itself, then its service (the same photos follow straight below, so not all four). */
+/** One picture of each range before a second of any, so a row shows the breadth of a service. */
+export function oneOfEach(service: string, renderLabel: string): HeadTile[] {
+  const rows = (subCategories[service] ?? []).map((r) => rangeTiles(service, r, renderLabel));
+  const longest = Math.max(0, ...rows.map((r) => r.length));
+  return Array.from({ length: longest }, (_, i) => rows.flatMap((r) => (r[i] ? [r[i]] : []))).flat();
+}
+
+/** A range's page leads with its own picture, photos and clips where it has them, then the range itself, then its service (the same photos follow straight below, so not all four). */
 export function rangeHead(service: string, range: string, renderLabel: string): HeadTile[] {
   const own = rangeTiles(service, range, renderLabel);
   const siblings = (subCategories[service] ?? []).filter((r) => r !== range).flatMap((r) => rangeTiles(service, r, renderLabel));
   const gallery = (rangeMedia[`${service}/${range}`] ?? []).map(mediaTile(renderLabel));
+  const cover = rangeCovers[`${service}/${range}`];
+  // a group picture already shows the whole range: the rest of the row is its products, one by one
+  if (cover) return pickTiles([{ src: cover, look: 'photo' }], gallery, own, serviceTiles(service, renderLabel));
   return pickTiles(gallery, own.slice(0, 1), serviceTiles(service, renderLabel), own.slice(1), siblings);
 }
 

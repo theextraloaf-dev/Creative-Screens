@@ -20,7 +20,9 @@ interface NavInput {
 const giftsHref = (locale: Locale): string => `${hrefFor('services', locale)}${GIFTS}/`;
 
 export function navLinks({ locale, routeKey, alt, labels, slugs }: NavInput): NavLink[] {
-  const inGifts = !!alt?.startsWith(giftsHref(locale === 'ar' ? 'en' : 'ar'));
+  const other = locale === 'ar' ? 'en' : 'ar';
+  // the brands are gift brands, so their pages belong to it too
+  const inGifts = !!alt && [giftsHref(other), hrefFor('brands', other)].some((h) => alt.startsWith(h));
   const page = (key: 'home' | 'services' | 'work' | 'about'): NavLink =>
     ({ label: labels[key], href: hrefFor(key, locale), current: key === routeKey && !inGifts });
   return [

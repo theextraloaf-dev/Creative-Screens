@@ -16,5 +16,9 @@ export const serviceMedia: Record<string, ServiceMedia[]> = Object.fromEntries(a
 export const rangeMedia: Record<string, ServiceMedia[]> = Object.fromEntries(allServices.flatMap((s) =>
   s.ranges.flatMap((r) => (r.gallery?.length ? [[`${s.slug}/${r.slug}`, media(r.gallery)] as const] : []))));
 
+/** One picture for a whole range (for gifts: several of its products together), keyed `${service}/${range}`. */
+export const rangeCovers: Record<string, string | undefined> = Object.fromEntries(allServices.flatMap((s) =>
+  s.ranges.flatMap((r) => (r.cover ? [[`${s.slug}/${r.slug}`, r.cover] as const] : []))));
+
 export const serviceCover: Record<string, ServiceCover | undefined> =
   Object.fromEntries(allServices.map((s) => [s.slug, s.photo]));
