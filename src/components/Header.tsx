@@ -1,5 +1,6 @@
 import { hrefFor, messages, otherLocale, type Locale, type RouteKey } from '@/i18n';
 import { site } from '@/config/site';
+import { navLinks } from '@/lib/nav';
 import { BtnChip } from './agency/BtnChip';
 import './Header.css';
 
@@ -10,13 +11,7 @@ export function Header({ locale, routeKey, alt }: Props) {
   const other = otherLocale(locale);
   const home = hrefFor('home', locale);
   const quoteHref = `${home}#quote`;
-  const nav: { label: string; href: string | null }[] = [
-    { label: m.nav.home, href: home },
-    { label: m.nav.services, href: hrefFor('services', locale) },
-    { label: m.nav.work, href: hrefFor('work', locale) },
-    { label: m.nav.about, href: hrefFor('about', locale) },
-    { label: m.nav.contact, href: quoteHref },
-  ];
+  const nav = navLinks({ locale, routeKey, alt, labels: m.nav, slugs: m.services.items.map((s) => s.slug) });
 
   return (
     <header className="hdr" data-header>
@@ -26,7 +21,7 @@ export function Header({ locale, routeKey, alt }: Props) {
         </a>
 
         <nav className="hdr__nav" aria-label={m.nav.primary}>
-          {nav.map((i) => (i.href ? <a key={i.label} href={i.href} aria-current={i.href === hrefFor(routeKey, locale) ? 'page' : undefined}>{i.label}</a> : <span key={i.label} className="is-soon">{i.label}</span>))}
+          {nav.map((i) => <a key={i.href} href={i.href} className={i.featured ? 'is-featured' : undefined} aria-current={i.current ? 'page' : undefined}>{i.label}</a>)}
         </nav>
 
         <div className="hdr__actions">
@@ -51,7 +46,7 @@ export function Header({ locale, routeKey, alt }: Props) {
 
       <div className="hdr__panel" id="menu-panel" data-menu-panel hidden>
         <nav aria-label={m.nav.primary}>
-          {nav.map((i) => (i.href ? <a key={i.label} href={i.href} data-menu-link>{i.label}</a> : <span key={i.label} className="is-soon">{i.label}</span>))}
+          {nav.map((i) => <a key={i.href} href={i.href} className={i.featured ? 'is-featured' : undefined} data-menu-link>{i.label}</a>)}
         </nav>
         <a className="ag-btn ag-btn--dark" href={quoteHref} data-menu-link><BtnChip />{m.cta.quote}</a>
       </div>
