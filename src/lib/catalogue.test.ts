@@ -50,6 +50,38 @@ test('every type photo exists, belongs to a type, and says where it came from if
   }
 });
 
+test('a design render is never credited as a stock photo', () => {
+  const renders = Object.entries(rangePhotos).filter(([, ph]) => ph.render);
+  assert.ok(renders.length > 0);
+  for (const [key, ph] of renders) assert.ok(!ph.source && !ph.site, key);
+});
+
+test('a service with a longer text opens its page with it; the others keep their short line', { skip: !fs.existsSync('out/services/signage') && 'no build' }, () => {
+  for (const [locale, dir] of [['en', 'out/services'], ['ar', 'out/ar/services']] as const) {
+    const items = serviceItems(locale);
+    assert.ok(items.some((s) => s.about) && items.some((s) => !s.about));
+    for (const s of items) {
+      const lead = fs.readFileSync(`${dir}/${s.slug}/index.html`, 'utf8').match(/<p class="ag-lead">([^<]*)<\/p>/)?.[1];
+      assert.equal(lead, s.about ?? s.line, s.slug);
+    }
+  }
+});
+
+test('a type shown with a design render is labelled on its page, in both languages', { skip: !fs.existsSync('out/services/signage') && 'no build' }, () => {
+  for (const [dir, label] of [['out/services', 'Design render'], ['out/ar/services', 'تصميم ثلاثي الأبعاد']] as const) {
+    for (const s of Object.keys(subCategories)) {
+      // a service shown whole has every range on its own page
+      const shown = ONE_PAGE.has(s) ? [{ page: s, list: subCategories[s] }] : subCategories[s].map((r) => ({ page: `${s}/${r}`, list: [r] }));
+      for (const { page, list } of shown) {
+        const renders = list.flatMap((r) => ranges[`${s}/${r}`].types).filter((ty) => rangePhotos[`${s}/${ty.slug}`]?.render);
+        const html = fs.readFileSync(`${dir}/${page}/index.html`, 'utf8');
+        const labels = html.slice(0, html.indexOf('</main>')).split(`ltype__tag">${label}`).length - 1;
+        assert.equal(labels, renders.length, page);
+      }
+    }
+  }
+});
+
 test("LED screens carry FineLED's screen types as five ranges, every type with its photo", () => {
   assert.deepEqual(subCategories['led-screens'], ['indoor-outdoor', 'creative-led', 'rental-events', 'led-signs', 'installation']);
   const types = subCategories['led-screens'].flatMap((sub) => ranges[`led-screens/${sub}`].types);

@@ -359,3 +359,37 @@ illustration" until the client sends photos of their own events.
 /gifts/oman-flag.webp is our own drawing of a hand flag. The flag on it is
 [Flag of Oman.svg](https://commons.wikimedia.org/wiki/File:Flag_of_Oman.svg) from Wikimedia Commons, under the
 Open Government Licence - Oman 1.0. Replace it with a photo of the real product when the client sends one.
+
+## "What we make" design renders (2026-12-25)
+
+The ten service covers and 18 type pictures below are our own computer-made pictures, chosen by the client on
+2026-12-25 from a before-and-after sheet (the printer picture was remade after it, at their request). They were made on
+our own computer with Z-Image-Turbo (Apache 2.0), most with the real logo added afterwards, in the style of pins the
+client chose. The pins themselves were not used: they show other companies' work, logos and phone numbers. None is a
+photo of a finished job, so each has `render: true` in content/services.json and says "Design render" on the service
+pages. Replace them with photos of real jobs as they come in.
+
+Covers (/services/): cover-gifts-branded, cover-badges-set, cover-printer-balloon, cover-press-sheets, cover-cafe-sign,
+cover-flag-set, cover-booth-curved, cover-stage-led, cover-city-screen, cover-acrylic-trophies. These replace the key
+images in the 2026-12-15 table. The own photo of the 3D letters (cover-signage-letters) moved to the Signage gallery.
+
+| file in /subcategories/ | shown as |
+|---|---|
+| graphics/wall-vinyl.webp | graphics, wall-lettering |
+| graphics/van-livery.webp | graphics, door-logos |
+| exhibitions-events/promo-counter.webp | exhibitions-events, counters |
+| exhibitions-events/display-racks.webp | exhibitions-events, pos-stands |
+| exhibitions-events/kiosks.webp | exhibitions-events, kiosks (new) |
+| event-setup/car-launches.webp | event-setup, car-launches (new) |
+| signage/lit-poster-stand.webp | signage, flex-lightbox |
+| signage/halo-cafe.webp | signage, backlit-3d |
+| signage/indoor-directory.webp | signage, wall-signs |
+| signage/pylon-sign.webp | signage, pylon-signs (new) |
+| signage/acp-facades.webp | signage, acp-facades (new) |
+| custom-gifts/id-cards.webp | custom-gifts, id-cards-lanyards (new) |
+| gifts-apparel/uniforms.webp | gifts-apparel, team-uniforms (new) |
+| print-stationery/logo-bags.webp | print-stationery, paper-bags |
+| led-screens/indoor-wall.webp | led-screens, indoor-led-walls |
+| led-screens/totem-kiosk.webp | led-screens, portable-kiosks |
+| acrylic-awards/acrylic-stand.webp | acrylic-awards, sign-holders |
+| acrylic-awards/lit-riser.webp | acrylic-awards, product-risers |

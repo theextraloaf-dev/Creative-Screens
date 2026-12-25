@@ -60,8 +60,8 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
           label={cat.name} lines={serviceHeading(locale, category, range, name)} lead={info.intro[locale]} quoteHref="#quote" tiles={rangeHead(category, range, S.render)} />
 
         {STORIES.has(`${category}/${range}`) && (
-          <EventStory label={S.storyLabel} title={S.storyTitle} stockTag={S.illustration}
-            items={types.flatMap((ty) => (ty.photo ? [{ slug: ty.slug, name: ty.name[locale], line: ty.line[locale], src: ty.photo.src, stock: !!ty.photo.source }] : [])).slice(0, STORY_LENGTH)} />
+          <EventStory label={S.storyLabel} title={S.storyTitle}
+            items={types.flatMap((ty) => (ty.photo ? [{ slug: ty.slug, name: ty.name[locale], line: ty.line[locale], src: ty.photo.src, tag: ty.photo.render ? S.render : ty.photo.source ? S.illustration : undefined }] : [])).slice(0, STORY_LENGTH)} />
         )}
 
         <Ground on="ochre" from="cream" seed={33} className="lcat__body">
@@ -70,7 +70,7 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
               <section className="ltypes-sec" aria-labelledby="types-t">
                 <h2 id="types-t" className="lsection-title">{S.typesTitle}</h2>
                 <TypesGrid locale={locale} category={category} name={name} types={types} fill={fill(types.length)} />
-                {types.some((ty) => ty.photo?.source) && (
+                {types.some((ty) => ty.photo?.source || ty.photo?.render) && (
                   <p className="ltypes__note">{S.stockNote} <a href={hrefFor('work', locale)}>{S.stockLink}</a></p>
                 )}
               </section>

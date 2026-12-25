@@ -16,9 +16,17 @@ test('every range fills its row, leading with its own picture', () => {
   for (const [service, list] of Object.entries(subCategories)) for (const range of list) {
     const tiles = rangeHead(service, range, 'Render');
     assert.equal(tiles.length, 4, `${service}/${range}`);
-    const first = rangeMedia[`${service}/${range}`]?.[0].still ?? rangeTiles(service, range)[0]?.src;
+    const first = rangeMedia[`${service}/${range}`]?.[0].still ?? rangeTiles(service, range, 'Render')[0]?.src;
     if (first) assert.equal(tiles[0].src, first, `${service}/${range}`);
   }
+});
+
+test('a design render says so wherever its range is shown; stock and own photos do not', () => {
+  const tag = (tiles: { src: string; tag?: string }[], name: string) => tiles.find((t) => t.src === `/subcategories/${name}.webp`)?.tag;
+  const signs = rangeTiles('signage', 'shop-fronts', 'Render');
+  assert.equal(tag(signs, 'signage/pylon-sign'), 'Render');
+  assert.equal(tag(signs, 'signage/unlit-3d'), undefined);
+  assert.equal(tag(rangeHead('exhibitions-events', 'fabrication', 'Render'), 'exhibitions-events/kiosks'), 'Render');
 });
 
 test('the vehicle page opens with our own clips of the job, each with its still', () => {

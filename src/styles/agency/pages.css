@@ -235,6 +235,9 @@ html[lang='ar'] .lsvcs__name { line-height: 1.35; }
   font-size: 0.7rem;
   color: var(--ink);
 }
+/* says that a picture is a design render, not a photo of a finished job */
+.ltype__art, .lsvcs__art { position: relative; }
+.ltype__tag { position: absolute; inset-block-end: 0.6rem; inset-inline-start: 0.6rem; }
 .ltype__name,
 .lproduct__name {
   margin: 0.4rem 0 0;

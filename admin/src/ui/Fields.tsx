@@ -27,8 +27,9 @@ export function Text({ label, hint, value, onChange, max = 160, type = 'text', p
 const COUNT_FROM = 0.8;   // how full a text is before its length is shown
 
 /** One text in both languages, side by side. An empty side says so. */
-export function Pair({ label, hint, value, onChange, max = 160, long = false, arabicOptional = false }: {
-  label: string; hint?: string; value: Bi; onChange: (v: Bi) => void; max?: number; long?: boolean; arabicOptional?: boolean;
+/** `optional`: both boxes may stay empty, but not only one of them. */
+export function Pair({ label, hint, value, onChange, max = 160, long = false, arabicOptional = false, optional = false }: {
+  label: string; hint?: string; value: Bi; onChange: (v: Bi) => void; max?: number; long?: boolean; arabicOptional?: boolean; optional?: boolean;
 }) {
   const id = useId();
   const box = (lang: 'en' | 'ar') => {
@@ -36,7 +37,7 @@ export function Pair({ label, hint, value, onChange, max = 160, long = false, ar
       id: `${id}-${lang}`, value: value[lang], maxLength: max, lang, dir: lang === 'ar' ? 'rtl' : 'ltr', 'aria-describedby': hint ? `${id}-h` : undefined,
       onChange: (e: { target: { value: string } }) => onChange({ ...value, [lang]: e.target.value }),
     } as const;
-    const missing = !value[lang].trim() && !(lang === 'ar' && arabicOptional);
+    const missing = !value[lang].trim() && !(lang === 'ar' && arabicOptional) && !(optional && !value.en.trim() && !value.ar.trim());
     return (
       <div className={`pair__side${missing ? ' is-missing' : ''}`}>
         <label htmlFor={props.id}><span className="sr">{label}, </span>{lang === 'en' ? 'English' : 'Arabic'}{lang === 'ar' && arabicOptional && ' (optional)'}{missing && <em>needed</em>}{value[lang].length >= max * COUNT_FROM && <small>{value[lang].length} of {max}</small>}</label>

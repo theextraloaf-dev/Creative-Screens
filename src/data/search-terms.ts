@@ -9,6 +9,7 @@ export const searchTerms: Readonly<Record<string, Bi>> = {
   'gifts-apparel/drinkware': { en: 'Branded Mugs & Bottles', ar: 'طباعة أكواب وقوارير بالشعار' },
   'gifts-apparel/bags-travel': { en: 'Branded Bags & Backpacks', ar: 'طباعة حقائب بالشعار' },
   'gifts-apparel/headwear': { en: 'Custom Printed & Embroidered Caps', ar: 'طباعة وتطريز القبعات' },
+  'gifts-apparel/uniforms': { en: 'Custom T-Shirts & Uniforms', ar: 'تيشيرتات وزي موحد بالشعار' },
   'gifts-apparel/technology': { en: 'Branded Tech Gifts', ar: 'هدايا إلكترونية بالشعار' },
   'gifts-apparel/office-writing': { en: 'Branded Notebooks & Office Gifts', ar: 'دفاتر وهدايا مكتبية بالشعار' },
   'gifts-apparel/home-living': { en: 'Branded Home Gifts', ar: 'هدايا منزلية بالشعار' },

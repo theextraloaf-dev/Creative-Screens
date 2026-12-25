@@ -21,6 +21,7 @@ export function TypesGrid({ locale, category, name, types, fill, from = 0, headi
             {ty.photo
               ? <img src={ty.photo.src} alt="" width="800" height="800" loading="lazy" decoding="async" />
               : <b className="ltr">{pad(from + i + 1)}</b>}
+            {ty.photo?.render && <span className="ag-sample ltype__tag">{S.render}</span>}
           </span>
           <span className="ltype__num ltr" aria-hidden="true">{pad(from + i + 1)}</span>
           <Name className="ltype__name">{ty.name[locale]}</Name>
