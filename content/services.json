@@ -3,16 +3,21 @@
     "slug": "gifts-apparel",
     "visible": true,
     "name": {
-      "en": "Gifts & Apparel",
-      "ar": "الهدايا والملابس الترويجية"
+      "en": "Promotional Gifts & Corporate Wear",
+      "ar": "الهدايا الترويجية وملابس الشركات"
     },
     "line": {
       "en": "Mugs, bags, caps, tech and local gifts, branded with your logo for your team, clients and guests.",
       "ar": "أكواب وحقائب وقبعات وأجهزة وهدايا محلية، تحمل شعارك لفريقك وعملائك وضيوفك."
     },
+    "about": {
+      "en": "Gifts people keep and use, with your name on them. Choose from mugs, bottles, bags, notebooks, caps and tech gifts for your team, your clients or your next event. Tell us how many you need and by when, and we will suggest what fits.",
+      "ar": "هدايا يحتفظ بها الناس ويستخدمونها، وعليها اسمك. اختر من الأكواب والقوارير والحقائب والدفاتر والقبعات والهدايا التقنية لفريقك أو عملائك أو فعاليتك القادمة. أخبرنا بالعدد الذي تحتاجه والموعد، وسنقترح عليك ما يناسب."
+    },
     "photo": {
-      "src": "/services/cover-gifts-set.webp",
-      "look": "photo"
+      "src": "/services/cover-gifts-branded.webp",
+      "look": "photo",
+      "render": true
     },
     "gallery": [],
     "ranges": [
@@ -389,6 +394,35 @@
         ]
       },
       {
+        "slug": "uniforms",
+        "name": {
+          "en": "T-shirts & uniforms",
+          "ar": "التيشيرتات والزي الموحد"
+        },
+        "intro": {
+          "en": "Polo shirts, T-shirts, shirts and jackets with your logo, for your team and your events.",
+          "ar": "قمصان بولو وتيشيرتات وقمصان وجاكيتات بشعارك، لفريقك وفعالياتك."
+        },
+        "types": [
+          {
+            "slug": "team-uniforms",
+            "name": {
+              "en": "Team uniforms",
+              "ar": "زي الفريق الموحد"
+            },
+            "line": {
+              "en": "Matching shirts, jackets and caps, with your logo on the chest.",
+              "ar": "قمصان وجاكيتات وقبعات متناسقة، وشعارك على الصدر."
+            },
+            "photo": {
+              "src": "/subcategories/gifts-apparel/uniforms.webp",
+              "render": true
+            }
+          }
+        ],
+        "products": []
+      },
+      {
         "slug": "technology",
         "name": {
           "en": "Technology",
@@ -618,16 +652,17 @@
     "slug": "custom-gifts",
     "visible": true,
     "name": {
-      "en": "Customised Gifts",
-      "ar": "هدايا مصممة حسب الطلب"
+      "en": "ID Cards, Badges & Custom Gifts",
+      "ar": "بطاقات التعريف والشارات والهدايا الخاصة"
     },
     "line": {
-      "en": "Badges, medallions, keychains and magnets made from scratch around your logo or idea, in the shape, metal and finish you choose.",
-      "ar": "شارات وميداليات وسلاسل مفاتيح ومغناطيسات تُصنع من الصفر حول شعارك أو فكرتك، بالشكل والمعدن والتشطيب الذي تختاره."
+      "en": "ID cards, badges, medallions, keychains and magnets made from scratch around your logo or idea, in the shape, metal and finish you choose.",
+      "ar": "بطاقات تعريف وشارات وميداليات وسلاسل مفاتيح ومغناطيسات تُصنع من الصفر حول شعارك أو فكرتك، بالشكل والمعدن والتشطيب الذي تختاره."
     },
     "photo": {
-      "src": "/services/cover-custom-gifts.webp",
-      "look": "photo"
+      "src": "/services/cover-badges-set.webp",
+      "look": "photo",
+      "render": true
     },
     "gallery": [
       {
@@ -641,6 +676,35 @@
       }
     ],
     "ranges": [
+      {
+        "slug": "id-cards",
+        "name": {
+          "en": "ID cards",
+          "ar": "بطاقات التعريف"
+        },
+        "intro": {
+          "en": "Staff, visitor and event cards in your brand, ready to wear.",
+          "ar": "بطاقات للموظفين والزوار والفعاليات بهويتك، جاهزة للارتداء."
+        },
+        "types": [
+          {
+            "slug": "id-cards-lanyards",
+            "name": {
+              "en": "ID cards & lanyards",
+              "ar": "بطاقات تعريف وشرائط تعليق"
+            },
+            "line": {
+              "en": "Printed cards with your logo, name and photo, in a clear holder on a lanyard.",
+              "ar": "بطاقات مطبوعة عليها شعارك والاسم والصورة، في حافظة شفافة مع شريط تعليق."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/id-cards.webp",
+              "render": true
+            }
+          }
+        ],
+        "products": []
+      },
       {
         "slug": "badges-medallions",
         "name": {
@@ -787,17 +851,17 @@
     "slug": "graphics",
     "visible": true,
     "name": {
-      "en": "Digital Printing & Branding",
-      "ar": "الطباعة الرقمية والهوية التجارية"
+      "en": "Corporate Branding & Digital Printing",
+      "ar": "هوية الشركات والطباعة الرقمية"
     },
     "line": {
       "en": "Window film, wall murals, floor graphics and vehicle wraps that turn any surface into an advert.",
       "ar": "أفلام نوافذ وجداريات وملصقات أرضيات وتغليف مركبات، تجعل أي سطح إعلاناً لك."
     },
     "photo": {
-      "src": "/services/cover-graphics.webp",
+      "src": "/services/cover-printer-balloon.webp",
       "look": "photo",
-      "twin": true
+      "render": true
     },
     "gallery": [
       {
@@ -942,9 +1006,8 @@
               "ar": "القيم والأسماء والعبارات مقصوصة من الفينيل ومركّبة يدوياً."
             },
             "photo": {
-              "src": "/subcategories/graphics/wall-lettering.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/creative-quote-on-the-white-wall-6659563/"
+              "src": "/subcategories/graphics/wall-vinyl.webp",
+              "render": true
             }
           },
           {
@@ -1082,9 +1145,8 @@
               "ar": "الشعار ورقم الهاتف والموقع على الأبواب."
             },
             "photo": {
-              "src": "/subcategories/graphics/door-logos.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/man-inside-a-parked-van-7363197/"
+              "src": "/subcategories/graphics/van-livery.webp",
+              "render": true
             }
           },
           {
@@ -1174,16 +1236,17 @@
     "slug": "print-stationery",
     "visible": true,
     "name": {
-      "en": "Print & Stationery",
-      "ar": "الطباعة والقرطاسية"
+      "en": "Corporate Collateral Printing",
+      "ar": "مطبوعات الشركات"
     },
     "line": {
       "en": "Business cards, brochures, stickers, invoice books and boxes, printed in-house and matched to your brand.",
       "ar": "بطاقات عمل وبروشورات واستكرات ودفاتر فواتير وبوكسات، نطبعها بأنفسنا ومتناسقة مع هويتك."
     },
     "photo": {
-      "src": "/services/cover-print-stationery-paper.webp",
-      "look": "photo"
+      "src": "/services/cover-press-sheets.webp",
+      "look": "photo",
+      "render": true
     },
     "gallery": [
       {
@@ -1684,9 +1747,8 @@
               "ar": "أكياس ورقية وكرافت بشعارك، بمقابض حبل أو ملفوفة."
             },
             "photo": {
-              "src": "/subcategories/print-stationery/paper-bags.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/hand-holding-colorful-shopping-bags-against-a-light-background-uaWMyAIpF2g"
+              "src": "/subcategories/print-stationery/logo-bags.webp",
+              "render": true
             }
           },
           {
@@ -1738,13 +1800,17 @@
       "ar": "واجهات محلات وحروف بارزة وصناديق إضاءة ولوحات إرشادية، تساعد الناس على إيجادك وتذكّرك."
     },
     "photo": {
-      "src": "/services/cover-signage-letters.webp",
-      "look": "photo"
+      "src": "/services/cover-cafe-sign.webp",
+      "look": "photo",
+      "render": true
     },
     "gallery": [
       {
         "src": "/video/svc/signage.webp",
         "video": "/video/svc/signage.mp4"
+      },
+      {
+        "src": "/services/cover-signage-letters.webp"
       }
     ],
     "ranges": [
@@ -1786,9 +1852,8 @@
               "ar": "إضاءة LED خلف كل حرف تنشر هالة ناعمة على الجدار."
             },
             "photo": {
-              "src": "/subcategories/signage/backlit-3d.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/illuminated-cafe-sign-12944739/"
+              "src": "/subcategories/signage/halo-cafe.webp",
+              "render": true
             }
           },
           {
@@ -1821,6 +1886,36 @@
               "src": "/subcategories/signage/spotlit.webp",
               "site": "Pexels",
               "source": "https://www.pexels.com/photo/red-brick-building-with-restaurant-sign-in-nyc-37785062/"
+            }
+          },
+          {
+            "slug": "pylon-signs",
+            "name": {
+              "en": "Pylon signs",
+              "ar": "لوحات البايلون"
+            },
+            "line": {
+              "en": "Tall signs that stand at your entrance or by the road, seen from far away.",
+              "ar": "لوحات عالية تقف عند مدخلك أو على جانب الطريق، تُرى من بعيد."
+            },
+            "photo": {
+              "src": "/subcategories/signage/pylon-sign.webp",
+              "render": true
+            }
+          },
+          {
+            "slug": "acp-facades",
+            "name": {
+              "en": "ACP panels & facades",
+              "ar": "واجهات وألواح الكلادينج"
+            },
+            "line": {
+              "en": "Aluminium composite panels that give a shop front or building a clean, modern face.",
+              "ar": "ألواح ألمنيوم مركّبة تمنح واجهة المحل أو المبنى شكلاً أنيقاً وحديثاً."
+            },
+            "photo": {
+              "src": "/subcategories/signage/acp-facades.webp",
+              "render": true
             }
           },
           {
@@ -1974,9 +2069,8 @@
               "ar": "واجهات فليكس مطبوعة مشدودة على إطار مضيء."
             },
             "photo": {
-              "src": "/subcategories/signage/flex-lightbox.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/glowing-coffee-sign-in-dark--CFrhnKfhwA"
+              "src": "/subcategories/signage/lit-poster-stand.webp",
+              "render": true
             }
           },
           {
@@ -2052,9 +2146,8 @@
               "ar": "لوحات الغرف والطوابق والأقسام مثبتة على الجدران والأبواب."
             },
             "photo": {
-              "src": "/subcategories/signage/wall-signs.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/hall-c-sign-on-glass-wall-akGqU2Q7CDI"
+              "src": "/subcategories/signage/indoor-directory.webp",
+              "render": true
             }
           },
           {
@@ -2308,8 +2401,9 @@
       "ar": "أعلام ريشة وأعلام سواري ورول أب ولافتات كبيرة، تجعلك مرئياً من الجهة الأخرى للشارع."
     },
     "photo": {
-      "src": "/services/cover-flags.webp",
-      "look": "photo"
+      "src": "/services/cover-flag-set.webp",
+      "look": "photo",
+      "render": true
     },
     "gallery": [
       {
@@ -2667,15 +2761,19 @@
     "slug": "exhibitions-events",
     "visible": true,
     "name": {
-      "en": "Exhibition Booths & Fabrication",
-      "ar": "أجنحة المعارض والتصنيع"
+      "en": "Exhibition Booths & Kiosks",
+      "ar": "أجنحة المعارض والأكشاك"
     },
     "line": {
-      "en": "Exhibition booths and custom builds, made in our workshop and set up on site.",
-      "ar": "أجنحة معارض وأعمال تصنيع خاصة، نصنعها في ورشتنا ونركّبها في الموقع."
+      "en": "Exhibition booths, kiosks and custom builds, made in our workshop and set up on site.",
+      "ar": "أجنحة معارض وأكشاك وأعمال تصنيع خاصة، نصنعها في ورشتنا ونركّبها في الموقع."
+    },
+    "about": {
+      "en": "A stand that makes people stop and walk in. We make exhibition booths, kiosks and display counters in our workshop, print the graphics and set everything up on site, so you arrive to a booth that is ready.",
+      "ar": "جناح يجعل الناس يتوقفون ويدخلون. نصنع أجنحة المعارض والأكشاك وكاونترات العرض في ورشتنا، ونطبع الرسومات ونجهّز كل شيء في الموقع، لتصل إلى جناح جاهز."
     },
     "photo": {
-      "src": "/services/cover-exhibition-full.webp",
+      "src": "/services/cover-booth-curved.webp",
       "look": "photo",
       "render": true
     },
@@ -2777,6 +2875,21 @@
         },
         "types": [
           {
+            "slug": "kiosks",
+            "name": {
+              "en": "Kiosks",
+              "ar": "الأكشاك"
+            },
+            "line": {
+              "en": "Kiosks for malls and events, with your branding, counter and shelves.",
+              "ar": "أكشاك للمراكز التجارية والفعاليات تحمل علامتك، مع كاونتر ورفوف."
+            },
+            "photo": {
+              "src": "/subcategories/exhibitions-events/kiosks.webp",
+              "render": true
+            }
+          },
+          {
             "slug": "counters",
             "name": {
               "en": "Exhibition counters",
@@ -2787,9 +2900,8 @@
               "ar": "كاونترات وطاولات ترويجية بعلامتك."
             },
             "photo": {
-              "src": "/subcategories/exhibitions-events/counters.webp",
-              "site": "Pixabay",
-              "source": "https://pixabay.com/photos/office-desk-reception-business-5053798/"
+              "src": "/subcategories/exhibitions-events/promo-counter.webp",
+              "render": true
             }
           },
           {
@@ -2819,9 +2931,8 @@
               "ar": "حوامل أرضية ورفّية للمتاجر."
             },
             "photo": {
-              "src": "/subcategories/exhibitions-events/pos-stands.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/colorful-menorca-postcards-display-in-store-37838839/"
+              "src": "/subcategories/exhibitions-events/display-racks.webp",
+              "render": true
             }
           },
           {
@@ -2909,8 +3020,9 @@
       "ar": "خلفيات مسارح وهوية فعاليات، نجهّزها قبل وصول ضيوفك ونفكّها بعد انتهاء الفعالية."
     },
     "photo": {
-      "src": "/services/cover-event-hall.webp",
-      "look": "photo"
+      "src": "/services/cover-stage-led.webp",
+      "look": "photo",
+      "render": true
     },
     "gallery": [],
     "ranges": [
@@ -3178,6 +3290,21 @@
               "site": "Unsplash",
               "source": "https://unsplash.com/photos/tables-with-red-and-blue-patterned-tablecloths-and-black-chairs-NMuin3ox0Ik"
             }
+          },
+          {
+            "slug": "car-launches",
+            "name": {
+              "en": "Car launches & displays",
+              "ar": "إطلاق السيارات وعرضها"
+            },
+            "line": {
+              "en": "The backdrop, screen and stage branding for a car reveal or a showroom display.",
+              "ar": "الخلفية والشاشة وهوية المنصة لإطلاق سيارة أو عرضها في صالة."
+            },
+            "photo": {
+              "src": "/subcategories/event-setup/car-launches.webp",
+              "render": true
+            }
           }
         ],
         "products": []
@@ -3196,8 +3323,9 @@
       "ar": "شاشات LED داخلية وخارجية وإبداعية وللتأجير، نورّدها ونركّبها ونعتني بها."
     },
     "photo": {
-      "src": "/services/cover-led-wall.webp",
-      "look": "photo"
+      "src": "/services/cover-city-screen.webp",
+      "look": "photo",
+      "render": true
     },
     "gallery": [],
     "ranges": [
@@ -3223,9 +3351,8 @@
               "ar": "جدران عالية الدقة للردهات وصالات العرض والمحلات، واضحة عن قرب."
             },
             "photo": {
-              "src": "/subcategories/led-screens/indoor-led-walls.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/shanghai-airport-interior-with-skyline-display-40229189/"
+              "src": "/subcategories/led-screens/indoor-wall.webp",
+              "render": true
             }
           },
           {
@@ -3363,9 +3490,8 @@
               "ar": "ملصقات رقمية قائمة وأكشاك لمس يمكن نقلها."
             },
             "photo": {
-              "src": "/subcategories/led-screens/portable-kiosks.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/digital-menu-board-in-cafeteria-c7khRSSStJQ"
+              "src": "/subcategories/led-screens/totem-kiosk.webp",
+              "render": true
             }
           },
           {
@@ -3469,16 +3595,17 @@
     "slug": "acrylic-awards",
     "visible": true,
     "name": {
-      "en": "Customised Acrylic Works & Custom Awards",
-      "ar": "أعمال الأكريليك والجوائز حسب الطلب"
+      "en": "Acrylic Works & Trophies",
+      "ar": "أعمال الأكريليك والكؤوس"
     },
     "line": {
       "en": "Laser-cut acrylic, plaques, trophies and stands, to thank your people and show off your products.",
       "ar": "أكريليك مقصوص بالليزر ودروع وكؤوس وحوامل، لتكريم فريقك وعرض منتجاتك."
     },
     "photo": {
-      "src": "/services/cover-acrylic-laser.webp",
-      "look": "photo"
+      "src": "/services/cover-acrylic-trophies.webp",
+      "look": "photo",
+      "render": true
     },
     "gallery": [],
     "ranges": [
@@ -3714,9 +3841,8 @@
               "ar": "حوامل على شكل T وL للأسعار والقوائم والإعلانات."
             },
             "photo": {
-              "src": "/subcategories/acrylic-awards/sign-holders.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/a-table-number-signage-near-a-candle-12628200/"
+              "src": "/subcategories/acrylic-awards/acrylic-stand.webp",
+              "render": true
             }
           },
           {
@@ -3730,9 +3856,8 @@
               "ar": "درجات وكتل ترفع المنتجات في العرض."
             },
             "photo": {
-              "src": "/subcategories/acrylic-awards/product-risers.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/fancy-pieces-of-jewelry-on-display-9432649/"
+              "src": "/subcategories/acrylic-awards/lit-riser.webp",
+              "render": true
             }
           }
         ],

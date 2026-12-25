@@ -38,7 +38,7 @@ export function RangeForm({ service, at, onChange }: { service: Service; at: num
           {r.types.map((t, i) => (
             <Part key={types.keys[i]} name={t.name.en || 'New type'} note={t.line.en} src={t.photo?.src} unfinished={!both(t.name) || !both(t.line)} startOpen={!t.slug} i={i} count={r.types.length}
               onMove={(to) => { types.moveKey(i, to); set({ types: move(r.types, i, to) }); }} onRemove={() => { types.dropKey(i); set({ types: removeAt(r.types, i) }); }}>
-              <PhotoField label="Photo" hint={t.photo?.source ? 'This is a stock photo. Your own will look better.' : 'Square photos work best. Without one, the type shows as text.'} src={t.photo?.src} onChange={(src) => setType(i, { ...t, photo: { src } })} onRemove={() => setType(i, { slug: t.slug, name: t.name, line: t.line })} />
+              <PhotoField label="Photo" hint={t.photo?.source ? 'This is a stock photo. Your own will look better.' : t.photo?.render ? 'This is a design render, labelled as one. A photo of your own work will look better.' : 'Square photos work best. Without one, the type shows as text.'} src={t.photo?.src} onChange={(src) => setType(i, { ...t, photo: { src } })} onRemove={() => setType(i, { slug: t.slug, name: t.name, line: t.line })} />
               <Pair label="Name" value={t.name} onChange={(name) => setType(i, { ...t, name })} max={60} />
               <Pair label="Short line" value={t.line} onChange={(line) => setType(i, { ...t, line })} max={300} long />
             </Part>

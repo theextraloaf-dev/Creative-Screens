@@ -2,8 +2,8 @@
    the scroll, and the page pans from place to place while the sheet is in the air. Runs only when motion is allowed; with
    data saving on, or in a browser that can't read the frames, the six scenes stand as still pictures. */
 import crops from '../../data/hero-crops.json';
-import { COUNT, FIRST, HERO_SIZE, HERO_WIDE, REST, lastOf } from '../../data/hero-frames.ts';
-import { REACH, SCENE_AT, heroAt, wave } from '../../lib/hero-scroll.ts';
+import { BEYOND, COUNT, FIRST, HERO_SIZE, HERO_WIDE, REST, lastOf } from '../../data/hero-frames.ts';
+import { REACH, SCENE_AT, backdrop, driveOn, heroAt, wave } from '../../lib/hero-scroll.ts';
 import { reel } from './hero-reel.js';
 
 const PLACE = [0, 1, 2, 3, 3, 4]; // where each scene lies: the stand by day and by night are one place
@@ -37,9 +37,12 @@ function setting(root) {
       // the pictures of the next scene are fetched while this one plays
       for (; awake < scenes.length && awake <= act + 1; awake++) scenes[awake].querySelectorAll('img').forEach((img) => { img.loading = 'eager'; });
     },
-    /** The pictures that go with a frame; resting on one, its sharper still takes the canvas's place. */
-    dress(frame) {
-      layers.forEach(({ el, from, to }) => el.classList.toggle('is-off', frame < from || frame > to));
+    /** The pictures that go with a frame; resting on one, its sharper still takes the canvas's place. `behind`: the frame
+        whose pictures stand behind it, if that is another. */
+    dress(frame, behind = frame) {
+      layers.forEach(({ el, from, to }) => el.classList.toggle('is-off', behind < from || behind > to));
+      root.classList.toggle('is-driving', frame >= FIRST.drive && frame <= lastOf('drive'));
+      root.classList.toggle('is-gone', frame >= FIRST.drive && frame <= lastOf('fly'));
       const still = rests.get(frame);
       const next = still?.querySelector('img')?.naturalWidth ? still : null;
       if (next === sharp) return;
@@ -52,25 +55,45 @@ function setting(root) {
       layers.forEach(({ el }) => el.classList.remove('is-off'));
       sharp?.classList.remove('is-sharp');
       scenes.forEach((el) => el.classList.remove('is-said', 'is-away'));
-      root.classList.remove('is-live', 'is-ready', 'is-night', 'is-resting');
+      root.classList.remove('is-live', 'is-ready', 'is-night', 'is-resting', 'is-driving', 'is-gone');
       ['--p', '--pan', '--dark'].forEach((v) => root.style.removeProperty(v));
     },
   };
 }
 
 /** Draws the sheet: one frame at a time, each only where it is, since frames are cropped. */
-function painter(canvas, kind) {
+function painter(canvas, stage, kind) {
   const ctx = canvas.getContext('2d');
-  Object.assign(canvas, HERO_SIZE[kind]);
+  const { width, height } = HERO_SIZE[kind];
+  const rear = crops[kind][lastOf('drive')][0];
+  canvas.height = height;
+  let edge = width;
   let drawn = null;
-  const wipe = () => { if (drawn !== null) ctx.clearRect(...crops[kind][drawn]); drawn = null; };
+  let place = null;
+  const wipe = () => { if (drawn !== null) ctx.clearRect(...place); drawn = null; };
   return {
     drawn: () => drawn,
     wipe,
+    /** The page may go on past the picture (in Arabic, on a tablet): the canvas then goes on with it, for the van to leave by. */
+    fit() {
+      const shot = canvas.parentElement.getBoundingClientRect();
+      if (!shot.width) return;
+      const now = Math.ceil(((stage.getBoundingClientRect().right - shot.left) / shot.width) * width);
+      if (now !== edge) wipe(); // the van may have to be drawn somewhere else
+      edge = now;
+      const wide = Math.min(Math.max(edge, width), width + BEYOND);
+      canvas.style.setProperty('--pic', (width / wide).toFixed(5));
+      canvas.style.setProperty('--far', edge > wide ? '88%' : '100%'); // the widest screens of all: it drives into the dark
+      if (canvas.width === wide) return;
+      canvas.width = wide; // which also clears it
+      drawn = null;
+    },
     draw(n, bitmap) {
       if (n === drawn) return;
       wipe();
-      ctx.drawImage(bitmap, ...crops[kind][n]);
+      const [x, y, w, h] = crops[kind][n];
+      place = [x + Math.round(driveOn(n, edge, rear)), y, w, h];
+      ctx.drawImage(bitmap, ...place);
       drawn = n;
     },
   };
@@ -78,8 +101,8 @@ function painter(canvas, kind) {
 
 function play(root, kind, { gsap, ScrollTrigger, lenis }, giveUp) {
   const page = setting(root);
-  const paint = painter(root.querySelector('[data-hero-canvas]'), kind);
   const stage = root.querySelector('.ag-hero__stage');
+  const paint = painter(root.querySelector('[data-hero-canvas]'), stage, kind);
   const stuckAt = () => Math.round(parseFloat(getComputedStyle(stage).top) || 0); // under the site's header
   let state = heroAt(0);
   let phase = null;
@@ -88,7 +111,7 @@ function play(root, kind, { gsap, ScrollTrigger, lenis }, giveUp) {
     const found = frames.at(frame);
     if (found) { paint.draw(...found); root.classList.add('is-ready'); }
     else if (paint.drawn() !== null && Math.abs(paint.drawn() - frame) > REACH * 2) paint.wipe();
-    page.dress(paint.drawn() ?? frame);
+    page.dress(paint.drawn() ?? frame, backdrop(paint.drawn(), frame));
   };
   const frames = reel(kind, () => draw(), giveUp);
   const aim = (seconds) => {
@@ -103,7 +126,8 @@ function play(root, kind, { gsap, ScrollTrigger, lenis }, giveUp) {
   const tick = (_time, delta) => { if (phase !== null && st.isActive) aim(Math.min(delta, 100) / 1000); };
 
   root.classList.add('is-live');
-  const st = ScrollTrigger.create({ trigger: root, start: () => `top ${stuckAt()}`, end: 'bottom bottom', invalidateOnRefresh: true, onUpdate: (t) => show(t.progress) });
+  const st = ScrollTrigger.create({ trigger: root, start: () => `top ${stuckAt()}`, end: 'bottom bottom', invalidateOnRefresh: true, onUpdate: (t) => show(t.progress), onRefresh: () => { paint.fit(); draw(); } });
+  paint.fit();
   show(st.progress);
   gsap.ticker.add(tick);
 
@@ -123,7 +147,7 @@ function play(root, kind, { gsap, ScrollTrigger, lenis }, giveUp) {
     cancelAnimationFrame(focusing);
     if (!e.target.matches(':focus-visible')) return; // a click focuses too, and must not move what it is on
     const i = page.scenes.findIndex((s) => s.contains(e.target));
-    if (i >= 0) focusing = requestAnimationFrame(() => { if (state.act !== i || state.pan !== PLACE[i]) goTo(i, true); });
+    if (i >= 0) focusing = requestAnimationFrame(() => { if (state.act !== i || state.pan !== PLACE[i] || root.classList.contains('is-gone')) goTo(i, true); });
   };
   root.addEventListener('click', onClick);
   root.addEventListener('focusin', onFocus);

@@ -49,9 +49,9 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
     const types = info?.types ?? [];
     const products = subCategoryProducts[`${category}/${sb}`] ?? [];
     const photo = types.map((ty) => rangePhotos[`${category}/${ty.slug}`]).find(Boolean);
-    const art: FanItem | undefined = photo ? { src: photo.src, look: 'photo' }
+    const art: FanItem | undefined = photo ? { src: photo.src, look: 'photo', tag: photo.render ? S.render : undefined }
       : products[0] ? { src: products[0].image, look: products[0].look ?? 'object' }
-      : cover ? { src: cover.src, look: cover.look } : undefined;
+      : cover ? { src: cover.src, look: cover.look, tag: cover.render ? S.render : undefined } : undefined;
     return {
       types: types.map((ty) => ({ ...ty, photo: rangePhotos[`${category}/${ty.slug}`] })),
       slug: sb, name: cat.makes[j] ?? sb, intro: info?.intro[locale] ?? '', art, own: !!photo || !!products[0],
@@ -62,7 +62,7 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
   // the head's pictures: the service's key image first, then its own footage, its jobs, and more of its own range
   // photos (types the cards below don't lead with); never a picture the cards already show, never another trade's
   const inCards = new Set(whole ? [] : ranges.map((rg) => rg.art?.src));
-  const more = subs.flatMap((sb) => rangeTiles(category, sb));
+  const more = subs.flatMap((sb) => rangeTiles(category, sb, S.render));
   const tiles = pickTiles(serviceTiles(category, S.render).filter((it, k) => k === 0 || !inCards.has(it.src)), more.filter((it) => !inCards.has(it.src)), more);
   const fill = (count: number) => (
     <GridFill count={count} photo={fillPhoto(category)} labels={fillLabels(m)}>
@@ -75,7 +75,7 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
       <StructuredData data={serviceLd(locale, { name: cat.name, description: cat.line, path: `/services/${category}/` })} />
       <LightPage locale={locale}>
         <PageHead locale={locale} id="cat-title" className="lcat__head" trail={[{ label: m.nav.services, href: servicesHref }, { label: cat.name }]}
-          label={L.categoryScript} lines={serviceHeading(locale, category, undefined, cat.name, MADE_TO_ORDER.has(category) ? { comma: S.comma, ending: S.yourWay } : undefined)} lead={cat.line} quoteHref="#quote" tiles={tiles} />
+          label={L.categoryScript} lines={serviceHeading(locale, category, undefined, cat.name, MADE_TO_ORDER.has(category) ? { comma: S.comma, ending: S.yourWay } : undefined)} lead={cat.about ?? cat.line} quoteHref="#quote" tiles={tiles} />
 
         <Ground on="ochre" from="cream" seed={31} className="lcat__body">
           <div className="lcat__layout">
@@ -95,6 +95,7 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
                 <a className="lsvcs__card" href={`${servicesHref}${category}/${rg.slug}/`}>
                   <span className="lsvcs__art">
                     {rg.art && <img className={`is-${rg.art.look}`} src={rg.art.src} alt="" loading="lazy" decoding="async" />}
+                    {rg.art?.tag && <span className="ag-sample ltype__tag">{rg.art.tag}</span>}
                   </span>
                   <span className="lsvcs__num"><span className="ltr" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span> · {rg.count}</span>
                   <h3 className="lsvcs__name">{rg.name}</h3>

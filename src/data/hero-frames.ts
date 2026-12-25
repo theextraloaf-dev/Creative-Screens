@@ -6,7 +6,7 @@ import story from './hero-story.json' with { type: 'json' };
 
 export type HeroKind = 'wide' | 'tall';
 export type StoryPart = keyof typeof story;
-export type HeroStill = 'printer' | 'parked' | 'van' | 'flag' | 'hall' | 'stand' | 'shine' | 'box' | 'open';
+export type HeroStill = 'printer' | 'parked' | 'van' | 'hills' | 'flag' | 'hall' | 'stand' | 'shine' | 'box' | 'open';
 
 export const PARTS = Object.keys(story) as StoryPart[];
 export const COUNT: Readonly<Record<StoryPart, number>> = story;
@@ -15,6 +15,12 @@ export const FIRST = Object.fromEntries(PARTS.map((p, i) => [p, PARTS.slice(0, i
 export const FRAMES = PARTS.reduce((n, p) => n + story[p], 0);
 /** The frame a part ends on. */
 export const lastOf = (part: StoryPart): number => FIRST[part] + COUNT[part] - 1;
+
+/** At the end of the wrap the van is drawn whole, for this many frames; before them only the sheet is, over the van's still.
+    This and BEYOND are also in 3d/hero/render.py. */
+export const FINISH = 9;
+/** How many pixels further right than the picture the van's drive is drawn, for pages that go on past the picture. */
+export const BEYOND = 900;
 
 /** The frame each scene rests on, which is also its still sheet when there is no motion. Scene 5's screen has none. */
 export const REST = { print: 0, wrap: lastOf('wrap'), fly: FIRST.wave, build: FIRST.lights, give: lastOf('open') } as const;
@@ -30,7 +36,9 @@ export const HERO_WIDE = '(min-aspect-ratio: 8/5)';
 /** How wide the picture lies on the page, for picking a size; from .ag-hero__shot in hero.css. */
 export const HERO_SIZES: Record<HeroKind, string> = { wide: 'max(100vw, 165vh)', tall: '57vh' };
 
+/** Raise this whenever the pictures are packed again: browsers keep them for a week, and old frames must not mix with new. */
+const MADE = '?v=7';
 const pad = (n: number): string => String(n).padStart(3, '0');
 export const stillSrc = (kind: HeroKind, name: HeroStill | number, sharp = false): string =>
-  `/hero/${kind}/${typeof name === 'number' ? `rest-${pad(name)}` : name}${sharp ? '-sharp' : ''}.webp`;
-export const frameSrc = (kind: HeroKind, n: number): string => `/hero/${kind}/${pad(n)}.avif`;
+  `/hero/${kind}/${typeof name === 'number' ? `rest-${pad(name)}` : name}${sharp ? '-sharp' : ''}.webp${MADE}`;
+export const frameSrc = (kind: HeroKind, n: number): string => `/hero/${kind}/${pad(n)}.avif${MADE}`;

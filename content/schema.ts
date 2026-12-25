@@ -24,8 +24,8 @@ const look = z.enum(['photo', 'object']);
 
 const coverPhoto = z.strictObject({ src: imagePath, look, render: z.boolean().optional(), twin: z.boolean().optional() });
 const galleryPhoto = z.strictObject({ src: imagePath, video: z.string().regex(/^\/video\/[A-Za-z0-9_/-]+\.mp4$/).optional(), render: z.boolean().optional() });
-/** `site` and `source` credit a free stock photo; the client's own photos have neither */
-const typePhoto = z.strictObject({ src: imagePath, site: z.enum(['Unsplash', 'Pexels', 'Pixabay']).optional(), source: z.url({ protocol: /^https$/ }).optional() });
+/** `site` and `source` credit a free stock photo; `render` marks a design visual; the client's own photos have none of these */
+const typePhoto = z.strictObject({ src: imagePath, site: z.enum(['Unsplash', 'Pexels', 'Pixabay']).optional(), source: z.url({ protocol: /^https$/ }).optional(), render: z.boolean().optional() });
 const productPhoto = z.strictObject({ src: imagePath, look });
 
 const rangeType = z.strictObject({ slug, name: bi(SHORT), line: bi(LONG), photo: typePhoto.optional() });
@@ -33,8 +33,9 @@ const product = z.strictObject({ slug, name: bi(SHORT), photo: productPhoto.opti
 /** `gallery`: the range's own photos and clips, first in its page's head */
 const range = z.strictObject({ slug, name: bi(SHORT), intro: bi(LONG), gallery: z.array(galleryPhoto).max(RANGE_PHOTOS).optional(), types: z.array(rangeType).max(60), products: z.array(product).max(120) });
 
+/** `about`: a longer text for the service's own page, in place of its short line */
 const service = z.strictObject({
-  slug, visible: z.boolean(), name: bi(SHORT), line: bi(LONG),
+  slug, visible: z.boolean(), name: bi(SHORT), line: bi(LONG), about: bi(LONG).optional(),
   photo: coverPhoto.optional(), gallery: z.array(galleryPhoto).max(12), ranges: z.array(range).max(30),
 });
 const work = z.strictObject({

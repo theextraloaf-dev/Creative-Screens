@@ -45,6 +45,15 @@ test('publishing asks for both languages, and only for what is shown', () => {
   assert.deepEqual(publishIssues({ ...c, services: [...c.services, { ...bare, visible: false }] }), []);
 });
 
+test('the longer text of a service is optional, but never in one language only', () => {
+  const c = seed();
+  const withAbout = (about: Service['about']) => publishIssues({ ...c, services: [...c.services, newService({ about })] }).map((i) => i.message);
+  assert.deepEqual(withAbout(undefined), []);
+  assert.deepEqual(withAbout({ en: '', ar: '' }), []);
+  assert.deepEqual(withAbout({ en: 'We bend glass.', ar: 'نثني الزجاج.' }), []);
+  assert.deepEqual(withAbout({ en: 'We bend glass.', ar: '' }), ['Longer text is missing in Arabic']);
+});
+
 test('a problem inside a range says which range', () => {
   const c = seed(), s = newService();
   const broken = newService({ ranges: [s.ranges[0], { slug: '', name: { en: 'Tubes', ar: '' }, intro: { en: 'x', ar: 'س' }, types: [], products: [{ slug: '', name: { en: '', ar: '' } }] }] });

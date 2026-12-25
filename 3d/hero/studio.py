@@ -75,6 +75,14 @@ def strip(name,path,x0,x1,m,u=(0,1),v=(1,0),nx=40,wob=None):
     o=bpy.data.objects.new(name,e); bpy.context.collection.objects.link(o); return fin(o,m)
 def light(x,y,z,tx,ty,tz,p,sx,sy=None,col=(1,1,1)):
     d=bpy.data.lights.new('l','AREA'); d.energy=p; d.shape='RECTANGLE'; d.size=sx; d.size_y=sy or sx; d.color=col; o=bpy.data.objects.new('l',d); bpy.context.collection.objects.link(o); o.location=(x,y,z); o.rotation_euler=(Vector((tx,ty,tz))-o.location).to_track_quat('-Z','Y').to_euler(); return o
+def soften(l,edge=.42):
+    """A big softbox instead of a bare panel: bright in the middle, fading to its edges, so paint shows no hard-edged glare."""
+    l.data.use_nodes=True; nt=l.data.node_tree; N=nt.nodes.new; e=next(n for n in nt.nodes if n.type=='EMISSION'); g=N('ShaderNodeNewGeometry'); s=N('ShaderNodeSeparateXYZ'); nt.links.new(g.outputs['Parametric'],s.inputs[0]); k=None
+    for i in(0,1):
+        t=N('ShaderNodeMath'); t.operation='PINGPONG'; t.inputs[1].default_value=.5; nt.links.new(s.outputs[i],t.inputs[0]); r=N('ShaderNodeMapRange'); r.interpolation_type='SMOOTHSTEP'; r.inputs['From Max'].default_value=edge; nt.links.new(t.outputs[0],r.inputs['Value'])
+        if k: m=N('ShaderNodeMath'); m.operation='MULTIPLY'; nt.links.new(k,m.inputs[0]); nt.links.new(r.outputs[0],m.inputs[1]); k=m.outputs[0]
+        else: k=r.outputs[0]
+    m=N('ShaderNodeMath'); m.operation='MULTIPLY'; m.inputs[1].default_value=2.6; nt.links.new(k,m.inputs[0]); nt.links.new(m.outputs[0],e.inputs['Strength']); return l
 def cam(loc,to,lens,shift=(0,0)):
     d=bpy.data.cameras.new('c'); d.lens=lens; d.shift_x,d.shift_y=shift; o=bpy.data.objects.new('c',d); bpy.context.collection.objects.link(o); o.location=loc; o.rotation_euler=(Vector(to)-Vector(loc)).to_track_quat('-Z','Y').to_euler(); bpy.context.scene.camera=o
 def ground(z=0):

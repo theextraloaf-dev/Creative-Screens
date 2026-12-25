@@ -30,7 +30,7 @@ for (const [page, locale] of [['out/index.html', 'en'], ['out/ar/index.html', 'a
   test(`${page}: the hero's six scenes stand on their own without JavaScript, and their links lead somewhere`, { skip: !fs.existsSync(page) && 'no build' }, () => {
     const html = fs.readFileSync(page, 'utf8');
     const hero = html.match(/<section class="ag-hero"[\s\S]*?<\/section>/)?.[0] ?? '';
-    for (const pic of ['printer', 'van', 'flag', 'stand', 'shine', 'open', ...Object.values(REST)]) {
+    for (const pic of ['printer', 'van', 'hills', 'flag', 'stand', 'shine', 'open', ...Object.values(REST)]) {
       for (const kind of ['wide', 'tall'] as const) assert.ok(hero.includes(stillSrc(kind, pic as HeroStill)), `${kind} ${pic}`);
     }
     assert.equal(hero.match(/data-hero-scene/g)?.length, 6);

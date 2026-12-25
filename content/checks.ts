@@ -21,6 +21,7 @@ function duplicates(names: string[]): string[] {
 function checkService(s: Service, add: Add) {
   needBoth(s.name, 'Name', add);
   needBoth(s.line, 'Short line', add);
+  if (s.about && (has(s.about.en) || has(s.about.ar))) needBoth(s.about, 'Longer text', add);
   if (!s.photo) add('Main photo is missing');
   if (s.ranges.length === 0) add('Add at least one range');
   for (const d of duplicates(s.ranges.map((r) => r.name.en))) add(`Two ranges are both called "${d}"`);

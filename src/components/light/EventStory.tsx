@@ -4,12 +4,12 @@
    are in the range's list below. */
 import { Kicker } from './parts';
 
-export interface StoryItem { slug: string; name: string; line: string; src: string; stock: boolean }
-interface EventStoryProps { label: string; title: string; stockTag: string; items: StoryItem[] }
+export interface StoryItem { slug: string; name: string; line: string; src: string; tag?: string }
+interface EventStoryProps { label: string; title: string; items: StoryItem[] }
 
 const pad = (n: number): string => String(n).padStart(2, '0');
 
-export function EventStory({ label, title, stockTag, items }: EventStoryProps) {
+export function EventStory({ label, title, items }: EventStoryProps) {
   if (items.length === 0) return null;
   return (
     <section className="ag-panel ag-story" aria-labelledby="story-t">
@@ -22,7 +22,7 @@ export function EventStory({ label, title, stockTag, items }: EventStoryProps) {
               <li key={it.slug} className="ag-story__item" data-story-item>
                 <div className="ag-story__pic">
                   <img src={it.src} alt="" width="800" height="800" loading="lazy" decoding="async" />
-                  {it.stock && <span className="ag-sample ag-story__tag">{stockTag}</span>}
+                  {it.tag && <span className="ag-sample ag-story__tag">{it.tag}</span>}
                 </div>
                 <div className="ag-story__text">
                   <span className="ag-story__n ltr" aria-hidden="true">{pad(i + 1)} / {pad(items.length)}</span>

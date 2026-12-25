@@ -50,6 +50,7 @@
 }
 .hdr__nav a {
   position: relative;
+  white-space: nowrap;
   text-decoration: none;
   padding-block: 0.5rem;
 }
@@ -69,12 +70,15 @@
 .hdr__nav a[aria-current='page']::after {
   transform: scaleX(1);
 }
-.is-soon {
-  display: inline-flex;
-  align-items: center;
-  padding-block: 0.4rem;
-  color: var(--body);
-  cursor: default;
+/* the best seller's link: the lime square of the section labels before it */
+.hdr .is-featured::before {
+  content: '';
+  display: inline-block;
+  width: 0.5em;
+  height: 0.5em;
+  margin-inline-end: 0.5em;
+  background: var(--lime);
+  vertical-align: 0.1em;
 }
 .hdr__actions {
   display: flex;
@@ -167,14 +171,19 @@
   letter-spacing: -0.03em;
   line-height: 1;
 }
-.hdr__panel nav a,
-.hdr__panel .is-soon {
+.hdr__panel nav a {
   text-decoration: none;
   padding-block: 0.9rem;
   border-block-end: 1px solid var(--line);
 }
 .hdr__panel .ag-btn { align-self: stretch; justify-content: center; flex-shrink: 0; }
 
+/* narrow laptops: the logo goes home too, so its link makes room; the narrowest also sit closer together */
+@media (max-width: 1099px) { .hdr__nav a:first-child { display: none; } }
+@media (max-width: 1023px) {
+  .hdr__nav { gap: 0.85rem; letter-spacing: 0.02em; }
+  .hdr__quote { white-space: nowrap; }
+}
 @media (min-width: 960px) {
   .hdr__nav { display: flex; }
   .hdr__quote { display: inline-flex; }

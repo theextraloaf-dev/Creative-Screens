@@ -34,18 +34,18 @@ export function serviceTiles(service: string, renderLabel: string): HeadTile[] {
 }
 
 /** The pictures of what one range holds: its types, then its catalogue pieces. */
-export const rangeTiles = (service: string, range: string): HeadTile[] => [
+export const rangeTiles = (service: string, range: string, renderLabel: string): HeadTile[] => [
   ...(ranges[`${service}/${range}`]?.types ?? []).flatMap((t): HeadTile[] => {
     const photo = rangePhotos[`${service}/${t.slug}`];
-    return photo ? [{ src: photo.src, look: 'photo' }] : [];
+    return photo ? [{ src: photo.src, look: 'photo', tag: photo.render ? renderLabel : undefined }] : [];
   }),
   ...(subCategoryProducts[`${service}/${range}`] ?? []).map((p): HeadTile => ({ src: p.image, look: p.look ?? 'object' })),
 ];
 
 /** A range's page leads with its own photos and clips where it has them, then the range itself, then its service (the same photos follow straight below, so not all four). */
 export function rangeHead(service: string, range: string, renderLabel: string): HeadTile[] {
-  const own = rangeTiles(service, range);
-  const siblings = (subCategories[service] ?? []).filter((r) => r !== range).flatMap((r) => rangeTiles(service, r));
+  const own = rangeTiles(service, range, renderLabel);
+  const siblings = (subCategories[service] ?? []).filter((r) => r !== range).flatMap((r) => rangeTiles(service, r, renderLabel));
   const gallery = (rangeMedia[`${service}/${range}`] ?? []).map(mediaTile(renderLabel));
   return pickTiles(gallery, own.slice(0, 1), serviceTiles(service, renderLabel), own.slice(1), siblings);
 }
@@ -54,7 +54,7 @@ export function rangeHead(service: string, range: string, renderLabel: string): 
     an illustration (some are stock photos) or a render, so nobody takes them for this job or another finished one. */
 export function jobHead(job: Job, labels: { sample: string; illustration: string; render: string }): HeadTile[] {
   const own = job.photos.map((src, i): HeadTile => ({ src, look: job.look, tag: job.sample && i === 0 ? labels.sample : undefined }));
-  const others = [...serviceTiles(job.service, labels.render), ...(subCategories[job.service] ?? []).flatMap((r) => rangeTiles(job.service, r))];
+  const others = [...serviceTiles(job.service, labels.render), ...(subCategories[job.service] ?? []).flatMap((r) => rangeTiles(job.service, r, labels.render))];
   return pickTiles(own, others.map((t) => ({ ...t, tag: t.tag ?? labels.illustration, quiet: true })));
 }
 

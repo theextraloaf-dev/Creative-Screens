@@ -25,6 +25,7 @@ export function ServiceForm({ service: s, id, onChange }: { service: Service; id
       <Card title="The basics">
         <Pair label="Name" value={s.name} onChange={(name) => onChange({ ...s, name })} max={60} />
         <Pair label="Short line" hint="One sentence on what this service is." value={s.line} onChange={(line) => onChange({ ...s, line })} max={300} long />
+        <Pair label="Longer text" hint="Optional. Shown at the top of the service's own page in place of the short line." value={s.about ?? { en: '', ar: '' }} onChange={(about) => onChange({ ...s, about })} max={600} long optional />
       </Card>
       <Card title="Photos">
         <PhotoField label="Main photo" hint="Shown on the service's card and at the top of its page. Upright photos work best." src={s.photo?.src} onChange={(src) => onChange({ ...s, photo: { src, look: 'photo' } })} />
