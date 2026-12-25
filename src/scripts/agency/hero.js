@@ -8,9 +8,7 @@ import { onChange } from '../../lib/on-change.ts';
 import { fetchInTurn, fetchPictures, holdNothingBack } from './hero-pictures.js';
 import { reel } from './hero-reel.js';
 
-const PLACE = [0, 1, 2, 3, 3, 4]; // where each scene lies: the stand by day and by night are one place
-const DAY = 3;
-const NIGHT = 4;
+const DARK = [1, 4]; // the scenes in the dark: the van and the LED board
 const LOOP = Array.from({ length: COUNT.wave }, (_, i) => FIRST.wave + i);
 const clamp = (x, low, high) => Math.min(high, Math.max(low, x));
 const clamp01 = (x) => clamp(x, 0, 1);
@@ -26,7 +24,6 @@ function setting(root) {
   const words = scenes.map((el) => el.querySelector('.ag-hero__giant'));
   const slide = scenes.map((el) => onChange((screens) => { el.style.transform = `translate3d(0, ${(screens * 100).toFixed(2)}%, 0)`; }));
   const drift = words.map((el) => onChange((share) => { el.style.translate = `${(share * 40).toFixed(2)}cqw 0`; }));
-  const light = onChange((dark) => { scenes[NIGHT].style.opacity = dark.toFixed(3); });
   const fill = marks.map((el) => onChange((share) => el.style.setProperty('--f', share)));
   const point = onChange((act) => marks.forEach((el, i) => (act === i ? el.setAttribute('aria-current', 'step') : el.removeAttribute('aria-current'))));
   let awake = 0;
@@ -34,14 +31,13 @@ function setting(root) {
   return {
     scenes,
     marks,
-    show(progress, { pan, dark, act }) {
-      light(dark);
-      root.classList.toggle('is-night', Math.round(pan) === 1 || (Math.round(pan) === 3 && dark > 0.5)); // a dark place fills the screen
+    show(progress, { pan, act }) {
+      root.classList.toggle('is-night', DARK.includes(Math.round(pan))); // a dark place fills the screen
       scenes.forEach((el, i) => {
-        const away = Math.abs(PLACE[i] - pan) >= 1 || (i === DAY && dark === 1) || (i === NIGHT && dark === 0);
+        const away = Math.abs(i - pan) >= 1;
         el.classList.toggle('is-said', act === i);
         el.classList.toggle('is-away', away);
-        slide[i](clamp(PLACE[i] - pan, -1, 1)); // further off than one screen looks the same as just off it
+        slide[i](clamp(i - pan, -1, 1)); // further off than one screen looks the same as just off it
         if (!away) drift[i](SCENE_AT[i] - progress);
       });
       marks.forEach((_, i) => {
@@ -69,7 +65,7 @@ function setting(root) {
       sharp?.classList.remove('is-sharp');
       scenes.forEach((el) => el.classList.remove('is-said', 'is-away'));
       root.classList.remove('is-live', 'is-ready', 'is-night', 'is-resting', 'is-driving', 'is-gone');
-      scenes.forEach((el) => { el.style.transform = ''; el.style.opacity = ''; });
+      scenes.forEach((el) => { el.style.transform = ''; });
       words.forEach((el) => { el.style.translate = ''; });
     },
   };
@@ -161,7 +157,7 @@ function play(root, kind, { gsap, ScrollTrigger, lenis }, giveUp) {
     cancelAnimationFrame(focusing);
     if (!e.target.matches(':focus-visible')) return; // a click focuses too, and must not move what it is on
     const i = page.scenes.findIndex((s) => s.contains(e.target));
-    if (i >= 0) focusing = requestAnimationFrame(() => { if (state.act !== i || state.pan !== PLACE[i] || root.classList.contains('is-gone')) goTo(i, true); });
+    if (i >= 0) focusing = requestAnimationFrame(() => { if (state.act !== i || state.pan !== i || root.classList.contains('is-gone')) goTo(i, true); });
   };
   root.addEventListener('load', draw, true); // the sharp still of the frame on show may just have come in
   root.addEventListener('click', onClick);

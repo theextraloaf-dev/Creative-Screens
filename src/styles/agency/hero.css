@@ -40,6 +40,8 @@
 .ag-hero__scene--fly .ag-hero__shot picture.ag-hero__hills:not(.ag-hero__still) img { mask-image: linear-gradient(to right, transparent, #000 13%, #000 80%, transparent); }
 /* so do the shadows drawn with the sheet */
 .ag-hero__still img, .ag-hero__scene--wrap .ag-hero__shot picture:not(.ag-hero__still) img { mask-image: linear-gradient(to right, transparent, #000 5%, #000 97%, transparent); }
+/* the LED board's own floor and glow fade out by themselves, and here, below the wide screens, it fills the picture's width */
+.ag-hero__scene--shine .ag-hero__shot picture:not(.ag-hero__still) img { mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent); }
 /* the light the van stands in, so that its shadow shows on the dark floor */
 .ag-hero__scene--wrap .ag-hero__shot { background: radial-gradient(48% 8% at 50% 69%, rgb(173 190 214 / 0.17), rgb(173 190 214 / 0.06) 55%, transparent), radial-gradient(50% 24% at 50% 59%, rgb(120 140 172 / 0.15), rgb(120 140 172 / 0.05) 55%, transparent); }
 
@@ -59,6 +61,7 @@
   color: var(--giant);
 }
 html[lang='ar'] .ag-hero__giant { letter-spacing: 0; line-height: 1; }
+.ag-hero__scene--shine .ag-hero__giant { inset-block-start: 40cqh; }      /* the LED board stands higher than the rest */
 
 /* the words */
 .ag-hero__text {
@@ -109,7 +112,8 @@ html[lang='ar'] .ag-hero .ag-hero__title { line-height: 1.2; }
   .ag-hero__giant { inset-block-start: 6cqh; inset-inline: 32cqw auto; font-size: min(24.5cqw, 48cqh); text-align: start; }
   .ag-hero__scene--wrap .ag-hero__giant { inset-inline-start: 60cqw; font-size: min(14.5cqw, 26cqh); }
   html[dir='rtl'] .ag-hero__scene--wrap .ag-hero__giant { inset-inline-start: 32cqw; }
-  .ag-hero__scene:is(.ag-hero__scene--build, .ag-hero__scene--shine) .ag-hero__giant { inset-block-start: 2cqh; font-size: min(19cqw, 36cqh); }
+  .ag-hero__scene.ag-hero__scene--build .ag-hero__giant { inset-block-start: 2cqh; font-size: min(19cqw, 36cqh); }
+  .ag-hero__scene--shine .ag-hero__giant { display: none; }      /* the LED board covers all but a bit of it */
   .ag-hero__text {
     inset-block: 0;
     inset-inline: 0 auto;
@@ -145,7 +149,7 @@ html[lang='ar'] .ag-hero .ag-hero__title { line-height: 1.2; }
 html.motion .ag-hero__scene:not(.ag-hero__scene--print) picture:not(.is-due) { display: none; }
 
 /* scrolling: a tall section with a stage that sticks; the scenes and the sheet lie on it, and the script slides each scene
-   past, drifts its big word and brings up the night (hero.js). Scenes off the stage show nothing, but their links keep their turn with the Tab
+   past and drifts its big word (hero.js). Scenes off the stage show nothing, but their links keep their turn with the Tab
    key: reaching one brings its scene up (hero.js). */
 .ag-hero.is-live { height: calc((var(--story) + 1) * var(--screen)); }
 .is-live .ag-hero__stage { position: sticky; inset-block-start: var(--head); height: var(--screen); overflow: clip; }
@@ -153,10 +157,13 @@ html.motion .ag-hero__scene:not(.ag-hero__scene--print) picture:not(.is-due) { d
 /* a layer of its own: otherwise every picture in front of the word is drawn again each time it moves */
 .is-live .ag-hero__giant { will-change: translate; }
 .is-live .is-away > :is(.ag-hero__shot, .ag-hero__giant) { visibility: hidden; }
-.is-live .ag-hero__scene--shine { opacity: 0; pointer-events: none; }
 .is-live .ag-hero__sheet { display: block; position: absolute; inset: 0; container-type: size; pointer-events: none; }
 .is-live .ag-hero__live { display: block; }
 .is-live .is-off { opacity: 0; }
+/* the LED board comes on in a blink; the dark one waits behind it until it has */
+.is-live .ag-hero__scene--shine picture { transition: opacity 0.16s linear; }
+.is-live .ag-hero__scene--shine .ag-hero__live { transition-duration: 0s; }
+.is-live .ag-hero__scene--shine .ag-hero__live.is-off { transition-delay: 0.16s; }
 /* the still sheets give way to the canvas once it has a frame to show; the later ones would give the ending away. When
    the story rests on a frame, its still, which is sharper on dense screens, stands in for the canvas. */
 .is-live .ag-hero__scene:not(.ag-hero__scene--print) .ag-hero__still,

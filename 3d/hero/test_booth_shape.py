@@ -17,8 +17,8 @@ AIR = {"wide": 16, "tall": 8}
 
 X, Y, Z, WIDTH, HEIGHT = WALL
 SCREEN = np.array([(X, Y, Z), (X, Y, Z + HEIGHT), (X + WIDTH, Y, Z), (X + WIDTH, Y, Z + HEIGHT)])
-# the words on it by day and by night: how far along it each reaches, and how far down from its top
-WORDS = {"MEET": (0.07, 0.66, 0.21, 0.51), "US": (0.07, 0.38, 0.54, 0.84), "WOW": (0.16, 0.89, 0.28, 0.70)}
+# the words on the sheet that covers it: how far along it each reaches, and how far down from its top
+WORDS = {"MEET": (0.07, 0.66, 0.21, 0.51), "US": (0.07, 0.38, 0.54, 0.84)}
 
 
 def word(name: str) -> np.ndarray:

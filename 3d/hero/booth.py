@@ -1,6 +1,6 @@
-"""Hero scenes 4 and 5: an exhibition booth with a kiosk in front. By day the screen in its back wall is the lime sheet; with
-the lights down that screen is an LED wall and the booth's own lights glow. The layout is in booth_shape.py, the kiosk's
-artwork in art_booth.py. build() returns the parts that arrive while the booth is set up, and what glows at night."""
+"""Hero scene 4: an exhibition booth with a kiosk in front. The screen in its back wall is dark, and covered by the lime
+sheet until that flies on. The layout is in booth_shape.py, the kiosk's artwork in art_booth.py. build() returns the parts
+that arrive while the booth is set up."""
 
 from collections.abc import Callable
 import math
@@ -19,7 +19,6 @@ from studio import H, box, cyl, fillet, img, light, mat, prism
 
 Material = bpy.types.Material
 Object = bpy.types.Object
-Socket = bpy.types.NodeSocket
 
 TAKES = 0.28  # how much of the scene's time one part needs to arrive
 
@@ -40,12 +39,6 @@ class Part(NamedTuple):
             return Matrix.Translation(Vector(self.way) * abs(1 - k))
         at = Matrix.Translation(self.root)
         return at @ Matrix.Diagonal([max(0.002, 1 + g * (k - 1)) for g in self.grow] + [1]) @ at.inverted()
-
-
-class Booth(NamedTuple):
-    parts: list[Part]
-    screen: Socket  # how bright the LED wall is
-    night: list[tuple[Socket, float]]  # what glows when the lights are down, and how strongly
 
 
 class Finish(NamedTuple):
@@ -80,18 +73,8 @@ def _finish() -> Finish:
     )
 
 
-def _strength(m: Material) -> Socket:
-    return m.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
-
-
-def _lit_print(name: str) -> Material:
-    """A print that can also be lit from behind."""
-    m = img(name, f"{H}art/{name}.png", 0.5, coat=0.06)
-    nt = m.node_tree
-    picture = next(n for n in nt.nodes if n.type == "TEX_IMAGE")
-    nt.links.new(picture.outputs[0], nt.nodes["Principled BSDF"].inputs["Emission Color"])
-    _strength(m).default_value = 0
-    return m
+def _print(name: str) -> Material:
+    return img(name, f"{H}art/{name}.png", 0.5, coat=0.06)
 
 
 def _made(build: Callable[..., None], *args: object, at: Matrix | None = None) -> list[Object]:
@@ -277,9 +260,8 @@ def wall_washer() -> Object:
     return light((c.x0 + c.x1) / 2, c.y0 + 0.55, c.z0 - 0.06, 0, WALL[1], 1.25, 34, c.x1 - c.x0 - 0.5, 0.25, (1, 0.96, 0.89))
 
 
-def build() -> Booth:
-    f, prints = _finish(), (_lit_print("kiosk"), _lit_print("kiosk-sign"))
+def build() -> list[Part]:
+    f, prints = _finish(), (_print("kiosk"), _print("kiosk-sign"))
     _shell(f)
-    screen = led()
-    glow = ((f.face, 5), (f.lens, 9), (f.warm, 4), (f.edge, 1.5), (prints[0], 0.28), (prints[1], 0.7))
-    return Booth(_parts(f, prints), screen, [(_strength(m), k) for m, k in glow])
+    led().default_value = 0
+    return _parts(f, prints)

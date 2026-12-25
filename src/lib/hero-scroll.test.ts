@@ -2,14 +2,14 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { test } from 'node:test';
 import crops from '../data/hero-crops.json' with { type: 'json' };
-import { BEYOND, COUNT, FINISH, FIRST, FRAMES, HERO_SIZE, PARTS, REST, frameSrc, lastOf, stillSrc, type HeroStill } from '../data/hero-frames.ts';
+import { BEYOND, COUNT, FINISH, FIRST, FRAMES, HERO_SIZE, LIT, PARTS, REST, frameSrc, lastOf, stillSrc, type HeroStill } from '../data/hero-frames.ts';
 import { REACH, SCENE_AT, STORY, backdrop, driveOn, framesAround, heroAt, nearestLoaded, nextToLoad, wave } from './hero-scroll.ts';
 
 const steps = (n: number): number[] => Array.from({ length: n + 1 }, (_, i) => i / n);
 
 test('the story opens on the printer and ends on the open gift box', () => {
-  assert.deepEqual(heroAt(0), { frame: 0, pan: 0, dark: 0, act: 0 });
-  assert.deepEqual(heroAt(1), { frame: FRAMES - 1, pan: 4, dark: 1, act: 5 });
+  assert.deepEqual(heroAt(0), { frame: 0, pan: 0, act: 0 });
+  assert.deepEqual(heroAt(1), { frame: FRAMES - 1, pan: 5, act: 5 });
 });
 
 test('scrolling down only ever moves the story forward, a frame at a time but for the waving flag', () => {
@@ -18,31 +18,35 @@ test('scrolling down only ever moves the story forward, a frame at a time but fo
     const now = heroAt(p);
     const step = now.frame - before.frame;
     assert.ok(step >= 0 && (step <= 1 || (before.frame === FIRST.wave && now.frame <= FIRST.go + 1)), `frame at ${p}: ${before.frame} to ${now.frame}`);
-    for (const k of ['pan', 'dark', 'act'] as const) assert.ok(now[k] >= before[k], `${k} at ${p}`);
+    for (const k of ['pan', 'act'] as const) assert.ok(now[k] >= before[k], `${k} at ${p}`);
     assert.ok(now.act - before.act <= 1, `act at ${p}`);
     before = now;
   }
 });
 
-test('the places only change while the sheet is in the air, and the lights only on the stand', () => {
-  const flying = (f: number): boolean => (['fall', 'fly', 'go', 'down'] as const).some((p) => f >= FIRST[p] - 1 && f <= lastOf(p) + 1);
+test('the places only change while the sheet is in the air', () => {
+  const flying = (f: number): boolean => (['fall', 'fly', 'go', 'raise', 'down'] as const).some((p) => f >= FIRST[p] - 1 && f <= lastOf(p) + 1);
   for (const p of steps(2000)) {
-    const { frame, pan, dark } = heroAt(p);
+    const { frame, pan } = heroAt(p);
     if (!flying(frame) && frame !== FIRST.wave) assert.ok(Number.isInteger(pan), `pan ${pan} at frame ${frame}`);
-    if (dark > 0 && dark < 1) assert.equal(pan, 3);
   }
 });
 
 test('each scene has a place to jump to, where its words are up and its place fills the screen', () => {
-  const places = [0, 1, 2, 3, 3, 4];
   assert.equal(SCENE_AT.length, 6);
   SCENE_AT.forEach((p, i) => {
-    const { act, pan, dark } = heroAt(p);
-    assert.deepEqual([act, pan], [i, places[i]], `scene ${i + 1}`);
-    assert.equal(dark, i > 3 ? 1 : 0);
+    const { act, pan } = heroAt(p);
+    assert.deepEqual([act, pan], [i, i], `scene ${i + 1}`);
   });
   assert.equal(heroAt(SCENE_AT[1]).frame, REST.wrap);
   assert.equal(heroAt(SCENE_AT[4]).frame, lastOf('drop'), 'the screen is clear');
+});
+
+test('the LED board comes on once it fills the screen, while the sheet is being pulled off it', () => {
+  assert.ok(LIT > FIRST.drop && LIT <= FIRST.drop + COUNT.drop / 4, String(LIT));
+  const on = steps(4000).find((p) => heroAt(p).frame >= LIT) ?? 0;
+  assert.deepEqual([heroAt(on).pan, heroAt(on).act], [4, 4]);
+  assert.ok((SCENE_AT[4] - on) * STORY > 0.2, 'and there is time to look at it');
 });
 
 test('once past the flag, scrolling moves the sheet on at once', () => {
@@ -124,7 +128,7 @@ test('the renderer and the page agree on how the van is drawn', () => {
 
 test('every picture the hero asks for is there, in both shapes, and each set stays light', () => {
   assert.equal(PARTS.reduce((n, p) => n + COUNT[p], 0), FRAMES);
-  const stills: HeroStill[] = ['printer', 'parked', 'van', 'hills', 'flag', 'hall', 'stand', 'shine', 'box', 'open'];
+  const stills: HeroStill[] = ['printer', 'parked', 'van', 'hills', 'flag', 'hall', 'stand', 'board', 'shine', 'box', 'open'];
   const size = (f: string): number => fs.statSync(`public${f.split('?')[0]}`).size;
   assert.ok(FINISH < COUNT.wrap);
   for (const kind of ['wide', 'tall'] as const) {
@@ -145,7 +149,7 @@ test('what is drawn whole has nothing behind it, and until it has arrived the pl
   const bare = FIRST.build - 1;
   assert.equal(backdrop(FIRST.build, FIRST.build), FIRST.build, 'the stand is drawn, so its empty platform goes');
   for (let n = FIRST.build; n <= lastOf('build'); n++) assert.equal(backdrop(null, n), bare, `frame ${n} has not arrived: the empty platform stays`);
-  assert.equal(backdrop(null, FIRST.lights), FIRST.lights, 'the finished stand is a still');
+  assert.equal(backdrop(null, FIRST.peel), FIRST.peel, 'the finished stand is a still');
   assert.equal(backdrop(null, REST.wrap), FIRST.drive - FINISH - 1, 'the plain van stays until the finished one has arrived');
   assert.equal(backdrop(null, 3), 3);
   assert.equal(backdrop(5, 9), 5, 'the pictures go with the frame that is drawn, not with the one on its way');

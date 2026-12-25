@@ -6,7 +6,7 @@ import story from './hero-story.json' with { type: 'json' };
 
 export type HeroKind = 'wide' | 'tall';
 export type StoryPart = keyof typeof story;
-export type HeroStill = 'printer' | 'parked' | 'van' | 'hills' | 'flag' | 'hall' | 'stand' | 'shine' | 'box' | 'open';
+export type HeroStill = 'printer' | 'parked' | 'van' | 'hills' | 'flag' | 'hall' | 'stand' | 'board' | 'shine' | 'box' | 'open';
 
 export const PARTS = Object.keys(story) as StoryPart[];
 export const COUNT: Readonly<Record<StoryPart, number>> = story;
@@ -22,8 +22,11 @@ export const FINISH = 9;
 /** How many pixels further right than the picture the van's drive is drawn, for pages that go on past the picture. */
 export const BEYOND = 900;
 
-/** The frame each scene rests on, which is also its still sheet when there is no motion. Scene 5's screen has none. */
-export const REST = { print: 0, wrap: lastOf('wrap'), fly: FIRST.wave, build: FIRST.lights, give: lastOf('open') } as const;
+/** The LED board (scene 5) comes on at this frame, when the sheet has begun to lift off it. */
+export const LIT = FIRST.drop + 2;
+
+/** The frame each scene rests on, which is also its still sheet when there is no motion. Scene 5 rests on the lit board, without it. */
+export const REST = { print: 0, wrap: lastOf('wrap'), fly: FIRST.wave, build: FIRST.peel, give: lastOf('open') } as const;
 
 export const HERO_SIZE: Record<HeroKind, { width: number; height: number }> = {
   wide: { width: 1920, height: 1080 },
@@ -37,7 +40,7 @@ export const HERO_WIDE = '(min-aspect-ratio: 8/5)';
 export const HERO_SIZES: Record<HeroKind, string> = { wide: 'max(100vw, 165vh)', tall: '57vh' };
 
 /** Raise this whenever the pictures are packed again: browsers keep them for a week, and old frames must not mix with new. */
-const MADE = '?v=7';
+const MADE = '?v=9';
 const pad = (n: number): string => String(n).padStart(3, '0');
 export const stillSrc = (kind: HeroKind, name: HeroStill | number, sharp = false): string =>
   `/hero/${kind}/${typeof name === 'number' ? `rest-${pad(name)}` : name}${sharp ? '-sharp' : ''}.webp${MADE}`;
