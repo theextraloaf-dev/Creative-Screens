@@ -68,7 +68,7 @@ def cover() -> Material:
 
 
 def laptop(case: Material) -> None:
-    """Open, showing what the booth's screen shows at night."""
+    """Open, showing what LED screens can do."""
     box(0, 0, 0.008, 0.33, 0.23, 0.014, case, 0.006, 3)
     tilt, w, h = math.radians(17), 0.33, 0.215
     c, s = math.cos(tilt), math.sin(tilt)

@@ -2,27 +2,27 @@
    (breadcrumb, the service's giant name, its line, a quote button that drops to the form below, and a fan of what it
    makes); on ochre, "What we make": its ranges as cards (photo, what the range is, how many types), each opening
    the range's own page (RangePage, after dlxprint.com's range pages), or, for a small service, every item under its
-   range's name (src/data/service-pages.ts); this service's finished jobs; how an order
+   range's name (src/data/service-pages.ts); how an order
    works and the common questions; the quote form already set to this service; and the previous and next services.
    Rendered on the server; only the form runs in the browser.
    Design: docs/superpowers/specs/2026-11-20-light-style-sitewide-design.md */
 import { notFound } from 'next/navigation';
-import { jobs } from '@/data/jobs';
 import { hrefFor, messages, otherLocale, type Locale } from '@/i18n';
 import { subCategories } from '@/data/sub-categories';
 import { subCategoryProducts } from '@/data/sub-category-products';
 import { ranges as rangeInfo } from '@/data/ranges';
 import { rangePhotos } from '@/data/range-photos';
-import { serviceCover } from '@/data/service-media';
+import { rangeCovers, serviceCover } from '@/data/service-media';
 import { MADE_TO_ORDER, ONE_PAGE } from '@/data/service-pages';
 import { fillPhoto } from '@/data/fill-photos';
 import { serviceHeading, serviceLd } from '@/lib/seo';
-import { pickTiles, rangeTiles, serviceTiles } from '@/lib/head-tiles';
-import { Faq, Ground, JobsDialog, Kicker, LightPage, PageHead, Steps, type FanItem } from './light/parts';
+import { oneOfEach, pickTiles, serviceTiles } from '@/lib/head-tiles';
+import { GIFTS } from '@/lib/nav';
+import { Faq, Ground, LightPage, PageHead, Steps, type FanItem } from './light/parts';
 import { GridFill, fillLabels } from './light/GridFill';
 import { QuoteLink } from './light/QuoteLink';
+import { BrandsSection } from './light/BrandTiles';
 import { TypesGrid } from './light/TypesGrid';
-import { JobCard, cardLabels } from './light/JobCard';
 import { QuoteSection } from './QuoteSection';
 import { Shell } from './Shell';
 import { StructuredData } from './StructuredData';
@@ -40,29 +40,30 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
   const subs = subCategories[category] ?? [];
   const prev = items[(at - 1 + items.length) % items.length];
   const next = items[(at + 1) % items.length];
-  const ownJobs = jobs.filter((j) => j.service === category);
   const cover = serviceCover[category];
   const whole = ONE_PAGE.has(category);
-  // each range as a card: its first type photo, else its first catalogue piece, else the service's cover
+  // each range as a card: its group picture, else its first type photo, else its first catalogue piece, else the service's cover
   const ranges = subs.map((sb, j) => {
     const info = rangeInfo[`${category}/${sb}`];
     const types = info?.types ?? [];
     const products = subCategoryProducts[`${category}/${sb}`] ?? [];
     const photo = types.map((ty) => rangePhotos[`${category}/${ty.slug}`]).find(Boolean);
-    const art: FanItem | undefined = photo ? { src: photo.src, look: 'photo', tag: photo.render ? S.render : undefined }
+    const group = rangeCovers[`${category}/${sb}`];
+    const art: FanItem | undefined = group ? { src: group, look: 'photo' } : photo ? { src: photo.src, look: 'photo', tag: photo.render ? S.render : undefined }
       : products[0] ? { src: products[0].image, look: products[0].look ?? 'object' }
       : cover ? { src: cover.src, look: cover.look, tag: cover.render ? S.render : undefined } : undefined;
     return {
+      alt: group ? S.groupAlt.replace('{name}', cat.makes[j] ?? sb) : cat.makes[j] ?? sb,
       types: types.map((ty) => ({ ...ty, photo: rangePhotos[`${category}/${ty.slug}`] })),
-      slug: sb, name: cat.makes[j] ?? sb, intro: info?.intro[locale] ?? '', art, own: !!photo || !!products[0],
-      count: types.length ? S.typesCount.replace('{n}', String(types.length)) : S.piecesCount.replace('{n}', String(products.length)),
+      slug: sb, name: cat.makes[j] ?? sb, intro: info?.intro[locale] ?? '', art,
+      count: types.length > products.length ? S.typesCount.replace('{n}', String(types.length)) : S.piecesCount.replace('{n}', String(products.length)),
     };
   });
 
-  // the head's pictures: the service's key image first, then its own footage, its jobs, and more of its own range
+  // the head's pictures: the service's key image first, then its own footage, and more of its own range
   // photos (types the cards below don't lead with); never a picture the cards already show, never another trade's
   const inCards = new Set(whole ? [] : ranges.map((rg) => rg.art?.src));
-  const more = subs.flatMap((sb) => rangeTiles(category, sb, S.render));
+  const more = oneOfEach(category, S.render);
   const tiles = pickTiles(serviceTiles(category, S.render).filter((it, k) => k === 0 || !inCards.has(it.src)), more.filter((it) => !inCards.has(it.src)), more);
   const fill = (count: number) => (
     <GridFill count={count} photo={fillPhoto(category)} labels={fillLabels(m)}>
@@ -94,7 +95,7 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
               <li key={rg.slug} className="lsvcs__item" data-reveal="up" data-delay={(i % 3) * 0.08}>
                 <a className="lsvcs__card" href={`${servicesHref}${category}/${rg.slug}/`}>
                   <span className="lsvcs__art">
-                    {rg.art && <img className={`is-${rg.art.look}`} src={rg.art.src} alt="" loading="lazy" decoding="async" />}
+                    {rg.art && <img className={`is-${rg.art.look}`} src={rg.art.src} alt={rg.alt} loading="lazy" decoding="async" />}
                     {rg.art?.tag && <span className="ag-sample ltype__tag">{rg.art.tag}</span>}
                   </span>
                   <span className="lsvcs__num"><span className="ltr" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span> · {rg.count}</span>
@@ -108,14 +109,9 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
           </ol>}
         </Ground>
 
-        {ownJobs.length > 0 && (
-          <Ground on="cream" label="cat-jobs-t" className="lsub-jobs">
-            <Kicker script={L.jobsScript} bold={L.jobsKicker} />
-            <h2 id="cat-jobs-t" className="lsection-title">{S.jobsTitle}</h2>
-            <ul className="lworks__grid">{ownJobs.map((j) => <JobCard key={j.slug} job={j} locale={locale} labels={cardLabels(m)} />)}{fill(ownJobs.length)}</ul>
-          </Ground>
-        )}
-        <Steps locale={locale} ordered={MADE_TO_ORDER.has(category)} />
+        {category === GIFTS && <BrandsSection locale={locale} />}
+
+        <Steps locale={locale} quoteHere ordered={MADE_TO_ORDER.has(category)} />
         <Faq locale={locale} />
         <QuoteSection locale={locale} service={category} />
 
@@ -124,7 +120,6 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
           <a href={`${servicesHref}${next.slug}/`} rel="next"><small>{S.nextService}</small><b>{next.name}</b></a>
         </nav>
       </LightPage>
-      <JobsDialog locale={locale} />
     </Shell>
   );
 }

@@ -27,8 +27,10 @@ export function RangeForm({ service, at, onChange }: { service: Service; at: num
       <Card title="The basics">
         <Pair label="Name" value={r.name} onChange={(name) => set({ name })} max={60} />
         <Pair label="Explanation" hint="One or two sentences on what this range covers." value={r.intro} onChange={(intro) => set({ intro })} max={600} long />
+        {ownPage && <Pair label="Longer text" hint="Optional. Good to know before ordering, shown further down the range's own page." value={r.about ?? empty()} onChange={(about) => set({ about })} max={600} long optional />}
       </Card>
       {ownPage && <Card title="Photos">
+        <PhotoField label="Main picture" hint="Optional. One picture for the whole range, such as several products together. It shows on the range's card and first on its page." src={r.cover} onChange={(cover) => set({ cover })} onRemove={() => set({ cover: undefined })} />
         <PhotoList label="Photos for the top of the page" hint="Optional. Up to four of your own photos of this range, in the order they show." max={RANGE_PHOTOS} photos={gallery.map((g) => ({ src: g.src, tag: g.video ? 'Video' : undefined }))}
           onAdd={(srcs) => set({ gallery: [...gallery, ...srcs.map((src) => ({ src }))] })} onRemove={(i) => set({ gallery: removeAt(gallery, i) })} onFirst={(i) => set({ gallery: move(gallery, i, 0) })} />
       </Card>}

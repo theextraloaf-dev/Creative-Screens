@@ -29,6 +29,7 @@ function checkService(s: Service, add: Add) {
     const name = r.name.en.trim() || `Range ${i + 1}`;
     needBoth(r.name, `${name}: name`, add, i);
     needBoth(r.intro, `${name}: explanation`, add, i);
+    if (r.about && (has(r.about.en) || has(r.about.ar))) needBoth(r.about, `${name}: longer text`, add, i);
     if (r.types.length + r.products.length === 0) add(`${name}: add at least one type or product`, i);
     r.types.forEach((t, k) => {
       const type = `${name}, ${t.name.en.trim() || `type ${k + 1}`}`;

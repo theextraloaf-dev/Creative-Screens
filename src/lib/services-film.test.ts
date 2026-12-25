@@ -6,7 +6,7 @@ import { introBeats, introLogoAt } from '../data/intro-film.ts';
 import { allServices } from '../data/services.ts';
 
 test('the film and its poster exist, and its cuts run in order up to the logo card', () => {
-  for (const f of ['intro-1080.mp4', 'intro-720.mp4', 'intro-poster.webp']) assert.ok(fs.existsSync(`public/video/${f}`), f);
+  for (const f of ['intro-1080.mp4', 'intro-720.mp4', 'intro-poster.webp', 'intro-poster-tall.webp']) assert.ok(fs.existsSync(`public/video/${f}`), f);
   assert.equal(introBeats[0].at, 0);
   introBeats.forEach((b, i) => assert.ok(b.at < (introBeats[i + 1]?.at ?? introLogoAt), b.service));
 });

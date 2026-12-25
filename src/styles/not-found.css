@@ -1,0 +1,17 @@
+/* The page for a wrong address (src/app/global-not-found.tsx): both languages in one file, as every host serves one.
+   The script in its head keeps the visitor's own; without it, both show. */
+html.nf-en .nf__part[lang='ar'],
+html.nf-ar .nf__part[lang='en'] { display: none; }
+.nf {
+  display: grid;
+  align-content: center;
+  gap: clamp(3rem, 7vw, 5rem);
+  min-height: 100svh;
+  padding: clamp(1.5rem, 6vw, 6rem);
+  background: var(--panel);
+}
+.nf__logo { display: block; width: fit-content; margin-block-end: clamp(2rem, 5vw, 4rem); }
+.nf__logo img { display: block; width: clamp(12rem, 22vw, 17rem); height: auto; }
+.nf .ag-lead { max-width: 46ch; margin: 1.5rem 0 2rem; }
+.nf__links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; }
+.nf__links a:not(.ag-btn) { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 700; }

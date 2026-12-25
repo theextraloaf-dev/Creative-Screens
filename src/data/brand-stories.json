@@ -1,0 +1,201 @@
+{
+  "stormtech": {
+    "photos": ["pier", "steps", "street"],
+    "reasons": [
+      {"title": {"en": "Made with nature in mind", "ar": "صُنعت مع مراعاة الطبيعة"}, "text": {"en": "The brand sets out to make clothes that last, and to do less harm to nature while making them.", "ar": "تسعى العلامة إلى صنع ملابس تدوم، وبضرر أقل على الطبيعة أثناء صنعها."}, "image": "label"},
+      {"title": {"en": "Design that works hard", "ar": "تصميم عملي"}, "text": {"en": "Simple lines, a cut that is easy to move in, and details learned from rain, snow and sun.", "ar": "خطوط بسيطة وقصّة تريح الحركة، وتفاصيل مستوحاة من المطر والثلج والشمس."}, "image": "snow"},
+      {"title": {"en": "Five-year warranty", "ar": "ضمان خمس سنوات"}, "text": {"en": "Stormtech stands behind its clothing with a five-year warranty.", "ar": "تقدّم Stormtech ضماناً لخمس سنوات على ملابسها."}, "image": "warranty"},
+      {"title": {"en": "Fabrics with a job to do", "ar": "أقمشة لها وظيفة"}, "text": {"en": "Depending on the piece, the fabric moves sweat away, sheds water, resists snags or blocks the sun.", "ar": "بحسب القطعة، يبعد القماش العرق عن الجسم أو يصدّ الماء أو يقاوم التنسيل أو يحجب الشمس."}, "image": "fabric"}
+    ],
+    "collection": [
+      {"title": {"en": "Jackets and vests", "ar": "جاكيتات وصدريات"}, "text": {"en": "Hooded jackets, shells, fleece and a quilted vest, on request.", "ar": "جاكيتات بقبعة وأخرى مقاومة للطقس وفليس وصدرية مبطنة، حسب الطلب."}, "image": "jackets", "look": "object"},
+      {"title": {"en": "T-shirts, trousers and bags", "ar": "تيشيرتات وسراويل وحقائب"}, "text": {"en": "Half-zips, T-shirts, trousers, a roll-top backpack and duffel bags, on request.", "ar": "بلوفرات بنصف سحاب وتيشيرتات وسراويل وحقيبة ظهر وحقائب سفر، حسب الطلب."}, "image": "layers", "look": "object"}
+    ]
+  },
+  "cross": {
+    "photos": ["leather", "folio", "click"],
+    "reasons": [
+      {"title": {"en": "A gift people keep", "ar": "هدية تبقى"}, "text": {"en": "Cross pens are made to be kept for years, and many are passed on to the next generation.", "ar": "صُنعت أقلام Cross لتبقى سنوات، وكثير منها ينتقل إلى الجيل التالي."}, "image": "writing"},
+      {"title": {"en": "Lifetime mechanical warranty", "ar": "ضمان مدى الحياة على الآلية"}, "text": {"en": "Cross guarantees the mechanism of its pens for life.", "ar": "تضمن Cross آلية أقلامها مدى الحياة."}, "image": "warranty"},
+      {"title": {"en": "Ready in a box", "ar": "جاهزة في علبة"}, "text": {"en": "A pen comes in its gift box, alone or together with a notebook or a card holder.", "ar": "يأتي القلم في علبة هدايا، وحده أو مع دفتر أو حافظة بطاقات."}, "image": "set"},
+      {"title": {"en": "A name or a logo", "ar": "اسم أو شعار"}, "text": {"en": "Have a name, a short message or your logo engraved, so the pen belongs to one person.", "ar": "أضف اسماً أو رسالة قصيرة أو شعارك محفوراً، فيصبح القلم لصاحبه وحده."}, "image": "desk"}
+    ],
+    "collection": [
+      {"title": {"en": "Coventry", "ar": "Coventry كوفنتري"}, "text": {"en": "A strong shape with a soft sheen and trim in a second colour.", "ar": "شكل قوي بلمعة هادئة وتفاصيل بلون ثانٍ."}, "image": "coventry", "look": "object"},
+      {"title": {"en": "Calais", "ar": "Calais كاليه"}, "text": {"en": "A smooth, two-tone pen for every day.", "ar": "قلم انسيابي بلونين للاستخدام اليومي."}, "image": "calais", "look": "object"},
+      {"title": {"en": "Bailey Light", "ar": "Bailey Light بيلي لايت"}, "text": {"en": "Light in the hand, for long notes and journals.", "ar": "خفيف في اليد، للملاحظات الطويلة واليوميات."}, "image": "bailey-light", "look": "object"},
+      {"title": {"en": "Bailey", "ar": "Bailey بيلي"}, "text": {"en": "A grooved ring at the centre and a modern clip.", "ar": "حلقة محززة في الوسط ومشبك عصري."}, "image": "bailey", "look": "object"},
+      {"title": {"en": "Classic Century", "ar": "Classic Century كلاسيك سنشري"}, "text": {"en": "The slim Cross shape, made for more than 70 years.", "ar": "شكل Cross النحيف، يُصنع منذ أكثر من 70 عاماً."}, "image": "classic-century", "look": "object"},
+      {"title": {"en": "ATX", "ar": "ATX إيه تي إكس"}, "text": {"en": "Sleek and modern, from tip to clip.", "ar": "انسيابي وعصري من الرأس إلى المشبك."}, "image": "atx", "look": "object"},
+      {"title": {"en": "Click", "ar": "Click كليك"}, "text": {"en": "The lines of the Classic Century, opened with a click.", "ar": "خطوط Classic Century نفسها، ويُفتح بضغطة."}, "image": "click-pen", "look": "object"},
+      {"title": {"en": "Leather pen cases", "ar": "جرابات أقلام جلدية"}, "text": {"en": "A slim sleeve that keeps a good pen from scratches.", "ar": "جراب نحيف يحمي القلم الجيد من الخدوش."}, "image": "pen-cases", "look": "object"}
+    ]
+  },
+  "moleskine": {
+    "photos": ["planner", "writing", "pages"],
+    "reasons": [
+      {"title": {"en": "Room for ideas", "ar": "مساحة للأفكار"}, "text": {"en": "For sketches, plans and daily notes, with a hard or a soft cover.", "ar": "للرسم والتخطيط والملاحظات اليومية، بغلاف صلب أو مرن."}, "image": "four"},
+      {"title": {"en": "Paper that lasts", "ar": "ورق يدوم"}, "text": {"en": "The paper is FSC-certified and acid-free, so the pages stay good for years.", "ar": "الورق معتمد من FSC وخالٍ من الأحماض، فتبقى الصفحات جيدة لسنوات."}, "image": "paper"},
+      {"title": {"en": "From paper to screen", "ar": "من الورق إلى الشاشة"}, "text": {"en": "With the Smart Writing Set, what you write by hand also appears on your device.", "ar": "مع طقم الكتابة الذكي يظهر ما تكتبه بيدك على جهازك أيضاً."}, "item": "moleskine-smart-set"},
+      {"title": {"en": "A cover of your own", "ar": "غلاف خاص بك"}, "text": {"en": "Choose a colour and have your logo pressed or printed on the cover.", "ar": "اختر اللون ونضيف شعارك ضغطاً أو طباعة على الغلاف."}, "item": "moleskine-sapphire"}
+    ],
+    "collection": [
+      {"title": {"en": "Classic notebooks", "ar": "دفاتر كلاسيكية"}, "text": {"en": "The original, with an elastic band and a ribbon to mark the page.", "ar": "الدفتر الأصلي، بشريط مطاطي وشريط لتحديد الصفحة."}, "image": "classic", "look": "object"},
+      {"title": {"en": "Planners", "ar": "مفكرات"}, "text": {"en": "An undated planner can start in any month of the year.", "ar": "المفكرة دون تواريخ تبدأ في أي شهر من السنة."}, "image": "undated", "look": "object"},
+      {"title": {"en": "Pens", "ar": "أقلام"}, "text": {"en": "Plain, light pens to go with the notebook.", "ar": "أقلام بسيطة وخفيفة ترافق الدفتر."}, "image": "pen", "look": "object"}
+    ]
+  },
+  "xd-design": {
+    "photos": ["city", "street", "field", "sea"],
+    "reasons": [
+      {"title": {"en": "Hidden zips", "ar": "سحابات مخفية"}, "text": {"en": "The openings sit against your back, and the fabric is made to resist cuts.", "ar": "الفتحات ملاصقة لظهرك، والقماش مصمم لمقاومة القطع."}, "image": "zips"},
+      {"title": {"en": "Recycled, and traceable", "ar": "معاد تدويرها ويمكن تتبعها"}, "text": {"en": "The brand counts 27 used bottles in a regular Bobby Hero, with a tracer in the fabric to prove it.", "ar": "بحسب العلامة، تدخل 27 قارورة مستعملة في حقيبة Bobby Hero العادية، مع مادة تتبّع في القماش تثبت ذلك."}, "image": "walk"},
+      {"title": {"en": "Award-winning design", "ar": "تصميم حائز على جوائز"}, "text": {"en": "XD Design has won 11 design awards for its backpacks, drinkware and everyday pieces.", "ar": "فازت XD Design بإحدى عشرة جائزة تصميم عن حقائبها وقواريرها وقطعها اليومية."}, "image": "friends"},
+      {"title": {"en": "Ready for a working day", "ar": "جاهزة ليوم عمل"}, "text": {"en": "Room for a laptop, a built-in USB port and a pocket for every small thing.", "ar": "مكان للابتوب ومنفذ USB مدمج وجيب لكل غرض صغير."}, "image": "open"}
+    ],
+    "collection": [
+      {"title": {"en": "Bobby Hero", "ar": "Bobby Hero بوبي هيرو"}, "text": {"en": "The first Bobby made again in recycled fabric, with every anti-theft detail.", "ar": "حقيبة Bobby الأولى بقماش معاد تدويره، وبكل تفاصيل الحماية من السرقة."}, "image": "hero"},
+      {"title": {"en": "Bobby Bizz", "ar": "Bobby Bizz بوبي بيز"}, "text": {"en": "A backpack and a briefcase in one, for laptops up to 15.6 inches.", "ar": "حقيبة ظهر وحقيبة عمل معاً، للابتوب حتى 15.6 بوصة."}, "image": "bizz"},
+      {"title": {"en": "Bobby Edge", "ar": "Bobby Edge بوبي إيدج"}, "text": {"en": "A metal zip puller that locks itself, and fabric that sheds water.", "ar": "مقبض سحاب معدني يقفل ذاتياً، وقماش يصدّ الماء."}, "image": "edge"},
+      {"title": {"en": "Bobby Soft", "ar": "Bobby Soft بوبي سوفت"}, "text": {"en": "A softer shape with a padded laptop pocket and a USB port.", "ar": "شكل أكثر مرونة بجيب مبطن للابتوب ومنفذ USB."}, "image": "soft"},
+      {"title": {"en": "Bobby Sling", "ar": "Bobby Sling بوبي سلينغ"}, "text": {"en": "Small, worn across the body, with a pocket that shields your cards.", "ar": "صغيرة تُلبس بشكل مائل، وفيها جيب يحمي بطاقاتك."}, "image": "sling"}
+    ]
+  },
+  "ocean-bottle": {
+    "photos": ["original", "one-litre", "go", "brew"],
+    "reasons": [
+      {"title": {"en": "Less plastic in the sea", "ar": "بلاستيك أقل في البحر"}, "text": {"en": "Part of the price pays communities near plastic waste to collect it before it reaches the water.", "ar": "يذهب جزء من السعر إلى مجتمعات تعيش قرب النفايات البلاستيكية لتجمعها قبل أن تصل إلى الماء."}, "image": "sea"},
+      {"title": {"en": "Recycled, and recyclable", "ar": "معاد تدويرها وقابلة للتدوير"}, "text": {"en": "Made with as much recycled material as possible, and fully recyclable at the end.", "ar": "مصنوعة بأكبر قدر ممكن من المواد المعاد تدويرها، وقابلة للتدوير كاملة في النهاية."}, "item": "ocean-bottle-750"},
+      {"title": {"en": "Ten-year warranty", "ar": "ضمان عشر سنوات"}, "text": {"en": "Every product is covered for ten years, and a worn part can be replaced on its own.", "ar": "كل منتج مضمون عشر سنوات، ويمكن استبدال القطعة التالفة وحدها."}, "item": "ocean-bottle-set"},
+      {"title": {"en": "Your logo, your box", "ar": "شعارك وعلبتك"}, "text": {"en": "Engraving, full-colour print or your own brand colour, in the standard box or one of your own.", "ar": "حفر أو طباعة ملونة أو لون علامتك، في العلبة الأصلية أو في علبة خاصة بك."}, "image": "boxes"}
+    ],
+    "collection": []
+  },
+  "skross": {
+    "photos": ["desk", "sling", "alpha"],
+    "reasons": [
+      {"title": {"en": "The original world adapter", "ar": "محول العالم الأصلي"}, "text": {"en": "Sold in duty-free and electronics shops around the world.", "ar": "يُباع في الأسواق الحرة ومتاجر الإلكترونيات حول العالم."}, "image": "adapters"},
+      {"title": {"en": "Swiss design", "ar": "تصميم سويسري"}, "text": {"en": "Simple, solid pieces designed in Switzerland for people who travel often.", "ar": "قطع بسيطة ومتينة صُممت في سويسرا لمن يسافرون كثيراً."}, "item": "skross-adapter"},
+      {"title": {"en": "A warranty from the brand", "ar": "ضمان من العلامة"}, "text": {"en": "Each item has a one- or two-year warranty from SKROSS.", "ar": "لكل قطعة ضمان من SKROSS لسنة أو سنتين."}, "item": "luggage-belt"}
+    ],
+    "collection": [
+      {"title": {"en": "Wireless audio adapter", "ar": "محول صوت لاسلكي"}, "text": {"en": "Use your own wireless headphones with the screen on a plane.", "ar": "استخدم سماعاتك اللاسلكية مع شاشة الطائرة."}, "image": "audio"},
+      {"title": {"en": "10,000mAh power bank", "ar": "بطارية متنقلة 10,000mAh"}, "text": {"en": "Fast charging, and a small display that shows what is left.", "ar": "شحن سريع، وشاشة صغيرة تبيّن ما بقي."}, "image": "powerbank"},
+      {"title": {"en": "Overnighter trolley", "ar": "حقيبة مقصورة"}, "text": {"en": "A small case on wheels for a night or two away.", "ar": "حقيبة صغيرة بعجلات لليلة أو ليلتين."}, "image": "trolley"},
+      {"title": {"en": "Laptop backpack", "ar": "حقيبة ظهر للابتوب"}, "text": {"en": "Plain black, for laptops up to 15.6 inches.", "ar": "سوداء بسيطة، للابتوب حتى 15.6 بوصة."}, "image": "backpack"},
+      {"title": {"en": "City pouch", "ar": "حقيبة يد City"}, "text": {"en": "A flat bag with a handle for papers, keys and a phone.", "ar": "حقيبة مسطحة بمقبض للأوراق والمفاتيح والهاتف."}, "image": "pouch"},
+      {"title": {"en": "Insulated travel tumbler", "ar": "كوب سفر معزول"}, "text": {"en": "Stainless steel, with a strap to carry it by.", "ar": "ستانلس ستيل، مع حزام للحمل."}, "image": "tumbler"}
+    ]
+  },
+  "hans-larsen": {
+    "photos": ["tumblers", "mugs", "dallah-box"],
+    "reasons": [
+      {"title": {"en": "Hot or cold for hours", "ar": "ساخن أو بارد لساعات"}, "text": {"en": "Double-wall steel. The 710 ml flask keeps drinks hot for up to 12 hours and cold for up to 24.", "ar": "ستيل بجدار مزدوج. تحفظ قارورة 710 مل المشروب ساخناً حتى 12 ساعة وبارداً حتى 24."}, "image": "flask"},
+      {"title": {"en": "A colour for every team", "ar": "لون لكل فريق"}, "text": {"en": "Most shapes come in black, white and navy, and some in sand.", "ar": "معظم الأشكال بالأسود والأبيض والكحلي، وبعضها بلون الرمل."}, "image": "bottles"},
+      {"title": {"en": "Arabic coffee, kept hot", "ar": "قهوة عربية تبقى ساخنة"}, "text": {"en": "The 250 ml dallah stays hot for up to 6 hours and comes boxed with two cups.", "ar": "دلة 250 مل تحفظ الحرارة حتى 6 ساعات، وتأتي في علبة مع فنجانين."}, "image": "pouring"},
+      {"title": {"en": "More than bottles", "ar": "أكثر من قوارير"}, "text": {"en": "A cordless blender inside a cup makes a smoothie wherever you are.", "ar": "خلاط لاسلكي داخل كوب يحضّر لك السموذي أينما كنت."}, "image": "blender"}
+    ],
+    "collection": []
+  },
+  "change-collection": {
+    "photos": ["studio", "tumbler"],
+    "reasons": [
+      {"title": {"en": "Recycled, with proof", "ar": "معاد تدويرها، مع إثبات"}, "text": {"en": "The Global Recycled Standard follows the material from the first step to the finished piece.", "ar": "يتتبع المعيار العالمي لإعادة التدوير المادة من أول خطوة حتى القطعة الجاهزة."}, "image": "rain"},
+      {"title": {"en": "Numbers you can share", "ar": "أرقام يمكنك مشاركتها"}, "text": {"en": "The slim laptop backpack reuses 6 plastic bottles and saves 16 litres of water, the brand says.", "ar": "تقول العلامة إن حقيبة اللابتوب النحيفة تعيد استخدام 6 قوارير بلاستيكية وتوفر 16 لتراً من الماء."}, "image": "back"},
+      {"title": {"en": "Clean water for others", "ar": "ماء نظيف للآخرين"}, "text": {"en": "CHANGE says 3% of each sale goes to Water.org, which helps people get safe water.", "ar": "تقول CHANGE إن 3% من كل عملية بيع تذهب إلى Water.org التي تساعد الناس على الحصول على ماء آمن."}, "image": "mugs"}
+    ],
+    "collection": [
+      {"title": {"en": "Reusable drinkware", "ar": "قوارير وأكواب"}, "text": {"en": "Steel bottles, mugs and tumblers to use again and again.", "ar": "قوارير وأكواب ستيل تُستخدم مرة بعد مرة."}, "image": "drinkware"},
+      {"title": {"en": "Recycled bags", "ar": "حقائب معاد تدويرها"}, "text": {"en": "Laptop bags, backpacks and wash bags in recycled fabric.", "ar": "حقائب لابتوب وحقائب ظهر وحقائب للعناية الشخصية بقماش معاد تدويره."}, "image": "bags"},
+      {"title": {"en": "Recycled polos", "ar": "قمصان بولو معاد تدويرها"}, "text": {"en": "A plain polo in recycled fabric, ready for your logo.", "ar": "بولو سادة بقماش معاد تدويره، جاهز لشعارك."}, "image": "polos"}
+    ]
+  },
+  "change-zero": {
+    "photos": ["rolls"],
+    "reasons": [
+      {"title": {"en": "Recycled from the start", "ar": "معاد تدويرها من البداية"}, "text": {"en": "The pieces begin with GRS-certified recycled material, which lowers their emissions.", "ar": "تبدأ القطع بمواد معاد تدويرها ومعتمدة من GRS، ما يقلل انبعاثاتها."}, "item": "zero-office-bag"},
+      {"title": {"en": "The whole life counted", "ar": "العمر كله محسوب"}, "text": {"en": "The figure covers raw material, making, shipping, use and disposal.", "ar": "يشمل الرقم المواد الخام والتصنيع والشحن والاستخدام والتخلص من المنتج."}, "item": "set-welcome-green"},
+      {"title": {"en": "The rest is offset", "ar": "والباقي يُعوَّض"}, "text": {"en": "What is left is balanced through renewable-energy projects, the brand says.", "ar": "تقول العلامة إن ما يتبقى يُعادَل عبر مشاريع للطاقة المتجددة."}, "item": "set-hydration-green"}
+    ],
+    "collection": [
+      {"title": {"en": "Desk pads", "ar": "مفارش مكتب"}, "text": {"en": "Recycled leather-look pads in navy, grey or black.", "ar": "مفارش بمظهر الجلد من مواد معاد تدويرها، بالكحلي أو الرمادي أو الأسود."}, "image": "pads"},
+      {"title": {"en": "Notebook sets", "ar": "أطقم دفاتر"}, "text": {"en": "A refillable notebook, a pen and a USB drive in one box.", "ar": "دفتر قابل لإعادة التعبئة وقلم وذاكرة USB في علبة واحدة."}, "image": "notebook"},
+      {"title": {"en": "Charging mouse pad", "ar": "لوح ماوس يشحن الهاتف"}, "text": {"en": "Charges your phone wirelessly and holds a pen.", "ar": "يشحن هاتفك لاسلكياً ويحمل قلمك."}, "image": "mouse-pad"},
+      {"title": {"en": "Folio with charger", "ar": "ملف مع شاحن"}, "text": {"en": "Holds your papers, props up your phone and charges it.", "ar": "يحمل أوراقك ويسند هاتفك ويشحنه."}, "image": "folio"}
+    ]
+  },
+  "santhome": {
+    "photos": ["halifax", "turismo", "magfolio"],
+    "reasons": [
+      {"title": {"en": "Made for the commute", "ar": "للتنقل اليومي"}, "text": {"en": "Padded straps, a laptop pocket and a band that slides over a trolley handle.", "ar": "أحزمة مبطنة وجيب للابتوب وشريط يثبّت الحقيبة على مقبض حقيبة السفر."}, "image": "durham"},
+      {"title": {"en": "Packs like a suitcase", "ar": "تُرتَّب كحقيبة سفر"}, "text": {"en": "The deluxe backpack opens wide, with room for clothes and a laptop.", "ar": "تُفتح حقيبة الظهر الفاخرة بالكامل وتتسع للملابس واللابتوب."}, "image": "packed"},
+      {"title": {"en": "Power on your desk", "ar": "طاقة على مكتبك"}, "text": {"en": "One organizer holds a 10,000mAh power bank, wireless charging, a small lamp and a notebook.", "ar": "منظم واحد فيه بطارية 10,000mAh وشحن لاسلكي ومصباح صغير ودفتر."}, "image": "organizer"},
+      {"title": {"en": "Caps that breathe", "ar": "قبعات تسمح بالتهوية"}, "text": {"en": "The seamless cap is light, moves sweat away and is made with recycled fabric.", "ar": "القبعة الخالية من الدرزات خفيفة وتبعد العرق، وقماشها معاد تدويره."}, "image": "cap"}
+    ],
+    "collection": []
+  },
+  "circular-co": {
+    "photos": ["cups"],
+    "reasons": [
+      {"title": {"en": "Made from old cups", "ar": "من أكواب قديمة"}, "text": {"en": "By the brand’s count, six used paper cups go into each new one.", "ar": "بحسب العلامة، يدخل في كل كوب جديد ستة أكواب ورقية مستعملة."}, "item": "circular-cup-8-green"},
+      {"title": {"en": "100, 10, 100", "ar": "100 ثم 10 ثم 100"}, "text": {"en": "The brand’s rule: 100% recycled material, ten years of use, then 100% recyclable.", "ar": "قاعدة العلامة: مواد معاد تدويرها 100%، ثم عشر سنوات من الاستخدام، ثم قابل للتدوير 100%."}, "item": "circular-cup-12-blue"},
+      {"title": {"en": "Opens with one hand", "ar": "يُفتح بيد واحدة"}, "text": {"en": "Press to open, press to close, and drink from any side. The lid does not leak.", "ar": "ضغطة للفتح وضغطة للإغلاق، واشرب من أي جهة. الغطاء لا يسرّب."}, "item": "circular-now-cup"},
+      {"title": {"en": "Your colours all round", "ar": "ألوانك من كل جهة"}, "text": {"en": "A full-colour print can wrap the whole cup, with a lid to match.", "ar": "يمكن أن تلف الطباعة الملونة الكوب كله، مع غطاء بلون مناسب."}, "item": "circular-cup-8-aqua"}
+    ],
+    "collection": []
+  },
+  "memorii": {
+    "photos": ["glasses", "speakers", "band"],
+    "reasons": [
+      {"title": {"en": "Glasses that translate", "ar": "نظارة تترجم"}, "text": {"en": "Translation in more than 100 languages, music and calls, in a pair of dark glasses.", "ar": "ترجمة بأكثر من 100 لغة وموسيقى ومكالمات، في نظارة داكنة."}, "image": "glasses-street"},
+      {"title": {"en": "One place to charge", "ar": "مكان واحد للشحن"}, "text": {"en": "Phone, watch and earbuds charge together, beside a clock and a calendar.", "ar": "الهاتف والساعة والسماعات تُشحن معاً، بجانب ساعة وتقويم."}, "image": "station"},
+      {"title": {"en": "A band that keeps count", "ar": "سوار يتابع يومك"}, "text": {"en": "It follows heart rate, sleep, strain and recovery, with no monthly fee.", "ar": "يتابع نبض القلب والنوم والجهد والتعافي، دون اشتراك شهري."}, "image": "run"},
+      {"title": {"en": "Light you can carry", "ar": "ضوء تحمله معك"}, "text": {"en": "The lamp lifts off its stand, in white, warm or natural light.", "ar": "يُرفع المصباح عن قاعدته، بضوء أبيض أو دافئ أو طبيعي."}, "image": "lamp"}
+    ],
+    "collection": []
+  },
+  "eco-neutral": {
+    "photos": ["notebooks"],
+    "reasons": [
+      {"title": {"en": "Grows after use", "ar": "تنبت بعد الاستخدام"}, "text": {"en": "Plant the kit or the seed paper, water it, and marigolds come up.", "ar": "ازرع الطقم أو ورق البذور واسقه، فتنبت أزهار القطيفة."}, "item": "plant-kit"},
+      {"title": {"en": "Wood with a second life", "ar": "خشب بحياة ثانية"}, "text": {"en": "The awards are cut from certified, reused wood, so each has its own grain.", "ar": "تُقطع الجوائز من خشب معتمد أُعيد استخدامه، فلكل قطعة عروقها الخاصة."}, "image": "award"},
+      {"title": {"en": "Safe for children", "ar": "آمنة للأطفال"}, "text": {"en": "The soft toys use recycled fabric and are tested to the European toy standard.", "ar": "الدمى من قماش معاد تدويره ومختبرة وفق المعيار الأوروبي للألعاب."}, "item": "teddy-bear"},
+      {"title": {"en": "Natural at the table", "ar": "طبيعة على المائدة"}, "text": {"en": "Acacia and bamboo boards come in a gift box with their knives.", "ar": "تأتي ألواح الأكاسيا والخيزران في علبة هدايا مع سكاكينها."}, "item": "board-serving"}
+    ],
+    "collection": []
+  },
+  "uma": {
+    "photos": ["set", "page"],
+    "reasons": [
+      {"title": {"en": "Carbon-neutral pens", "ar": "أقلام محايدة كربونياً"}, "text": {"en": "UMA says it balances the emissions of its pens through climate and nature projects.", "ar": "تقول UMA إنها تعادل انبعاثات أقلامها عبر مشاريع للمناخ والطبيعة."}, "image": "bottle"},
+      {"title": {"en": "A long history", "ar": "تاريخ طويل"}, "text": {"en": "Several generations of pen making in Germany, in metal and in plastic.", "ar": "أجيال من صناعة الأقلام في ألمانيا، بالمعدن والبلاستيك."}, "item": "pen-mesh-roller"},
+      {"title": {"en": "Made for logos", "ar": "مصممة للشعارات"}, "text": {"en": "Smooth barrels and wide clips give your logo a clear place.", "ar": "أجسام ملساء ومشابك عريضة تمنح شعارك مكاناً واضحاً."}, "item": "pen-happy-orange"}
+    ],
+    "collection": [
+      {"title": {"en": "Black Forest gift set", "ar": "طقم Black Forest"}, "text": {"en": "Two mesh metal pens in a dark box with a lid.", "ar": "قلمان معدنيان بملمس الشبك في علبة داكنة بغطاء."}, "image": "black-forest", "look": "object"},
+      {"title": {"en": "Straight", "ar": "Straight ستريت"}, "text": {"en": "A slim metal pen with a square clip, in five colours.", "ar": "قلم معدني نحيف بمشبك مربع، بخمسة ألوان."}, "image": "straight", "look": "object"},
+      {"title": {"en": "Lumos Gum", "ar": "Lumos Gum لوموس غَم"}, "text": {"en": "Metal with a soft-touch finish, in nine colours.", "ar": "معدني بملمس ناعم، بتسعة ألوان."}, "image": "lumos-gum", "look": "object"},
+      {"title": {"en": "PRO F OCEAN", "ar": "PRO F OCEAN برو إف أوشن"}, "text": {"en": "A light pen made with recycled plastic.", "ar": "قلم خفيف من بلاستيك معاد تدويره."}, "image": "pro-f-ocean", "look": "object"},
+      {"title": {"en": "Lineo Si", "ar": "Lineo Si لينيو"}, "text": {"en": "Bold colour with a silver tip.", "ar": "لون جريء ورأس فضي."}, "image": "lineo", "look": "object"}
+    ]
+  },
+  "giftology": {
+    "photos": ["backpack", "speaker", "notebooks"],
+    "reasons": [
+      {"title": {"en": "Sets that match", "ar": "أطقم متناسقة"}, "text": {"en": "A flask, a notebook, a pen and a keychain, all in one colour.", "ar": "ترمس ودفتر وقلم وميدالية مفاتيح، كلها بلون واحد."}, "image": "orion"},
+      {"title": {"en": "Ready to hand over", "ar": "جاهزة للتقديم"}, "text": {"en": "The sets come in a gift box, so there is nothing left to wrap.", "ar": "تأتي الأطقم في علبة هدايا، فلا يبقى شيء للتغليف."}, "image": "box"},
+      {"title": {"en": "More than one job", "ar": "أكثر من وظيفة"}, "text": {"en": "The desk lamp also charges a phone, tells the time and holds your pens.", "ar": "مصباح المكتب يشحن الهاتف أيضاً ويعرض الوقت ويحمل أقلامك."}, "image": "lamp"},
+      {"title": {"en": "For work and weekends", "ar": "للعمل والعطلات"}, "text": {"en": "Bags for the office, the gym and a short trip.", "ar": "حقائب للمكتب والنادي والرحلات القصيرة."}, "image": "duffel"}
+    ],
+    "collection": []
+  },
+  "swiss-peak": {
+    "photos": [],
+    "reasons": [
+      {"title": {"en": "Copper inside", "ar": "نحاس من الداخل"}, "text": {"en": "A copper layer inside the steel keeps drinks hot for 8 hours and cold for 24.", "ar": "طبقة نحاس داخل الستيل تحفظ المشروب ساخناً 8 ساعات وبارداً 24 ساعة."}, "item": "swiss-flask-1l"},
+      {"title": {"en": "Two tips, one pen", "ar": "رأسان في قلم واحد"}, "text": {"en": "A pencil at one end and a ballpoint at the other, in 83% recycled aluminium.", "ar": "رصاص في طرف وحبر جاف في الطرف الآخر، من ألمنيوم معاد تدويره بنسبة 83%."}, "item": "swiss-pen"},
+      {"title": {"en": "Packs flat", "ar": "تُطوى بسهولة"}, "text": {"en": "Magnets hold the tray in shape on the desk, and it folds flat again to travel.", "ar": "يثبّت المغناطيس الصينية على المكتب، وتُطوى مسطحة عند السفر."}, "item": "storage-tray"}
+    ],
+    "collection": []
+  }
+}

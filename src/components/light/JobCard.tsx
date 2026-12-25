@@ -17,7 +17,7 @@ export function JobCard({ job, locale, labels, quick = true, hidden = false }: {
     <li className={`lwork is-${job.look}`} data-service={job.service} hidden={hidden}>
       <div className="lwork__media">
         <a href={href} tabIndex={-1} aria-hidden="true">
-          <img src={job.photos[0]} alt="" loading="lazy" decoding="async" width={800} height={1000} />
+          <img src={job.photos[0]} alt={c.title} loading="lazy" decoding="async" width={800} height={1000} />
         </a>
         {job.sample && <span className="ag-sample ag-sample--card">{labels.sample}</span>}
         {quick && <button type="button" className="lwork__quick" data-quick={job.slug} aria-label={`${labels.quickView}: ${c.title}`}>{labels.quickView}</button>}

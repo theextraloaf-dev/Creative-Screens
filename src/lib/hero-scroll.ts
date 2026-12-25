@@ -1,13 +1,11 @@
 /* The home hero's timing (Hero.tsx, src/scripts/agency/hero.js): how far the scroll is through the story decides which
-   frame of the sheet shows, how far the page has panned, whether the lights are down and whose words are up. */
+   frame of the sheet shows, how far the page has panned and whose words are up. */
 import { COUNT, FINISH, FIRST, FRAMES, REST, lastOf, type StoryPart } from '../data/hero-frames.ts';
 
 export interface HeroState {
   frame: number;
-  /** which place fills the screen, 0 to 4; in between while the sheet flies from one to the next */
+  /** which place fills the screen, 0 to 5; in between while the sheet flies from one to the next */
   pan: number;
-  /** 0: the stand by day; 1: its lights are down (scenes 4 and 5 are the same place) */
-  dark: number;
   /** the scene whose words show, 0 to 5 */
   act: number;
 }
@@ -16,8 +14,8 @@ export interface HeroState {
 const SCROLL: readonly (readonly [StoryPart | 'rest', number])[] = [
   ['feed', 0.8], ['fall', 0.55], ['wrap', 0.8], ['rest', 0.35],
   ['drive', 1], ['fly', 0.5], ['catch', 0.4], ['wave', 0.5],
-  ['go', 0.5], ['build', 0.9], ['rest', 0.35],
-  ['lights', 0.4], ['rest', 0.15], ['drop', 0.4], ['rest', 0.45],
+  ['go', 0.5], ['build', 0.85], ['rest', 0.3],
+  ['peel', 0.25], ['raise', 0.5], ['rest', 0.1], ['drop', 0.35], ['rest', 0.35],
   ['down', 0.55], ['box', 0.65], ['open', 0.8], ['rest', 0.35],
 ];
 /** How many screens of scrolling the story takes. */
@@ -49,20 +47,19 @@ export function driveOn(frame: number, edge: number, rear: number): number {
   return Math.max(0, edge - rear) * clamp01((frame - FIRST.drive + 1) / COUNT.drive) ** 1.3;
 }
 
-const FLIGHTS = ['fall', 'fly', 'go', 'down'] as const;
+const FLIGHTS = ['fall', 'fly', 'go', 'raise', 'down'] as const;
 /** The frame each scene's words come up at. */
-const SAYS = [0, FIRST.wrap + 11, FIRST.catch + 5, FIRST.build + 12, FIRST.lights + 5, FIRST.box + 9];
+const SAYS = [0, FIRST.wrap + 11, FIRST.catch + 5, FIRST.build + 12, FIRST.drop - 4, FIRST.box + 9];
 
 export function heroAt(progress: number): HeroState {
   const at = frameAt(clamp01(progress));
   const pan = FLIGHTS.reduce((n, part) => n + smooth(clamp01((at - (FIRST[part] - 1)) / COUNT[part])), 0);
-  const dark = clamp01((at - FIRST.lights) / (COUNT.lights - 1));
   const frame = Math.round(at);
-  return { frame, pan, dark, act: SAYS.filter((f) => f <= frame).length - 1 };
+  return { frame, pan, act: SAYS.filter((f) => f <= frame).length - 1 };
 }
 
 /** Where in the scroll each scene is at its best: its links jump there. */
-const BEST = [0, 4, 8, 11, 15, SCROLL.length];
+const BEST = [0, 4, 8, 11, 16, SCROLL.length];
 export const SCENE_AT: readonly number[] = BEST.map((parts, i) => {
   const end = SCROLL.slice(0, parts).reduce((n, [, screens]) => n + screens, 0) / STORY;
   return i === 0 ? 0 : i === BEST.length - 1 ? 1 : end - 0.1 / STORY;

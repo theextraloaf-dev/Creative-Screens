@@ -2,10 +2,12 @@
    Everything is worked out from the content, so a service added in the admin is covered without touching code. */
 import settings from '../../content/settings.json' with { type: 'json' };
 import { site } from '../config/site.ts';
+import { brandPaths } from '../data/brands.ts';
 import { jobs } from '../data/jobs.ts';
 import { searchTerms } from '../data/search-terms.ts';
 import { ONE_PAGE } from '../data/service-pages.ts';
 import { allServices } from '../data/services.ts';
+import { DEFAULT_SHARE } from './share-pictures.ts';
 
 export type Locale = 'en' | 'ar';
 
@@ -20,8 +22,12 @@ const WORDS = {
 
 /** What the service is + where + who, dropping the country and then the company name when it runs long. */
 export function serviceTitle(locale: Locale, service: string, range?: string, name = ''): string {
+  return placeTitle(locale, searchTerms[range ? `${service}/${range}` : service]?.[locale] || name);
+}
+
+/** The same for any page named by what it offers (a gift brand). */
+export function placeTitle(locale: Locale, what: string): string {
   const w = WORDS[locale];
-  const what = searchTerms[range ? `${service}/${range}` : service]?.[locale] || name;
   const options = [what + w.place + w.brand, what + w.city + w.brand];
   return options.find((t) => t.length <= TITLE_MAX) ?? what + w.city;
 }
@@ -30,8 +36,10 @@ export function serviceTitle(locale: Locale, service: string, range?: string, na
     make those to order and not in the Muscat workshop. */
 export function serviceHeading(locale: Locale, service: string, range: string | undefined, name: string, madeElsewhere?: { comma: string; ending: string }): [string, string] {
   const what = searchTerms[range ? `${service}/${range}` : service]?.[locale] || name;
-  return madeElsewhere ? [what + madeElsewhere.comma, madeElsewhere.ending] : [what, `${WORDS[locale].city.trim()}.`];
+  return madeElsewhere ? [what + madeElsewhere.comma, madeElsewhere.ending] : placeHeading(locale, what);
 }
+
+export const placeHeading = (locale: Locale, what: string): [string, string] => [what, `${WORDS[locale].city.trim()}.`];
 
 /** The page's own opening line, with who and where after it when there is room. */
 export function pageDescription(locale: Locale, line: string): string {
@@ -54,7 +62,7 @@ export function publicPaths(): string[] {
     ...(ONE_PAGE.has(s.slug) ? [] : s.ranges.map((r) => `/services/${s.slug}/${r.slug}/`)),
   ]);
   const work = realJobs.length ? ['/work/', ...realJobs.map((j) => `/work/${j.slug}/`)] : [];
-  return ['/', '/services/', ...services, ...work, '/about/'];
+  return ['/', '/services/', ...services, ...brandPaths(allServices.map((s) => s.slug)), ...work, '/about/'];
 }
 
 const BUSINESS_ID = `${site.url}/#business`;
@@ -96,5 +104,5 @@ export const serviceLd = (locale: Locale, { name, description, path }: { name: s
   url: `${site.url}${localPath(locale, path)}`, areaServed: COUNTRY, provider: { '@id': BUSINESS_ID },
 });
 
-/** The picture shown when a link to the site is shared. */
-export const SHARE_IMAGE = { url: '/img/share.jpg', width: 1200, height: 630 } as const;
+/** The picture shown when a link to the site is shared, on a page without its own (share-pictures.ts). */
+export const SHARE_IMAGE = { url: DEFAULT_SHARE, width: 1200, height: 630 } as const;

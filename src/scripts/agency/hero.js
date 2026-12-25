@@ -4,38 +4,47 @@
 import crops from '../../data/hero-crops.json';
 import { BEYOND, COUNT, FIRST, HERO_SIZE, HERO_WIDE, REST, lastOf } from '../../data/hero-frames.ts';
 import { REACH, SCENE_AT, backdrop, driveOn, heroAt, wave } from '../../lib/hero-scroll.ts';
+import { onChange } from '../../lib/on-change.ts';
+import { fetchInTurn, fetchPictures, holdNothingBack } from './hero-pictures.js';
 import { reel } from './hero-reel.js';
 
-const PLACE = [0, 1, 2, 3, 3, 4]; // where each scene lies: the stand by day and by night are one place
+const DARK = [1, 4]; // the scenes in the dark: the van and the LED board
 const LOOP = Array.from({ length: COUNT.wave }, (_, i) => FIRST.wave + i);
-const clamp01 = (x) => Math.min(1, Math.max(0, x));
+const clamp = (x, low, high) => Math.min(high, Math.max(low, x));
+const clamp01 = (x) => clamp(x, 0, 1);
 
-/** The page's own part of the story: the scenes, their words, the pictures behind the sheet, the progress line. */
+/** The page's own part of the story: the scenes, their words, the pictures behind the sheet, the progress line. What
+    moves with the scroll is set on the very element that moves. A CSS variable on the section would be shorter, but then
+    the browser restyles everything in it for each frame, which was most of the time a frame took. */
 function setting(root) {
   const scenes = [...root.querySelectorAll('[data-hero-scene]')];
   const layers = [...root.querySelectorAll('[data-show]')].map((el) => ({ el, from: Number(el.dataset.from ?? 0), to: Number(el.dataset.to ?? Infinity) }));
   const rests = new Map([...root.querySelectorAll('[data-rest]')].filter((el) => Number(el.dataset.rest) !== REST.fly).map((el) => [Number(el.dataset.rest), el]));
   const marks = [...root.querySelectorAll('[data-hero-go]')];
+  const words = scenes.map((el) => el.querySelector('.ag-hero__giant'));
+  const slide = scenes.map((el) => onChange((screens) => { el.style.transform = `translate3d(0, ${(screens * 100).toFixed(2)}%, 0)`; }));
+  const drift = words.map((el) => onChange((share) => { el.style.translate = `${(share * 40).toFixed(2)}cqw 0`; }));
+  const fill = marks.map((el) => onChange((share) => el.style.setProperty('--f', share)));
+  const point = onChange((act) => marks.forEach((el, i) => (act === i ? el.setAttribute('aria-current', 'step') : el.removeAttribute('aria-current'))));
   let awake = 0;
   let sharp = null;
   return {
     scenes,
     marks,
-    show(progress, { pan, dark, act }) {
-      root.style.setProperty('--p', progress.toFixed(4));
-      root.style.setProperty('--pan', pan.toFixed(4));
-      root.style.setProperty('--dark', dark.toFixed(3));
-      root.classList.toggle('is-night', Math.round(pan) === 1 || (Math.round(pan) === 3 && dark > 0.5)); // a dark place fills the screen
+    show(progress, { pan, act }) {
+      root.classList.toggle('is-night', DARK.includes(Math.round(pan))); // a dark place fills the screen
       scenes.forEach((el, i) => {
+        const away = Math.abs(i - pan) >= 1;
         el.classList.toggle('is-said', act === i);
-        el.classList.toggle('is-away', Math.abs(PLACE[i] - pan) >= 1 || (i === 3 && dark === 1) || (i === 4 && dark === 0));
+        el.classList.toggle('is-away', away);
+        slide[i](clamp(i - pan, -1, 1)); // further off than one screen looks the same as just off it
+        if (!away) drift[i](SCENE_AT[i] - progress);
       });
-      marks.forEach((el, i) => {
-        el.style.setProperty('--f', i ? clamp01((progress - SCENE_AT[i - 1]) / (SCENE_AT[i] - SCENE_AT[i - 1])).toFixed(3) : '1');
-        if (act === i) el.setAttribute('aria-current', 'step'); else el.removeAttribute('aria-current');
+      marks.forEach((_, i) => {
+        fill[i](i ? clamp01((progress - SCENE_AT[i - 1]) / (SCENE_AT[i] - SCENE_AT[i - 1])).toFixed(3) : '1');
       });
-      // the pictures of the next scene are fetched while this one plays
-      for (; awake < scenes.length && awake <= act + 1; awake++) scenes[awake].querySelectorAll('img').forEach((img) => { img.loading = 'eager'; });
+      point(act);
+      for (; act && awake < scenes.length && awake <= act + 1; awake++) fetchPictures(scenes[awake], { priority: 'high' }); // a reader who is ahead of fetchInTurn
     },
     /** The pictures that go with a frame; resting on one, its sharper still takes the canvas's place. `behind`: the frame
         whose pictures stand behind it, if that is another. */
@@ -56,7 +65,8 @@ function setting(root) {
       sharp?.classList.remove('is-sharp');
       scenes.forEach((el) => el.classList.remove('is-said', 'is-away'));
       root.classList.remove('is-live', 'is-ready', 'is-night', 'is-resting', 'is-driving', 'is-gone');
-      ['--p', '--pan', '--dark'].forEach((v) => root.style.removeProperty(v));
+      scenes.forEach((el) => { el.style.transform = ''; });
+      words.forEach((el) => { el.style.translate = ''; });
     },
   };
 }
@@ -147,8 +157,9 @@ function play(root, kind, { gsap, ScrollTrigger, lenis }, giveUp) {
     cancelAnimationFrame(focusing);
     if (!e.target.matches(':focus-visible')) return; // a click focuses too, and must not move what it is on
     const i = page.scenes.findIndex((s) => s.contains(e.target));
-    if (i >= 0) focusing = requestAnimationFrame(() => { if (state.act !== i || state.pan !== PLACE[i] || root.classList.contains('is-gone')) goTo(i, true); });
+    if (i >= 0) focusing = requestAnimationFrame(() => { if (state.act !== i || state.pan !== i || root.classList.contains('is-gone')) goTo(i, true); });
   };
+  root.addEventListener('load', draw, true); // the sharp still of the frame on show may just have come in
   root.addEventListener('click', onClick);
   root.addEventListener('focusin', onFocus);
   ScrollTrigger.refresh();
@@ -157,6 +168,7 @@ function play(root, kind, { gsap, ScrollTrigger, lenis }, giveUp) {
     frames.stop();
     st.kill();
     cancelAnimationFrame(focusing);
+    root.removeEventListener('load', draw, true);
     root.removeEventListener('click', onClick);
     root.removeEventListener('focusin', onFocus);
     page.clear();
@@ -165,9 +177,14 @@ function play(root, kind, { gsap, ScrollTrigger, lenis }, giveUp) {
 
 export function hero({ gsap, ScrollTrigger, lenis }) {
   const root = document.querySelector('[data-hero]');
-  if (!root?.querySelector('[data-hero-canvas]')?.getContext('2d') || !window.createImageBitmap || navigator.connection?.saveData) return () => {};
+  if (!root) return () => {};
+  if (!root.querySelector('[data-hero-canvas]')?.getContext('2d') || !window.createImageBitmap || navigator.connection?.saveData) {
+    holdNothingBack(root);
+    return () => {};
+  }
+  fetchInTurn([...root.querySelectorAll('[data-hero-scene]')]);
   const mm = gsap.matchMedia();
-  const giveUp = () => { mm.revert(); ScrollTrigger.refresh(); }; // the page has just lost several screens of height
+  const giveUp = () => { mm.revert(); holdNothingBack(root); ScrollTrigger.refresh(); }; // the page has just lost several screens of height
   mm.add({ wide: HERO_WIDE, tall: `not all and ${HERO_WIDE}` }, ({ conditions }) => play(root, conditions.wide ? 'wide' : 'tall', { gsap, ScrollTrigger, lenis }, giveUp));
   return () => mm.revert();
 }

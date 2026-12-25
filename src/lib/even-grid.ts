@@ -8,6 +8,9 @@ export function evenGrid(n: number, max: number): { cols: number; lead: number }
   return shapes.reduce((best, s) => (s.lead < best.lead ? s : best));
 }
 
+/** How many columns a row of picture cards takes on a wide screen. Two to six cards, and eight, fill their rows. */
+export const cardColumns = (n: number): number => evenGrid(n, 5).cols;
+
 /** How many cells n items leave empty at the end of the last row of a grid that many columns wide. */
 export const spareCells = (n: number, cols: number): number => (cols - (n % cols)) % cols;
 

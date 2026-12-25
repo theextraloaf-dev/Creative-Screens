@@ -393,3 +393,125 @@ images in the 2026-12-15 table. The own photo of the 3D letters (cover-signage-l
 | led-screens/totem-kiosk.webp | led-screens, portable-kiosks |
 | acrylic-awards/acrylic-stand.webp | acrylic-awards, sign-holders |
 | acrylic-awards/lit-riser.webp | acrylic-awards, product-risers |
+
+## Gift sections and brands (2026-12-25)
+
+The client asked for these and says they have the rights to them. They come from their supplier, Jasani (jasani.ae): the
+product pictures in its catalogue and the 16 logos in its "Our Brands" section.
+
+| folder | what it holds |
+|---|---|
+| /gifts/items/ | one product each, cut out of the supplier's picture, 640 px at most |
+| /gifts/groups/ | one picture per gift section, named after it: several of its products together |
+| /gifts/brands/ | per brand, the same kind of group picture (name.webp) and its logo in dark on clear (name-logo.webp) |
+
+The group pictures are our own arrangements of the supplier's product pictures, lit and rendered in Blender. They show real
+products but are not photos of one table, and the sizes of the products beside each other are approximate. Its
+award pictures were left out: they carry other companies' names as samples.
+
+### The brands' own pages (2026-12-25)
+
+/gifts/brands/<slug>/ holds, for each of the 16 brands, tile.webp (the photo with the logo in the middle, used on the home
+page, the gifts page and /brands/) and the photos on the brand's own page. They come from two places:
+
+- the brand pages on jasani.ae: all 16 tiles and most photos. The tiles were small there, so the photo was enlarged and the
+  logo laid back on top of it, sharp.
+- Jasani's 2026 catalogue: the photos for the six brands without a page of their own (Hans Larsen, Santhome, Memorii,
+  eco-neutral, Giftology, Swiss Peak) and a few more.
+
+The words are ours, from the same facts (src/data/brand-stories.json). What a brand says about itself is written as the
+brand's claim. Left out on purpose: famous people (Cross and CHANGE show some), pictures where another company's logo can be
+read, and the supplier's own figures, minimum orders and delivery times.
+
+## Awards, ID items and other gaps (2026-12-25)
+
+The client named two more suppliers for what the first one could not fill: MTC (mtc.ae) and HAK+ (hakplus.com). All of the
+pictures below are MTC's plain, unprinted pieces. HAK+ sells the same kinds of things, but its pictures are smaller, so none
+were needed. Left out: pieces with another company's name or a UAE flag or emblem. The Sadu bottle is shown without its box,
+which carries a brand name.
+
+- /gifts/items/ and /gifts/groups/ hold 75 more pieces and the group pictures of plaques, trophies and display-stands.
+  Clear crystal is cut out see-through. The two sign holders carry our own artwork.
+- /subcategories/custom-gifts/: lanyards, card-holders, badge-reels, name-badges, button-badges, wood-keychains. MTC pieces laid
+  out together by us; the shadows are drawn.
+- /subcategories/acrylic-awards/: wood-metal-plaques and crystal-awards, made the same way, replace wood-plaques (it showed
+  another company's name) and crystal-trophies (nearly black). The two old files are still in the folder but no page uses them.
+- /subcategories/exhibitions-events/: backlit-backdrops and logo-walls are our own renders with our own logo, tagged as such.
+
+| /gifts/items/ | MTC's page |
+|---|---|
+| mugs-ceramic-cork.webp | [Ceramic Mugs with Lid and Cork Base 385 ml](https://mtc.ae/product/ceramic-mugs-with-lid-and-cork-base-385-ml/) |
+| mug-glass-bamboo.webp | [Double Wall Clear Glass Mug with Bamboo Lid](https://mtc.ae/product/promotional-coffee-mugs/) |
+| jute-bag-black.webp | [Jute Bag with Black Cotton Pocket and Handle](https://mtc.ae/product/jute-bag-with-black-cotton-pocket-and-handle/) |
+| tshirt-white.webp | [Promotional T-Shirts White](https://mtc.ae/product/promotional-white-t-shirts/) |
+| tshirt-round-neck.webp | [Nextt Level Bio-Washed Round Neck T-Shirts for Men](https://mtc.ae/product/nextt-level-bio-washed-round-neck-t-shirts-for-men/) |
+| hoodie-pullover.webp | [Fleece Hoodies Oversized Pullover in S, M, L, XL, XXL, 3XL Sizes](https://mtc.ae/product/fleece-hoodies-oversized-pullover/) |
+| hoodie-zip.webp | [Fleece Hoodies with Zipper in (S to 3XL) Sizes](https://mtc.ae/product/fleece-hoodies-with-zipper-in-s-to-3xl-sizes/) |
+| apron-cotton.webp | [Cotton Aprons](https://mtc.ae/product/cotton-promotional-apron/) |
+| vest-safety.webp | [Reflective Safety Vest](https://mtc.ae/product/reflective-safety-vest/) |
+| usb-metal.webp | [Metal USB Flash Drives](https://mtc.ae/product/metal-usb-flash-drives/) |
+| usb-bamboo.webp | [OTG Bamboo Swivel USB Flash Drives 32GB Type C](https://mtc.ae/product/otg-bamboo-swivel-usb-32gb/) |
+| usb-swivel.webp | [Shiny Silver Swivel USB Flash Drives](https://mtc.ae/product/shiny-silver-swivel-usb-flash-drives/) |
+| usb-leather.webp | [Leather Key Chain USB Flash](https://mtc.ae/product/leather-key-chain-usb-flash/) |
+| clock-bamboo-grey.webp | [Eco-Friendly Wireless Charger with Clock 5W Output](https://mtc.ae/product/wireless-charger-with-clock/) |
+| clock-weather.webp | [Multi-Function Bamboo Digital Clock with Weather Forecast, Calendar, Alarm, Temperature](https://mtc.ae/product/bamboo-digital-promotional-clock/) |
+| balance-balls.webp | [Metal Pendulum Balance Balls (Newton’s Cradle)](https://mtc.ae/product/metal-pendulum-balance-balls-newtons-cradle/) |
+| coasters-cork.webp | [Cork Tea Coasters](https://mtc.ae/product/branded-tea-coasters/) |
+| luggage-tag-white.webp | [Luggage Tags White](https://mtc.ae/product/luggage-tags/) |
+| pouches-cosmetic.webp | [Cosmetic Pouch with Zipper in Soft PU Material](https://mtc.ae/product/cosmetic-pouch-with-zipper-in-soft-pu-material/) |
+| wall-clock-bamboo.webp | [Round Bamboo Wall Clock, 28 cm Dia, Type Analog](https://mtc.ae/product/round-bamboo-wall-clock-28-cm-dia-type-analog/) |
+| wall-clock-white.webp | [Round Analog Wall Clock in Matte Finish White Color](https://mtc.ae/product/round-analog-wall-clock-matte-finish-white/) |
+| coasters-bamboo.webp | [4 Pcs Bamboo Tea Coasters Sets with Case](https://mtc.ae/product/bamboo-tea-coasters-with-case/) |
+| lunch-glass.webp | [Glass Lunch Box with Bamboo Lid](https://mtc.ae/product/glass-lunch-box-with-bamboo-lid/) |
+| lunch-steel.webp | [Stainless Steel Lunch Box with Bamboo Lid & Strap](https://mtc.ae/product/stainless-steel-lunch-box/) |
+| sadu-notebook.webp | [Dorniel A5 Notebooks with Calendar, Pen Loop & Pocket](https://mtc.ae/product/dorniel-a5-notebooks-with-calendar-pen-loop-pocket/) |
+| sadu-set.webp | [SADU Design Corporate Gift Sets with Bottle Notebook & 10k Powerbank](https://mtc.ae/product/sadu-design-corporate-gift-sets-2/) |
+| sadu-bottle.webp | [Double Wall Glass Bottles with SADU Sleeve 500ml](https://mtc.ae/product/double-wall-glass-bottles-with-sadu-sleeve-500ml/) |
+| sadu-powerbank.webp | [Dorniel Fast Wireless Powerbank 15W 10K mAh & Light-up Logo](https://mtc.ae/product/dorniel-wireless-powerbank-10000-mah-with-light-up-logo/) |
+| sadu-pens.webp | [Sadu Design Metal Pens Matte Finish, Twist Action Mechanism, Black Ink](https://mtc.ae/product/sadu-design-metal-pens-matte-finish-with-twist-action-mechanism-and-black-ink/) |
+| coffee-pot-set.webp | [Arabic Tea & Coffee Pot with Cups Set 1000 ml](https://mtc.ae/product/arabic-tea-coffee-pot-with-cups-set-1000-ml/) |
+| bakhoor-jars.webp | [Oud Bakhoor Ramadan Gifts](https://mtc.ae/product/oud-bakhoor-ramadan-gifts/) |
+| incense-burner.webp | [Wooden Incense Burner Holder with Drawer Includes 10 Pcs Oud Sticks](https://mtc.ae/product/wooden-incense-burner-holder-with-drawer-includes-10-pcs-oud-sticks/) |
+| prayer-mat-set.webp | [Prayer Mat with Tasbih in Tubular Box Best Ramadan Gifts](https://mtc.ae/product/prayer-mat-with-tasbih-in-tubular-box-best-for-ramadan-gifts/) |
+| dhow-gold.webp | [Golden Boat Shaped Memento in Metal with Glass Base in Luxury Box](https://mtc.ae/product/golden-boat-shaped-memento-in-metal-with-glass-base/) |
+| game-domino.webp | [Domino Set Game in Wooden Slide Box & 28 Black Wooden Pieces](https://mtc.ae/product/domino-set-game-in-wooden-slide-box-28-black-wooden-pieces/) |
+| yoyo-wood.webp | [Classic Wooden Yoyo 100cm Long String](https://mtc.ae/product/classic-wooden-yoyo-100cm-long-string/) |
+| falcon-plush.webp | [Falcon Plush Toys with White Scarf for Branding 22 cm](https://mtc.ae/product/falcon-plush-toys-with-white-scarf-for-branding-22-cm/) |
+| puzzle-heart.webp | [Heart Shape Puzzles](https://mtc.ae/product/heart-shape-puzzles-pp-04/) |
+| button-round.webp | [Aluminum Button Badges](https://mtc.ae/product/aluminum-button-badges/) |
+| wristbands-event.webp | [Tyvek Wristbands Waterproof, Adjustable, Adhesive](https://mtc.ae/product/tyvek-printed-wristbands/) |
+| wristband-silicone.webp | [Silicone Wristbands](https://mtc.ae/product/silicone-promotional-wristbands-014/) |
+| stress-balls.webp | [Anti Stress Balls](https://mtc.ae/product/anti-stress-branded-balls/) |
+| stress-cubes.webp | [Anti Stress Cubes](https://mtc.ae/product/anti-stress-personalized-cubes/) |
+| key-strap.webp | [Metal Keychain with Strap](https://mtc.ae/product/promotional-metal-keychains-with-strap-35/) |
+| plaque-plate-wood.webp | [Wooden Plaques with Spanish Plate](https://mtc.ae/product/wooden-customized-plaques-with-spanish-plate-2/) |
+| plaque-medallion.webp | [Aluminum Award Plaque A3 Size with Stand & Gold Plate in Presentation Box](https://mtc.ae/product/aluminum-award-plaque-a3-size-with-gold-metal-plate-in-presentation-box/) |
+| plaque-crystal-shield.webp | [Shield Shaped Crystal Awards with Gift Box](https://mtc.ae/product/shield-shaped-crystal-awards/) |
+| plaque-shield-wood.webp | [Shield Shaped Wooden Plaque with Box & Golden Aluminium Plate](https://mtc.ae/product/shield-shaped-wooden-plaque-with-box/) |
+| plaque-stand-wood.webp | [Portrait Wooden Plaques with Stand and Presentation Box](https://mtc.ae/product/wooden-personalized-plaques-vertical-with-box/) |
+| plaque-ornate-wood.webp | [Wooden Plaques with Spanish Plate](https://mtc.ae/product/wooden-plaque-with-spanish-plate/) |
+| plaque-leather.webp | [Two-Toned PU Leather Awards with Aluminum Frame & Stand in Luxury Box](https://mtc.ae/product/two-toned-pu-leather-awards-with-aluminum-frame-stand-b5-size-in-luxury-box/) |
+| trophy-cups.webp | [Metal Open Cup Trophies & Removable Ribbon Attached to Both Handles](https://mtc.ae/product/metal-cup-trophies-with-removable-ribbon-attached-to-both-handles/) |
+| award-star.webp | [Star Shaped Crystal Awards with Wooden Base](https://mtc.ae/product/star-shaped-crystal-awards/) |
+| trophy-star-crystal.webp | [Star Crystal Trophy](https://mtc.ae/product/star-crystal-trophy/) |
+| award-moon-wood.webp | [Round Moon Crystal Awards with Wooden Base](https://mtc.ae/product/round-moon-crystal-awards-with-wooden-base/) |
+| trophy-globe.webp | [Crystal Globe Trophy](https://mtc.ae/product/crystal-globe-trophy/) |
+| award-wave-wood.webp | [Square Crystal Awards with Wooden Base](https://mtc.ae/product/square-crystal-awards-with-wooden-base/) |
+| medals-metal.webp | [Medals](https://mtc.ae/product/medals-2065/) |
+| award-ring-marble.webp | [Round Crystal and Marble Awards in Hardboard Box](https://mtc.ae/product/round-crystal-and-marble-awards-in-hardboard-box/) |
+| award-peak-black.webp | [Crystal Award with Black Base in Wooden Box](https://mtc.ae/product/laser-engraving-crystal-awards-4/) |
+| trophy-cup-gold.webp | [Small Cup Trophy with Removable Ribbon Attached to Both Handles](https://mtc.ae/product/small-cup-trophy-with-removable-ribbon-attached-to-both-handles/) |
+| award-diamond-marble.webp | [Diamond Shaped Crystal Awards with Marble Base](https://mtc.ae/product/diamond-shaped-crystal-awards/) |
+| award-blue-arc.webp | [Crystal Awards with Blue Design on the side](https://mtc.ae/product/crystal-awards-with-blue-design-on-the-side/) |
+| trophy-diamond-wood.webp | [Wooden Trophy with Diamond shape Crystal on Top](https://mtc.ae/product/wooden-crystal-trophy/) |
+| award-flame-marble.webp | [Flame Shaped Crystal & Marble Awards in Hardboard Box](https://mtc.ae/product/flame-shaped-crystal-and-marble-awards-in-hardboard-box/) |
+| award-tower-marble.webp | [Vertical Crystal and Marble Awards in Hardboard Box](https://mtc.ae/product/vertical-crystal-and-marble-awards-in-hardboard-box/) |
+| trophy-star-wood.webp | [Star Design Wooden Trophy Award with Gift Box](https://mtc.ae/product/star-design-wooden-trophy/) |
+| award-red-wave.webp | [Tower Shaped Crystal Awards, Clear & Red Design with Box](https://mtc.ae/product/tower-shaped-crystal-awards/) |
+| stand-roll-foot.webp | [Acrylic Table Display Stand – Fendige Series](https://mtc.ae/product/acrylic-table-display-stand-fendige/) |
+| stand-block-acrylic.webp | [Acrylic Table Display Stand – Gerrydelos Series](https://mtc.ae/product/acrylic-table-display-stand-gerrydelos/) |
+| stand-brochure-pocket.webp | [Acrylic Desk Sign Holders](https://mtc.ae/product/acrylic-desk-sign-holders/) |
+| stand-l-acrylic.webp | [Acrylic Table Display Stand – Chamin Series](https://mtc.ae/product/acrylic-table-display-stand-chamin/) |
+| stand-t-acrylic.webp | [Acrylic Table Display Stand – Vilani Series](https://mtc.ae/product/acrylic-table-display-stand-vilani/) |
+| stand-post-table.webp | [Metal Table Display Stand – Platinum Series](https://mtc.ae/product/metal-table-display-stand-platinum/) |
+| stand-name-desk.webp | [Aluminum Desk Sign Holders](https://mtc.ae/product/desk-sign-holder-dsh/) |

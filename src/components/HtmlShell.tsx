@@ -6,6 +6,7 @@ import '@fontsource/dm-mono/400.css';
 import '@fontsource/ibm-plex-sans-arabic/400.css';
 import '@fontsource/ibm-plex-sans-arabic/500.css';
 import '@fontsource/ibm-plex-sans-arabic/700.css';
+import '@/styles/fonts.css';
 import '@/styles/tokens.css';
 import '@/styles/base.css';
 import '@/styles/agency/base.css';
@@ -17,6 +18,7 @@ import '@/styles/agency/pages.css';
 import '@/styles/agency/fill.css';
 import '@/styles/agency/story.css';
 import '@/styles/agency/services-head.css';
+import '@/styles/agency/brands.css';
 import { dirOf, type Locale } from '@/i18n';
 
 export const viewport: Viewport = {

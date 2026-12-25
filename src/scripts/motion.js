@@ -123,7 +123,10 @@ function init() {
 
   /* ---------- Agency homepage: loader, hero tile, counters, ticker, road (lazy) ---------- */
   if (document.querySelector('[data-agency]')) {
-    import('./agency/index.js').then((m) => m.initAgency({ gsap, ScrollTrigger, lenis })).catch((e) => console.warn('Agency motion unavailable', e));
+    import('./agency/index.js').then((m) => m.initAgency({ gsap, ScrollTrigger, lenis })).catch((e) => {
+      console.warn('Agency motion unavailable', e);
+      document.querySelectorAll('[data-hero] picture').forEach((el) => el.classList.add('is-due')); // held back for the story (hero.css)
+    });
   }
 
   if (!document.querySelector('[data-light]')) initCursor();

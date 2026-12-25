@@ -35,3 +35,17 @@ def box(points: np.ndarray, camera: Camera, size: tuple[int, int]) -> tuple[floa
     """The frame round points on the picture: left, top, right, bottom."""
     at = on_picture(points, camera, size)
     return (*at.min(0), *at.max(0))
+
+
+def on_floor(pixels: np.ndarray, camera: Camera, size: tuple[int, int]) -> np.ndarray:
+    """The other way round: the places on the floor, x and y, that lie at these pixels. Infinitely far above the horizon."""
+    w, h = size
+    ahead = np.subtract(camera.to, camera.at)
+    ahead = ahead / np.linalg.norm(ahead)
+    right = np.cross(ahead, (0, 0, 1))
+    right = right / np.linalg.norm(right)
+    lens, across, up = camera.view
+    x, y = np.asarray(pixels, float).T / w
+    way = ahead + np.outer((x - 0.5 + across) * 36 / lens, right) + np.outer((h / w / 2 + up - y) * 36 / lens, np.cross(right, ahead))
+    down = np.where(way[:, 2] < -1e-9, -way[:, 2], np.nan)
+    return np.nan_to_num(np.array(camera.at[:2]) + way[:, :2] * (camera.at[2] / down)[:, None], nan=np.inf)

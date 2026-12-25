@@ -1,4 +1,4 @@
-"""The exhibition booth of hero scenes 4 and 5: the size and place of its parts, with the camera that sees them. Needs no
+"""The exhibition booth of hero scene 4: the size and place of its parts, with the camera that sees them. Needs no
 Blender, so test_booth_shape.py can check that nothing is crowded, hidden or cut off. Metres; x to the right, y away from
 us, z up. The lime sheet lands in the screen in its back wall (WALL in sheet_size.py)."""
 

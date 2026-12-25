@@ -1,11 +1,13 @@
 /* One range of a service (e.g. /services/signage/3d-letters/), after dlxprint.com's range pages: the subpage head
    (breadcrumb Services › Signage › 3D letters, the range's big name, what the range is and a quote button); then every type in the range with its photo (a free stock photo of that kind of product, said
    so under the grid), its line and its own "Get a quote"; the catalogue pieces where the range has them (gifts,
-   awards); the service's other ranges; the quote form set to this service and range; previous and next range.
+   awards); what is good to know before ordering; the gift brands in it; the service's other ranges; the quote form set to this service and range; previous and next range.
    Copy: src/data/ranges.ts. Photos: src/data/range-photos.ts. */
 import { notFound } from 'next/navigation';
 import { hrefFor, messages, otherLocale, type Locale } from '@/i18n';
+import { brandsOf } from '@/data/brands';
 import { ranges } from '@/data/ranges';
+import { rangeCovers } from '@/data/service-media';
 import { rangePhotos } from '@/data/range-photos';
 import { subCategories } from '@/data/sub-categories';
 import { subCategoryProducts } from '@/data/sub-category-products';
@@ -15,6 +17,9 @@ import { rangeHead } from '@/lib/head-tiles';
 import { Ground, LightPage, PageHead } from './light/parts';
 import { EventStory } from './light/EventStory';
 import { GridFill, fillLabels } from './light/GridFill';
+import { GoodToKnow } from './light/GoodToKnow';
+import { PillsNav } from './light/PillsNav';
+import { ProductsGrid } from './light/ProductsGrid';
 import { QuoteLink } from './light/QuoteLink';
 import { TypesGrid } from './light/TypesGrid';
 import { QuoteSection } from './QuoteSection';
@@ -35,16 +40,16 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
   if (!cat || at < 0 || !info) notFound();
 
   const servicesHref = hrefFor('services', locale);
+  const inRange = brandsOf(category, range);
   const serviceHref = `${servicesHref}${category}/`;
   const name = cat.makes[at] ?? range;
   const types = info.types.map((ty) => ({ ...ty, photo: rangePhotos[`${category}/${ty.slug}`] }));
   const pieces = (subCategoryProducts[`${category}/${range}`] ?? []).map((pr) => ({ ...pr, label: locale === 'ar' && pr.nameAr ? pr.nameAr : pr.name }));
   const brief = (what: string) => S.rangeBrief.replace('{name}', what);
-  const quote = S.quoteShort;
 
   const fill = (count: number) => (
     <GridFill count={count} photo={fillPhoto(category)} labels={fillLabels(m)}>
-      <QuoteLink service={category} brief={brief(`${cat.name}: ${name}`)}>{quote} <span className="arrow" aria-hidden="true">→</span></QuoteLink>
+      <QuoteLink service={category} brief={brief(`${cat.name}: ${name}`)}>{S.quoteShort} <span className="arrow" aria-hidden="true">→</span></QuoteLink>
     </GridFill>
   );
 
@@ -57,7 +62,8 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
       <LightPage locale={locale}>
         <PageHead locale={locale} id="range-title" className="lcat__head"
           trail={[{ label: m.nav.services, href: servicesHref }, { label: cat.name, href: serviceHref }, { label: name }]}
-          label={cat.name} lines={serviceHeading(locale, category, range, name)} lead={info.intro[locale]} quoteHref="#quote" tiles={rangeHead(category, range, S.render)} />
+          label={cat.name} lines={serviceHeading(locale, category, range, name)} lead={info.intro[locale]} quoteHref="#quote" tiles={rangeHead(category, range, S.render)}
+          tilesAlt={rangeCovers[`${category}/${range}`] && S.groupAlt.replace('{name}', name)} />
 
         {STORIES.has(`${category}/${range}`) && (
           <EventStory label={S.storyLabel} title={S.storyTitle}
@@ -79,31 +85,17 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
             {pieces.length > 0 && (
               <section className="ltypes-sec" aria-labelledby="pieces-t">
                 <h2 id="pieces-t" className="lsection-title">{types.length ? S.piecesTitle : S.whatTitle}</h2>
-                <ul className="lproducts">
-                  {pieces.map((pr) => (
-                    <li key={pr.slug} className="lproduct">
-                      <span className="lproduct__art"><img className={`is-${pr.look ?? 'object'}`} src={pr.image} alt="" width="600" height="600" loading="lazy" decoding="async" /></span>
-                      <span className="lproduct__name">{pr.label}</span>
-                      <QuoteLink service={category} brief={brief(`${name}: ${pr.label}`)} label={S.quoteFor.replace('{name}', pr.label)}>
-                        {quote} <span className="arrow" aria-hidden="true">→</span>
-                      </QuoteLink>
-                    </li>
-                  ))}
-                  {fill(pieces.length)}
-                </ul>
+                <ProductsGrid locale={locale} service={category} name={name} pieces={pieces} fill={fill(pieces.length)} />
               </section>
             )}
 
-            <nav className="lranges-nav" aria-label={S.otherRanges.replace('{name}', cat.name)}>
-              <h2 className="lranges-nav__title">{S.otherRanges.replace('{name}', cat.name)}</h2>
-              <div className="lpills">
-                {subs.map((sb, j) => (
-                  <a key={sb} href={`${serviceHref}${sb}/`} className={`lpill${sb === range ? ' is-active' : ''}`} aria-current={sb === range ? 'page' : undefined}>
-                    {cat.makes[j]}
-                  </a>
-                ))}
-              </div>
-            </nav>
+            {info.about && <GoodToKnow title={S.aboutTitle} text={info.about[locale]} />}
+            <PillsNav title={S.brandsIn} links={inRange.length === 0 ? [] : [
+              ...inRange.map((b) => ({ href: `${hrefFor('brands', locale)}${b.slug}/`, label: b.name })),
+              { href: hrefFor('brands', locale), label: S.allBrands },
+            ]} />
+            <PillsNav title={S.otherRanges.replace('{name}', cat.name)}
+              links={subs.map((sb, j) => ({ href: `${serviceHref}${sb}/`, label: cat.makes[j], current: sb === range }))} />
           </div>
         </Ground>
 

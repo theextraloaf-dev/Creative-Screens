@@ -1,4 +1,4 @@
-"""The artwork on the exhibition booth of hero scenes 4 and 5, as SVG. art.py draws it into 3d/hero/art/. Only words that
+"""The artwork on the exhibition booth of hero scene 4, as SVG. art.py draws it into 3d/hero/art/. Only words that
 promise nothing: no prices, offers or contact details. Units are millimetres of the real thing."""
 
 from booth_shape import KIOSK, PANEL, SIGN_WIDTH
@@ -20,7 +20,7 @@ def kiosk() -> tuple[str, int, int]:
 
 
 def kiosk_sign() -> tuple[str, int, int]:
-    """The sign on its posts, a lightbox when the lights go down."""
+    """The sign on its posts."""
     w, h = SIGN_WIDTH * 1000, KIOSK.sign_height * 1000
     body = f"""<rect width="{w}" height="{h}" fill="{LIME}"/>{blocks(w - 262, 0, 52.4)}
 <text x="58" y="160" font-size="118" letter-spacing="-3" style="font-weight:300">COME</text>

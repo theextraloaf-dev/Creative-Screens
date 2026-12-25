@@ -4,7 +4,8 @@ import { allServices } from './services.ts';
 
 export interface Bi { en: string; ar: string }
 export interface RangeType { slug: string; name: Bi; line: Bi }
-export interface RangeInfo { intro: Bi; types: RangeType[] }
+/** `about`: a longer text for the range's own page, where it has one */
+export interface RangeInfo { intro: Bi; about?: Bi; types: RangeType[] }
 
 export const ranges: Record<string, RangeInfo> = Object.fromEntries(allServices.flatMap((s) => s.ranges.map((r) =>
-  [`${s.slug}/${r.slug}`, { intro: r.intro, types: r.types.map(({ slug, name, line }) => ({ slug, name, line })) }])));
+  [`${s.slug}/${r.slug}`, { intro: r.intro, ...(r.about?.en.trim() && { about: r.about }), types: r.types.map(({ slug, name, line }) => ({ slug, name, line })) }])));

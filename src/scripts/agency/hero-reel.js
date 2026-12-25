@@ -36,7 +36,7 @@ export function reel(kind, onReady, onUnreadable) {
   };
   const get = async (n) => {
     try {
-      const res = await fetch(frameSrc(kind, n), { signal: abort.signal });
+      const res = await fetch(frameSrc(kind, n), { signal: abort.signal, priority: 'low' }); // after the pictures on show
       if (!res.ok) throw new Error(`frame ${n}: ${res.status}`);
       files.set(n, await res.blob());
       if (wanted.has(n)) decode(n);

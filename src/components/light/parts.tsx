@@ -134,17 +134,18 @@ export function Crumbs({ locale, trail }: { locale: Locale; trail: { label: stri
 
 export type FanItem = HeadTile;
 
-/** The head's pictures: a straight row of rounded tiles (photos fill their tile, catalogue pieces sit on white); a clip
+/* The head's pictures: a straight row of rounded tiles (photos fill their tile, catalogue pieces sit on white); a clip
     plays while it is on screen (src/scripts/agency/index.js; its still with reduced motion). */
-/** `head`: the row on a page's first screen, which slides up in CSS (pages.css) instead of waiting for the motion script. */
-export function Fan({ items, head = false }: { items: FanItem[]; head?: boolean }) {
+/** `head`: the row on a page's first screen, which slides up in CSS (pages.css) instead of waiting for the motion script.
+    `alt`: what the first tile shows, where it is on no card further down; the other tiles repeat what the cards describe */
+export function Fan({ items, head = false, alt = '' }: { items: FanItem[]; head?: boolean; alt?: string }) {
   return (
-    <div className={`ag-tiles is-${Math.min(items.length, TILES)}`} aria-hidden="true">
+    <div className={`ag-tiles is-${Math.min(items.length, TILES)}`}>
       {items.map((it, i) => (
-        <span key={`${it.src}-${i}`} className={`ag-tiles__tile is-${it.look ?? 'photo'}`} {...(head ? { style: { '--n': i } as CSSProperties } : { 'data-reveal': 'up', 'data-delay': i * 0.08 })}>
+        <span key={`${it.src}-${i}`} className={`ag-tiles__tile is-${it.look ?? 'photo'}`} aria-hidden={i === 0 && alt ? undefined : true} {...(head ? { style: { '--n': i } as CSSProperties } : { 'data-reveal': 'up', 'data-delay': i * 0.08 })}>
           {it.video
             ? <video muted loop playsInline preload="none" poster={it.src} data-autoplay data-src={it.video} />
-            : <img src={it.src} alt="" decoding="async" fetchPriority={head && i === 0 ? 'high' : undefined} />}
+            : <img src={it.src} alt={i === 0 ? alt : ''} decoding="async" fetchPriority={head && i === 0 ? 'high' : undefined} />}
           {it.tag && <span className={`ag-sample ag-tiles__tag${it.quiet ? ' is-quiet' : ''}`}>{it.tag}</span>}
         </span>
       ))}
@@ -154,9 +155,9 @@ export function Fan({ items, head = false }: { items: FanItem[]; head?: boolean 
 
 /** A subpage's head, the same on every inner page: the breadcrumb, the label, the big title in two tones (the first line
     ink, the rest grey), the lead, the quote button, and the row of picture tiles under them. */
-export function PageHead({ locale, id, trail, label, lines, lead, more, quoteHref, tiles, className = '' }: {
+export function PageHead({ locale, id, trail, label, lines, lead, more, quoteHref, tiles, tilesAlt, className = '' }: {
   locale: Locale; id: string; trail: { label: string; href?: string }[]; label: string; lines: [string, string];
-  lead: string; more?: string[]; quoteHref: string; tiles: HeadTile[]; className?: string;
+  lead: string; more?: string[]; quoteHref: string; tiles: HeadTile[]; tilesAlt?: string; className?: string;
 }) {
   return (
     <section className={`ag-panel ag-page-head ${className}`} aria-labelledby={id}>
@@ -173,14 +174,15 @@ export function PageHead({ locale, id, trail, label, lines, lead, more, quoteHre
           <a className="ag-btn ag-btn--dark" href={quoteHref}><BtnChip />{messages(locale).sub.quoteShort}</a>
         </div>
       </div>
-      <Fan head items={tiles.slice(0, TILES)} />
+      <Fan head items={tiles.slice(0, TILES)} alt={tilesAlt} />
     </section>
   );
 }
 
-/** "How an order works": the agency process cards, its button leading to this page's own quote form. */
-export function Steps({ locale, ordered }: { locale: Locale; ordered?: boolean }) {
-  return <Process locale={locale} id="steps" href="#quote" ordered={ordered} />;
+/** "How an order works": the agency process cards. `quoteHere`: the page has its own quote form, so the button leads there;
+    else it leads to the homepage's. */
+export function Steps({ locale, ordered, quoteHere = false }: { locale: Locale; ordered?: boolean; quoteHere?: boolean }) {
+  return <Process locale={locale} id="steps" href={quoteHere ? '#quote' : undefined} ordered={ordered} />;
 }
 
 /** The common questions: the agency accordion (Sample-tagged until the client confirms the answers). */

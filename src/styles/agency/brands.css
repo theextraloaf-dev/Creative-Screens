@@ -1,0 +1,119 @@
+/* The gift brands: the photo tiles (BrandTiles.tsx), a brand's own story on its page (BrandStory.tsx), and the "good to
+   know" note on range pages (GoodToKnow.tsx). */
+
+/* ---------------------------------------------------------------- the photo tiles: the picture carries the logo */
+.lbtiles {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(0.5rem, 1.1vw, 1rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 900px) { .lbtiles { grid-template-columns: repeat(4, 1fr); } }
+.lbtile {
+  position: relative;
+  display: block;
+  aspect-ratio: 3 / 2;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--ink);
+}
+.lbtile img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease-out); }
+.lbtile:is(:hover, :focus-visible) img { transform: scale(1.06); }
+.lbtile:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+/* the lime arrow of our buttons comes up in the corner under the pointer */
+.lbtile__go {
+  position: absolute;
+  inset-block-end: 0.7rem;
+  inset-inline-end: 0.7rem;
+  display: grid;
+  place-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  background: var(--lime);
+  color: var(--ink);
+  font-weight: 700;
+  opacity: 0;
+  transform: translateY(0.5rem);
+  transition: opacity var(--dur-fast), transform var(--dur-fast) var(--ease-out);
+}
+.lbtile:is(:hover, :focus-visible) .lbtile__go { opacity: 1; transform: none; }
+[dir='rtl'] .lbtile__go .arrow { transform: scaleX(-1); }
+.lbtiles__line { margin: 0.7rem 0 0.9rem; padding-inline: 0.2rem; font-size: 0.95rem; line-height: 1.5; }
+@media (max-width: 639.98px) { .lbtiles__line { font-size: 0.82rem; } }
+
+.lbrands-sec { scroll-margin-top: 2rem; }
+.lbrands-sec__lead { max-width: 60ch; margin: 0 0 clamp(1.5rem, 3vw, 2.5rem); }
+
+/* ---------------------------------------------------------------- why this brand: its logo beside a few words */
+.lwhy { display: grid; gap: 1.25rem; margin-block-end: clamp(2rem, 4vw, 3.25rem); }
+.lwhy__logo img { display: block; width: auto; height: auto; max-width: min(100%, 13rem); max-height: 5rem; object-fit: contain; }
+.lwhy__about { max-width: 68ch; margin: 0; font-size: clamp(1.05rem, 1.35vw, 1.3rem); line-height: 1.65; }
+@media (min-width: 900px) {
+  .lwhy { grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+  .lwhy__logo img { max-width: min(100%, 16rem); max-height: 7rem; }
+}
+.lsec { margin-block-start: clamp(3rem, 6vw, 5rem); }
+
+/* ---------------------------------------------------------------- its reasons and collections: a picture and a few words */
+.lstory {
+  display: grid;
+  gap: 1px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+.lstory__card { display: grid; align-content: start; gap: 0.9rem; padding: clamp(0.8rem, 1.6vw, 1.4rem); background: var(--panel); }
+.lstory__art { display: block; aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden; background: var(--bg); }
+.lstory__art img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease-out); }
+.lstory__art.is-object { background: var(--panel); border: 1px solid var(--line); }
+.lstory__art.is-object img { object-fit: contain; padding: 6%; }
+.lstory__card:hover .lstory__art img { transform: scale(1.04); }
+.lstory__words { display: grid; align-content: start; justify-items: start; gap: 0.45rem; }
+.lstory__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.05rem, 1.35vw, 1.3rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+html[lang='ar'] .lstory__title { line-height: 1.45; letter-spacing: 0; }
+.lstory__words p { margin: 0; font-size: 0.95rem; line-height: 1.55; }
+.lstory .lproduct__quote { margin-block-start: 0.35rem; }
+
+/* a phone sets a reason's picture beside its words, and the collections two by two */
+@media (max-width: 599.98px) {
+  .lstory.is-reasons .lstory__card { grid-template-columns: 7.25rem 1fr; align-items: center; }
+  .lstory.is-collection { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lstory.is-collection .lstory__words p { font-size: 0.86rem; }
+}
+/* narrow columns: a slightly smaller button stays on one line in Arabic too */
+@media (max-width: 1199.98px) { .lstory.is-collection .lproduct__quote { gap: 0.3rem; padding-inline: 0.7rem; font-size: 0.8rem; } }
+@media (max-width: 374.98px) { .lstory.is-collection .lproduct__quote .arrow { display: none; } }
+@media (min-width: 600px) { .lstory { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .lstory { grid-template-columns: repeat(var(--cols), 1fr); } }
+/* two to a row and an odd number of cards: the first one runs across */
+@media (max-width: 999.98px) {
+  .lstory.is-odd.is-collection .lstory__card:first-child { grid-column: 1 / -1; }
+  .lstory.is-odd.is-collection .lstory__card:first-child .lstory__art { aspect-ratio: 16 / 9; }
+}
+@media (min-width: 600px) and (max-width: 999.98px) {
+  .lstory.is-odd.is-reasons .lstory__card:first-child { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; align-items: center; gap: 1.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lbtile img, .lstory__art img { transition: none; transform: none !important; }
+  .lbtile__go { transition: none; transform: none; }
+}
+
+/* ---------------------------------------------------------------- a title beside one paragraph */
+.lnote { display: grid; gap: 1rem; margin-block-start: clamp(3rem, 6vw, 5rem); padding-block-start: 2rem; border-block-start: 1px solid var(--line); }
+.lnote .lsection-title { margin: 0; }
+.lnote p { max-width: 68ch; margin: 0; font-size: clamp(1rem, 1.2vw, 1.15rem); line-height: 1.65; }
+@media (min-width: 900px) { .lnote { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: clamp(2rem, 5vw, 5rem); } }

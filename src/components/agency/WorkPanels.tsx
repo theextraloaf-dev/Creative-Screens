@@ -24,7 +24,7 @@ export function WorkPanels({ locale, count = 5, id = 'work' }: { locale: Locale;
           {shown.map((j, i) => (
             <li key={j.slug} className="ag-case" aria-label={`${i + 1} / ${shown.length}`}>
               <button type="button" className="ag-case__pic" data-liquid data-see={j.slug} aria-label={`${L.see}: ${j[locale].title}`}>
-                <img src={j.photos[0]} alt="" loading="lazy" decoding="async" width={1280} height={800} />
+                <img src={j.photos[0]} alt={j[locale].title} loading="lazy" decoding="async" width={1280} height={800} />
                 {j.sample && <span className="ag-sample">{L.sample}</span>}
               </button>
               <div className="ag-case__text">

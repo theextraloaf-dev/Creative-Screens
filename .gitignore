@@ -13,4 +13,6 @@ share/
 # fetched from the admin before a build (scripts/pull-content.mjs)
 public/media/
 public/content-version.json
+# made before every build (scripts/share-pictures.mjs)
+public/img/share/
 __pycache__/

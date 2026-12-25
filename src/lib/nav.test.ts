@@ -20,6 +20,7 @@ test('the menu marks one place: gifts on the gift pages, services on every other
   assert.deepEqual(at('/ar/services/signage/'), ['Services']);
   assert.deepEqual(at(`/ar/services/${GIFTS}/`), ['Gifts']);
   assert.deepEqual(at(`/ar/services/${GIFTS}/drinkware/`), ['Gifts']);
+  assert.deepEqual(at('/ar/brands/cross/'), ['Gifts']);
   assert.deepEqual(current(navLinks({ locale: 'ar', routeKey: 'services', alt: `/services/${GIFTS}/`, labels, slugs })), ['Gifts']);
   assert.deepEqual(current(navLinks({ locale: 'en', routeKey: 'home', labels, slugs })), ['Home']);
 });
