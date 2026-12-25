@@ -33,11 +33,13 @@ npm run godaddy    # the same, packed as a zip for GoDaddy Web Hosting (cPanel) 
   - `lightbox.js`, `menu.js`, `dialogs.js`: the dialogs, which also run with reduced motion.
   - Pinned sections are created in page order with `refreshPriority`.
 - **Subpages** (after biegajaca-sztuka.pl's): each opens with `PageHead` (breadcrumb with structured data, label, giant two-tone title, lead, the quote button, a row of four pictures chosen in `src/lib/head-tiles.ts`); a test on the built pages keeps them alike. Services opens with the film instead of the pictures, then staggered cards, `Steps`, `Faq` (Sample answers until the client confirms them). A service page: its products, its jobs, the steps and questions, the quote form preset to that service, previous/next service. Work: filters with counts and a grid of `JobCard`s (ink strokes and Quick view under the pointer). Each job has its own page, `/work/<slug>/` (the same head with the job's photos, the facts, quote form preset with the job, More jobs); noindex while the jobs are samples.
+- `src/data/brands.json`: the gift brands and their pieces (`/brands/`), not in the admin; their pictures are in `public/gifts/{brands,items}/`, by name.
+- `scripts/share-pictures.mjs`: before every build, makes the picture each service, range and brand page shows when its link is shared (`public/img/share/`, not in git).
 - `content/`: everything the client can edit (services, jobs, clients, questions, home, settings) and the rules it must meet. `src/data/*.ts` and `src/i18n/compose.ts` turn it into the shapes the components read. Before a build, `scripts/pull-content.mjs` replaces it with the published version when `CONTENT_URL` is set.
 - `admin/`: the client admin, a Cloudflare Worker with its own package (`admin/README.md`).
 - The jobs in `content/work.json` are Sample placeholders built from the original site's images until the real jobs arrive.
 - `src/lib/jobs-gallery.ts`: the pure maths behind the gallery and edges (card and slide poses, slide target and snap, the reader's place through a resize, the eroded-edge shapes), tested in `src/lib/jobs.test.ts`.
-- `public/video/intro-*`: our edited film of every service, the Services page's head (`src/components/agency/ServicesHead.tsx`). The second each service comes on screen is in `src/data/intro-film.ts`; change it if the film is recut.
+- `public/video/intro-*`: our edited film of every service, the Services page's head (`src/components/agency/ServicesHead.tsx`). The second each service comes on screen is in `src/data/intro-film.ts`; change it if the film is recut. `intro-poster-tall.webp` is the middle 864 × 1080 px of `intro-poster.webp`, for phones; make both again together.
 - `src/i18n`: the interface's own words and the route table. Contact details are in `content/settings.json`.
 - `3d/hero/`: the Blender source of the homepage's scroll story.
 - Retired versions (the 3D map journey, the light preview, the motion lab) were removed on 2026-12-23; they are in git history at commit `14af9ad`.
@@ -45,6 +47,7 @@ npm run godaddy    # the same, packed as a zip for GoDaddy Web Hosting (cPanel) 
 ## Rules baked in
 - Logical CSS properties only; the car is never mirrored; no per-letter animation, none in Arabic.
 - Staging is `noindex` unless `NEXT_PUBLIC_STAGING=false` (set at launch only).
+- Smooth scrolling: set what changes with the scroll on the element that moves (`transform`, `translate`, `opacity`), not as a CSS variable on its section, which restyles everything inside for every frame. `src/lib/smooth-scroll.test.ts` checks this and the other causes of lag found so far.
 - Reduced motion or no JS: the `motion` class is never set, so content shows in its final form.
 
 ## Search engines
