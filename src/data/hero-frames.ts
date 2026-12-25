@@ -37,7 +37,7 @@ export const HERO_WIDE = '(min-aspect-ratio: 8/5)';
 export const HERO_SIZES: Record<HeroKind, string> = { wide: 'max(100vw, 165vh)', tall: '57vh' };
 
 /** Raise this whenever the pictures are packed again: browsers keep them for a week, and old frames must not mix with new. */
-const MADE = '?v=4';
+const MADE = '?v=7';
 const pad = (n: number): string => String(n).padStart(3, '0');
 export const stillSrc = (kind: HeroKind, name: HeroStill | number, sharp = false): string =>
   `/hero/${kind}/${typeof name === 'number' ? `rest-${pad(name)}` : name}${sharp ? '-sharp' : ''}.webp${MADE}`;

@@ -1,4 +1,5 @@
-"""Meshes made from points, shared by the prints round the flagpole (display.py) and the exhibition booth (booth.py)."""
+"""Meshes made from points, shared by the prints round the flagpole (display.py), the exhibition booth (booth.py) and the gifts
+(gift_forms.py)."""
 
 import bpy
 import numpy as np
@@ -14,8 +15,8 @@ def new_object(name: str, data: bpy.types.ID) -> Object:
     return o
 
 
-def cloth(name: str, at: np.ndarray, uv: np.ndarray, m: Material, thick: float = 0.003) -> Object:
-    """A sheet from a grid of points (rows from the bottom up, each from left to right) and where each is on the artwork."""
+def sheet(name: str, at: np.ndarray, uv: np.ndarray, m: Material) -> Object:
+    """A skin from a grid of points (rows from the bottom up, each from left to right) and where each is on the artwork."""
     rows, cols = at.shape[:2]
     k = np.arange((rows - 1) * cols).reshape(rows - 1, cols)[:, :-1].ravel()
     mesh = bpy.data.meshes.new(name)
@@ -23,7 +24,12 @@ def cloth(name: str, at: np.ndarray, uv: np.ndarray, m: Material, thick: float =
     corner = np.empty(len(mesh.loops), int)
     mesh.loops.foreach_get("vertex_index", corner)
     mesh.uv_layers.new().data.foreach_set("uv", uv.reshape(-1, 2)[corner].reshape(-1).astype("f"))
-    o = fin(new_object(name, mesh), m)
+    return fin(new_object(name, mesh), m)
+
+
+def cloth(name: str, at: np.ndarray, uv: np.ndarray, m: Material, thick: float = 0.003) -> Object:
+    """A sheet with a thickness."""
+    o = sheet(name, at, uv, m)
     o.modifiers.new("thick", "SOLIDIFY").thickness = thick
     return o
 

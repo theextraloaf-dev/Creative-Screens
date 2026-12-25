@@ -1,10 +1,10 @@
 """Draws the artwork that goes on the hero's sheet, one per item, the whole van's livery, the prints round the flagpole
-(art_display.py), those on the exhibition booth (art_booth.py) and the picture on the LED screen:
+(art_display.py), those on the exhibition booth (art_booth.py) and on the gifts (art_gifts.py), and the picture on the LED screen:
     python 3d/hero/art.py <a Chrome or Edge exe> [only this one ...]
-Writes 3d/hero/art/<item>.png, van-livery.png, those of art_display.py and art_booth.py, and led.png. To change what an item says, change WORDS, run this, then render.py and pack.py."""
+Writes 3d/hero/art/<item>.png, van-livery.png, those of art_display.py, art_booth.py and art_gifts.py, and led.png. To change what an item says, change WORDS, run this, then render.py and pack.py."""
 import sys, os, subprocess, tempfile, pathlib
 import van_shape as V
-import art_booth, art_display
+import art_booth, art_display, art_gifts
 from brand import FONT, HERE as here, LOGO, blocks
 from sheet_size import V0, VAN_W, VAN_X0, VAN_Z0
 
@@ -52,7 +52,7 @@ def shoot(html, out, w, h):
                         f'--window-size={w},{h}', '--default-background-color=00000000', '--virtual-time-budget=4000', f'--screenshot={out}', page.as_uri()], check=True, capture_output=True)
 
 (here / 'art').mkdir(exist_ok=True); only = set(sys.argv[2:])
-todo = {item: (sheet(item), 2200, 2200) for item in WORDS} | {'van-livery': livery()} | {name: draw() for name, draw in (art_display.PIECES | art_booth.PIECES).items()}
+todo = {item: (sheet(item), 2200, 2200) for item in WORDS} | {'van-livery': livery()} | {name: draw() for name, draw in (art_display.PIECES | art_booth.PIECES | art_gifts.PIECES).items()}
 if only - set(todo) - {'led'}: sys.exit(f'nothing is called {sorted(only - set(todo))}; there is {", ".join([*todo, "led"])}')
 for name, (html, w, h) in todo.items():
     if not only or name in only: shoot(html, here / 'art' / f'{name}.png', w, h)

@@ -9,9 +9,9 @@ and the prints round it), hall (the stand's bare platform), stand, shine
 the end of the wrap to the end of the drive that is the whole van, and while the stand is set up the whole stand), in the order and number of src/data/hero-story.json."""
 import sys, os, json; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from studio import *
-from mathutils import Matrix, Quaternion, Euler
+from mathutils import Matrix
 import numpy as np, sheet as S
-import booth_shape, display_shape, drop_shape
+import booth_shape, display_shape, drop_shape, gift_shape
 
 args = sys.argv[sys.argv.index('--') + 1:]; kind, out = args[:2]; scale = float(args[3]) if len(args) > 3 else 1
 wanted = None
@@ -33,14 +33,14 @@ SETS = {
             [(-5, -5, 6.5, 0, 0, 2, 330, 3), (6, -3, 4, 0, 0, 2, 120, 2, 3), (1, 4, 5, 0, 0, 2.4, 220, 5, 2), (0, -7, 1, 0, 0, 1.6, 50, 6, 2)]),
     'stand': (*booth_shape.CAMERA[kind],
               [(-4, -5.5, 5.4, 0, 0, 1.2, 300, 3), (5, -4, 4, 0, 0, 1, 120, 2, 3), (0, 3.5, 5, 0, 0, 1.5, 170, 6, 1.2), (0, -7, 1.6, 0, 0, 1, 45, 6, 2)]),
-    'give': ((2.2, -6.6, 2.75), (.1, 0, .82), (46, -.112, .012) if WIDE else (54, .0, .235),
-             [(-3.4, -3.6, 4.6, 0, 0, .8, 170, 2.2), (3.8, -2.6, 3, 0, 0, .8, 70, 1.4, 3), (0, 3, 4, 0, 0, 1, 120, 4, 1), (0, -5, 1.2, 0, 0, .7, 24, 4, 2)]),
+    'give': (*gift_shape.CAMERA[kind],
+             [(-3.3, -3.9, 4.4, .2, 0, .9, 285, 1.7), (4.6, -.4, 2.7, .3, 0, .9, 120, 1.2, 3), (-.4, 3, 4, 0, 0, 1, 105, 4, 1.4), (-1, -6, 1.4, 0, 0, .8, 12, 5, 2)]),
 }
 
 # the van's drive: metres it goes, until it is off the picture; pixels the picture goes on to the right for it (the same
 # number as in src/data/hero-frames.ts); frames at the end of the wrap that show the whole van
 AWAY, BEYOND, FINISH = 5.9 if WIDE else 6.4, 900, 9
-SKY = {'wrap': .085}      # how light it is all round; .35 elsewhere
+SKY = {'wrap': .085, 'give': .17}      # how light it is all round; .35 elsewhere
 SOFTBOXES = {'wrap'}     # the van's paint mirrors its lights, so there they fade to their edges
 
 def want(*names): return wanted is None or bool(wanted & set(names))
@@ -199,22 +199,26 @@ def scene_stand():
 def scene_give():
     if not want('box', 'open') and not any(map(seg, ('box', 'open'))): return
     import gifts
-    start('give'); body = gifts.body(); lid = gifts.lid(); g = floor(); shoot('box'); lid.hide_render = True; shoot('open'); lid.hide_render = False
-    for o in body + [lid]: o.is_shadow_catcher = True
+    start('give'); body = gifts.body(); lid = gifts.lid(); floor(); shoot('box')
+    for o in lid: o.hide_render = True
+    shoot('open')
+    for o in lid: o.hide_render = False
+    for o in body + lid: o.is_shadow_catcher = True
     piece, _, _ = new_sheet('give')
     for n, frame in seg('box'): S.set_pose(piece, on_box(n / (N['box'] - 1))); shoot(frame)
     if not seg('open'): return
-    lid.is_shadow_catcher = False; P = on_box(1); r = int(np.argmax(P[:, 0, 2] > S.BOX[1] - gifts.LID)); rows = np.arange(S.ROWS + 1)
-    cut = lambda a, b: np.stack([P[np.clip(np.floor(q).astype(int), 0, S.ROWS)] * (1 - q % 1) + P[np.clip(np.floor(q).astype(int) + 1, 0, S.ROWS)] * (q % 1) for q in np.linspace(a, b, S.ROWS + 1)])
-    v = lambda i: S.V0 + (S.V1 - S.V0) * i / S.ROWS; S.set_pose(piece, cut(0, r)); S.set_art(piece, S.V0, v(r)); top = S.make('top', piece[0].data.materials[0]); S.set_pose(top, cut(r, S.ROWS)); S.set_art(top, v(r), S.V1)
-    things = gifts.things(); c = Vector((0, 0, S.BOX[1] - gifts.LID / 2)); q0 = Quaternion(); q1 = Euler((math.radians(64), 0, math.radians(26))).to_quaternion(); home = Vector((1.40, -.30, .46))
+    for o in lid: o.is_shadow_catcher = False
+    bpy.context.scene.render.use_persistent_data = True; top = cut_sheet(piece, gift_shape.OPEN); homes = {o: o.matrix_world.copy() for o in lid}; inside = gifts.Gifts(kind)
     for n, frame in seg('open'):
-        t = (n + 1) / N['open']; a = float(S.smooth(clip(t / .62))); lift = math.sin(math.pi * clip(t / .62)) ** .8
-        m = Matrix.Translation(c.lerp(home, float(S.smooth(clip((t - .10) / .52)))) + Vector((0, 0, .95 * lift))) @ q0.slerp(q1, float(S.smooth(clip((t - .08) / .5)))).to_matrix().to_4x4() @ Matrix.Translation(-c); lid.matrix_world = m; top[0].matrix_world = m
-        for o, at, turn, size, wait in things:
-            k = clip((t - .16 - wait) / (.84 - .28)); s = back_out(k); z = .2 + (at[2] - .2) * s; w = float(S.smooth(clip(k * 1.6 - .25)))
-            o.location = (at[0] * (.35 + .65 * w), at[1] * w, z); o.rotation_euler = [x + (1 - s) * y for x, y in zip(turn, (.9, -.7, 2.2))]; o.scale = [size * (.55 + .45 * min(1, k * 1.5))] * 3; o.hide_render = k == 0
-        shoot(frame)
+        t = (n + 1) / N['open']; m = gifts.lid_matrix(t, kind); top[0].matrix_world = m
+        for o in lid: o.matrix_world = m @ homes[o]
+        inside.at(t); shoot(frame)
+
+def cut_sheet(piece, z):
+    """Cuts the sheet that wraps the box where the lid begins, at the height z. Returns the upper part, which goes with the lid."""
+    P = on_box(1); r = int(np.argmax(P[:, 0, 2] > z)); at = lambda i: P[np.clip(i, 0, S.ROWS)]; v = lambda i: S.V0 + (S.V1 - S.V0) * i / S.ROWS
+    part = lambda a, b: np.stack([at(int(q // 1)) * (1 - q % 1) + at(int(q // 1) + 1) * (q % 1) for q in np.linspace(a, b, S.ROWS + 1)])
+    S.set_pose(piece, part(0, r)); S.set_art(piece, S.V0, v(r)); top = S.make('top', piece[0].data.materials[0]); S.set_pose(top, part(r, S.ROWS)); S.set_art(top, v(r), S.V1); return top
 
 os.makedirs(out, exist_ok=True)
 scene_print()

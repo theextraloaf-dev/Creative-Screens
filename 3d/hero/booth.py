@@ -165,14 +165,14 @@ def _shelves(f: Finish) -> None:
 
 
 def _samples() -> list[list[Object]]:
-    """Printed pieces on the shelves, turned a little towards us: those that come out of the gift box in the last scene."""
-    import gifts
+    """Printed pieces on the shelves, turned a little towards us."""
+    import booth_samples as samples
 
     x, (low, middle, high) = B.SIDE.x0 - 0.175, B.SHELVES
     rows = (
-        (gifts.mug, -0.58, low, 0.84), (gifts.notebook, -0.10, low, 0.70),
-        (gifts.cap, -0.60, middle + 0.01, 0.66), (gifts.award, -0.06, middle, 0.50),
-        (gifts.notebook, -0.58, high, 0.74), (gifts.mug, -0.10, high, 0.84),
+        (samples.mug, -0.58, low, 0.84), (samples.notebook, -0.10, low, 0.70),
+        (samples.cap, -0.60, middle + 0.01, 0.66), (samples.award, -0.06, middle, 0.50),
+        (samples.notebook, -0.58, high, 0.74), (samples.mug, -0.10, high, 0.84),
     )
     return [_made(make, at=_place(x, y, z, -48, size)) for make, y, z, size in rows]
 

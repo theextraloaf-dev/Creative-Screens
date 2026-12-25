@@ -6,7 +6,7 @@ scene's camera to the next is seamless."""
 from studio import *
 import numpy as np
 import van_shape as V
-from sheet_size import FLAG, FLAG_DROOP, V0, V1, VAN_W, VAN_X0, VAN_X1, VAN_Z0, WALL
+from sheet_size import BOX, FLAG, FLAG_DROOP, V0, V1, VAN_W, VAN_X0, VAN_X1, VAN_Z0, WALL
 
 ROWS, COLS = 360, 180
 PRINT_W = 1.95                       # its width on the printer, metres
@@ -120,7 +120,6 @@ def wall(slack=0):
     x, y, z, w, h = WALL; belly = np.sin(np.pi * A) * np.sin(np.pi * I)
     return grid(x + A * w, y - slack * (.34 * belly + .06 * np.sin(A * 9 + I * 4) * (1 - I)), z + I * h)
 
-BOX = (1.5, .9, .82)                  # the gift box: width, height with its lid, depth
 BOX_K = BOX[0] / VAN_W
 def box_surface():
     w, h, d = BOX; r = .035; t = np.linspace(0, np.pi / 2, 12)[1:]; y = -d / 2 - .008
