@@ -21,7 +21,7 @@ import { GIFTS } from '@/lib/nav';
 import { Faq, Ground, LightPage, PageHead, Steps, type FanItem } from './light/parts';
 import { GridFill, fillLabels } from './light/GridFill';
 import { QuoteLink } from './light/QuoteLink';
-import { BrandsSection } from './light/BrandsGrid';
+import { BrandsSection } from './light/BrandTiles';
 import { TypesGrid } from './light/TypesGrid';
 import { QuoteSection } from './QuoteSection';
 import { Shell } from './Shell';

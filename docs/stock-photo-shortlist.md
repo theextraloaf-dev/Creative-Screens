@@ -409,6 +409,20 @@ The group pictures are our own arrangements of the supplier's product pictures, 
 products but are not photos of one table, and the sizes of the products beside each other are approximate. Its
 award pictures were left out: they carry other companies' names as samples.
 
+### The brands' own pages (2026-12-25)
+
+/gifts/brands/<slug>/ holds, for each of the 16 brands, tile.webp (the photo with the logo in the middle, used on the home
+page, the gifts page and /brands/) and the photos on the brand's own page. They come from two places:
+
+- the brand pages on jasani.ae: all 16 tiles and most photos. The tiles were small there, so the photo was enlarged and the
+  logo laid back on top of it, sharp.
+- Jasani's 2026 catalogue: the photos for the six brands without a page of their own (Hans Larsen, Santhome, Memorii,
+  eco-neutral, Giftology, Swiss Peak) and a few more.
+
+The words are ours, from the same facts (src/data/brand-stories.json). What a brand says about itself is written as the
+brand's claim. Left out on purpose: famous people (Cross and CHANGE show some), pictures where another company's logo can be
+read, and the supplier's own figures, minimum orders and delivery times.
+
 ## Awards, ID items and other gaps (2026-12-25)
 
 The client named two more suppliers for what the first one could not fill: MTC (mtc.ae) and HAK+ (hakplus.com). All of the
@@ -426,78 +440,78 @@ which carries a brand name.
 
 | /gifts/items/ | MTC's page |
 |---|---|
-| mugs-ceramic-cork.webp | [/C/e/r/a/m/i/c/ /M/u/g/s/ /w/i/t/h/ /L/i/d/ /a/n/d/ /C/o/r/k/ /B/a/s/e/ /3/8/5/ /m/l/](https://mtc.ae/product/ceramic-mugs-with-lid-and-cork-base-385-ml/) |
-| mug-glass-bamboo.webp | [/D/o/u/b/l/e/ /W/a/l/l/ /C/l/e/a/r/ /G/l/a/s/s/ /M/u/g/ /w/i/t/h/ /B/a/m/b/o/o/ /L/i/d/](https://mtc.ae/product/promotional-coffee-mugs/) |
-| jute-bag-black.webp | [/J/u/t/e/ /B/a/g/ /w/i/t/h/ /B/l/a/c/k/ /C/o/t/t/o/n/ /P/o/c/k/e/t/ /a/n/d/ /H/a/n/d/l/e/](https://mtc.ae/product/jute-bag-with-black-cotton-pocket-and-handle/) |
-| tshirt-white.webp | [/P/r/o/m/o/t/i/o/n/a/l/ /T/-/S/h/i/r/t/s/ /W/h/i/t/e/](https://mtc.ae/product/promotional-white-t-shirts/) |
-| tshirt-round-neck.webp | [/N/e/x/t/t/ /L/e/v/e/l/ /B/i/o/-/W/a/s/h/e/d/ /R/o/u/n/d/ /N/e/c/k/ /T/-/S/h/i/r/t/s/ /f/o/r/ /M/e/n/](https://mtc.ae/product/nextt-level-bio-washed-round-neck-t-shirts-for-men/) |
-| hoodie-pullover.webp | [/F/l/e/e/c/e/ /H/o/o/d/i/e/s/ /O/v/e/r/s/i/z/e/d/ /P/u/l/l/o/v/e/r/ /i/n/ /S/ /|/ /M/ /|/ /L/ /|/ /X/L/ /|/ /X/X/L/ /|/ /3/X/L/ /S/i/z/e/s/](https://mtc.ae/product/fleece-hoodies-oversized-pullover/) |
-| hoodie-zip.webp | [/F/l/e/e/c/e/ /H/o/o/d/i/e/s/ /w/i/t/h/ /Z/i/p/p/e/r/ /i/n/ /(/S/ /t/o/ /3/X/L/)/ /S/i/z/e/s/](https://mtc.ae/product/fleece-hoodies-with-zipper-in-s-to-3xl-sizes/) |
-| apron-cotton.webp | [/C/o/t/t/o/n/ /A/p/r/o/n/s/](https://mtc.ae/product/cotton-promotional-apron/) |
-| vest-safety.webp | [/R/e/f/l/e/c/t/i/v/e/ /S/a/f/e/t/y/ /V/e/s/t/](https://mtc.ae/product/reflective-safety-vest/) |
-| usb-metal.webp | [/M/e/t/a/l/ /U/S/B/ /F/l/a/s/h/ /D/r/i/v/e/s/](https://mtc.ae/product/metal-usb-flash-drives/) |
-| usb-bamboo.webp | [/O/T/G/ /B/a/m/b/o/o/ /S/w/i/v/e/l/ /U/S/B/ /F/l/a/s/h/ /D/r/i/v/e/s/ /3/2/G/B/ /T/y/p/e/ /C/](https://mtc.ae/product/otg-bamboo-swivel-usb-32gb/) |
-| usb-swivel.webp | [/S/h/i/n/y/ /S/i/l/v/e/r/ /S/w/i/v/e/l/ /U/S/B/ /F/l/a/s/h/ /D/r/i/v/e/s/](https://mtc.ae/product/shiny-silver-swivel-usb-flash-drives/) |
-| usb-leather.webp | [/L/e/a/t/h/e/r/ /K/e/y/ /C/h/a/i/n/ /U/S/B/ /F/l/a/s/h/](https://mtc.ae/product/leather-key-chain-usb-flash/) |
-| clock-bamboo-grey.webp | [/E/c/o/-/F/r/i/e/n/d/l/y/ /W/i/r/e/l/e/s/s/ /C/h/a/r/g/e/r/ /w/i/t/h/ /C/l/o/c/k/ /5/W/ /O/u/t/p/u/t/](https://mtc.ae/product/wireless-charger-with-clock/) |
-| clock-weather.webp | [/M/u/l/t/i/-/F/u/n/c/t/i/o/n/ /B/a/m/b/o/o/ /D/i/g/i/t/a/l/ /C/l/o/c/k/ /w/i/t/h/ /W/e/a/t/h/e/r/ /F/o/r/e/c/a/s/t/,/ /C/a/l/e/n/d/a/r/,/ /A/l/a/r/m/,/ /T/e/m/p/e/r/a/t/u/r/e/](https://mtc.ae/product/bamboo-digital-promotional-clock/) |
-| balance-balls.webp | [/M/e/t/a/l/ /P/e/n/d/u/l/u/m/ /B/a/l/a/n/c/e/ /B/a/l/l/s/ /(/N/e/w/t/o/n/’/s/ /C/r/a/d/l/e/)/](https://mtc.ae/product/metal-pendulum-balance-balls-newtons-cradle/) |
-| coasters-cork.webp | [/C/o/r/k/ /T/e/a/ /C/o/a/s/t/e/r/s/](https://mtc.ae/product/branded-tea-coasters/) |
-| luggage-tag-white.webp | [/L/u/g/g/a/g/e/ /T/a/g/s/ /W/h/i/t/e/](https://mtc.ae/product/luggage-tags/) |
-| pouches-cosmetic.webp | [/C/o/s/m/e/t/i/c/ /P/o/u/c/h/ /w/i/t/h/ /Z/i/p/p/e/r/ /i/n/ /S/o/f/t/ /P/U/ /M/a/t/e/r/i/a/l/](https://mtc.ae/product/cosmetic-pouch-with-zipper-in-soft-pu-material/) |
-| wall-clock-bamboo.webp | [/R/o/u/n/d/ /B/a/m/b/o/o/ /W/a/l/l/ /C/l/o/c/k/,/ /2/8/ /c/m/ /D/i/a/,/ /T/y/p/e/ /A/n/a/l/o/g/](https://mtc.ae/product/round-bamboo-wall-clock-28-cm-dia-type-analog/) |
-| wall-clock-white.webp | [/R/o/u/n/d/ /A/n/a/l/o/g/ /W/a/l/l/ /C/l/o/c/k/ /i/n/ /M/a/t/t/e/ /F/i/n/i/s/h/ /W/h/i/t/e/ /C/o/l/o/r/](https://mtc.ae/product/round-analog-wall-clock-matte-finish-white/) |
-| coasters-bamboo.webp | [/4/ /P/c/s/ /B/a/m/b/o/o/ /T/e/a/ /C/o/a/s/t/e/r/s/ /S/e/t/s/ /w/i/t/h/ /C/a/s/e/](https://mtc.ae/product/bamboo-tea-coasters-with-case/) |
-| lunch-glass.webp | [/G/l/a/s/s/ /L/u/n/c/h/ /B/o/x/ /w/i/t/h/ /B/a/m/b/o/o/ /L/i/d/](https://mtc.ae/product/glass-lunch-box-with-bamboo-lid/) |
-| lunch-steel.webp | [/S/t/a/i/n/l/e/s/s/ /S/t/e/e/l/ /L/u/n/c/h/ /B/o/x/ /w/i/t/h/ /B/a/m/b/o/o/ /L/i/d/ /&/ /S/t/r/a/p/](https://mtc.ae/product/stainless-steel-lunch-box/) |
-| sadu-notebook.webp | [/D/o/r/n/i/e/l/ /A/5/ /N/o/t/e/b/o/o/k/s/ /w/i/t/h/ /C/a/l/e/n/d/a/r/,/ /P/e/n/ /L/o/o/p/ /&/ /P/o/c/k/e/t/](https://mtc.ae/product/dorniel-a5-notebooks-with-calendar-pen-loop-pocket/) |
-| sadu-set.webp | [/S/A/D/U/ /D/e/s/i/g/n/ /C/o/r/p/o/r/a/t/e/ /G/i/f/t/ /S/e/t/s/ /w/i/t/h/ /B/o/t/t/l/e/ /N/o/t/e/b/o/o/k/ /&/ /1/0/k/ /P/o/w/e/r/b/a/n/k/](https://mtc.ae/product/sadu-design-corporate-gift-sets-2/) |
-| sadu-bottle.webp | [/D/o/u/b/l/e/ /W/a/l/l/ /G/l/a/s/s/ /B/o/t/t/l/e/s/ /w/i/t/h/ /S/A/D/U/ /S/l/e/e/v/e/ /5/0/0/m/l/](https://mtc.ae/product/double-wall-glass-bottles-with-sadu-sleeve-500ml/) |
-| sadu-powerbank.webp | [/D/o/r/n/i/e/l/ /F/a/s/t/ /W/i/r/e/l/e/s/s/ /P/o/w/e/r/b/a/n/k/ /1/5/W/ /1/0/K/ /m/A/h/ /&/ /L/i/g/h/t/-/u/p/ /L/o/g/o/](https://mtc.ae/product/dorniel-wireless-powerbank-10000-mah-with-light-up-logo/) |
-| sadu-pens.webp | [/S/a/d/u/ /D/e/s/i/g/n/ /M/e/t/a/l/ /P/e/n/s/ /M/a/t/t/e/ /F/i/n/i/s/h/,/ /T/w/i/s/t/ /A/c/t/i/o/n/ /M/e/c/h/a/n/i/s/m/,/ /B/l/a/c/k/ /I/n/k/](https://mtc.ae/product/sadu-design-metal-pens-matte-finish-with-twist-action-mechanism-and-black-ink/) |
-| coffee-pot-set.webp | [/A/r/a/b/i/c/ /T/e/a/ /&/ /C/o/f/f/e/e/ /P/o/t/ /w/i/t/h/ /C/u/p/s/ /S/e/t/ /1/0/0/0/ /m/l/](https://mtc.ae/product/arabic-tea-coffee-pot-with-cups-set-1000-ml/) |
-| bakhoor-jars.webp | [/O/u/d/ /B/a/k/h/o/o/r/ /R/a/m/a/d/a/n/ /G/i/f/t/s/](https://mtc.ae/product/oud-bakhoor-ramadan-gifts/) |
-| incense-burner.webp | [/W/o/o/d/e/n/ /I/n/c/e/n/s/e/ /B/u/r/n/e/r/ /H/o/l/d/e/r/ /w/i/t/h/ /D/r/a/w/e/r/ /I/n/c/l/u/d/e/s/ /1/0/ /P/c/s/ /O/u/d/ /S/t/i/c/k/s/](https://mtc.ae/product/wooden-incense-burner-holder-with-drawer-includes-10-pcs-oud-sticks/) |
-| prayer-mat-set.webp | [/P/r/a/y/e/r/ /M/a/t/ /w/i/t/h/ /T/a/s/b/i/h/ /i/n/ /T/u/b/u/l/a/r/ /B/o/x/ /B/e/s/t/ /R/a/m/a/d/a/n/ /G/i/f/t/s/](https://mtc.ae/product/prayer-mat-with-tasbih-in-tubular-box-best-for-ramadan-gifts/) |
-| dhow-gold.webp | [/G/o/l/d/e/n/ /B/o/a/t/ /S/h/a/p/e/d/ /M/e/m/e/n/t/o/ /i/n/ /M/e/t/a/l/ /w/i/t/h/ /G/l/a/s/s/ /B/a/s/e/ /i/n/ /L/u/x/u/r/y/ /B/o/x/](https://mtc.ae/product/golden-boat-shaped-memento-in-metal-with-glass-base/) |
-| game-domino.webp | [/D/o/m/i/n/o/ /S/e/t/ /G/a/m/e/ /i/n/ /W/o/o/d/e/n/ /S/l/i/d/e/ /B/o/x/ /&/ /2/8/ /B/l/a/c/k/ /W/o/o/d/e/n/ /P/i/e/c/e/s/](https://mtc.ae/product/domino-set-game-in-wooden-slide-box-28-black-wooden-pieces/) |
-| yoyo-wood.webp | [/C/l/a/s/s/i/c/ /W/o/o/d/e/n/ /Y/o/y/o/ /1/0/0/c/m/ /L/o/n/g/ /S/t/r/i/n/g/](https://mtc.ae/product/classic-wooden-yoyo-100cm-long-string/) |
-| falcon-plush.webp | [/F/a/l/c/o/n/ /P/l/u/s/h/ /T/o/y/s/ /w/i/t/h/ /W/h/i/t/e/ /S/c/a/r/f/ /f/o/r/ /B/r/a/n/d/i/n/g/ /2/2/ /c/m/](https://mtc.ae/product/falcon-plush-toys-with-white-scarf-for-branding-22-cm/) |
-| puzzle-heart.webp | [/H/e/a/r/t/ /S/h/a/p/e/ /P/u/z/z/l/e/s/](https://mtc.ae/product/heart-shape-puzzles-pp-04/) |
-| button-round.webp | [/A/l/u/m/i/n/u/m/ /B/u/t/t/o/n/ /B/a/d/g/e/s/](https://mtc.ae/product/aluminum-button-badges/) |
-| wristbands-event.webp | [/T/y/v/e/k/ /W/r/i/s/t/b/a/n/d/s/ /W/a/t/e/r/p/r/o/o/f/,/ /A/d/j/u/s/t/a/b/l/e/,/ /A/d/h/e/s/i/v/e/](https://mtc.ae/product/tyvek-printed-wristbands/) |
-| wristband-silicone.webp | [/S/i/l/i/c/o/n/e/ /W/r/i/s/t/b/a/n/d/s/](https://mtc.ae/product/silicone-promotional-wristbands-014/) |
-| stress-balls.webp | [/A/n/t/i/ /S/t/r/e/s/s/ /B/a/l/l/s/](https://mtc.ae/product/anti-stress-branded-balls/) |
-| stress-cubes.webp | [/A/n/t/i/ /S/t/r/e/s/s/ /C/u/b/e/s/](https://mtc.ae/product/anti-stress-personalized-cubes/) |
-| key-strap.webp | [/M/e/t/a/l/ /K/e/y/c/h/a/i/n/ /w/i/t/h/ /S/t/r/a/p/](https://mtc.ae/product/promotional-metal-keychains-with-strap-35/) |
-| plaque-plate-wood.webp | [/W/o/o/d/e/n/ /P/l/a/q/u/e/s/ /w/i/t/h/ /S/p/a/n/i/s/h/ /P/l/a/t/e/](https://mtc.ae/product/wooden-customized-plaques-with-spanish-plate-2/) |
-| plaque-medallion.webp | [/A/l/u/m/i/n/u/m/ /A/w/a/r/d/ /P/l/a/q/u/e/ /A/3/ /S/i/z/e/ /w/i/t/h/ /S/t/a/n/d/ /&/ /G/o/l/d/ /P/l/a/t/e/ /i/n/ /P/r/e/s/e/n/t/a/t/i/o/n/ /B/o/x/](https://mtc.ae/product/aluminum-award-plaque-a3-size-with-gold-metal-plate-in-presentation-box/) |
-| plaque-crystal-shield.webp | [/S/h/i/e/l/d/ /S/h/a/p/e/d/ /C/r/y/s/t/a/l/ /A/w/a/r/d/s/ /w/i/t/h/ /G/i/f/t/ /B/o/x/](https://mtc.ae/product/shield-shaped-crystal-awards/) |
-| plaque-shield-wood.webp | [/S/h/i/e/l/d/ /S/h/a/p/e/d/ /W/o/o/d/e/n/ /P/l/a/q/u/e/ /w/i/t/h/ /B/o/x/ /&/ /G/o/l/d/e/n/ /A/l/u/m/i/n/i/u/m/ /P/l/a/t/e/](https://mtc.ae/product/shield-shaped-wooden-plaque-with-box/) |
-| plaque-stand-wood.webp | [/P/o/r/t/r/a/i/t/ /W/o/o/d/e/n/ /P/l/a/q/u/e/s/ /w/i/t/h/ /S/t/a/n/d/ /a/n/d/ /P/r/e/s/e/n/t/a/t/i/o/n/ /B/o/x/](https://mtc.ae/product/wooden-personalized-plaques-vertical-with-box/) |
-| plaque-ornate-wood.webp | [/W/o/o/d/e/n/ /P/l/a/q/u/e/s/ /w/i/t/h/ /S/p/a/n/i/s/h/ /P/l/a/t/e/](https://mtc.ae/product/wooden-plaque-with-spanish-plate/) |
-| plaque-leather.webp | [/T/w/o/-/T/o/n/e/d/ /P/U/ /L/e/a/t/h/e/r/ /A/w/a/r/d/s/ /w/i/t/h/ /A/l/u/m/i/n/u/m/ /F/r/a/m/e/ /&/ /S/t/a/n/d/ /i/n/ /L/u/x/u/r/y/ /B/o/x/](https://mtc.ae/product/two-toned-pu-leather-awards-with-aluminum-frame-stand-b5-size-in-luxury-box/) |
-| trophy-cups.webp | [/M/e/t/a/l/ /O/p/e/n/ /C/u/p/ /T/r/o/p/h/i/e/s/ /&/ /R/e/m/o/v/a/b/l/e/ /R/i/b/b/o/n/ /A/t/t/a/c/h/e/d/ /t/o/ /B/o/t/h/ /H/a/n/d/l/e/s/](https://mtc.ae/product/metal-cup-trophies-with-removable-ribbon-attached-to-both-handles/) |
-| award-star.webp | [/S/t/a/r/ /S/h/a/p/e/d/ /C/r/y/s/t/a/l/ /A/w/a/r/d/s/ /w/i/t/h/ /W/o/o/d/e/n/ /B/a/s/e/](https://mtc.ae/product/star-shaped-crystal-awards/) |
-| trophy-star-crystal.webp | [/S/t/a/r/ /C/r/y/s/t/a/l/ /T/r/o/p/h/y/](https://mtc.ae/product/star-crystal-trophy/) |
-| award-moon-wood.webp | [/R/o/u/n/d/ /M/o/o/n/ /C/r/y/s/t/a/l/ /A/w/a/r/d/s/ /w/i/t/h/ /W/o/o/d/e/n/ /B/a/s/e/](https://mtc.ae/product/round-moon-crystal-awards-with-wooden-base/) |
-| trophy-globe.webp | [/C/r/y/s/t/a/l/ /G/l/o/b/e/ /T/r/o/p/h/y/](https://mtc.ae/product/crystal-globe-trophy/) |
-| award-wave-wood.webp | [/S/q/u/a/r/e/ /C/r/y/s/t/a/l/ /A/w/a/r/d/s/ /w/i/t/h/ /W/o/o/d/e/n/ /B/a/s/e/](https://mtc.ae/product/square-crystal-awards-with-wooden-base/) |
-| medals-metal.webp | [/M/e/d/a/l/s/](https://mtc.ae/product/medals-2065/) |
-| award-ring-marble.webp | [/R/o/u/n/d/ /C/r/y/s/t/a/l/ /a/n/d/ /M/a/r/b/l/e/ /A/w/a/r/d/s/ /i/n/ /H/a/r/d/b/o/a/r/d/ /B/o/x/](https://mtc.ae/product/round-crystal-and-marble-awards-in-hardboard-box/) |
-| award-peak-black.webp | [/C/r/y/s/t/a/l/ /A/w/a/r/d/ /w/i/t/h/ /B/l/a/c/k/ /B/a/s/e/ /i/n/ /W/o/o/d/e/n/ /B/o/x/](https://mtc.ae/product/laser-engraving-crystal-awards-4/) |
-| trophy-cup-gold.webp | [/S/m/a/l/l/ /C/u/p/ /T/r/o/p/h/y/ /w/i/t/h/ /R/e/m/o/v/a/b/l/e/ /R/i/b/b/o/n/ /A/t/t/a/c/h/e/d/ /t/o/ /B/o/t/h/ /H/a/n/d/l/e/s/](https://mtc.ae/product/small-cup-trophy-with-removable-ribbon-attached-to-both-handles/) |
-| award-diamond-marble.webp | [/D/i/a/m/o/n/d/ /S/h/a/p/e/d/ /C/r/y/s/t/a/l/ /A/w/a/r/d/s/ /w/i/t/h/ /M/a/r/b/l/e/ /B/a/s/e/](https://mtc.ae/product/diamond-shaped-crystal-awards/) |
-| award-blue-arc.webp | [/C/r/y/s/t/a/l/ /A/w/a/r/d/s/ /w/i/t/h/ /B/l/u/e/ /D/e/s/i/g/n/ /o/n/ /t/h/e/ /s/i/d/e/](https://mtc.ae/product/crystal-awards-with-blue-design-on-the-side/) |
-| trophy-diamond-wood.webp | [/W/o/o/d/e/n/ /T/r/o/p/h/y/ /w/i/t/h/ /D/i/a/m/o/n/d/ /s/h/a/p/e/ /C/r/y/s/t/a/l/ /o/n/ /T/o/p/](https://mtc.ae/product/wooden-crystal-trophy/) |
-| award-flame-marble.webp | [/F/l/a/m/e/ /S/h/a/p/e/d/ /C/r/y/s/t/a/l/ /&/ /M/a/r/b/l/e/ /A/w/a/r/d/s/ /i/n/ /H/a/r/d/b/o/a/r/d/ /B/o/x/](https://mtc.ae/product/flame-shaped-crystal-and-marble-awards-in-hardboard-box/) |
-| award-tower-marble.webp | [/V/e/r/t/i/c/a/l/ /C/r/y/s/t/a/l/ /a/n/d/ /M/a/r/b/l/e/ /A/w/a/r/d/s/ /i/n/ /H/a/r/d/b/o/a/r/d/ /B/o/x/](https://mtc.ae/product/vertical-crystal-and-marble-awards-in-hardboard-box/) |
-| trophy-star-wood.webp | [/S/t/a/r/ /D/e/s/i/g/n/ /W/o/o/d/e/n/ /T/r/o/p/h/y/ /A/w/a/r/d/ /w/i/t/h/ /G/i/f/t/ /B/o/x/](https://mtc.ae/product/star-design-wooden-trophy/) |
-| award-red-wave.webp | [/T/o/w/e/r/ /S/h/a/p/e/d/ /C/r/y/s/t/a/l/ /A/w/a/r/d/s/,/ /C/l/e/a/r/ /&/ /R/e/d/ /D/e/s/i/g/n/ /w/i/t/h/ /B/o/x/](https://mtc.ae/product/tower-shaped-crystal-awards/) |
-| stand-roll-foot.webp | [/A/c/r/y/l/i/c/ /T/a/b/l/e/ /D/i/s/p/l/a/y/ /S/t/a/n/d/ /–/ /F/e/n/d/i/g/e/ /S/e/r/i/e/s/](https://mtc.ae/product/acrylic-table-display-stand-fendige/) |
-| stand-block-acrylic.webp | [/A/c/r/y/l/i/c/ /T/a/b/l/e/ /D/i/s/p/l/a/y/ /S/t/a/n/d/ /–/ /G/e/r/r/y/d/e/l/o/s/ /S/e/r/i/e/s/](https://mtc.ae/product/acrylic-table-display-stand-gerrydelos/) |
-| stand-brochure-pocket.webp | [/A/c/r/y/l/i/c/ /D/e/s/k/ /S/i/g/n/ /H/o/l/d/e/r/s/](https://mtc.ae/product/acrylic-desk-sign-holders/) |
-| stand-l-acrylic.webp | [/A/c/r/y/l/i/c/ /T/a/b/l/e/ /D/i/s/p/l/a/y/ /S/t/a/n/d/ /–/ /C/h/a/m/i/n/ /S/e/r/i/e/s/](https://mtc.ae/product/acrylic-table-display-stand-chamin/) |
-| stand-t-acrylic.webp | [/A/c/r/y/l/i/c/ /T/a/b/l/e/ /D/i/s/p/l/a/y/ /S/t/a/n/d/ /–/ /V/i/l/a/n/i/ /S/e/r/i/e/s/](https://mtc.ae/product/acrylic-table-display-stand-vilani/) |
-| stand-post-table.webp | [/M/e/t/a/l/ /T/a/b/l/e/ /D/i/s/p/l/a/y/ /S/t/a/n/d/ /–/ /P/l/a/t/i/n/u/m/ /S/e/r/i/e/s/](https://mtc.ae/product/metal-table-display-stand-platinum/) |
-| stand-name-desk.webp | [/A/l/u/m/i/n/u/m/ /D/e/s/k/ /S/i/g/n/ /H/o/l/d/e/r/s/](https://mtc.ae/product/desk-sign-holder-dsh/) |
+| mugs-ceramic-cork.webp | [Ceramic Mugs with Lid and Cork Base 385 ml](https://mtc.ae/product/ceramic-mugs-with-lid-and-cork-base-385-ml/) |
+| mug-glass-bamboo.webp | [Double Wall Clear Glass Mug with Bamboo Lid](https://mtc.ae/product/promotional-coffee-mugs/) |
+| jute-bag-black.webp | [Jute Bag with Black Cotton Pocket and Handle](https://mtc.ae/product/jute-bag-with-black-cotton-pocket-and-handle/) |
+| tshirt-white.webp | [Promotional T-Shirts White](https://mtc.ae/product/promotional-white-t-shirts/) |
+| tshirt-round-neck.webp | [Nextt Level Bio-Washed Round Neck T-Shirts for Men](https://mtc.ae/product/nextt-level-bio-washed-round-neck-t-shirts-for-men/) |
+| hoodie-pullover.webp | [Fleece Hoodies Oversized Pullover in S, M, L, XL, XXL, 3XL Sizes](https://mtc.ae/product/fleece-hoodies-oversized-pullover/) |
+| hoodie-zip.webp | [Fleece Hoodies with Zipper in (S to 3XL) Sizes](https://mtc.ae/product/fleece-hoodies-with-zipper-in-s-to-3xl-sizes/) |
+| apron-cotton.webp | [Cotton Aprons](https://mtc.ae/product/cotton-promotional-apron/) |
+| vest-safety.webp | [Reflective Safety Vest](https://mtc.ae/product/reflective-safety-vest/) |
+| usb-metal.webp | [Metal USB Flash Drives](https://mtc.ae/product/metal-usb-flash-drives/) |
+| usb-bamboo.webp | [OTG Bamboo Swivel USB Flash Drives 32GB Type C](https://mtc.ae/product/otg-bamboo-swivel-usb-32gb/) |
+| usb-swivel.webp | [Shiny Silver Swivel USB Flash Drives](https://mtc.ae/product/shiny-silver-swivel-usb-flash-drives/) |
+| usb-leather.webp | [Leather Key Chain USB Flash](https://mtc.ae/product/leather-key-chain-usb-flash/) |
+| clock-bamboo-grey.webp | [Eco-Friendly Wireless Charger with Clock 5W Output](https://mtc.ae/product/wireless-charger-with-clock/) |
+| clock-weather.webp | [Multi-Function Bamboo Digital Clock with Weather Forecast, Calendar, Alarm, Temperature](https://mtc.ae/product/bamboo-digital-promotional-clock/) |
+| balance-balls.webp | [Metal Pendulum Balance Balls (Newton’s Cradle)](https://mtc.ae/product/metal-pendulum-balance-balls-newtons-cradle/) |
+| coasters-cork.webp | [Cork Tea Coasters](https://mtc.ae/product/branded-tea-coasters/) |
+| luggage-tag-white.webp | [Luggage Tags White](https://mtc.ae/product/luggage-tags/) |
+| pouches-cosmetic.webp | [Cosmetic Pouch with Zipper in Soft PU Material](https://mtc.ae/product/cosmetic-pouch-with-zipper-in-soft-pu-material/) |
+| wall-clock-bamboo.webp | [Round Bamboo Wall Clock, 28 cm Dia, Type Analog](https://mtc.ae/product/round-bamboo-wall-clock-28-cm-dia-type-analog/) |
+| wall-clock-white.webp | [Round Analog Wall Clock in Matte Finish White Color](https://mtc.ae/product/round-analog-wall-clock-matte-finish-white/) |
+| coasters-bamboo.webp | [4 Pcs Bamboo Tea Coasters Sets with Case](https://mtc.ae/product/bamboo-tea-coasters-with-case/) |
+| lunch-glass.webp | [Glass Lunch Box with Bamboo Lid](https://mtc.ae/product/glass-lunch-box-with-bamboo-lid/) |
+| lunch-steel.webp | [Stainless Steel Lunch Box with Bamboo Lid & Strap](https://mtc.ae/product/stainless-steel-lunch-box/) |
+| sadu-notebook.webp | [Dorniel A5 Notebooks with Calendar, Pen Loop & Pocket](https://mtc.ae/product/dorniel-a5-notebooks-with-calendar-pen-loop-pocket/) |
+| sadu-set.webp | [SADU Design Corporate Gift Sets with Bottle Notebook & 10k Powerbank](https://mtc.ae/product/sadu-design-corporate-gift-sets-2/) |
+| sadu-bottle.webp | [Double Wall Glass Bottles with SADU Sleeve 500ml](https://mtc.ae/product/double-wall-glass-bottles-with-sadu-sleeve-500ml/) |
+| sadu-powerbank.webp | [Dorniel Fast Wireless Powerbank 15W 10K mAh & Light-up Logo](https://mtc.ae/product/dorniel-wireless-powerbank-10000-mah-with-light-up-logo/) |
+| sadu-pens.webp | [Sadu Design Metal Pens Matte Finish, Twist Action Mechanism, Black Ink](https://mtc.ae/product/sadu-design-metal-pens-matte-finish-with-twist-action-mechanism-and-black-ink/) |
+| coffee-pot-set.webp | [Arabic Tea & Coffee Pot with Cups Set 1000 ml](https://mtc.ae/product/arabic-tea-coffee-pot-with-cups-set-1000-ml/) |
+| bakhoor-jars.webp | [Oud Bakhoor Ramadan Gifts](https://mtc.ae/product/oud-bakhoor-ramadan-gifts/) |
+| incense-burner.webp | [Wooden Incense Burner Holder with Drawer Includes 10 Pcs Oud Sticks](https://mtc.ae/product/wooden-incense-burner-holder-with-drawer-includes-10-pcs-oud-sticks/) |
+| prayer-mat-set.webp | [Prayer Mat with Tasbih in Tubular Box Best Ramadan Gifts](https://mtc.ae/product/prayer-mat-with-tasbih-in-tubular-box-best-for-ramadan-gifts/) |
+| dhow-gold.webp | [Golden Boat Shaped Memento in Metal with Glass Base in Luxury Box](https://mtc.ae/product/golden-boat-shaped-memento-in-metal-with-glass-base/) |
+| game-domino.webp | [Domino Set Game in Wooden Slide Box & 28 Black Wooden Pieces](https://mtc.ae/product/domino-set-game-in-wooden-slide-box-28-black-wooden-pieces/) |
+| yoyo-wood.webp | [Classic Wooden Yoyo 100cm Long String](https://mtc.ae/product/classic-wooden-yoyo-100cm-long-string/) |
+| falcon-plush.webp | [Falcon Plush Toys with White Scarf for Branding 22 cm](https://mtc.ae/product/falcon-plush-toys-with-white-scarf-for-branding-22-cm/) |
+| puzzle-heart.webp | [Heart Shape Puzzles](https://mtc.ae/product/heart-shape-puzzles-pp-04/) |
+| button-round.webp | [Aluminum Button Badges](https://mtc.ae/product/aluminum-button-badges/) |
+| wristbands-event.webp | [Tyvek Wristbands Waterproof, Adjustable, Adhesive](https://mtc.ae/product/tyvek-printed-wristbands/) |
+| wristband-silicone.webp | [Silicone Wristbands](https://mtc.ae/product/silicone-promotional-wristbands-014/) |
+| stress-balls.webp | [Anti Stress Balls](https://mtc.ae/product/anti-stress-branded-balls/) |
+| stress-cubes.webp | [Anti Stress Cubes](https://mtc.ae/product/anti-stress-personalized-cubes/) |
+| key-strap.webp | [Metal Keychain with Strap](https://mtc.ae/product/promotional-metal-keychains-with-strap-35/) |
+| plaque-plate-wood.webp | [Wooden Plaques with Spanish Plate](https://mtc.ae/product/wooden-customized-plaques-with-spanish-plate-2/) |
+| plaque-medallion.webp | [Aluminum Award Plaque A3 Size with Stand & Gold Plate in Presentation Box](https://mtc.ae/product/aluminum-award-plaque-a3-size-with-gold-metal-plate-in-presentation-box/) |
+| plaque-crystal-shield.webp | [Shield Shaped Crystal Awards with Gift Box](https://mtc.ae/product/shield-shaped-crystal-awards/) |
+| plaque-shield-wood.webp | [Shield Shaped Wooden Plaque with Box & Golden Aluminium Plate](https://mtc.ae/product/shield-shaped-wooden-plaque-with-box/) |
+| plaque-stand-wood.webp | [Portrait Wooden Plaques with Stand and Presentation Box](https://mtc.ae/product/wooden-personalized-plaques-vertical-with-box/) |
+| plaque-ornate-wood.webp | [Wooden Plaques with Spanish Plate](https://mtc.ae/product/wooden-plaque-with-spanish-plate/) |
+| plaque-leather.webp | [Two-Toned PU Leather Awards with Aluminum Frame & Stand in Luxury Box](https://mtc.ae/product/two-toned-pu-leather-awards-with-aluminum-frame-stand-b5-size-in-luxury-box/) |
+| trophy-cups.webp | [Metal Open Cup Trophies & Removable Ribbon Attached to Both Handles](https://mtc.ae/product/metal-cup-trophies-with-removable-ribbon-attached-to-both-handles/) |
+| award-star.webp | [Star Shaped Crystal Awards with Wooden Base](https://mtc.ae/product/star-shaped-crystal-awards/) |
+| trophy-star-crystal.webp | [Star Crystal Trophy](https://mtc.ae/product/star-crystal-trophy/) |
+| award-moon-wood.webp | [Round Moon Crystal Awards with Wooden Base](https://mtc.ae/product/round-moon-crystal-awards-with-wooden-base/) |
+| trophy-globe.webp | [Crystal Globe Trophy](https://mtc.ae/product/crystal-globe-trophy/) |
+| award-wave-wood.webp | [Square Crystal Awards with Wooden Base](https://mtc.ae/product/square-crystal-awards-with-wooden-base/) |
+| medals-metal.webp | [Medals](https://mtc.ae/product/medals-2065/) |
+| award-ring-marble.webp | [Round Crystal and Marble Awards in Hardboard Box](https://mtc.ae/product/round-crystal-and-marble-awards-in-hardboard-box/) |
+| award-peak-black.webp | [Crystal Award with Black Base in Wooden Box](https://mtc.ae/product/laser-engraving-crystal-awards-4/) |
+| trophy-cup-gold.webp | [Small Cup Trophy with Removable Ribbon Attached to Both Handles](https://mtc.ae/product/small-cup-trophy-with-removable-ribbon-attached-to-both-handles/) |
+| award-diamond-marble.webp | [Diamond Shaped Crystal Awards with Marble Base](https://mtc.ae/product/diamond-shaped-crystal-awards/) |
+| award-blue-arc.webp | [Crystal Awards with Blue Design on the side](https://mtc.ae/product/crystal-awards-with-blue-design-on-the-side/) |
+| trophy-diamond-wood.webp | [Wooden Trophy with Diamond shape Crystal on Top](https://mtc.ae/product/wooden-crystal-trophy/) |
+| award-flame-marble.webp | [Flame Shaped Crystal & Marble Awards in Hardboard Box](https://mtc.ae/product/flame-shaped-crystal-and-marble-awards-in-hardboard-box/) |
+| award-tower-marble.webp | [Vertical Crystal and Marble Awards in Hardboard Box](https://mtc.ae/product/vertical-crystal-and-marble-awards-in-hardboard-box/) |
+| trophy-star-wood.webp | [Star Design Wooden Trophy Award with Gift Box](https://mtc.ae/product/star-design-wooden-trophy/) |
+| award-red-wave.webp | [Tower Shaped Crystal Awards, Clear & Red Design with Box](https://mtc.ae/product/tower-shaped-crystal-awards/) |
+| stand-roll-foot.webp | [Acrylic Table Display Stand – Fendige Series](https://mtc.ae/product/acrylic-table-display-stand-fendige/) |
+| stand-block-acrylic.webp | [Acrylic Table Display Stand – Gerrydelos Series](https://mtc.ae/product/acrylic-table-display-stand-gerrydelos/) |
+| stand-brochure-pocket.webp | [Acrylic Desk Sign Holders](https://mtc.ae/product/acrylic-desk-sign-holders/) |
+| stand-l-acrylic.webp | [Acrylic Table Display Stand – Chamin Series](https://mtc.ae/product/acrylic-table-display-stand-chamin/) |
+| stand-t-acrylic.webp | [Acrylic Table Display Stand – Vilani Series](https://mtc.ae/product/acrylic-table-display-stand-vilani/) |
+| stand-post-table.webp | [Metal Table Display Stand – Platinum Series](https://mtc.ae/product/metal-table-display-stand-platinum/) |
+| stand-name-desk.webp | [Aluminum Desk Sign Holders](https://mtc.ae/product/desk-sign-holder-dsh/) |

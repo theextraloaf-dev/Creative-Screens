@@ -8,6 +8,7 @@ import { StructuredData } from './StructuredData';
 import { businessLd, websiteLd } from '@/lib/seo';
 import { AboutNumbers } from './agency/AboutNumbers';
 import { AgencyPage } from './agency/AgencyPage';
+import { Brands } from './agency/Brands';
 import { Compare } from './agency/Compare';
 import { Contact } from './agency/Contact';
 import { Coverage } from './agency/Coverage';
@@ -42,6 +43,7 @@ export function HomePage({ locale }: { locale: Locale }) {
         <VisionMission locale={locale} />
         <ServiceCards locale={locale} />
         <Film locale={locale} />
+        <Brands locale={locale} />
         <WorkPanels locale={locale} />
         <Coverage locale={locale} />
         <Process locale={locale} />

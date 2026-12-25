@@ -28,7 +28,7 @@ test('no page links to a page of ours that does not exist', { skip }, () => {
 
 test('every product, type, section and job picture says what it shows', { skip }, () => {
   for (const f of pages) {
-    const cards = [...read(f).matchAll(/<(?:span|div) class="(?:lproduct__art|ltype__art|lsvcs__art|ag-svc__pic|lwork__media|ag-story__pic|lbrand__logo)[^>]*>(?:<a [^>]*>)?<img [^>]*>/g)].map((m) => m[0]);
+    const cards = [...read(f).matchAll(/<(?:span|div) class="(?:lproduct__art|ltype__art|lsvcs__art|ag-svc__pic|lwork__media|ag-story__pic)[^>]*>(?:<a [^>]*>)?<img [^>]*>/g)].map((m) => m[0]);
     assert.deepEqual(cards.filter((c) => !/ alt="[^"]+"/.test(c)), [], f);
   }
 });

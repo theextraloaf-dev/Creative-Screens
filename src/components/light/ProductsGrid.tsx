@@ -16,7 +16,7 @@ export function ProductsGrid({ locale, service, name, pieces, fill }: ProductsGr
         <li key={pr.slug} className="lproduct">
           <span className="lproduct__art"><img className={`is-${pr.look ?? 'object'}`} src={pr.image} alt={pr.label} width="600" height="600" loading="lazy" decoding="async" /></span>
           <span className="lproduct__name">{pr.label}</span>
-          <QuoteLink service={service} brief={S.rangeBrief.replace('{name}', `${name}: ${pr.label}`)} label={S.quoteFor.replace('{name}', pr.label)}>
+          <QuoteLink service={service} brief={S.rangeBrief.replace('{name}', `${name} – ${pr.label}`)} label={S.quoteFor.replace('{name}', pr.label)}>
             {S.quoteShort} <span className="arrow" aria-hidden="true">→</span>
           </QuoteLink>
         </li>

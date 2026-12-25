@@ -1,10 +1,10 @@
-/* Our gift brands (/brands/): the subpage head, every brand as a card, and the quote form set to gifts. */
+/* Our gift brands (/brands/): the subpage head, every brand as a photo tile, and the quote form set to gifts. */
 import { brandArt, brandService, brands } from '@/data/brands';
 import { hrefFor, messages, otherLocale, type Locale } from '@/i18n';
 import { GIFTS } from '@/lib/nav';
 import { placeHeading } from '@/lib/seo';
 import type { HeadTile } from '@/lib/head-tiles';
-import { BrandsGrid } from './light/BrandsGrid';
+import { BrandTiles } from './light/BrandTiles';
 import { Ground, LightPage, PageHead } from './light/parts';
 import { QuoteSection } from './QuoteSection';
 import { Shell } from './Shell';
@@ -27,7 +27,7 @@ export function BrandsPage({ locale }: { locale: Locale }) {
           label={S.brandsLabel} lines={placeHeading(locale, S.brandsHeading)} lead={S.brandsLead} quoteHref="#quote" tiles={tiles} />
         <Ground on="ochre" from="cream" className="lcat__body">
           <h2 className="lsection-title">{S.brandsTitle}</h2>
-          <BrandsGrid locale={locale} />
+          <BrandTiles locale={locale} lines />
         </Ground>
         <QuoteSection locale={locale} service={brandService} />
       </LightPage>

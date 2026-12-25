@@ -1,5 +1,54 @@
 [
   {
+    "slug": "stormtech",
+    "name": "Stormtech",
+    "heading": {
+      "en": "Stormtech Jackets",
+      "ar": "جاكيتات Stormtech"
+    },
+    "line": {
+      "en": "Technical jackets from Canada, made for wind, rain and long days outside.",
+      "ar": "جاكيتات تقنية من كندا، صُممت للريح والمطر والأيام الطويلة في الخارج."
+    },
+    "about": {
+      "en": "Stormtech comes from the rainy west coast of British Columbia, in Canada, and has made outdoor clothing since 1977. The jackets are built for hard places such as oil and gas fields: they keep out water and wind and still let the body breathe. Put your logo on the chest and your team will wear them after work too.",
+      "ar": "تأتي Stormtech من الساحل الغربي الممطر في كولومبيا البريطانية بكندا، وتصنع الملابس الخارجية منذ 1977. صُممت جاكيتاتها للأماكن الصعبة مثل حقول النفط والغاز: تمنع الماء والريح وتسمح للجسم بالتنفس. ضع شعارك على الصدر وسيرتديها فريقك بعد العمل أيضاً."
+    },
+    "ranges": [
+      "uniforms"
+    ],
+    "products": [
+      {
+        "slug": "jacket-softshell-men",
+        "name": {
+          "en": "Men’s Softshell Jacket",
+          "ar": "جاكيت سوفت شل رجالي"
+        }
+      },
+      {
+        "slug": "jacket-softshell-women",
+        "name": {
+          "en": "Women’s Softshell Jacket",
+          "ar": "جاكيت سوفت شل نسائي"
+        }
+      },
+      {
+        "slug": "jacket-quilted",
+        "name": {
+          "en": "Men’s Quilted Jacket",
+          "ar": "جاكيت مبطن رجالي"
+        }
+      },
+      {
+        "slug": "jacket-wind",
+        "name": {
+          "en": "Light Wind Jacket",
+          "ar": "جاكيت خفيف للرياح"
+        }
+      }
+    ]
+  },
+  {
     "slug": "cross",
     "name": "Cross",
     "heading": {
@@ -11,8 +60,8 @@
       "ar": "أقلام فاخرة ومنتجات جلدية صغيرة من صانع أمريكي تأسس عام 1846."
     },
     "about": {
-      "en": "A Cross pen in its box is a classic way to thank a director, a client or a colleague who is retiring. Pair it with a card holder, a wallet or an A5 folio in the same leather, and ask us about adding a name or your logo.",
-      "ar": "قلم Cross في علبته طريقة كلاسيكية لشكر مدير أو عميل أو زميل يتقاعد. نسّقه مع حافظة بطاقات أو محفظة أو ملف A5 من الجلد نفسه، واسألنا عن إضافة اسم أو شعارك."
+      "en": "Cross is an American maker of fine pens, founded in 1846, with its own bags and small leather goods beside them. It is a classic way to thank a director, a client or a colleague who is retiring. Pair a pen with a card holder, a wallet or an A5 folio, and ask us about adding a name or your logo.",
+      "ar": "Cross شركة أمريكية تأسست عام 1846 وتصنع الأقلام الفاخرة، ومعها حقائب وقطع جلدية صغيرة. هي طريقة كلاسيكية لشكر مدير أو عميل أو زميل يتقاعد. نسّق القلم مع حافظة بطاقات أو محفظة أو ملف A5، واسألنا عن إضافة اسم أو شعارك."
     },
     "ranges": [
       "gift-sets",
@@ -105,8 +154,8 @@
       "ar": "الدفتر ذو الزوايا المستديرة والحزام المطاطي والجيب الخلفي."
     },
     "about": {
-      "en": "People who like to write by hand often already know a Moleskine. Choose large or pocket size, a hard cover in black, red or blue, or a boxed set with a pen. A pressed logo on the cover keeps the look simple.",
-      "ar": "كثير ممن يحبون الكتابة بخط اليد يعرفون دفاتر Moleskine. اختر المقاس الكبير أو مقاس الجيب، بغلاف صلب أسود أو أحمر أو أزرق، أو طقماً في علبة مع قلم. الشعار المضغوط على الغلاف يحافظ على بساطة الشكل."
+      "en": "Moleskine makes the notebook that writers, artists and planners come back to, with rounded corners, an elastic band and a pocket at the back. Around it are planners, pens and boxed gift sets. A pressed logo on the cover keeps the look simple.",
+      "ar": "تصنع Moleskine الدفتر الذي يعود إليه الكتّاب والفنانون ومحبو التخطيط، بزوايا مستديرة وشريط مطاطي وجيب في الخلف. ومعه مفكرات وأقلام وأطقم هدايا في علبة. الشعار المضغوط على الغلاف يحافظ على بساطة الشكل."
     },
     "ranges": [
       "office-writing",
@@ -184,8 +233,8 @@
       "ar": "حقائب ظهر مضادة للسرقة من هولندا، بسحابات مخفية نحو الظهر."
     },
     "about": {
-      "en": "The Bobby backpack has its main zip on the side that faces you, so nobody can open it in a queue or on a bus. The Bizz turns from a backpack into a briefcase. Both have room for a laptop and suit staff who travel.",
-      "ar": "سحاب حقيبة Bobby الرئيسي في الجهة الملاصقة لظهرك، فلا يستطيع أحد فتحها في طابور أو حافلة. وتتحول Bizz من حقيبة ظهر إلى حقيبة عمل. كلتاهما تتسع للابتوب وتناسب الموظفين كثيري التنقل."
+      "en": "XD Design comes from the Netherlands and is sold in more than 50 countries. Its Bobby backpack has the main zip on the side that faces you, so nobody can open it in a queue or on a bus. The Bizz turns from a backpack into a briefcase. Both have room for a laptop and suit staff who travel.",
+      "ar": "تأتي XD Design من هولندا وتُباع في أكثر من 50 دولة. سحاب حقيبة Bobby الرئيسي في الجهة الملاصقة لظهرك، فلا يستطيع أحد فتحها في طابور أو حافلة. وتتحول Bizz من حقيبة ظهر إلى حقيبة عمل. كلتاهما تتسع للابتوب وتناسب الموظفين كثيري التنقل."
     },
     "ranges": [
       "bags-travel",
@@ -238,55 +287,6 @@
     ]
   },
   {
-    "slug": "stormtech",
-    "name": "Stormtech",
-    "heading": {
-      "en": "Stormtech Jackets",
-      "ar": "جاكيتات Stormtech"
-    },
-    "line": {
-      "en": "Technical jackets from Canada, made for wind, rain and long days outside.",
-      "ar": "جاكيتات تقنية من كندا، صُممت للريح والمطر والأيام الطويلة في الخارج."
-    },
-    "about": {
-      "en": "A jacket is the uniform piece people wear after work too. Softshells suit evening shifts, the quilted jacket packs warmth without weight, and the wind jacket is light enough for a boat trip. Send us your team's sizes, men's and women's.",
-      "ar": "الجاكيت هو قطعة الزي التي يرتديها الناس بعد العمل أيضاً. السوفت شل يناسب المناوبات المسائية، والمبطن يدفئ دون وزن، وجاكيت الرياح خفيف يناسب رحلة بحرية. أرسل لنا مقاسات فريقك للرجال والنساء."
-    },
-    "ranges": [
-      "uniforms"
-    ],
-    "products": [
-      {
-        "slug": "jacket-softshell-men",
-        "name": {
-          "en": "Men’s Softshell Jacket",
-          "ar": "جاكيت سوفت شل رجالي"
-        }
-      },
-      {
-        "slug": "jacket-softshell-women",
-        "name": {
-          "en": "Women’s Softshell Jacket",
-          "ar": "جاكيت سوفت شل نسائي"
-        }
-      },
-      {
-        "slug": "jacket-quilted",
-        "name": {
-          "en": "Men’s Quilted Jacket",
-          "ar": "جاكيت مبطن رجالي"
-        }
-      },
-      {
-        "slug": "jacket-wind",
-        "name": {
-          "en": "Light Wind Jacket",
-          "ar": "جاكيت خفيف للرياح"
-        }
-      }
-    ]
-  },
-  {
     "slug": "ocean-bottle",
     "name": "Ocean Bottle",
     "heading": {
@@ -298,8 +298,8 @@
       "ar": "قوارير ستيل تساهم في تمويل جمع البلاستيك قبل وصوله إلى البحر."
     },
     "about": {
-      "en": "Ocean Bottle says each bottle sold funds the collection of ocean-bound plastic equal in weight to 1,000 plastic bottles. It opens at two points, a small one for drinking and a wide one for ice and cleaning. A good fit for companies with a sustainability goal.",
-      "ar": "تقول Ocean Bottle إن كل قارورة تُباع تموّل جمع بلاستيك متجه إلى المحيط يعادل وزن 1,000 قارورة بلاستيكية. تُفتح من مكانين، فتحة صغيرة للشرب وواسعة للثلج والتنظيف. تناسب الشركات التي لديها أهداف استدامة."
+      "en": "Ocean Bottle says each bottle sold funds the collection of ocean-bound plastic equal in weight to 1,000 plastic bottles, about 11.4 kg. It opens at two points, a small one for drinking and a wide one for ice and cleaning. A good fit for companies with a sustainability goal.",
+      "ar": "تقول Ocean Bottle إن كل قارورة تُباع تموّل جمع بلاستيك متجه إلى المحيط يعادل وزن 1,000 قارورة بلاستيكية، أي نحو 11.4 كغ. تُفتح من مكانين، فتحة صغيرة للشرب وواسعة للثلج والتنظيف. تناسب الشركات التي لديها أهداف استدامة."
     },
     "ranges": [
       "drinkware",
@@ -362,8 +362,8 @@
       "ar": "محولات سفر عالمية وقطع للسفر، صُممت في سويسرا."
     },
     "about": {
-      "en": "One SKROSS adapter covers the sockets of most countries, with a slider for each type of plug. The travel pieces go with it: a luggage belt with a TSA lock, a passport wallet and an office bag. Together they make a set for people who fly for work.",
-      "ar": "محول SKROSS واحد يناسب مقابس معظم الدول، بمنزلق لكل نوع من القوابس. وتكمله قطع السفر: حزام أمتعة بقفل TSA ومحفظة جواز وحقيبة مكتب. تشكّل معاً طقماً لمن يسافرون للعمل."
+      "en": "SKROSS, from Switzerland, invented the all-in-one world adapter with a slider for each country, and has held the patent since 2002. One adapter covers the sockets of most countries. The travel pieces go with it, from a luggage belt to a cabin trolley, and together they make a set for people who fly for work.",
+      "ar": "ابتكرت SKROSS السويسرية محول السفر الشامل بمنزلق لكل بلد، وتملك براءة اختراعه منذ 2002. محول واحد يناسب مقابس معظم الدول. وتكمله قطع السفر، من حزام الأمتعة إلى حقيبة المقصورة، لتشكّل معاً طقماً لمن يسافرون للعمل."
     },
     "ranges": [
       "travel",
@@ -520,8 +520,8 @@
       "ar": "حقائب وقوارير ودفاتر وأجهزة مصنوعة من مواد معاد تدويرها ومعتمدة."
     },
     "about": {
-      "en": "CHANGE uses recycled fabric, plastic and steel, with the recycled content checked under published standards such as GRS and RCS. It is an easy way to keep a gift budget and a sustainability report in agreement.",
-      "ar": "تستخدم CHANGE أقمشة وبلاستيك وستيل معاد تدويرها، مع التحقق من نسبتها وفق معايير منشورة مثل GRS وRCS. طريقة سهلة ليتوافق بند الهدايا مع تقرير الاستدامة."
+      "en": "CHANGE was made to end empty green promises: the fabrics are genuinely recycled and the claims are checked under published standards such as GRS and RCS. It is an easy way to keep a gift budget and a sustainability report in agreement.",
+      "ar": "انطلقت CHANGE لتضع حداً للوعود البيئية الفارغة: أقمشتها معاد تدويرها فعلاً، وادعاءاتها تُراجَع وفق معايير منشورة مثل GRS وRCS. طريقة سهلة ليتوافق بند الهدايا مع تقرير الاستدامة."
     },
     "ranges": [
       "sustainable",
@@ -607,8 +607,8 @@
       "ar": "أطقم هدايا وقطع مكتبية من مواد معاد تدويرها، ببصمة كربونية محسوبة."
     },
     "about": {
-      "en": "CHANGE ZERO comes with a carbon figure worked out for each product with an environmental consultancy. The boxed welcome and thank-you sets hold a notebook, pen and everyday pieces in one colour, ready for a new joiner's desk.",
-      "ar": "تأتي CHANGE ZERO برقم للبصمة الكربونية محسوب لكل منتج مع شركة استشارات بيئية. تضم أطقم الترحيب والشكر دفتراً وقلماً وقطعاً يومية بلون واحد، جاهزة لمكتب الموظف الجديد."
+      "en": "CHANGE ZERO comes with a carbon figure for each product, worked out with EcoAct, a French environmental consultancy. The boxed welcome and thank-you sets hold a notebook, pen and everyday pieces in one colour, ready for a new joiner’s desk.",
+      "ar": "تأتي CHANGE ZERO برقم للبصمة الكربونية لكل منتج، محسوب مع EcoAct، وهي شركة استشارات بيئية فرنسية. تضم أطقم الترحيب والشكر دفتراً وقلماً وقطعاً يومية بلون واحد، جاهزة لمكتب الموظف الجديد."
     },
     "ranges": [
       "gift-sets",
@@ -760,8 +760,8 @@
       "ar": "أكواب قهوة قابلة لإعادة الاستخدام، مصنوعة من أكواب ورقية مستعملة ومواد أخرى."
     },
     "about": {
-      "en": "The lid opens and closes with a press, so the cup goes in a bag without leaking. Choose 8oz for an espresso drink or 12oz for a filter coffee, then pick the lid colour nearest to your brand. The steel version keeps drinks hot for longer.",
-      "ar": "يُفتح الغطاء ويُغلق بضغطة، فيوضع الكوب في الحقيبة دون تسرّب. اختر 8 أونصات لمشروبات الإسبريسو أو 12 للقهوة المقطرة، ثم لون الغطاء الأقرب إلى علامتك. نسخة الستيل تحفظ الحرارة مدة أطول."
+      "en": "Circular&Co. turns used paper cups and other waste into cups you keep for years, and those can be recycled again. Choose 8oz for an espresso drink or 12oz for a filter coffee, then pick the lid colour nearest to your brand. The steel version keeps drinks hot for longer.",
+      "ar": "تحوّل Circular&Co. الأكواب الورقية المستعملة ونفايات أخرى إلى أكواب تبقى معك سنوات، ثم يُعاد تدويرها من جديد. اختر 8 أونصات لمشروبات الإسبريسو أو 12 للقهوة المقطرة، ثم لون الغطاء الأقرب إلى علامتك. نسخة الستيل تحفظ الحرارة مدة أطول."
     },
     "ranges": [
       "drinkware",
@@ -1004,8 +1004,8 @@
       "ar": "أقلام معدنية وبلاستيكية من صانع ألماني في الغابة السوداء."
     },
     "about": {
-      "en": "UMA makes pens for companies, so there is a clear place for your logo on each one. Order plastic or recycled pens by the box for an exhibition, or the mesh and stone-finish metal pens for a meeting room. Gift boxes hold one or two.",
-      "ar": "تصنع UMA الأقلام للشركات، ولذلك في كل قلم مكان واضح لشعارك. اطلب الأقلام البلاستيكية أو المعاد تدويرها بالعلبة للمعارض، أو الأقلام المعدنية بملمس الشبك والحجر لغرفة الاجتماعات. تتسع علب الهدايا لقلم أو قلمين."
+      "en": "UMA is a German maker of pens for companies, so each one has a clear place for your logo. Order plastic or recycled pens by the box for an exhibition, or the mesh and stone-finish metal pens for a meeting room. Gift boxes hold one or two.",
+      "ar": "UMA صانع ألماني لأقلام الشركات، ولذلك في كل قلم مكان واضح لشعارك. اطلب الأقلام البلاستيكية أو المعاد تدويرها بالعلبة للمعارض، أو الأقلام المعدنية بملمس الشبك والحجر لغرفة الاجتماعات. تتسع علب الهدايا لقلم أو قلمين."
     },
     "ranges": [
       "office-writing",

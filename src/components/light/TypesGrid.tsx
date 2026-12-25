@@ -26,7 +26,7 @@ export function TypesGrid({ locale, category, name, types, fill, from = 0, headi
           <span className="ltype__num ltr" aria-hidden="true">{pad(from + i + 1)}</span>
           <Name className="ltype__name">{ty.name[locale]}</Name>
           <p className="ltype__line">{ty.line[locale]}</p>
-          <QuoteLink service={category} brief={S.rangeBrief.replace('{name}', `${name}: ${ty.name[locale]}`)} label={S.quoteFor.replace('{name}', ty.name[locale])}>
+          <QuoteLink service={category} brief={S.rangeBrief.replace('{name}', `${name} – ${ty.name[locale]}`)} label={S.quoteFor.replace('{name}', ty.name[locale])}>
             {S.quoteShort} <span className="arrow" aria-hidden="true">→</span>
           </QuoteLink>
         </li>
