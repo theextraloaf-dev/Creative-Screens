@@ -5,12 +5,12 @@ import { site } from '../config/site.ts';
 import { businessLd, pageDescription, publicPaths, serviceHeading, serviceLd, serviceTitle } from './seo.ts';
 
 const locales = ['en', 'ar'] as const;
-const ranges = allServices.flatMap((s) => s.ranges.map((r) => ({ service: s.slug, range: r.slug })));
-const pages = [...allServices.map((s) => ({ service: s.slug, range: undefined })), ...ranges];
+const ranges = allServices.flatMap((s) => s.ranges.map((r) => ({ service: s.slug, range: r.slug, name: r.name })));
+const pages = [...allServices.map((s) => ({ service: s.slug, range: undefined, name: s.name })), ...ranges];
 
 test('every service page title names the place, fits a search result and is unlike any other', () => {
   for (const locale of locales) {
-    const titles = pages.map((p) => serviceTitle(locale, p.service, p.range));
+    const titles = pages.map((p) => serviceTitle(locale, p.service, p.range, p.name[locale]));
     for (const t of titles) {
       assert.ok(t.includes(locale === 'ar' ? 'مسقط' : 'Muscat'), t);
       assert.ok(t.length <= 65, `${t.length}: ${t}`);
@@ -20,12 +20,17 @@ test('every service page title names the place, fits a search result and is unli
 });
 
 test('a made-to-order page\'s title puts the city with our name, never with the piece', () => {
-  assert.equal(serviceTitle('en', 'custom-gifts'), 'Custom-Manufactured Gifts | Creative Screens, Muscat');
-  assert.equal(serviceTitle('ar', 'custom-gifts'), 'هدايا تُصنَّع حسب الطلب | كرييتف سكرينز، مسقط');
-  for (const { service, range } of pages.filter((p) => p.service === 'custom-gifts')) {
-    assert.doesNotMatch(serviceTitle('en', service, range), / in Muscat/);
-    assert.doesNotMatch(serviceTitle('ar', service, range), / في مسقط/);
+  assert.equal(serviceTitle('en', 'custom-gifts', undefined, 'Custom-Manufactured Gifts'), 'Custom-Manufactured Gifts | Creative Screens, Muscat');
+  assert.equal(serviceTitle('ar', 'custom-gifts', undefined, 'هدايا تُصنَّع حسب الطلب'), 'هدايا تُصنَّع حسب الطلب | كرييتف سكرينز، مسقط');
+  for (const { service, range, name } of pages.filter((p) => p.service === 'custom-gifts')) {
+    assert.doesNotMatch(serviceTitle('en', service, range, name.en), / in Muscat/);
+    assert.doesNotMatch(serviceTitle('ar', service, range, name.ar), / في مسقط/);
   }
+});
+
+test('the made-to-order gifts carry one name: the menu, the cards and the page\'s heading never differ', () => {
+  const comma = { comma: ',', ending: 'your way.' };
+  for (const locale of locales) assert.deepEqual(serviceHeading(locale, 'custom-gifts', undefined, 'Name in the menu', comma), ['Name in the menu,', 'your way.']);
 });
 
 test('a service page\'s main heading says what people search for and where', () => {

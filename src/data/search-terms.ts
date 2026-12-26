@@ -1,6 +1,7 @@
 /* What people type when they look for each service, used for page titles in search results ("… in Muscat, Oman")
    and for the main heading of each service page ("… in Muscat."). Chosen from Google's own suggestions for Oman (checked 2026-12-23).
-   Key: a service's slug, or `${service}/${range}`. A service added in the admin has no entry here and uses its own name.
+   Key: a service's slug, or `${service}/${range}`. A service added in the admin has no entry here and uses its own name;
+   so do the made-to-order gifts, whose menu name and heading are kept the same.
    The gift sections added on 2026-12-25 (desk items to sustainable) are our own wording, not yet checked there.
    Keep the English under 34 letters so the place and the company name still fit; name only what the page offers. */
 import type { Bi } from '../../content/schema.ts';
@@ -25,7 +26,6 @@ export const searchTerms: Readonly<Record<string, Bi>> = {
   'gifts-apparel/kids-gifts': { en: 'Branded Gifts for Children', ar: 'هدايا أطفال بالشعار' },
   'gifts-apparel/sustainable': { en: 'Eco-Friendly Corporate Gifts', ar: 'هدايا صديقة للبيئة للشركات' },
   'gifts-apparel/promotional': { en: 'Promotional Giveaways', ar: 'توزيعات دعائية للفعاليات' },
-  'custom-gifts': { en: 'Custom-Manufactured Gifts', ar: 'هدايا تُصنَّع حسب الطلب' },
   'custom-gifts/id-cards-lanyards': { en: 'Custom Lanyards & ID Cards', ar: 'شرائط تعليق وبطاقات تعريف بالشعار' },
   'custom-gifts/pins-badges': { en: 'Custom Metal Pins & Badges', ar: 'دبابيس وشارات معدنية بالشعار' },
   'custom-gifts/keychains-magnets': { en: 'Custom Keychains & Magnets', ar: 'سلاسل مفاتيح ومغناطيسات بالشعار' },

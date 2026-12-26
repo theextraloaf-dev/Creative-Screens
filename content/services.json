@@ -3135,12 +3135,12 @@
     "slug": "custom-gifts",
     "visible": true,
     "name": {
-      "en": "Custom-Made Gifts & ID Cards",
-      "ar": "هدايا مخصصة وبطاقات تعريف"
+      "en": "Custom-Manufactured Gifts",
+      "ar": "هدايا تُصنَّع حسب الطلب"
     },
     "line": {
-      "en": "Bags, bottles, caps, medals, ID cards and more, designed around your brand and manufactured to order.",
-      "ar": "حقائب وقوارير وقبعات وميداليات وبطاقات تعريف وغيرها، تُصمَّم حول علامتك وتُصنَّع حسب الطلب."
+      "en": "Bags, bottles, caps, medals and more, designed around your brand and manufactured to order.",
+      "ar": "حقائب وقوارير وقبعات وميداليات وغيرها، تُصمَّم حول علامتك وتُصنَّع حسب الطلب."
     },
     "about": {
       "en": "When a ready-made gift with a logo is not enough, we have the whole piece made for you. You choose the shape, material, colours and finish. It is manufactured to order, checked, and brought to you in Oman.",
@@ -3164,467 +3164,99 @@
     ],
     "ranges": [
       {
-        "slug": "id-cards-lanyards",
+        "slug": "backpacks",
         "name": {
-          "en": "ID cards & lanyards",
-          "ar": "بطاقات تعريف وشرائط تعليق"
+          "en": "Backpacks",
+          "ar": "حقائب ظهر"
         },
         "intro": {
-          "en": "Staff, visitor and event cards, with the straps, reels and wristbands that go with them.",
-          "ar": "بطاقات للموظفين والزوار والفعاليات، مع الشرائط والبكرات والأساور التي ترافقها."
+          "en": "Backpacks built to your drawing, down to the pockets, lining and zip pulls.",
+          "ar": "حقائب ظهر تُصنع حسب رسمك، حتى الجيوب والبطانة وسحّابات الإغلاق."
         },
-        "cover": "/subcategories/custom-gifts/sets/id-cards-lanyards.webp",
+        "cover": "/subcategories/custom-gifts/sets/backpacks.webp",
         "types": [
           {
-            "slug": "id-cards-lanyards",
+            "slug": "laptop-backpacks",
             "name": {
-              "en": "Printed ID cards",
-              "ar": "بطاقات تعريف مطبوعة"
+              "en": "Laptop backpacks",
+              "ar": "حقائب للحاسوب المحمول"
             },
             "line": {
-              "en": "Printed cards with your logo, name and photo, in a clear holder on a lanyard.",
-              "ar": "بطاقات مطبوعة عليها شعارك والاسم والصورة، في حافظة شفافة مع شريط تعليق."
+              "en": "A padded laptop section and plenty of pockets.",
+              "ar": "قسم مبطّن للحاسوب المحمول وجيوب كثيرة."
             },
             "photo": {
-              "src": "/subcategories/custom-gifts/id-cards.webp",
-              "render": true
+              "src": "/subcategories/custom-gifts/laptop-backpacks.webp"
             }
           },
           {
-            "slug": "lanyards",
+            "slug": "flap-backpacks",
             "name": {
-              "en": "Lanyards",
-              "ar": "شرائط التعليق"
+              "en": "Flap backpacks",
+              "ar": "حقائب بغطاء أمامي"
             },
             "line": {
-              "en": "Flat, cord or cotton lanyards in your colour, with your logo along the strap.",
-              "ar": "شرائط مسطحة أو حبلية أو قطنية بلونك، وشعارك على امتداد الشريط."
+              "en": "A front flap that gives your logo a wide, clear space.",
+              "ar": "غطاء أمامي يمنح شعارك مساحة واسعة وواضحة."
             },
             "photo": {
-              "src": "/subcategories/custom-gifts/lanyards.webp"
+              "src": "/subcategories/custom-gifts/flap-backpacks.webp"
             }
           },
           {
-            "slug": "full-colour-lanyards",
+            "slug": "everyday-backpacks",
             "name": {
-              "en": "Full-colour lanyards",
-              "ar": "شرائط بطباعة كاملة"
+              "en": "Everyday backpacks",
+              "ar": "حقائب يومية"
             },
             "line": {
-              "en": "Your pattern and logo printed from edge to edge, on one side or both.",
-              "ar": "نقشك وشعارك مطبوعان على كامل الشريط، على وجه واحد أو على الوجهين."
+              "en": "A simple, roomy bag in one strong colour.",
+              "ar": "حقيبة بسيطة وواسعة بلون واحد قوي."
             },
             "photo": {
-              "src": "/subcategories/custom-gifts/full-colour-lanyards.webp"
+              "src": "/subcategories/custom-gifts/everyday-backpacks.webp"
             }
           },
           {
-            "slug": "event-wristbands",
+            "slug": "outdoor-backpacks",
             "name": {
-              "en": "Event wristbands",
-              "ar": "أساور الفعاليات"
+              "en": "Outdoor backpacks",
+              "ar": "حقائب للرحلات"
             },
             "line": {
-              "en": "Fabric, paper-like or silicone bands, with a one-way lock where entry matters.",
-              "ar": "أساور قماشية أو شبه ورقية أو سيليكون، بقفل لا يُعاد فتحه عند تنظيم الدخول."
+              "en": "Extra straps and pockets for trips and field work.",
+              "ar": "أحزمة وجيوب إضافية للرحلات والعمل الميداني."
             },
             "photo": {
-              "src": "/subcategories/custom-gifts/event-wristbands.webp"
+              "src": "/subcategories/custom-gifts/outdoor-backpacks.webp"
             }
           },
           {
-            "slug": "card-holders",
+            "slug": "slim-backpacks",
             "name": {
-              "en": "ID card holders",
-              "ar": "حافظات البطاقات"
+              "en": "Slim backpacks",
+              "ar": "حقائب نحيفة"
             },
             "line": {
-              "en": "Clear, metal-framed or leather-look holders that keep every card clean.",
-              "ar": "حافظات شفافة أو بإطار معدني أو بملمس جلدي تحفظ البطاقات نظيفة."
+              "en": "A close-fitting shape with a bright zip and edges.",
+              "ar": "شكل قريب من الظهر بسحّاب وأطراف زاهية."
             },
             "photo": {
-              "src": "/subcategories/custom-gifts/card-holders.webp"
+              "src": "/subcategories/custom-gifts/slim-backpacks.webp"
             }
           },
           {
-            "slug": "badge-reels",
+            "slug": "school-backpacks",
             "name": {
-              "en": "Badge reels",
-              "ar": "بكرات البطاقات"
+              "en": "Children’s backpacks",
+              "ar": "حقائب للأطفال"
             },
             "line": {
-              "en": "Pull-out reels that clip to a belt or pocket, with your logo on the front.",
-              "ar": "بكرات تُثبّت على الحزام أو الجيب وتمتد عند الحاجة، وشعارك على واجهتها."
+              "en": "Small sizes with a full-colour picture on the front.",
+              "ar": "مقاسات صغيرة وصورة ملوّنة على الواجهة."
             },
             "photo": {
-              "src": "/subcategories/custom-gifts/badge-reels.webp"
-            }
-          }
-        ],
-        "products": []
-      },
-      {
-        "slug": "pins-badges",
-        "name": {
-          "en": "Pins & badges",
-          "ar": "دبابيس وشارات"
-        },
-        "intro": {
-          "en": "Your logo or crest as a small metal piece for a jacket, a bag or a lanyard.",
-          "ar": "شعارك في قطعة معدنية صغيرة تُثبّت على السترة أو الحقيبة أو شريط التعليق."
-        },
-        "cover": "/subcategories/custom-gifts/sets/pins-badges.webp",
-        "types": [
-          {
-            "slug": "enamel-pins",
-            "name": {
-              "en": "Enamel pins",
-              "ar": "دبابيس مينا"
-            },
-            "line": {
-              "en": "Cut to the shape of your logo and filled with your brand colours.",
-              "ar": "تُقص على شكل شعارك وتُملأ بألوان علامتك."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/enamel-pins.webp"
-            }
-          },
-          {
-            "slug": "domed-badges",
-            "name": {
-              "en": "Domed badges",
-              "ar": "شارات بقبة شفافة"
-            },
-            "line": {
-              "en": "A full-colour print under a clear, rounded dome.",
-              "ar": "طباعة بالألوان الكاملة تحت طبقة شفافة مقوّسة."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/domed-badges.webp"
-            }
-          },
-          {
-            "slug": "antique-badges",
-            "name": {
-              "en": "Antique metal badges",
-              "ar": "شارات معدنية عتيقة"
-            },
-            "line": {
-              "en": "Raised detail with an aged silver, copper or brass look.",
-              "ar": "تفاصيل بارزة بمظهر عتيق من الفضة أو النحاس."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/antique-badges.webp"
-            }
-          },
-          {
-            "slug": "shaped-badges",
-            "name": {
-              "en": "Raised crest badges",
-              "ar": "شارات بارزة بأشكال خاصة"
-            },
-            "line": {
-              "en": "Any outline, from a leaf to a crest, formed in relief.",
-              "ar": "أي شكل تريده، من ورقة شجر إلى شعار نادٍ، بنقش بارز."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/shaped-badges.webp"
-            }
-          },
-          {
-            "slug": "metal-badges",
-            "name": {
-              "en": "Metal badges & pins",
-              "ar": "شارات ودبابيس معدنية"
-            },
-            "line": {
-              "en": "Your logo as a raised metal badge, in gold or another finish.",
-              "ar": "شعارك على شارة معدنية بارزة، بلون ذهبي أو بتشطيب آخر."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/metal-badges.webp"
-            }
-          },
-          {
-            "slug": "cut-metal",
-            "name": {
-              "en": "Cut metal pieces",
-              "ar": "قطع معدنية مقصوصة"
-            },
-            "line": {
-              "en": "Open, cut-out designs finished by hand to your drawing.",
-              "ar": "تصاميم مفرّغة تُقص وتُشطّب يدوياً حسب رسمك."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/cut-metal.webp"
-            }
-          },
-          {
-            "slug": "name-badges",
-            "name": {
-              "en": "Name badges",
-              "ar": "شارات الأسماء"
-            },
-            "line": {
-              "en": "Metal and insert badges with your logo and each person’s name.",
-              "ar": "شارات معدنية أو ببطاقة داخلية، تحمل شعارك واسم كل موظف."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/name-badges.webp"
-            }
-          },
-          {
-            "slug": "button-badges",
-            "name": {
-              "en": "Button badges",
-              "ar": "شارات دبوس"
-            },
-            "line": {
-              "en": "Round badges printed with your design, in small, medium and large.",
-              "ar": "شارات دائرية مطبوعة بتصميمك، بمقاسات صغيرة ومتوسطة وكبيرة."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/button-badges.webp"
-            }
-          }
-        ],
-        "products": []
-      },
-      {
-        "slug": "keychains-magnets",
-        "name": {
-          "en": "Keychains & magnets",
-          "ar": "سلاسل مفاتيح ومغناطيسات"
-        },
-        "intro": {
-          "en": "Small pieces in the shape of your idea, carried every day or kept on the fridge.",
-          "ar": "قطع صغيرة على شكل فكرتك، تُحمل كل يوم أو تبقى على الثلاجة."
-        },
-        "cover": "/subcategories/custom-gifts/sets/keychains-magnets.webp",
-        "types": [
-          {
-            "slug": "rubber-keychains",
-            "name": {
-              "en": "Rubber keychains",
-              "ar": "سلاسل مفاتيح مطاطية"
-            },
-            "line": {
-              "en": "Soft, bendy shapes in your colours, with raised words and lines.",
-              "ar": "أشكال مرنة وناعمة بألوانك، بكلمات وخطوط بارزة."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/rubber-keychains.webp"
-            }
-          },
-          {
-            "slug": "mascot-keychains",
-            "name": {
-              "en": "Mascot keychains",
-              "ar": "سلاسل مفاتيح بالتميمة"
-            },
-            "line": {
-              "en": "Your mascot built up in layers of soft rubber.",
-              "ar": "تميمتك مشكّلة بطبقات من المطاط الناعم."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/mascot-keychains.webp"
-            }
-          },
-          {
-            "slug": "rubber-magnets",
-            "name": {
-              "en": "Shaped magnets",
-              "ar": "مغناطيسات بأشكال خاصة"
-            },
-            "line": {
-              "en": "A raised scene or animal with a strong magnet on the back.",
-              "ar": "مشهد أو حيوان بارز خلفه مغناطيس قوي."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/rubber-magnets.webp"
-            }
-          },
-          {
-            "slug": "logo-magnets",
-            "name": {
-              "en": "Logo magnets",
-              "ar": "مغناطيسات بالشعار"
-            },
-            "line": {
-              "en": "Your logo as a layered rubber piece for the fridge or the office.",
-              "ar": "شعارك في قطعة مطاطية متعددة الطبقات للثلاجة أو المكتب."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/logo-magnets.webp"
-            }
-          },
-          {
-            "slug": "metal-keychains",
-            "name": {
-              "en": "Metal keychains",
-              "ar": "سلاسل مفاتيح معدنية"
-            },
-            "line": {
-              "en": "Cut to any shape and filled with your brand colours.",
-              "ar": "تُقص بأي شكل وتُلوّن بألوان علامتك."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/metal-keychains.webp"
-            }
-          },
-          {
-            "slug": "soft-keychains",
-            "name": {
-              "en": "Soft-touch keychains",
-              "ar": "سلاسل مفاتيح مرنة"
-            },
-            "line": {
-              "en": "Moulded in 3D, with your message on the side.",
-              "ar": "مجسمات ناعمة ثلاثية الأبعاد تحمل رسالتك."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/soft-keychains.webp"
-            }
-          },
-          {
-            "slug": "figure-keychains",
-            "name": {
-              "en": "Character keychains",
-              "ar": "سلاسل مفاتيح بشخصيات"
-            },
-            "line": {
-              "en": "Small figures dressed for your team, trade or mascot.",
-              "ar": "مجسمات صغيرة بزي فريقك أو مهنتك أو شخصية علامتك."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/figure-keychains.webp"
-            }
-          },
-          {
-            "slug": "wood-keychains",
-            "name": {
-              "en": "Wood, cork & strap keychains",
-              "ar": "سلاسل مفاتيح خشب وفلين وشريط"
-            },
-            "line": {
-              "en": "Bamboo, cork or a coloured strap, with your logo engraved or printed.",
-              "ar": "خيزران أو فلين أو شريط ملوّن، وشعارك محفوراً أو مطبوعاً."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/wood-keychains.webp"
-            }
-          },
-          {
-            "slug": "fridge-magnets",
-            "name": {
-              "en": "Fridge magnets",
-              "ar": "مغناطيسات الثلاجة"
-            },
-            "line": {
-              "en": "Raised, colourful magnets in the shape of your product.",
-              "ar": "مغناطيسات بارزة وملونة على شكل منتجك."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/fridge-magnets.webp"
-            }
-          }
-        ],
-        "products": []
-      },
-      {
-        "slug": "medals",
-        "name": {
-          "en": "Medals",
-          "ar": "ميداليات تكريم"
-        },
-        "intro": {
-          "en": "For races, tournaments and awards, with your own shape, finish and ribbon.",
-          "ar": "للسباقات والبطولات والتكريم، بشكلك وتشطيبك وشريطك الخاص."
-        },
-        "cover": "/subcategories/custom-gifts/sets/medals.webp",
-        "types": [
-          {
-            "slug": "finisher-medals",
-            "name": {
-              "en": "Race medals",
-              "ar": "ميداليات السباقات"
-            },
-            "line": {
-              "en": "A bright printed centre in a metal rim, on a ribbon in your colours.",
-              "ar": "وسط مطبوع بألوان زاهية داخل إطار معدني، مع شريط بألوانك."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/finisher-medals.webp"
-            }
-          },
-          {
-            "slug": "raised-medals",
-            "name": {
-              "en": "Raised metal medals",
-              "ar": "ميداليات بنقش بارز"
-            },
-            "line": {
-              "en": "A crest or figure in deep relief, with an aged finish.",
-              "ar": "شعار أو مجسم بنقش عميق وتشطيب عتيق."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/raised-medals.webp"
-            }
-          },
-          {
-            "slug": "enamel-medals",
-            "name": {
-              "en": "Enamel medals",
-              "ar": "ميداليات بالمينا"
-            },
-            "line": {
-              "en": "Shiny metal with parts filled in colour.",
-              "ar": "معدن لامع تُملأ أجزاؤه بالألوان."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/enamel-medals.webp"
-            }
-          },
-          {
-            "slug": "shaped-medals",
-            "name": {
-              "en": "Shaped medals",
-              "ar": "ميداليات بأشكال خاصة"
-            },
-            "line": {
-              "en": "A star, a shield or an outline of your own instead of a circle.",
-              "ar": "نجمة أو درع أو شكل من تصميمك بدلاً من الدائرة."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/shaped-medals.webp"
-            }
-          },
-          {
-            "slug": "clear-medals",
-            "name": {
-              "en": "Clear-centre medals",
-              "ar": "ميداليات بوسط شفاف"
-            },
-            "line": {
-              "en": "An engraved clear centre held in a metal frame.",
-              "ar": "وسط شفاف محفور داخل إطار معدني."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/clear-medals.webp"
-            }
-          },
-          {
-            "slug": "medallions",
-            "name": {
-              "en": "Medallions in gift boxes",
-              "ar": "ميداليات في علب هدايا"
-            },
-            "line": {
-              "en": "Medallions with a raised design, in a velvet-style box with your logo inside the lid.",
-              "ar": "ميداليات بنقش بارز في علبة مخملية الملمس، وشعارك داخل الغطاء."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/medallions.webp"
+              "src": "/subcategories/custom-gifts/school-backpacks.webp"
             }
           }
         ],
@@ -3752,6 +3384,204 @@
             },
             "photo": {
               "src": "/subcategories/custom-gifts/slim-bottles.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "caps",
+        "name": {
+          "en": "Caps",
+          "ar": "قبعات"
+        },
+        "intro": {
+          "en": "Caps made from the panel up: your fabric, your colours, your closure.",
+          "ar": "قبعات تُصنع من البداية: قماشك وألوانك وطريقة إغلاقها."
+        },
+        "cover": "/subcategories/custom-gifts/sets/caps.webp",
+        "types": [
+          {
+            "slug": "classic-caps",
+            "name": {
+              "en": "Classic caps",
+              "ar": "قبعات كلاسيكية"
+            },
+            "line": {
+              "en": "The soft, curved cap that suits everyone.",
+              "ar": "القبعة الناعمة بحافة منحنية تناسب الجميع."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/classic-caps.webp"
+            }
+          },
+          {
+            "slug": "melange-caps",
+            "name": {
+              "en": "Melange caps",
+              "ar": "قبعات بنسيج مموّج"
+            },
+            "line": {
+              "en": "A soft, mixed-tone fabric with an embroidered logo.",
+              "ar": "قماش ناعم متدرج اللون بشعار مطرّز."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/melange-caps.webp"
+            }
+          },
+          {
+            "slug": "trucker-caps",
+            "name": {
+              "en": "Trucker caps",
+              "ar": "قبعات بخلفية شبكية"
+            },
+            "line": {
+              "en": "A firm front for your logo and a cool mesh back.",
+              "ar": "واجهة ثابتة لشعارك وخلفية شبكية باردة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/trucker-caps.webp"
+            }
+          },
+          {
+            "slug": "mesh-caps",
+            "name": {
+              "en": "One-colour mesh caps",
+              "ar": "قبعات شبكية بلون واحد"
+            },
+            "line": {
+              "en": "Front, peak and mesh in the same shade.",
+              "ar": "الواجهة والحافة والشبك باللون نفسه."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/mesh-caps.webp"
+            }
+          },
+          {
+            "slug": "five-panel-caps",
+            "name": {
+              "en": "Five-panel caps",
+              "ar": "قبعات بخمس قطع"
+            },
+            "line": {
+              "en": "A flat front with no seam through the logo.",
+              "ar": "واجهة مستوية لا تمر خياطتها وسط الشعار."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/five-panel-caps.webp"
+            }
+          },
+          {
+            "slug": "colour-block-caps",
+            "name": {
+              "en": "Colour-block caps",
+              "ar": "قبعات بألوان متعددة"
+            },
+            "line": {
+              "en": "Each part of the cap in a different brand colour.",
+              "ar": "كل جزء من القبعة بلون من ألوان علامتك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/colour-block-caps.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "medals",
+        "name": {
+          "en": "Medals",
+          "ar": "ميداليات تكريم"
+        },
+        "intro": {
+          "en": "For races, tournaments and awards, with your own shape, finish and ribbon.",
+          "ar": "للسباقات والبطولات والتكريم، بشكلك وتشطيبك وشريطك الخاص."
+        },
+        "cover": "/subcategories/custom-gifts/sets/medals.webp",
+        "types": [
+          {
+            "slug": "finisher-medals",
+            "name": {
+              "en": "Race medals",
+              "ar": "ميداليات السباقات"
+            },
+            "line": {
+              "en": "A bright printed centre in a metal rim, on a ribbon in your colours.",
+              "ar": "وسط مطبوع بألوان زاهية داخل إطار معدني، مع شريط بألوانك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/finisher-medals.webp"
+            }
+          },
+          {
+            "slug": "raised-medals",
+            "name": {
+              "en": "Raised metal medals",
+              "ar": "ميداليات بنقش بارز"
+            },
+            "line": {
+              "en": "A crest or figure in deep relief, with an aged finish.",
+              "ar": "شعار أو مجسم بنقش عميق وتشطيب عتيق."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/raised-medals.webp"
+            }
+          },
+          {
+            "slug": "enamel-medals",
+            "name": {
+              "en": "Enamel medals",
+              "ar": "ميداليات بالمينا"
+            },
+            "line": {
+              "en": "Shiny metal with parts filled in colour.",
+              "ar": "معدن لامع تُملأ أجزاؤه بالألوان."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/enamel-medals.webp"
+            }
+          },
+          {
+            "slug": "shaped-medals",
+            "name": {
+              "en": "Shaped medals",
+              "ar": "ميداليات بأشكال خاصة"
+            },
+            "line": {
+              "en": "A star, a shield or an outline of your own instead of a circle.",
+              "ar": "نجمة أو درع أو شكل من تصميمك بدلاً من الدائرة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/shaped-medals.webp"
+            }
+          },
+          {
+            "slug": "clear-medals",
+            "name": {
+              "en": "Clear-centre medals",
+              "ar": "ميداليات بوسط شفاف"
+            },
+            "line": {
+              "en": "An engraved clear centre held in a metal frame.",
+              "ar": "وسط شفاف محفور داخل إطار معدني."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/clear-medals.webp"
+            }
+          },
+          {
+            "slug": "medallions",
+            "name": {
+              "en": "Medallions in gift boxes",
+              "ar": "ميداليات في علب هدايا"
+            },
+            "line": {
+              "en": "Medallions with a raised design, in a velvet-style box with your logo inside the lid.",
+              "ar": "ميداليات بنقش بارز في علبة مخملية الملمس، وشعارك داخل الغطاء."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/medallions.webp"
             }
           }
         ],
@@ -3950,105 +3780,6 @@
             },
             "photo": {
               "src": "/subcategories/custom-gifts/coffee-cups.webp"
-            }
-          }
-        ],
-        "products": []
-      },
-      {
-        "slug": "backpacks",
-        "name": {
-          "en": "Backpacks",
-          "ar": "حقائب ظهر"
-        },
-        "intro": {
-          "en": "Backpacks built to your drawing, down to the pockets, lining and zip pulls.",
-          "ar": "حقائب ظهر تُصنع حسب رسمك، حتى الجيوب والبطانة وسحّابات الإغلاق."
-        },
-        "cover": "/subcategories/custom-gifts/sets/backpacks.webp",
-        "types": [
-          {
-            "slug": "laptop-backpacks",
-            "name": {
-              "en": "Laptop backpacks",
-              "ar": "حقائب للحاسوب المحمول"
-            },
-            "line": {
-              "en": "A padded laptop section and plenty of pockets.",
-              "ar": "قسم مبطّن للحاسوب المحمول وجيوب كثيرة."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/laptop-backpacks.webp"
-            }
-          },
-          {
-            "slug": "flap-backpacks",
-            "name": {
-              "en": "Flap backpacks",
-              "ar": "حقائب بغطاء أمامي"
-            },
-            "line": {
-              "en": "A front flap that gives your logo a wide, clear space.",
-              "ar": "غطاء أمامي يمنح شعارك مساحة واسعة وواضحة."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/flap-backpacks.webp"
-            }
-          },
-          {
-            "slug": "everyday-backpacks",
-            "name": {
-              "en": "Everyday backpacks",
-              "ar": "حقائب يومية"
-            },
-            "line": {
-              "en": "A simple, roomy bag in one strong colour.",
-              "ar": "حقيبة بسيطة وواسعة بلون واحد قوي."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/everyday-backpacks.webp"
-            }
-          },
-          {
-            "slug": "outdoor-backpacks",
-            "name": {
-              "en": "Outdoor backpacks",
-              "ar": "حقائب للرحلات"
-            },
-            "line": {
-              "en": "Extra straps and pockets for trips and field work.",
-              "ar": "أحزمة وجيوب إضافية للرحلات والعمل الميداني."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/outdoor-backpacks.webp"
-            }
-          },
-          {
-            "slug": "slim-backpacks",
-            "name": {
-              "en": "Slim backpacks",
-              "ar": "حقائب نحيفة"
-            },
-            "line": {
-              "en": "A close-fitting shape with a bright zip and edges.",
-              "ar": "شكل قريب من الظهر بسحّاب وأطراف زاهية."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/slim-backpacks.webp"
-            }
-          },
-          {
-            "slug": "school-backpacks",
-            "name": {
-              "en": "Children’s backpacks",
-              "ar": "حقائب للأطفال"
-            },
-            "line": {
-              "en": "Small sizes with a full-colour picture on the front.",
-              "ar": "مقاسات صغيرة وصورة ملوّنة على الواجهة."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/school-backpacks.webp"
             }
           }
         ],
@@ -4374,105 +4105,6 @@
             },
             "photo": {
               "src": "/subcategories/custom-gifts/shirt-drawstring-bags.webp"
-            }
-          }
-        ],
-        "products": []
-      },
-      {
-        "slug": "caps",
-        "name": {
-          "en": "Caps",
-          "ar": "قبعات"
-        },
-        "intro": {
-          "en": "Caps made from the panel up: your fabric, your colours, your closure.",
-          "ar": "قبعات تُصنع من البداية: قماشك وألوانك وطريقة إغلاقها."
-        },
-        "cover": "/subcategories/custom-gifts/sets/caps.webp",
-        "types": [
-          {
-            "slug": "classic-caps",
-            "name": {
-              "en": "Classic caps",
-              "ar": "قبعات كلاسيكية"
-            },
-            "line": {
-              "en": "The soft, curved cap that suits everyone.",
-              "ar": "القبعة الناعمة بحافة منحنية تناسب الجميع."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/classic-caps.webp"
-            }
-          },
-          {
-            "slug": "melange-caps",
-            "name": {
-              "en": "Melange caps",
-              "ar": "قبعات بنسيج مموّج"
-            },
-            "line": {
-              "en": "A soft, mixed-tone fabric with an embroidered logo.",
-              "ar": "قماش ناعم متدرج اللون بشعار مطرّز."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/melange-caps.webp"
-            }
-          },
-          {
-            "slug": "trucker-caps",
-            "name": {
-              "en": "Trucker caps",
-              "ar": "قبعات بخلفية شبكية"
-            },
-            "line": {
-              "en": "A firm front for your logo and a cool mesh back.",
-              "ar": "واجهة ثابتة لشعارك وخلفية شبكية باردة."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/trucker-caps.webp"
-            }
-          },
-          {
-            "slug": "mesh-caps",
-            "name": {
-              "en": "One-colour mesh caps",
-              "ar": "قبعات شبكية بلون واحد"
-            },
-            "line": {
-              "en": "Front, peak and mesh in the same shade.",
-              "ar": "الواجهة والحافة والشبك باللون نفسه."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/mesh-caps.webp"
-            }
-          },
-          {
-            "slug": "five-panel-caps",
-            "name": {
-              "en": "Five-panel caps",
-              "ar": "قبعات بخمس قطع"
-            },
-            "line": {
-              "en": "A flat front with no seam through the logo.",
-              "ar": "واجهة مستوية لا تمر خياطتها وسط الشعار."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/five-panel-caps.webp"
-            }
-          },
-          {
-            "slug": "colour-block-caps",
-            "name": {
-              "en": "Colour-block caps",
-              "ar": "قبعات بألوان متعددة"
-            },
-            "line": {
-              "en": "Each part of the cap in a different brand colour.",
-              "ar": "كل جزء من القبعة بلون من ألوان علامتك."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/colour-block-caps.webp"
             }
           }
         ],
@@ -5238,6 +4870,374 @@
             },
             "photo": {
               "src": "/subcategories/custom-gifts/pop-open-fans.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "keychains-magnets",
+        "name": {
+          "en": "Keychains & magnets",
+          "ar": "سلاسل مفاتيح ومغناطيسات"
+        },
+        "intro": {
+          "en": "Small pieces in the shape of your idea, carried every day or kept on the fridge.",
+          "ar": "قطع صغيرة على شكل فكرتك، تُحمل كل يوم أو تبقى على الثلاجة."
+        },
+        "cover": "/subcategories/custom-gifts/sets/keychains-magnets.webp",
+        "types": [
+          {
+            "slug": "rubber-keychains",
+            "name": {
+              "en": "Rubber keychains",
+              "ar": "سلاسل مفاتيح مطاطية"
+            },
+            "line": {
+              "en": "Soft, bendy shapes in your colours, with raised words and lines.",
+              "ar": "أشكال مرنة وناعمة بألوانك، بكلمات وخطوط بارزة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/rubber-keychains.webp"
+            }
+          },
+          {
+            "slug": "mascot-keychains",
+            "name": {
+              "en": "Mascot keychains",
+              "ar": "سلاسل مفاتيح بالتميمة"
+            },
+            "line": {
+              "en": "Your mascot built up in layers of soft rubber.",
+              "ar": "تميمتك مشكّلة بطبقات من المطاط الناعم."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/mascot-keychains.webp"
+            }
+          },
+          {
+            "slug": "rubber-magnets",
+            "name": {
+              "en": "Shaped magnets",
+              "ar": "مغناطيسات بأشكال خاصة"
+            },
+            "line": {
+              "en": "A raised scene or animal with a strong magnet on the back.",
+              "ar": "مشهد أو حيوان بارز خلفه مغناطيس قوي."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/rubber-magnets.webp"
+            }
+          },
+          {
+            "slug": "logo-magnets",
+            "name": {
+              "en": "Logo magnets",
+              "ar": "مغناطيسات بالشعار"
+            },
+            "line": {
+              "en": "Your logo as a layered rubber piece for the fridge or the office.",
+              "ar": "شعارك في قطعة مطاطية متعددة الطبقات للثلاجة أو المكتب."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/logo-magnets.webp"
+            }
+          },
+          {
+            "slug": "metal-keychains",
+            "name": {
+              "en": "Metal keychains",
+              "ar": "سلاسل مفاتيح معدنية"
+            },
+            "line": {
+              "en": "Cut to any shape and filled with your brand colours.",
+              "ar": "تُقص بأي شكل وتُلوّن بألوان علامتك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/metal-keychains.webp"
+            }
+          },
+          {
+            "slug": "soft-keychains",
+            "name": {
+              "en": "Soft-touch keychains",
+              "ar": "سلاسل مفاتيح مرنة"
+            },
+            "line": {
+              "en": "Moulded in 3D, with your message on the side.",
+              "ar": "مجسمات ناعمة ثلاثية الأبعاد تحمل رسالتك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/soft-keychains.webp"
+            }
+          },
+          {
+            "slug": "figure-keychains",
+            "name": {
+              "en": "Character keychains",
+              "ar": "سلاسل مفاتيح بشخصيات"
+            },
+            "line": {
+              "en": "Small figures dressed for your team, trade or mascot.",
+              "ar": "مجسمات صغيرة بزي فريقك أو مهنتك أو شخصية علامتك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/figure-keychains.webp"
+            }
+          },
+          {
+            "slug": "wood-keychains",
+            "name": {
+              "en": "Wood, cork & strap keychains",
+              "ar": "سلاسل مفاتيح خشب وفلين وشريط"
+            },
+            "line": {
+              "en": "Bamboo, cork or a coloured strap, with your logo engraved or printed.",
+              "ar": "خيزران أو فلين أو شريط ملوّن، وشعارك محفوراً أو مطبوعاً."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/wood-keychains.webp"
+            }
+          },
+          {
+            "slug": "fridge-magnets",
+            "name": {
+              "en": "Fridge magnets",
+              "ar": "مغناطيسات الثلاجة"
+            },
+            "line": {
+              "en": "Raised, colourful magnets in the shape of your product.",
+              "ar": "مغناطيسات بارزة وملونة على شكل منتجك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/fridge-magnets.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "pins-badges",
+        "name": {
+          "en": "Pins & badges",
+          "ar": "دبابيس وشارات"
+        },
+        "intro": {
+          "en": "Your logo or crest as a small metal piece for a jacket, a bag or a lanyard.",
+          "ar": "شعارك في قطعة معدنية صغيرة تُثبّت على السترة أو الحقيبة أو شريط التعليق."
+        },
+        "cover": "/subcategories/custom-gifts/sets/pins-badges.webp",
+        "types": [
+          {
+            "slug": "enamel-pins",
+            "name": {
+              "en": "Enamel pins",
+              "ar": "دبابيس مينا"
+            },
+            "line": {
+              "en": "Cut to the shape of your logo and filled with your brand colours.",
+              "ar": "تُقص على شكل شعارك وتُملأ بألوان علامتك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/enamel-pins.webp"
+            }
+          },
+          {
+            "slug": "domed-badges",
+            "name": {
+              "en": "Domed badges",
+              "ar": "شارات بقبة شفافة"
+            },
+            "line": {
+              "en": "A full-colour print under a clear, rounded dome.",
+              "ar": "طباعة بالألوان الكاملة تحت طبقة شفافة مقوّسة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/domed-badges.webp"
+            }
+          },
+          {
+            "slug": "antique-badges",
+            "name": {
+              "en": "Antique metal badges",
+              "ar": "شارات معدنية عتيقة"
+            },
+            "line": {
+              "en": "Raised detail with an aged silver, copper or brass look.",
+              "ar": "تفاصيل بارزة بمظهر عتيق من الفضة أو النحاس."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/antique-badges.webp"
+            }
+          },
+          {
+            "slug": "shaped-badges",
+            "name": {
+              "en": "Raised crest badges",
+              "ar": "شارات بارزة بأشكال خاصة"
+            },
+            "line": {
+              "en": "Any outline, from a leaf to a crest, formed in relief.",
+              "ar": "أي شكل تريده، من ورقة شجر إلى شعار نادٍ، بنقش بارز."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/shaped-badges.webp"
+            }
+          },
+          {
+            "slug": "metal-badges",
+            "name": {
+              "en": "Metal badges & pins",
+              "ar": "شارات ودبابيس معدنية"
+            },
+            "line": {
+              "en": "Your logo as a raised metal badge, in gold or another finish.",
+              "ar": "شعارك على شارة معدنية بارزة، بلون ذهبي أو بتشطيب آخر."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/metal-badges.webp"
+            }
+          },
+          {
+            "slug": "cut-metal",
+            "name": {
+              "en": "Cut metal pieces",
+              "ar": "قطع معدنية مقصوصة"
+            },
+            "line": {
+              "en": "Open, cut-out designs finished by hand to your drawing.",
+              "ar": "تصاميم مفرّغة تُقص وتُشطّب يدوياً حسب رسمك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/cut-metal.webp"
+            }
+          },
+          {
+            "slug": "name-badges",
+            "name": {
+              "en": "Name badges",
+              "ar": "شارات الأسماء"
+            },
+            "line": {
+              "en": "Metal and insert badges with your logo and each person’s name.",
+              "ar": "شارات معدنية أو ببطاقة داخلية، تحمل شعارك واسم كل موظف."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/name-badges.webp"
+            }
+          },
+          {
+            "slug": "button-badges",
+            "name": {
+              "en": "Button badges",
+              "ar": "شارات دبوس"
+            },
+            "line": {
+              "en": "Round badges printed with your design, in small, medium and large.",
+              "ar": "شارات دائرية مطبوعة بتصميمك، بمقاسات صغيرة ومتوسطة وكبيرة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/button-badges.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "id-cards-lanyards",
+        "name": {
+          "en": "ID cards & lanyards",
+          "ar": "بطاقات تعريف وشرائط تعليق"
+        },
+        "intro": {
+          "en": "Staff, visitor and event cards, with the straps, reels and wristbands that go with them.",
+          "ar": "بطاقات للموظفين والزوار والفعاليات، مع الشرائط والبكرات والأساور التي ترافقها."
+        },
+        "cover": "/subcategories/custom-gifts/sets/id-cards-lanyards.webp",
+        "types": [
+          {
+            "slug": "id-cards-lanyards",
+            "name": {
+              "en": "Printed ID cards",
+              "ar": "بطاقات تعريف مطبوعة"
+            },
+            "line": {
+              "en": "Printed cards with your logo, name and photo, in a clear holder on a lanyard.",
+              "ar": "بطاقات مطبوعة عليها شعارك والاسم والصورة، في حافظة شفافة مع شريط تعليق."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/id-cards.webp",
+              "render": true
+            }
+          },
+          {
+            "slug": "lanyards",
+            "name": {
+              "en": "Lanyards",
+              "ar": "شرائط التعليق"
+            },
+            "line": {
+              "en": "Flat, cord or cotton lanyards in your colour, with your logo along the strap.",
+              "ar": "شرائط مسطحة أو حبلية أو قطنية بلونك، وشعارك على امتداد الشريط."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/lanyards.webp"
+            }
+          },
+          {
+            "slug": "full-colour-lanyards",
+            "name": {
+              "en": "Full-colour lanyards",
+              "ar": "شرائط بطباعة كاملة"
+            },
+            "line": {
+              "en": "Your pattern and logo printed from edge to edge, on one side or both.",
+              "ar": "نقشك وشعارك مطبوعان على كامل الشريط، على وجه واحد أو على الوجهين."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/full-colour-lanyards.webp"
+            }
+          },
+          {
+            "slug": "event-wristbands",
+            "name": {
+              "en": "Event wristbands",
+              "ar": "أساور الفعاليات"
+            },
+            "line": {
+              "en": "Fabric, paper-like or silicone bands, with a one-way lock where entry matters.",
+              "ar": "أساور قماشية أو شبه ورقية أو سيليكون، بقفل لا يُعاد فتحه عند تنظيم الدخول."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/event-wristbands.webp"
+            }
+          },
+          {
+            "slug": "card-holders",
+            "name": {
+              "en": "ID card holders",
+              "ar": "حافظات البطاقات"
+            },
+            "line": {
+              "en": "Clear, metal-framed or leather-look holders that keep every card clean.",
+              "ar": "حافظات شفافة أو بإطار معدني أو بملمس جلدي تحفظ البطاقات نظيفة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/card-holders.webp"
+            }
+          },
+          {
+            "slug": "badge-reels",
+            "name": {
+              "en": "Badge reels",
+              "ar": "بكرات البطاقات"
+            },
+            "line": {
+              "en": "Pull-out reels that clip to a belt or pocket, with your logo on the front.",
+              "ar": "بكرات تُثبّت على الحزام أو الجيب وتمتد عند الحاجة، وشعارك على واجهتها."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/badge-reels.webp"
             }
           }
         ],
@@ -7427,7 +7427,20 @@
       "look": "photo",
       "render": true
     },
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "/services/led-shop-wall.webp",
+        "render": true
+      },
+      {
+        "src": "/services/led-mall-ring.webp",
+        "render": true
+      },
+      {
+        "src": "/services/led-street-corner.webp",
+        "render": true
+      }
+    ],
     "ranges": [
       {
         "slug": "indoor-outdoor",
@@ -7455,7 +7468,7 @@
               "ar": "جدران عالية الدقة للردهات وصالات العرض والمحلات، واضحة عن قرب."
             },
             "photo": {
-              "src": "/subcategories/led-screens/indoor-wall.webp",
+              "src": "/subcategories/led-screens/perfume-shop-wall.webp",
               "render": true
             }
           },
@@ -7470,9 +7483,8 @@
               "ar": "شاشات عالية السطوع مقاومة للطقس للشوارع والواجهات."
             },
             "photo": {
-              "src": "/subcategories/led-screens/outdoor-led-screens.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/modern-building-with-vibrant-digital-art-display-at-night-NpwbASm2_l0"
+              "src": "/subcategories/led-screens/roadside-billboard.webp",
+              "render": true
             }
           },
           {
@@ -7486,9 +7498,8 @@
               "ar": "شاشات كبيرة ولوحات محيطية للملاعب والصالات ومناطق المشجعين."
             },
             "photo": {
-              "src": "/subcategories/led-screens/stadium-screens.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/empty-stadium-seats-with-illuminated-advertising-boards-JOV2_bt3H0A"
+              "src": "/subcategories/led-screens/stadium-goal-screen.webp",
+              "render": true
             }
           },
           {
@@ -7502,9 +7513,8 @@
               "ar": "جدران لقاعات الاجتماعات والمسارح بدلاً من أجهزة العرض."
             },
             "photo": {
-              "src": "/subcategories/led-screens/conference-walls.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/speaker-presenting-to-a-large-audience-in-an-auditorium-qzO9a6oQ8AM"
+              "src": "/subcategories/led-screens/conference-welcome-wall.webp",
+              "render": true
             }
           }
         ],
@@ -7536,9 +7546,8 @@
               "ar": "وحدات مرنة تنحني حول الأعمدة والمنحنيات والحلقات."
             },
             "photo": {
-              "src": "/subcategories/led-screens/curved-flexible.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/performers-on-a-stage-with-violet-lights-CX9quolwCfM"
+              "src": "/subcategories/led-screens/lobby-column-screens.webp",
+              "render": true
             }
           },
           {
@@ -7552,9 +7561,8 @@
               "ar": "شاشات زوايا ومكعبات وأشكال بمحتوى يبدو ثلاثي الأبعاد."
             },
             "photo": {
-              "src": "/subcategories/led-screens/sculptural-3d.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/low-angle-photography-of-cube-led-wall-SRIVLOiIZQQ"
+              "src": "/subcategories/led-screens/whale-3d-screen.webp",
+              "render": true
             }
           }
         ],
@@ -7586,9 +7594,8 @@
               "ar": "جدران للإيجار للحفلات وإطلاق المنتجات والمؤتمرات، يركّبها ويشغّلها فريقنا."
             },
             "photo": {
-              "src": "/subcategories/led-screens/stage-event-screens.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/a-large-crowd-watches-a-concert-on-a-blue-lit-stage-IOSLnFHMzss"
+              "src": "/subcategories/led-screens/launch-stage-screens.webp",
+              "render": true
             }
           },
           {
@@ -7617,9 +7624,8 @@
               "ar": "خلفيات LED لاستوديوهات التلفزيون والبودكاست والإنتاج الافتراضي."
             },
             "photo": {
-              "src": "/subcategories/led-screens/studio-walls.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/modern-television-studio-with-purple-lighting-and-large-screens-yjlTDZdsvak"
+              "src": "/subcategories/led-screens/news-studio-wall.webp",
+              "render": true
             }
           }
         ],
@@ -7651,9 +7657,8 @@
               "ar": "لوحات رسائل قابلة للبرمجة للمحلات والطوابير والمكاتب."
             },
             "photo": {
-              "src": "/subcategories/led-screens/scrolling-boards.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/red-led-sign-displays-the-word-happy-repeated-Urz7qG9a2Ck"
+              "src": "/subcategories/led-screens/message-board.webp",
+              "render": true
             }
           },
           {
@@ -7667,9 +7672,8 @@
               "ar": "لوحات LED للفتح والإغلاق والأسعار والأرقام."
             },
             "photo": {
-              "src": "/subcategories/led-screens/small-led-signs.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/red-and-yellow-led-light-HFmiFFxGFdU"
+              "src": "/subcategories/led-screens/open-window-sign.webp",
+              "render": true
             }
           }
         ],
@@ -7701,9 +7705,8 @@
               "ar": "المعاينة والتوريد والتثبيت والتوصيل وإعداد المحتوى والصيانة."
             },
             "photo": {
-              "src": "/subcategories/led-screens/installation.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/unrecognizable-workman-installing-digital-screen-on-stage-7513419/"
+              "src": "/subcategories/led-screens/video-wall-fitting.webp",
+              "render": true
             }
           }
         ],

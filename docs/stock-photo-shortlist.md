@@ -516,12 +516,38 @@ which carries a brand name.
 | stand-post-table.webp | [Metal Table Display Stand – Platinum Series](https://mtc.ae/product/metal-table-display-stand-platinum/) |
 | stand-name-desk.webp | [Aluminum Desk Sign Holders](https://mtc.ae/product/desk-sign-holder-dsh/) |
 
+## LED screens (2026-12-26)
+
+Fourteen computer-made pictures in the style of two the client sent (a big screen on a street corner, a video wall in a
+sports shop), made on our own computer with Z-Image-Turbo (Apache 2.0). The client's pictures were not used: they carry a
+real brand and other people's work. The people, products and adverts are invented, no real brand shows, and small shop
+names were painted out. The text on the message board is drawn dot by dot. Each has `render: true`, so the pages say
+"Design render". They replace the stock photos of 2026-12-15 on the LED pages; the old files are still in the folder.
+Replace them with photos of real jobs as they come in.
+
+In the page's head: /services/led-shop-wall.webp, led-mall-ring.webp, led-street-corner.webp.
+
+| file in /subcategories/ | shown as |
+|---|---|
+| led-screens/perfume-shop-wall.webp | led-screens, indoor-led-walls |
+| led-screens/roadside-billboard.webp | led-screens, outdoor-led-screens |
+| led-screens/stadium-goal-screen.webp | led-screens, stadium-screens |
+| led-screens/conference-welcome-wall.webp | led-screens, conference-walls |
+| led-screens/lobby-column-screens.webp | led-screens, curved-flexible |
+| led-screens/whale-3d-screen.webp | led-screens, sculptural-3d |
+| led-screens/launch-stage-screens.webp | led-screens, stage-event-screens |
+| led-screens/news-studio-wall.webp | led-screens, studio-walls |
+| led-screens/message-board.webp | led-screens, scrolling-boards |
+| led-screens/open-window-sign.webp | led-screens, small-led-signs |
+| led-screens/video-wall-fitting.webp | led-screens, installation |
+
 ## Custom-manufactured gifts (2026-12-26)
 
 The 122 piece pictures in /subcategories/custom-gifts/ named below, and the group picture of each range in
 /subcategories/custom-gifts/sets/, come from the made-to-order section of MTC's site
-([main page](https://mtc.ae/china-express/)), which the client asked us to follow. **Rights not confirmed**: the client
-calls MTC their supplier; we have not seen a written permission. The pages do not name the country the
+([main page](https://mtc.ae/china-express/)), which the client asked us to follow. **Rights**: the client calls
+MTC their supplier and confirmed on 2026-12-26 that they have permission to use these pictures (said in chat; we have no
+written copy). The pages do not name the country the
 pieces come from, at the client's request; keep it out of new texts too (src/lib/made-to-order.test.ts checks it).
 
 - Pieces shot on pure white were put on a light studio ground with a drawn shadow.
