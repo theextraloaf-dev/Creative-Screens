@@ -1,0 +1,77 @@
+{
+  "why": [
+    {
+      "image": "/subcategories/custom-gifts/mascot-keychains.webp",
+      "title": { "en": "Yours in every detail", "ar": "لك في كل تفصيل" },
+      "text": { "en": "Shape, size, colour, lining, lid or zip: you decide each part, not only where the logo goes.", "ar": "الشكل والمقاس واللون والبطانة والغطاء والسحّاب: أنت تقرر كل جزء، لا مكان الشعار فقط." }
+    },
+    {
+      "image": "/subcategories/custom-gifts/mailer-boxes.webp",
+      "title": { "en": "Straight from the factory", "ar": "من المصنع مباشرة" },
+      "text": { "en": "Ordering from the factory keeps the price of each piece down, above all when you need many.", "ar": "الطلب من المصنع يخفّض سعر القطعة، خصوصاً عندما تحتاج إلى عدد كبير." }
+    },
+    {
+      "image": "/subcategories/custom-gifts/debossed-notebooks.webp",
+      "title": { "en": "Checked before it leaves", "ar": "يُفحص قبل الشحن" },
+      "text": { "en": "Your order is checked against the design you approved before it is shipped.", "ar": "يُراجَع طلبك مع التصميم الذي وافقت عليه قبل شحنه." }
+    },
+    {
+      "image": "/subcategories/custom-gifts/luggage-straps.webp",
+      "title": { "en": "Brought all the way to you", "ar": "نوصله إليك" },
+      "text": { "en": "We look after the shipping and the customs papers: by air when time is short, by sea for large orders.", "ar": "نتولى الشحن وأوراق الجمارك: جواً عندما يضيق الوقت، وبحراً للطلبات الكبيرة." }
+    }
+  ],
+  "steps": [
+    {
+      "title": { "en": "Share your idea.", "ar": "شاركنا فكرتك." },
+      "text": { "en": "A sketch, a photo, a sample or just a thought is enough to start.", "ar": "رسم أو صورة أو عينة أو مجرد فكرة، هذا كل ما نحتاجه للبدء." }
+    },
+    {
+      "title": { "en": "Approve the design.", "ar": "وافق على التصميم." },
+      "text": { "en": "We send a quote and a picture of your piece. You can ask for a sample to hold before you say yes.", "ar": "نرسل لك السعر وصورة لقطعتك، ويمكنك طلب عينة تراها بنفسك قبل الموافقة." }
+    },
+    {
+      "title": { "en": "We have it manufactured.", "ar": "يبدأ التصنيع." },
+      "text": { "en": "Your order is produced to the design you approved, then checked before it leaves.", "ar": "يُنتج طلبك حسب التصميم الذي وافقت عليه، ثم يُفحص قبل شحنه." }
+    },
+    {
+      "title": { "en": "It reaches you in Oman.", "ar": "يصل إليك في عُمان." },
+      "text": { "en": "We look after the shipping and the customs papers, then deliver it to you.", "ar": "نتولى الشحن وأوراق الجمارك، ثم نوصله إليك." }
+    }
+  ],
+  "faq": [
+    {
+      "title": { "en": "What can you have made for us?", "ar": "ماذا يمكنكم أن تصنعوا لنا؟" },
+      "text": { "en": "Almost anything a brand can go on: bags, bottles, caps, medals, badges, notebooks, boxes and more. If you do not see it on this page, send us a picture and we will look for it.", "ar": "تقريباً كل ما يمكن أن يحمل علامتك: حقائب وقوارير وقبعات وميداليات وشارات ودفاتر وعلب وغيرها. إن لم تجد ما تريده في هذه الصفحة، فأرسل لنا صورة وسنبحث عنه." }
+    },
+    {
+      "title": { "en": "Do we need a finished design?", "ar": "هل نحتاج إلى تصميم جاهز؟" },
+      "text": { "en": "No. Your logo with a sketch, a photo, a sample or a 3D file is enough. You approve a picture of the piece before anything is made.", "ar": "لا. يكفي شعارك مع رسم أو صورة أو عينة أو ملف ثلاثي الأبعاد. وستوافق على صورة للقطعة قبل أن نبدأ التصنيع." }
+    },
+    {
+      "title": { "en": "How many do we have to order?", "ar": "ما أقل عدد يمكن طلبه؟" },
+      "text": { "en": "It depends on the piece. As a guide, fabric items such as bags, caps and towels start at 100 to 300 of each design, boxes at 500 to 1,000, and metal or plastic pieces that need their own mould often at 1,000. We confirm the number with your quote.", "ar": "يختلف ذلك حسب القطعة. كدليل تقريبي، تبدأ القطع القماشية كالحقائب والقبعات والمناشف من 100 إلى 300 قطعة لكل تصميم، والعلب من 500 إلى 1000، أما القطع المعدنية أو البلاستيكية التي تحتاج إلى قالب خاص فغالباً من 1000. ونؤكد لك العدد مع عرض السعر." }
+    },
+    {
+      "title": { "en": "How long does it take?", "ar": "كم يستغرق الطلب؟" },
+      "text": { "en": "As a guide, 4 to 8 weeks for small orders and 2 to 3 months for large ones. We confirm the date with your quote, so tell us early if you have an event to meet.", "ar": "كدليل تقريبي، من 4 إلى 8 أسابيع للطلبات الصغيرة ومن شهرين إلى 3 أشهر للكبيرة. نؤكد لك الموعد مع عرض السعر، فأخبرنا مبكراً إن كانت لديك فعالية بموعد محدد." }
+    },
+    {
+      "title": { "en": "Can we see a sample first?", "ar": "هل يمكننا رؤية عينة أولاً؟" },
+      "text": { "en": "Yes, for most pieces. What a sample costs and how long it takes depend on the piece, and we tell you both before you decide.", "ar": "نعم، لمعظم القطع. تختلف كلفة العينة ومدتها حسب القطعة، ونخبرك بهما قبل أن تقرر." }
+    },
+    {
+      "title": { "en": "By air or by sea?", "ar": "شحن جوي أم بحري؟" },
+      "text": { "en": "Air is faster. Sea costs less for large or heavy orders. We suggest the one that fits your date and your budget.", "ar": "الشحن الجوي أسرع، والبحري أقل كلفة للطلبات الكبيرة أو الثقيلة. ونقترح عليك ما يناسب موعدك وميزانيتك." }
+    },
+    {
+      "title": { "en": "Who deals with customs?", "ar": "من يتولى الجمارك؟" },
+      "text": { "en": "We do. The shipping and the customs papers are part of the job, and your order is delivered to the address you give us in Oman.", "ar": "نحن. الشحن وأوراق الجمارك جزء من العمل، ويصل طلبك إلى العنوان الذي تحدده في عُمان." }
+    },
+    {
+      "title": { "en": "What if we need something sooner?", "ar": "ماذا لو احتجنا شيئاً أسرع؟" },
+      "text": { "en": "Choose from our promotional gifts and have your logo added. They are ready-made pieces, so nothing has to be produced from the start.", "ar": "اختر من هدايانا الترويجية وأضف شعارك إليها. هي قطع جاهزة، فلا حاجة إلى تصنيعها من البداية." },
+      "needs": "gifts-apparel"
+    }
+  ]
+}

@@ -5,7 +5,7 @@ import { site } from '../config/site.ts';
 import { brandPaths } from '../data/brands.ts';
 import { jobs } from '../data/jobs.ts';
 import { searchTerms } from '../data/search-terms.ts';
-import { ONE_PAGE } from '../data/service-pages.ts';
+import { MADE_TO_ORDER } from '../data/service-pages.ts';
 import { allServices } from '../data/services.ts';
 import { DEFAULT_SHARE } from './share-pictures.ts';
 
@@ -16,13 +16,15 @@ const TITLE_MAX = 62;
 const DESCRIPTION_MAX = 160;
 
 const WORDS = {
-  en: { place: ' in Muscat, Oman', city: ' in Muscat', brand: ' | Creative Screens', by: ' Creative Screens, Muscat: get a quote on WhatsApp.' },
-  ar: { place: ' في مسقط، عُمان', city: ' في مسقط', brand: ' | كرييتف سكرينز', by: ' كرييتف سكرينز، مسقط: اطلب عرض سعر عبر واتساب.' },
+  en: { place: ' in Muscat, Oman', city: ' in Muscat', brand: ' | Creative Screens', from: ' | Creative Screens, Muscat', by: ' Creative Screens, Muscat: get a quote on WhatsApp.' },
+  ar: { place: ' في مسقط، عُمان', city: ' في مسقط', brand: ' | كرييتف سكرينز', from: ' | كرييتف سكرينز، مسقط', by: ' كرييتف سكرينز، مسقط: اطلب عرض سعر عبر واتساب.' },
 } as const;
 
-/** What the service is + where + who, dropping the country and then the company name when it runs long. */
+/** What the service is + where + who, dropping the country and then the company name when it runs long. For pieces made
+    to order the city stands with our name, not with the piece: they are not made there. */
 export function serviceTitle(locale: Locale, service: string, range?: string, name = ''): string {
-  return placeTitle(locale, searchTerms[range ? `${service}/${range}` : service]?.[locale] || name);
+  const what = searchTerms[range ? `${service}/${range}` : service]?.[locale] || name;
+  return MADE_TO_ORDER.has(service) ? what + WORDS[locale].from : placeTitle(locale, what);
 }
 
 /** The same for any page named by what it offers (a gift brand). */
@@ -33,7 +35,7 @@ export function placeTitle(locale: Locale, what: string): string {
 }
 
 /** A service page's main heading in its two tones: what people search for, then the city. `madeElsewhere`: no city, as we
-    make those to order and not in the Muscat workshop. */
+    have those made to order and not in the Muscat workshop. */
 export function serviceHeading(locale: Locale, service: string, range: string | undefined, name: string, madeElsewhere?: { comma: string; ending: string }): [string, string] {
   const what = searchTerms[range ? `${service}/${range}` : service]?.[locale] || name;
   return madeElsewhere ? [what + madeElsewhere.comma, madeElsewhere.ending] : placeHeading(locale, what);
@@ -59,7 +61,7 @@ export const realJobs = jobs.filter((j) => !j.sample);
 export function publicPaths(): string[] {
   const services = allServices.flatMap((s) => [
     `/services/${s.slug}/`,
-    ...(ONE_PAGE.has(s.slug) ? [] : s.ranges.map((r) => `/services/${s.slug}/${r.slug}/`)),
+    ...s.ranges.map((r) => `/services/${s.slug}/${r.slug}/`),
   ]);
   const work = realJobs.length ? ['/work/', ...realJobs.map((j) => `/work/${j.slug}/`)] : [];
   return ['/', '/services/', ...services, ...brandPaths(allServices.map((s) => s.slug)), ...work, '/about/'];

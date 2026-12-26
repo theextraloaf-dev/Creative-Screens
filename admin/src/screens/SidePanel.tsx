@@ -2,7 +2,6 @@
 import { ArrowUpRight, CircleCheck, ListChecks } from 'lucide-react';
 import type { Issue } from '../../../content/checks.ts';
 import type { Kind, ListItem, Service } from '../../../content/schema.ts';
-import { ONE_PAGE } from '../../../src/data/service-pages.ts';
 import { linkTo } from '../kinds.ts';
 import { Toggle } from '../ui/Fields.tsx';
 import { Status, whereIs } from '../ui/Status.tsx';
@@ -14,7 +13,6 @@ const SECTIONS: Partial<Record<Kind, string[]>> = {
   settings: ['Phone and email', 'Address and hours', 'Social media'],
 };
 const RANGE_SECTIONS = ['The basics', 'Photos', 'Types', 'Products'];
-const ONE_PAGE_SECTIONS = ['The basics', 'Types'];
 
 const jump = (title: string) => {
   const card = document.querySelector<HTMLElement>(`[data-section="${title}"]`);
@@ -26,7 +24,7 @@ export function SidePanel({ kind, id, item, service, at, issues, onSite, isNew, 
   kind: Kind; id: string; item: ListItem | null; service: Service | null; at?: number; issues: Issue[]; onSite: boolean; isNew: boolean; pageUrl: string | null; onVisible: (v: boolean) => void;
 }) {
   const inRange = at !== undefined;
-  const sections = inRange ? (service && ONE_PAGE.has(service.slug) ? ONE_PAGE_SECTIONS : RANGE_SECTIONS) : SECTIONS[kind];
+  const sections = inRange ? RANGE_SECTIONS : SECTIONS[kind];
   return (
     <aside className="panel" aria-label="Status and shortcuts">
       {item && !inRange && (

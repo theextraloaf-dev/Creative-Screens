@@ -2,11 +2,10 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { allServices } from '../data/services.ts';
 import { site } from '../config/site.ts';
-import { ONE_PAGE } from '../data/service-pages.ts';
 import { businessLd, pageDescription, publicPaths, serviceHeading, serviceLd, serviceTitle } from './seo.ts';
 
 const locales = ['en', 'ar'] as const;
-const ranges = allServices.filter((s) => !ONE_PAGE.has(s.slug)).flatMap((s) => s.ranges.map((r) => ({ service: s.slug, range: r.slug })));
+const ranges = allServices.flatMap((s) => s.ranges.map((r) => ({ service: s.slug, range: r.slug })));
 const pages = [...allServices.map((s) => ({ service: s.slug, range: undefined })), ...ranges];
 
 test('every service page title names the place, fits a search result and is unlike any other', () => {
@@ -17,6 +16,15 @@ test('every service page title names the place, fits a search result and is unli
       assert.ok(t.length <= 65, `${t.length}: ${t}`);
     }
     assert.equal(new Set(titles).size, titles.length, 'duplicate title');
+  }
+});
+
+test('a made-to-order page\'s title puts the city with our name, never with the piece', () => {
+  assert.equal(serviceTitle('en', 'custom-gifts'), 'Custom-Manufactured Gifts | Creative Screens, Muscat');
+  assert.equal(serviceTitle('ar', 'custom-gifts'), 'هدايا تُصنَّع حسب الطلب | كرييتف سكرينز، مسقط');
+  for (const { service, range } of pages.filter((p) => p.service === 'custom-gifts')) {
+    assert.doesNotMatch(serviceTitle('en', service, range), / in Muscat/);
+    assert.doesNotMatch(serviceTitle('ar', service, range), / في مسقط/);
   }
 });
 
@@ -44,7 +52,7 @@ test('the sitemap lists every service and range once, and nothing kept out of se
   assert.equal(new Set(paths).size, paths.length);
   for (const s of allServices) assert.ok(paths.includes(`/services/${s.slug}/`), s.slug);
   assert.ok(paths.includes('/services/signage/3d-letters/'));
-  assert.ok(!paths.includes('/services/custom-gifts/keychains/'), 'a one-page service has no range pages');
+  assert.ok(paths.includes('/services/custom-gifts/water-bottles/'));
   for (const hidden of ['/lab/', '/preview/', '/privacy/']) assert.ok(!paths.includes(hidden), hidden);
 });
 

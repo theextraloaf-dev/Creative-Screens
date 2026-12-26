@@ -1,7 +1,5 @@
-/* Services whose page differs from the rest. */
+/* Services whose pages differ from the rest. */
 
-/** Small services shown whole on one page: every item under its range's name, and no separate range pages. */
-export const ONE_PAGE: ReadonlySet<string> = new Set(['custom-gifts']);
-
-/** Services made for us to order, not in our Muscat workshop: "How an order works" must not say otherwise. */
+/** Services manufactured for us to order, not in our Muscat workshop: their pages must not say otherwise, do not name the
+    country either (the client's wish), and add what a made-to-order piece needs (made-to-order.ts). */
 export const MADE_TO_ORDER: ReadonlySet<string> = new Set(['custom-gifts']);

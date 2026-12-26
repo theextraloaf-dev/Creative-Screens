@@ -704,42 +704,40 @@
         ]
       },
       "custom-gifts": {
-        "hint": "Tell us your idea, how many, and the shape or finish you have in mind.",
-        "detailsPh": "The occasion, colours, any wording. A sketch or your logo can follow on WhatsApp.",
+        "hint": "Tell us your idea and roughly how many. We will tell you what is possible.",
+        "detailsPh": "The occasion, colours, size and any wording. A sketch, a photo or your logo can follow on WhatsApp.",
         "where": "delivery",
         "fields": [
           {
             "key": "type",
             "kind": "chips",
-            "label": "What do you need?",
+            "label": "What kind of piece?",
             "options": [
-              "Metal badges & pins",
-              "Medallions",
-              "Keychains",
-              "Fridge magnets",
-              "Cut metal pieces",
+              "Bags",
+              "Bottles & mugs",
+              "Caps, scarves & towels",
+              "ID cards & lanyards",
+              "Badges, medals & keychains",
+              "Notebooks & desk items",
+              "Boxes",
               "Something else"
             ],
             "short": "Product"
           },
           {
             "key": "quantity",
-            "kind": "text",
-            "label": "Quantity",
-            "placeholder": "e.g. 250 pieces",
-            "short": "Quantity"
-          },
-          {
-            "key": "finish",
             "kind": "chips",
-            "label": "What finish?",
+            "label": "How many?",
             "options": [
-              "Gold",
-              "Silver",
-              "Full colour",
+              "Under 100",
+              "100–499",
+              "500–999",
+              "1,000–2,499",
+              "2,500–9,999",
+              "10,000 or more",
               "Not sure yet"
             ],
-            "short": "Finish"
+            "short": "Quantity"
           },
           {
             "key": "sample",
@@ -1087,24 +1085,6 @@
         "p": "Our crews bring it to you and fit it on site."
       }
     ],
-    "stepsOrdered": [
-      {
-        "h": "Tell us what you need.",
-        "p": "A photo, a size or a rough idea is enough to start."
-      },
-      {
-        "h": "We send a quote and a date.",
-        "p": "A clear price and a date you can plan around. No obligation."
-      },
-      {
-        "h": "We have it made to your design.",
-        "p": "Shaped, coloured and finished the way you approved it."
-      },
-      {
-        "h": "We get it to you.",
-        "p": "Delivered to you, or ready for you to collect."
-      }
-    ],
     "faqTitle": "Common questions",
     "faqSample": "Sample answers",
     "whatTitle": "What we make",
@@ -1163,6 +1143,15 @@
     "filmPause": "Pause the film",
     "filmPlay": "Play the film",
     "aboutTitle": "Good to know",
+    "orderedTitle": "What we can have made for you",
+    "orderedNote": "The names and logos in these pictures are only examples. Yours goes in their place.",
+    "orderedWhy": "Why have it made for you?",
+    "readyMade": "Need it sooner?",
+    "readyMadeLink": "See our ready-made promotional gifts",
+    "specsTitle": "Make it yours",
+    "specMaterials": "Made of",
+    "specBranding": "Your brand on it",
+    "specSuits": "Good for",
     "brandsLabel": "Our brands",
     "brandsTitle": "Premium brands, with your logo beside theirs.",
     "brandsHeading": "Premium Gift Brands",

@@ -4,7 +4,6 @@
 import { brandArt, brands } from '../data/brands.ts';
 import { rangePhotos } from '../data/range-photos.ts';
 import { rangeCovers, rangeMedia, serviceCover } from '../data/service-media.ts';
-import { ONE_PAGE } from '../data/service-pages.ts';
 import { allServices } from '../data/services.ts';
 
 export const DEFAULT_SHARE = '/img/share.jpg';
@@ -21,7 +20,7 @@ const picture = (path: string, src: string | undefined): SharePicture[] =>
 export function sharePictures(): SharePicture[] {
   const services = allServices.flatMap((s) => {
     const cover = serviceCover[s.slug]?.src;
-    const ranges = ONE_PAGE.has(s.slug) ? [] : s.ranges.flatMap((r) => {
+    const ranges = s.ranges.flatMap((r) => {
       const key = `${s.slug}/${r.slug}`;
       const own = rangeCovers[key] ?? rangeMedia[key]?.[0]?.still ?? r.types.map((t) => rangePhotos[`${s.slug}/${t.slug}`]?.src).find(Boolean);
       return picture(`/services/${key}/`, own ?? cover);

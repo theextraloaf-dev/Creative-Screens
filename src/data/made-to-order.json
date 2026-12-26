@@ -1,0 +1,324 @@
+{
+  "id-cards-lanyards": {
+    "materials": {
+      "en": ["Polyester or satin", "Recycled polyester", "Woven fabric", "Silicone or paper-like bands"],
+      "ar": ["بوليستر أو ساتان", "بوليستر معاد تدويره", "قماش منسوج", "أساور سيليكون أو شبه ورقية"]
+    },
+    "branding": {
+      "en": ["Full-colour print", "One-colour print", "Logo woven into the strap", "Your choice of hook, clip and safety release"],
+      "ar": ["طباعة بالألوان الكاملة", "طباعة بلون واحد", "شعار منسوج في الشريط", "الخطاف والمشبك وقفل الأمان حسب اختيارك"]
+    },
+    "suits": {
+      "en": ["Exhibitions and conferences", "Staff and visitor passes", "Festivals", "Schools"],
+      "ar": ["المعارض والمؤتمرات", "بطاقات الموظفين والزوار", "المهرجانات", "المدارس"]
+    }
+  },
+  "pins-badges": {
+    "materials": {
+      "en": ["Die-struck metal", "Cast metal", "Soft or hard enamel", "Clear dome over print"],
+      "ar": ["معدن مضغوط", "معدن مصبوب", "مينا ناعمة أو صلبة", "طبقة شفافة فوق الطباعة"]
+    },
+    "branding": {
+      "en": ["Any outline you draw", "Gold, silver, copper or black", "Aged finish", "Pin or magnet back"],
+      "ar": ["أي شكل ترسمه", "ذهبي أو فضي أو نحاسي أو أسود", "تشطيب عتيق", "تثبيت بدبوس أو مغناطيس"]
+    },
+    "suits": {
+      "en": ["Staff and team recognition", "Clubs and schools", "Launches", "Collectors"],
+      "ar": ["تكريم الموظفين والفرق", "الأندية والمدارس", "حفلات الإطلاق", "هواة الجمع"]
+    }
+  },
+  "keychains-magnets": {
+    "materials": {
+      "en": ["Soft rubber", "Metal", "Bamboo, wood or cork", "Coloured strap"],
+      "ar": ["مطاط ناعم", "معدن", "خيزران أو خشب أو فلين", "شريط ملوّن"]
+    },
+    "branding": {
+      "en": ["Flat or raised shapes", "Colours matched to your brand", "Engraving or enamel", "Design on both sides"],
+      "ar": ["أشكال مسطحة أو بارزة", "ألوان مطابقة لعلامتك", "حفر أو مينا", "تصميم على الوجهين"]
+    },
+    "suits": {
+      "en": ["Giveaways", "Tourist gifts", "Mascots and characters", "Shop counters"],
+      "ar": ["التوزيعات الدعائية", "هدايا السياح", "التمائم والشخصيات", "طاولات البيع"]
+    }
+  },
+  "medals": {
+    "materials": {
+      "en": ["Die-struck metal", "Cast metal", "Metal with a clear centre", "Woven or printed ribbon"],
+      "ar": ["معدن مضغوط", "معدن مصبوب", "معدن بوسط شفاف", "شريط منسوج أو مطبوع"]
+    },
+    "branding": {
+      "en": ["Gold, silver, bronze or black", "Aged finish", "Coloured enamel", "Full-colour print"],
+      "ar": ["ذهبي أو فضي أو برونزي أو أسود", "تشطيب عتيق", "مينا ملوّنة", "طباعة بالألوان الكاملة"]
+    },
+    "suits": {
+      "en": ["Marathons and fun runs", "School and club leagues", "Company sports days", "Academic awards"],
+      "ar": ["سباقات الجري", "دوريات المدارس والأندية", "الأيام الرياضية للشركات", "التكريم الدراسي"]
+    }
+  },
+  "water-bottles": {
+    "materials": {
+      "en": ["Stainless steel", "Aluminium", "Glass with a sleeve", "Clear hard-wearing plastic"],
+      "ar": ["ستيل مقاوم للصدأ", "ألمنيوم", "زجاج بغلاف واقٍ", "بلاستيك شفاف متين"]
+    },
+    "branding": {
+      "en": ["Laser engraving", "Print all the way round", "One-colour print", "Your own lid and strap"],
+      "ar": ["حفر بالليزر", "طباعة على كامل المحيط", "طباعة بلون واحد", "غطاء وحزام من اختيارك"]
+    },
+    "suits": {
+      "en": ["Staff welcome kits", "Gyms and sports events", "Schools", "Hotels"],
+      "ar": ["أطقم استقبال الموظفين", "النوادي والفعاليات الرياضية", "المدارس", "الفنادق"]
+    }
+  },
+  "mugs": {
+    "materials": {
+      "en": ["Glazed ceramic", "Matt or gloss finish", "Stainless steel", "Glass"],
+      "ar": ["سيراميك مزجج", "تشطيب مطفي أو لامع", "ستيل مقاوم للصدأ", "زجاج"]
+    },
+    "branding": {
+      "en": ["One-colour print", "Full-colour print", "Fired-on design", "Laser engraving"],
+      "ar": ["طباعة بلون واحد", "طباعة بالألوان الكاملة", "تصميم مثبّت بالحرارة", "حفر بالليزر"]
+    },
+    "suits": {
+      "en": ["Offices", "Cafés", "Client gifts", "Souvenirs"],
+      "ar": ["المكاتب", "المقاهي", "هدايا العملاء", "التذكارات"]
+    }
+  },
+  "tumblers": {
+    "materials": {
+      "en": ["Double-wall steel", "Recycled plastic", "Bamboo parts", "Glass"],
+      "ar": ["ستيل مزدوج الجدار", "بلاستيك معاد تدويره", "أجزاء من الخيزران", "زجاج"]
+    },
+    "branding": {
+      "en": ["Coloured powder coat", "Laser engraving", "Full-colour print", "Sip, straw or flip lid"],
+      "ar": ["طلاء ملوّن", "حفر بالليزر", "طباعة بالألوان الكاملة", "غطاء للشرب أو بشفاطة أو قلّاب"]
+    },
+    "suits": {
+      "en": ["Commuters", "Office gifts", "Cafés", "Loyalty gifts"],
+      "ar": ["من يتنقلون يومياً", "هدايا المكاتب", "المقاهي", "هدايا الولاء"]
+    }
+  },
+  "backpacks": {
+    "materials": {
+      "en": ["Nylon or oxford cloth", "Cotton canvas", "Recycled polyester", "Leather-look trim"],
+      "ar": ["نايلون أو قماش أكسفورد", "قماش قطني متين", "بوليستر معاد تدويره", "تفاصيل بملمس جلدي"]
+    },
+    "branding": {
+      "en": ["Embroidery", "Printed logo or pattern", "Raised rubber patch", "Your own zip pulls and lining"],
+      "ar": ["تطريز", "شعار أو نقش مطبوع", "رقعة مطاطية بارزة", "سحّابات وبطانة خاصة بك"]
+    },
+    "suits": {
+      "en": ["Staff and new starters", "Schools", "Sports teams", "Conferences"],
+      "ar": ["الموظفون الجدد", "المدارس", "الفرق الرياضية", "المؤتمرات"]
+    }
+  },
+  "jute-cotton-bags": {
+    "materials": {
+      "en": ["Jute", "Cotton canvas", "Lined or unlined", "Rope, web or leather-look handles"],
+      "ar": ["جوت", "قماش قطني", "ببطانة أو دونها", "مقابض حبل أو شريط أو بملمس جلدي"]
+    },
+    "branding": {
+      "en": ["One-colour print", "Full-colour print", "Coloured panels and handles", "Woven label"],
+      "ar": ["طباعة بلون واحد", "طباعة بالألوان الكاملة", "أجزاء ومقابض ملوّنة", "ملصق منسوج"]
+    },
+    "suits": {
+      "en": ["Shops and markets", "Eco campaigns", "Hotel guests", "Conference packs"],
+      "ar": ["المتاجر والأسواق", "الحملات البيئية", "نزلاء الفنادق", "حقائب المؤتمرات"]
+    }
+  },
+  "shopping-bags": {
+    "materials": {
+      "en": ["Kraft or coated paper", "Non-woven fabric", "Laminated woven fabric", "Polyester"],
+      "ar": ["ورق كرافت أو ورق مطلي", "قماش غير منسوج", "قماش منسوج مغلّف", "بوليستر"]
+    },
+    "branding": {
+      "en": ["Full-colour print", "Metallic foil", "Raised or pressed logo", "Matt or gloss coating"],
+      "ar": ["طباعة بالألوان الكاملة", "طباعة معدنية لامعة", "شعار بارز أو غائر", "طبقة مطفية أو لامعة"]
+    },
+    "suits": {
+      "en": ["Shops and boutiques", "Supermarkets", "Restaurants", "Events"],
+      "ar": ["المتاجر والبوتيكات", "محلات السوبرماركت", "المطاعم", "الفعاليات"]
+    }
+  },
+  "drawstring-bags": {
+    "materials": {
+      "en": ["Polyester", "Cotton or canvas", "Recycled fabric", "Nylon with mesh"],
+      "ar": ["بوليستر", "قطن أو قماش متين", "قماش معاد تدويره", "نايلون مع شبك"]
+    },
+    "branding": {
+      "en": ["All-over print", "One-colour print", "Embroidery", "Zip pocket, stronger corners"],
+      "ar": ["طباعة على كامل القماش", "طباعة بلون واحد", "تطريز", "جيب بسحّاب وزوايا مقوّاة"]
+    },
+    "suits": {
+      "en": ["Sports days", "Schools and camps", "Gyms", "Event packs"],
+      "ar": ["الأيام الرياضية", "المدارس والمخيمات", "النوادي", "حقائب الفعاليات"]
+    }
+  },
+  "caps": {
+    "materials": {
+      "en": ["Cotton twill", "Organic or recycled fabric", "Breathable sports fabric", "Mesh back"],
+      "ar": ["قطن تويل", "قماش عضوي أو معاد تدويره", "قماش رياضي يسمح بالتهوية", "خلفية شبكية"]
+    },
+    "branding": {
+      "en": ["Flat or raised embroidery", "Woven or leather-look patch", "Print", "Own inside label and closure"],
+      "ar": ["تطريز مسطح أو بارز", "رقعة منسوجة أو بملمس جلدي", "طباعة", "ملصق داخلي وإغلاق خاص بك"]
+    },
+    "suits": {
+      "en": ["Staff wear", "Sports teams", "Outdoor events", "Shops"],
+      "ar": ["ملابس الموظفين", "الفرق الرياضية", "الفعاليات الخارجية", "المتاجر"]
+    }
+  },
+  "scarves": {
+    "materials": {
+      "en": ["Silk", "Polyester or chiffon", "Cotton, linen or viscose", "Knitted yarn"],
+      "ar": ["حرير", "بوليستر أو شيفون", "قطن أو كتان أو فسكوز", "خيوط محبوكة"]
+    },
+    "branding": {
+      "en": ["Full-colour print", "Design woven in", "Design knitted in", "Fringe and sewn label"],
+      "ar": ["طباعة بالألوان الكاملة", "تصميم منسوج", "تصميم محبوك", "أهداب وملصق مخيط"]
+    },
+    "suits": {
+      "en": ["Football clubs and fans", "Airline and hotel uniforms", "National days", "Winter gifts"],
+      "ar": ["أندية كرة القدم والمشجعون", "أزياء الطيران والفنادق", "المناسبات الوطنية", "هدايا الشتاء"]
+    }
+  },
+  "slippers": {
+    "materials": {
+      "en": ["Light foam sole", "Natural rubber sole", "Rubber, plastic or fabric straps"],
+      "ar": ["نعل من الفوم الخفيف", "نعل من المطاط الطبيعي", "أحزمة مطاط أو بلاستيك أو قماش"]
+    },
+    "branding": {
+      "en": ["Full-colour sole", "Logo on the strap", "Sole and strap colours", "Adult and child sizes"],
+      "ar": ["نعل بالألوان الكاملة", "شعار على الحزام", "ألوان النعل والحزام", "مقاسات للكبار والصغار"]
+    },
+    "suits": {
+      "en": ["Hotels and resorts", "Pool and beach events", "Summer giveaways", "Clubs"],
+      "ar": ["الفنادق والمنتجعات", "فعاليات المسابح والشواطئ", "توزيعات الصيف", "الأندية"]
+    }
+  },
+  "towels": {
+    "materials": {
+      "en": ["Cotton", "Microfibre", "Bamboo or recycled yarn", "Velour finish"],
+      "ar": ["قطن", "ألياف دقيقة", "خيوط خيزران أو معاد تدويرها", "ملمس مخملي"]
+    },
+    "branding": {
+      "en": ["Full-colour print", "Design woven in", "Embroidery", "Own border, loop or zip pocket"],
+      "ar": ["طباعة بالألوان الكاملة", "تصميم منسوج", "تطريز", "حافة أو حلقة أو جيب بسحّاب"]
+    },
+    "suits": {
+      "en": ["Hotels and spas", "Gyms", "Beach clubs", "Golf days"],
+      "ar": ["الفنادق والسبا", "النوادي الرياضية", "نوادي الشاطئ", "أيام الغولف"]
+    }
+  },
+  "notebooks": {
+    "materials": {
+      "en": ["Leather-look cover", "Cloth cover", "Kraft or cork cover", "Hard or soft binding"],
+      "ar": ["غلاف بملمس جلدي", "غلاف قماشي", "غلاف كرافت أو فلين", "تجليد صلب أو مرن"]
+    },
+    "branding": {
+      "en": ["Pressed logo", "Metallic foil", "Full-colour cover", "Ribbon, elastic, pocket and paper band"],
+      "ar": ["شعار غائر", "طباعة معدنية لامعة", "غلاف بالألوان الكاملة", "شريط ورباط مطاطي وجيب وحزام ورقي"]
+    },
+    "suits": {
+      "en": ["Conferences", "New starters", "Client gifts", "Training days"],
+      "ar": ["المؤتمرات", "الموظفون الجدد", "هدايا العملاء", "أيام التدريب"]
+    }
+  },
+  "sticky-notes": {
+    "materials": {
+      "en": ["Coloured note paper", "Page markers", "Card or leather-look cover"],
+      "ar": ["ورق ملاحظات ملوّن", "علامات للصفحات", "غلاف كرتون أو بملمس جلدي"]
+    },
+    "branding": {
+      "en": ["Logo on every sheet", "Printed cover", "Any cut-out shape", "Your own mix of sizes"],
+      "ar": ["شعار على كل ورقة", "غلاف مطبوع", "أي شكل مقصوص", "مقاسات من اختيارك"]
+    },
+    "suits": {
+      "en": ["Offices", "Training rooms", "Banks and clinics", "Event packs"],
+      "ar": ["المكاتب", "قاعات التدريب", "البنوك والعيادات", "حقائب الفعاليات"]
+    }
+  },
+  "mouse-pads": {
+    "materials": {
+      "en": ["Smooth cloth", "Leather-look", "Rubber, foam or cork base"],
+      "ar": ["قماش أملس", "ملمس جلدي", "قاعدة مطاط أو فوم أو فلين"]
+    },
+    "branding": {
+      "en": ["Full-colour print", "Pressed logo", "Stitched edges", "Any size or shape"],
+      "ar": ["طباعة بالألوان الكاملة", "شعار غائر", "حواف مخيطة", "أي مقاس أو شكل"]
+    },
+    "suits": {
+      "en": ["Offices", "Gaming events", "Tech launches", "Client gifts"],
+      "ar": ["المكاتب", "فعاليات الألعاب", "إطلاق المنتجات التقنية", "هدايا العملاء"]
+    }
+  },
+  "usb-drives": {
+    "materials": {
+      "en": ["Metal", "Bamboo or wood", "Crystal-look with metal", "Soft moulded rubber"],
+      "ar": ["معدن", "خيزران أو خشب", "شفاف كالكريستال مع معدن", "مطاط ناعم مشكّل"]
+    },
+    "branding": {
+      "en": ["Laser engraving", "Full-colour print", "Any moulded shape", "Sizes from 2 to 128 GB"],
+      "ar": ["حفر بالليزر", "طباعة بالألوان الكاملة", "أي شكل مصبوب", "سعات من 2 إلى 128 غيغابايت"]
+    },
+    "suits": {
+      "en": ["Conferences", "Photographers", "Product launches", "Training packs"],
+      "ar": ["المؤتمرات", "المصورون", "إطلاق المنتجات", "حقائب التدريب"]
+    }
+  },
+  "umbrellas": {
+    "materials": {
+      "en": ["Tight-woven polyester", "Sun-blocking coating", "Glass-fibre ribs", "Rubber, wood or foam handle"],
+      "ar": ["بوليستر محكم النسج", "طبقة تحجب الشمس", "أضلاع من الألياف الزجاجية", "مقبض مطاط أو خشب أو فوم"]
+    },
+    "branding": {
+      "en": ["Logo on one panel or all", "All-over print", "Coloured trim", "Vented double canopy"],
+      "ar": ["شعار على جزء أو على الكل", "طباعة كاملة", "حواف ملوّنة", "قماش مزدوج بفتحة تهوية"]
+    },
+    "suits": {
+      "en": ["Hotels and resorts", "Golf days", "Outdoor events", "Client gifts"],
+      "ar": ["الفنادق والمنتجعات", "أيام الغولف", "الفعاليات الخارجية", "هدايا العملاء"]
+    }
+  },
+  "hand-fans": {
+    "materials": {
+      "en": ["Fabric on bamboo or wood", "Paper or card", "Plastic ribs", "Tassel or sleeve"],
+      "ar": ["قماش على خيزران أو خشب", "ورق أو كرتون", "أضلاع بلاستيك", "شرّابة أو غلاف"]
+    },
+    "branding": {
+      "en": ["Full-colour print", "Print on both sides", "Metallic foil", "Coloured ribs"],
+      "ar": ["طباعة بالألوان الكاملة", "طباعة على الوجهين", "طباعة معدنية لامعة", "أضلاع ملوّنة"]
+    },
+    "suits": {
+      "en": ["Weddings", "National days", "Summer events", "Tourist gifts"],
+      "ar": ["حفلات الزفاف", "المناسبات الوطنية", "فعاليات الصيف", "هدايا السياح"]
+    }
+  },
+  "car-travel": {
+    "materials": {
+      "en": ["Reflective foil fabric", "Pop-up mesh", "Soft rubber", "Strong woven strap"],
+      "ar": ["قماش عاكس", "شبك منبثق", "مطاط ناعم", "حزام منسوج متين"]
+    },
+    "branding": {
+      "en": ["Full-colour print", "Raised rubber shapes", "Woven or printed strap", "Your own scent and card shape"],
+      "ar": ["طباعة بالألوان الكاملة", "أشكال مطاطية بارزة", "حزام منسوج أو مطبوع", "رائحة وشكل بطاقة من اختيارك"]
+    },
+    "suits": {
+      "en": ["Car dealers and garages", "Travel agents", "Airlines and hotels", "Insurance companies"],
+      "ar": ["معارض السيارات والكراجات", "وكالات السفر", "الطيران والفنادق", "شركات التأمين"]
+    }
+  },
+  "packaging-boxes": {
+    "materials": {
+      "en": ["Coated board", "Kraft board", "Corrugated board", "Rigid board with inserts"],
+      "ar": ["كرتون مطلي", "كرتون كرافت", "كرتون مضلّع", "كرتون صلب بحشوات داخلية"]
+    },
+    "branding": {
+      "en": ["Full-colour print", "Matt or gloss coating", "Metallic foil", "Raised logo and shiny spots"],
+      "ar": ["طباعة بالألوان الكاملة", "طبقة مطفية أو لامعة", "طباعة معدنية لامعة", "شعار بارز ولمسات لامعة"]
+    },
+    "suits": {
+      "en": ["Food and coffee", "Cosmetics and perfume", "Online shops", "Gift sets"],
+      "ar": ["الأغذية والقهوة", "مستحضرات التجميل والعطور", "المتاجر الإلكترونية", "أطقم الهدايا"]
+    }
+  }
+}

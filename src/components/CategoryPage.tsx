@@ -1,9 +1,8 @@
 /* One service's own page (e.g. /services/signage/), after biegajaca-sztuka.pl's commission pages: the subpage head
    (breadcrumb, the service's giant name, its line, a quote button that drops to the form below, and a fan of what it
    makes); on ochre, "What we make": its ranges as cards (photo, what the range is, how many types), each opening
-   the range's own page (RangePage, after dlxprint.com's range pages), or, for a small service, every item under its
-   range's name (src/data/service-pages.ts); how an order
-   works and the common questions; the quote form already set to this service; and the previous and next services.
+   the range's own page (RangePage, after dlxprint.com's range pages); for gifts made to order, why to have one made;
+   how an order works and the common questions; the quote form already set to this service; and the previous and next services.
    Rendered on the server; only the form runs in the browser.
    Design: docs/superpowers/specs/2026-11-20-light-style-sitewide-design.md */
 import { notFound } from 'next/navigation';
@@ -13,7 +12,7 @@ import { subCategoryProducts } from '@/data/sub-category-products';
 import { ranges as rangeInfo } from '@/data/ranges';
 import { rangePhotos } from '@/data/range-photos';
 import { rangeCovers, serviceCover } from '@/data/service-media';
-import { MADE_TO_ORDER, ONE_PAGE } from '@/data/service-pages';
+import { MADE_TO_ORDER } from '@/data/service-pages';
 import { fillPhoto } from '@/data/fill-photos';
 import { serviceHeading, serviceLd } from '@/lib/seo';
 import { oneOfEach, pickTiles, serviceTiles } from '@/lib/head-tiles';
@@ -22,7 +21,7 @@ import { Faq, Ground, LightPage, PageHead, Steps, type FanItem } from './light/p
 import { GridFill, fillLabels } from './light/GridFill';
 import { QuoteLink } from './light/QuoteLink';
 import { BrandsSection } from './light/BrandTiles';
-import { TypesGrid } from './light/TypesGrid';
+import { WhyOrdered } from './light/MadeToOrder';
 import { QuoteSection } from './QuoteSection';
 import { Shell } from './Shell';
 import { StructuredData } from './StructuredData';
@@ -41,7 +40,7 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
   const prev = items[(at - 1 + items.length) % items.length];
   const next = items[(at + 1) % items.length];
   const cover = serviceCover[category];
-  const whole = ONE_PAGE.has(category);
+  const ordered = MADE_TO_ORDER.has(category);
   // each range as a card: its group picture, else its first type photo, else its first catalogue piece, else the service's cover
   const ranges = subs.map((sb, j) => {
     const info = rangeInfo[`${category}/${sb}`];
@@ -54,7 +53,6 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
       : cover ? { src: cover.src, look: cover.look, tag: cover.render ? S.render : undefined } : undefined;
     return {
       alt: group ? S.groupAlt.replace('{name}', cat.makes[j] ?? sb) : cat.makes[j] ?? sb,
-      types: types.map((ty) => ({ ...ty, photo: rangePhotos[`${category}/${ty.slug}`] })),
       slug: sb, name: cat.makes[j] ?? sb, intro: info?.intro[locale] ?? '', art,
       count: types.length > products.length ? S.typesCount.replace('{n}', String(types.length)) : S.piecesCount.replace('{n}', String(products.length)),
     };
@@ -62,11 +60,11 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
 
   // the head's pictures: the service's key image first, then its own footage, and more of its own range
   // photos (types the cards below don't lead with); never a picture the cards already show, never another trade's
-  const inCards = new Set(whole ? [] : ranges.map((rg) => rg.art?.src));
+  const inCards = new Set(ranges.map((rg) => rg.art?.src));
   const more = oneOfEach(category, S.render);
   const tiles = pickTiles(serviceTiles(category, S.render).filter((it, k) => k === 0 || !inCards.has(it.src)), more.filter((it) => !inCards.has(it.src)), more);
-  const fill = (count: number) => (
-    <GridFill count={count} photo={fillPhoto(category)} labels={fillLabels(m)}>
+  const fill = (
+    <GridFill count={ranges.length} photo={fillPhoto(category)} labels={fillLabels(m)}>
       <QuoteLink service={category} brief={S.rangeBrief.replace('{name}', cat.name)}>{S.quoteShort} <span className="arrow" aria-hidden="true">→</span></QuoteLink>
     </GridFill>
   );
@@ -76,21 +74,13 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
       <StructuredData data={serviceLd(locale, { name: cat.name, description: cat.line, path: `/services/${category}/` })} />
       <LightPage locale={locale}>
         <PageHead locale={locale} id="cat-title" className="lcat__head" trail={[{ label: m.nav.services, href: servicesHref }, { label: cat.name }]}
-          label={L.categoryScript} lines={serviceHeading(locale, category, undefined, cat.name, MADE_TO_ORDER.has(category) ? { comma: S.comma, ending: S.yourWay } : undefined)} lead={cat.about ?? cat.line} quoteHref="#quote" tiles={tiles} />
+          label={L.categoryScript} lines={serviceHeading(locale, category, undefined, cat.name, ordered ? { comma: S.comma, ending: S.yourWay } : undefined)} lead={cat.about ?? cat.line} quoteHref="#quote" tiles={tiles} />
 
         <Ground on="ochre" from="cream" seed={31} className="lcat__body">
           <div className="lcat__layout">
-            <h2 className="lsection-title">{S.whatTitle}</h2>
-            {whole && ranges.map((rg, i) => (
-              <section key={rg.slug} className="lgroup" aria-labelledby={`group-${rg.slug}`}>
-                <h3 id={`group-${rg.slug}`} className="lgroup__title">{rg.name}</h3>
-                <p className="lgroup__intro">{rg.intro}</p>
-                <TypesGrid locale={locale} category={category} name={rg.name} types={rg.types} fill={fill(rg.types.length)}
-                  heading="h4" from={ranges.slice(0, i).reduce((n, r) => n + r.types.length, 0)} />
-              </section>
-            ))}
+            <h2 className="lsection-title">{ordered ? S.orderedTitle : S.whatTitle}</h2>
           </div>
-          {!whole && <ol className="lsvcs lsvcs--ranges">
+          <ol className={`lsvcs lsvcs--ranges${ordered ? ' lsvcs--pairs' : ''}`}>
             {ranges.map((rg, i) => (
               <li key={rg.slug} className="lsvcs__item" data-reveal="up" data-delay={(i % 3) * 0.08}>
                 <a className="lsvcs__card" href={`${servicesHref}${category}/${rg.slug}/`}>
@@ -105,14 +95,16 @@ export function CategoryPage({ locale, category }: { locale: Locale; category: s
                 </a>
               </li>
             ))}
-            {fill(ranges.length)}
-          </ol>}
+            {fill}
+          </ol>
         </Ground>
 
         {category === GIFTS && <BrandsSection locale={locale} />}
 
-        <Steps locale={locale} quoteHere ordered={MADE_TO_ORDER.has(category)} />
-        <Faq locale={locale} />
+        {ordered && <WhyOrdered locale={locale} />}
+
+        <Steps locale={locale} quoteHere ordered={ordered} />
+        <Faq locale={locale} ordered={ordered} />
         <QuoteSection locale={locale} service={category} />
 
         <nav className="lsvc-nav" aria-label={m.nav.services}>

@@ -185,7 +185,8 @@ export function Steps({ locale, ordered, quoteHere = false }: { locale: Locale; 
   return <Process locale={locale} id="steps" href={quoteHere ? '#quote' : undefined} ordered={ordered} />;
 }
 
-/** The common questions: the agency accordion (Sample-tagged until the client confirms the answers). */
-export function Faq({ locale }: { locale: Locale }) {
-  return <FaqList locale={locale} id="faq" />;
+/** The common questions: the agency accordion (Sample-tagged until the client confirms the answers). `ordered`: the ones
+    about gifts made to order. */
+export function Faq({ locale, ordered }: { locale: Locale; ordered?: boolean }) {
+  return <FaqList locale={locale} id="faq" ordered={ordered} />;
 }

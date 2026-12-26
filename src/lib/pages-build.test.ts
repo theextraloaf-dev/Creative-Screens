@@ -3,7 +3,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { test } from 'node:test';
-import { ONE_PAGE } from '../data/service-pages.ts';
 import { ranges } from '../data/ranges.ts';
 import { rangeCovers } from '../data/service-media.ts';
 import { subCategories } from '../data/sub-categories.ts';
@@ -36,7 +35,6 @@ test('every product, type, section and job picture says what it shows', { skip }
 test('a section with a group picture shows it on its card and first on its own page, and says so to a screen reader', { skip }, () => {
   for (const base of ['', 'ar/']) for (const [key, cover] of Object.entries(rangeCovers)) {
     const [service] = key.split('/');
-    if (ONE_PAGE.has(service)) continue;
     for (const page of [service, key]) assert.match(read(`${base}services/${page}/index.html`), new RegExp(`src="${cover}" alt="[^"]+"`), `${base}${page}`);
     const first = read(`${base}services/${key}/index.html`).match(/<div class="ag-tiles [^>]*><span [^>]*>/)?.[0] ?? '';
     assert.ok(first && !first.includes('aria-hidden'), key);
@@ -44,7 +42,7 @@ test('a section with a group picture shows it on its card and first on its own p
 });
 
 test('every range page carries its own longer text', { skip }, () => {
-  for (const [service, list] of Object.entries(subCategories).filter(([s]) => !ONE_PAGE.has(s))) for (const r of list) {
+  for (const [service, list] of Object.entries(subCategories)) for (const r of list) {
     const about = ranges[`${service}/${r}`].about;
     if (!about) continue;
     assert.ok(decode(read(`services/${service}/${r}/index.html`)).includes(about.en), r);

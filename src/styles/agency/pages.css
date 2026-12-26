@@ -269,11 +269,6 @@ html[lang='ar'] :is(.ltype__name, .lproduct__name) { line-height: 1.4; }
 .lproduct__quote:hover,
 .lproduct__quote:focus-visible { background: var(--ink); border-color: var(--ink); color: #fff; }
 [dir='rtl'] .lproduct__quote .arrow { transform: scaleX(-1); }
-/* a service shown whole: its items under each range's name */
-.lgroup + .lgroup { margin-block-start: clamp(3rem, 6vw, 5rem); }
-.lgroup__title { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: clamp(1.5rem, 2.6vw, 2.4rem); line-height: 1.1; letter-spacing: -0.02em; color: var(--ink); }
-html[lang='ar'] .lgroup__title { line-height: 1.4; letter-spacing: 0; }
-.lgroup__intro { max-width: 60ch; margin: 0.5rem 0 1.5rem; }
 .ltypes__note { margin: 1.25rem 0 0; font-size: 0.85rem; }
 .ltypes__note a { color: var(--ink); font-weight: 700; }
 

@@ -1,7 +1,8 @@
 /* One range of a service (e.g. /services/signage/3d-letters/), after dlxprint.com's range pages: the subpage head
    (breadcrumb Services › Signage › 3D letters, the range's big name, what the range is and a quote button); then every type in the range with its photo (a free stock photo of that kind of product, said
    so under the grid), its line and its own "Get a quote"; the catalogue pieces where the range has them (gifts,
-   awards); what is good to know before ordering; the gift brands in it; the service's other ranges; the quote form set to this service and range; previous and next range.
+   awards); for gifts made to order, what they can be made of;
+   what is good to know before ordering; the gift brands in it; the service's other ranges; the quote form set to this service and range; previous and next range.
    Copy: src/data/ranges.ts. Photos: src/data/range-photos.ts. */
 import { notFound } from 'next/navigation';
 import { hrefFor, messages, otherLocale, type Locale } from '@/i18n';
@@ -12,12 +13,14 @@ import { rangePhotos } from '@/data/range-photos';
 import { subCategories } from '@/data/sub-categories';
 import { subCategoryProducts } from '@/data/sub-category-products';
 import { fillPhoto } from '@/data/fill-photos';
+import { MADE_TO_ORDER } from '@/data/service-pages';
 import { serviceHeading, serviceLd } from '@/lib/seo';
 import { rangeHead } from '@/lib/head-tiles';
 import { Ground, LightPage, PageHead } from './light/parts';
 import { EventStory } from './light/EventStory';
 import { GridFill, fillLabels } from './light/GridFill';
 import { GoodToKnow } from './light/GoodToKnow';
+import { OrderSpecs } from './light/MadeToOrder';
 import { PillsNav } from './light/PillsNav';
 import { ProductsGrid } from './light/ProductsGrid';
 import { QuoteLink } from './light/QuoteLink';
@@ -43,6 +46,7 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
   const inRange = brandsOf(category, range);
   const serviceHref = `${servicesHref}${category}/`;
   const name = cat.makes[at] ?? range;
+  const ordered = MADE_TO_ORDER.has(category);
   const types = info.types.map((ty) => ({ ...ty, photo: rangePhotos[`${category}/${ty.slug}`] }));
   const pieces = (subCategoryProducts[`${category}/${range}`] ?? []).map((pr) => ({ ...pr, label: locale === 'ar' && pr.nameAr ? pr.nameAr : pr.name }));
   const brief = (what: string) => S.rangeBrief.replace('{name}', what);
@@ -62,7 +66,7 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
       <LightPage locale={locale}>
         <PageHead locale={locale} id="range-title" className="lcat__head"
           trail={[{ label: m.nav.services, href: servicesHref }, { label: cat.name, href: serviceHref }, { label: name }]}
-          label={cat.name} lines={serviceHeading(locale, category, range, name)} lead={info.intro[locale]} quoteHref="#quote" tiles={rangeHead(category, range, S.render)}
+          label={cat.name} lines={serviceHeading(locale, category, range, name, ordered ? { comma: S.comma, ending: S.yourWay } : undefined)} lead={info.intro[locale]} quoteHref="#quote" tiles={rangeHead(category, range, S.render)}
           tilesAlt={rangeCovers[`${category}/${range}`] && S.groupAlt.replace('{name}', name)} />
 
         {STORIES.has(`${category}/${range}`) && (
@@ -74,9 +78,10 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
           <div className="lcat__layout">
             {types.length > 0 && (
               <section className="ltypes-sec" aria-labelledby="types-t">
-                <h2 id="types-t" className="lsection-title">{S.typesTitle}</h2>
+                <h2 id="types-t" className="lsection-title">{ordered ? S.orderedTitle : S.typesTitle}</h2>
                 <TypesGrid locale={locale} category={category} name={name} types={types} fill={fill(types.length)} />
-                {types.some((ty) => ty.photo?.source || ty.photo?.render) && (
+                {ordered && <p className="ltypes__note">{S.orderedNote}</p>}
+                {!ordered && types.some((ty) => ty.photo?.source || ty.photo?.render) && (
                   <p className="ltypes__note">{S.stockNote} <a href={hrefFor('work', locale)}>{S.stockLink}</a></p>
                 )}
               </section>
@@ -89,6 +94,7 @@ export function RangePage({ locale, category, range }: { locale: Locale; categor
               </section>
             )}
 
+            <OrderSpecs locale={locale} category={category} range={range} />
             {info.about && <GoodToKnow title={S.aboutTitle} text={info.about[locale]} />}
             <PillsNav title={S.brandsIn} links={inRange.length === 0 ? [] : [
               ...inRange.map((b) => ({ href: `${hrefFor('brands', locale)}${b.slug}/`, label: b.name })),

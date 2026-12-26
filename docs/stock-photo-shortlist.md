@@ -515,3 +515,45 @@ which carries a brand name.
 | stand-t-acrylic.webp | [Acrylic Table Display Stand – Vilani Series](https://mtc.ae/product/acrylic-table-display-stand-vilani/) |
 | stand-post-table.webp | [Metal Table Display Stand – Platinum Series](https://mtc.ae/product/metal-table-display-stand-platinum/) |
 | stand-name-desk.webp | [Aluminum Desk Sign Holders](https://mtc.ae/product/desk-sign-holder-dsh/) |
+
+## Custom-manufactured gifts (2026-12-26)
+
+The 122 piece pictures in /subcategories/custom-gifts/ named below, and the group picture of each range in
+/subcategories/custom-gifts/sets/, come from the made-to-order section of MTC's site
+([main page](https://mtc.ae/china-express/)), which the client asked us to follow. **Rights not confirmed**: the client
+calls MTC their supplier; we have not seen a written permission. The pages do not name the country the
+pieces come from, at the client's request; keep it out of new texts too (src/lib/made-to-order.test.ts checks it).
+
+- Pieces shot on pure white were put on a light studio ground with a drawn shadow.
+- Painted out: other companies' marks (computer mice), web addresses on two bottles and a towel, a museum's name on a
+  cotton bag, a misspelt name on two boxes, and "Made in USA" with two certificates on the kraft box.
+- Left out: pictures with real companies' or events' names, and those carrying an AI generator's mark.
+- The names and logos still on the pieces are the supplier's invented examples; each page says so.
+- From the same pages, in our own words: the smallest orders, the times, samples, air or sea, and customs
+  (src/data/made-to-order-page.json). The client still has to confirm them.
+
+| range | supplier's page | pictures |
+|---|---|---|
+| id-cards-lanyards | [lanyards](https://mtc.ae/ce-lanyards/) | full-colour-lanyards, event-wristbands |
+| pins-badges | [pinsbadges](https://mtc.ae/ce-pinsbadges/) | enamel-pins, domed-badges, antique-badges, shaped-badges |
+| keychains-magnets | [pvc](https://mtc.ae/ce-pvc/) | rubber-keychains, mascot-keychains, rubber-magnets, logo-magnets |
+| medals | [medals](https://mtc.ae/ce-medals/) | finisher-medals, raised-medals, enamel-medals, shaped-medals, clear-medals |
+| water-bottles | [bottles](https://mtc.ae/ce-bottles/) | aluminium-bottles, loop-lid-bottles, full-wrap-bottles, strap-bottles, sleeved-glass-bottles, bamboo-glass-bottles, matte-steel-bottles, slim-bottles |
+| mugs | [promotional-mugs](https://mtc.ae/ce-promotional-mugs/) | coloured-inside-mugs, two-tone-mugs, gloss-mugs, ribbed-mugs, clay-base-mugs, camp-mugs, steel-base-mugs, insulated-mugs |
+| tumblers | [tumbler](https://mtc.ae/ce-tumbler/) | straw-tumblers, steel-base-tumblers, flip-lid-tumblers, coffee-cups |
+| backpacks | [backpacks1](https://mtc.ae/ce-backpacks1/) | laptop-backpacks, flap-backpacks, everyday-backpacks, outdoor-backpacks, slim-backpacks, school-backpacks |
+| jute-cotton-bags | [jutebags](https://mtc.ae/ce-jutebags/) | jute-totes, two-tone-jute-bags, jute-backpacks, jute-duffels, jute-pouches, cotton-totes, printed-cotton-bags, beach-bags |
+| shopping-bags | [paperbags](https://mtc.ae/ce-paperbags/), [jutebags](https://mtc.ae/ce-jutebags/) | twisted-handle-bags, rope-handle-bags, gloss-bags, foil-bags, embossed-bags, non-woven-bags, woven-bags, folding-shoppers |
+| drawstring-bags | [drawstring](https://mtc.ae/ce-drawstring/) | printed-drawstring-bags, mesh-drawstring-bags, corner-drawstring-bags, shirt-drawstring-bags |
+| caps | [caps](https://mtc.ae/ce-caps/) | classic-caps, melange-caps, trucker-caps, mesh-caps, five-panel-caps, colour-block-caps |
+| scarves | [scarves](https://mtc.ae/ce-scarves/) | woven-scarves, knitted-scarves, printed-scarves, kids-scarves |
+| slippers | [slippers](https://mtc.ae/ce-slippers/) | logo-slippers, printed-slippers, one-colour-slippers, kids-slippers |
+| towels | [towels](https://mtc.ae/ce-towels/) | hand-towels, beach-towels, printed-beach-towels, hammam-towels, sports-towels, yoga-towels, banded-towels, clip-towels |
+| notebooks | [notebooks](https://mtc.ae/ce-notebooks/) | debossed-notebooks, banded-notebooks, printed-notebooks, cloth-notebooks, kraft-notebooks, kids-notebooks |
+| sticky-notes | [stickynotes](https://mtc.ae/ce-stickynotes/) | sticky-note-sets, sticky-note-books, shaped-sticky-notes |
+| mouse-pads | [mousepads](https://mtc.ae/ce-mousepads/) | printed-mouse-pads, stitched-mouse-pads, leather-mouse-pads, round-mouse-pads |
+| usb-drives | [flashdrive](https://mtc.ae/ce-flashdrive/) | metal-usb-drives, crystal-usb-drives, bamboo-usb-drives, shaped-usb-drives |
+| umbrellas | [umbrella](https://mtc.ae/ce-umbrella/) | piped-umbrellas, two-colour-umbrellas, panel-umbrellas, fade-umbrellas, printed-umbrellas, kids-umbrellas |
+| hand-fans | [handfans](https://mtc.ae/ce-handfans/) | wooden-fans, occasion-fans, kids-fans, bamboo-fans, plastic-fans, pop-open-fans |
+| car-travel | [cartravel](https://mtc.ae/ce-cartravel/) | windscreen-shades, side-window-shades, air-fresheners, luggage-tags, rubber-luggage-tags, luggage-straps |
+| packaging-boxes | [packaging](https://mtc.ae/ce-packaging/) | mailer-boxes, kraft-boxes, lift-lid-boxes, shaped-boxes |

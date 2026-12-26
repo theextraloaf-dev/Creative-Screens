@@ -7,7 +7,6 @@ import { subCategories } from '../data/sub-categories.ts';
 import { subCategoryProducts } from '../data/sub-category-products.ts';
 import { ranges } from '../data/ranges.ts';
 import { rangePhotos } from '../data/range-photos.ts';
-import { MADE_TO_ORDER, ONE_PAGE } from '../data/service-pages.ts';
 
 test('every range has its label in both languages, and every catalogue photo exists', () => {
   for (const [cat, subs] of Object.entries(subCategories)) {
@@ -70,10 +69,9 @@ test('a service with a longer text opens its page with it; the others keep their
 test('a type shown with a design render is labelled on its page, in both languages', { skip: !fs.existsSync('out/services/signage') && 'no build' }, () => {
   for (const [dir, label] of [['out/services', 'Design render'], ['out/ar/services', 'تصميم ثلاثي الأبعاد']] as const) {
     for (const s of Object.keys(subCategories)) {
-      // a service shown whole has every range on its own page
-      const shown = ONE_PAGE.has(s) ? [{ page: s, list: subCategories[s] }] : subCategories[s].map((r) => ({ page: `${s}/${r}`, list: [r] }));
-      for (const { page, list } of shown) {
-        const renders = list.flatMap((r) => ranges[`${s}/${r}`].types).filter((ty) => rangePhotos[`${s}/${ty.slug}`]?.render);
+      for (const r of subCategories[s]) {
+        const page = `${s}/${r}`;
+        const renders = ranges[page].types.filter((ty) => rangePhotos[`${s}/${ty.slug}`]?.render);
         const html = fs.readFileSync(`${dir}/${page}/index.html`, 'utf8');
         const labels = html.slice(0, html.indexOf('</main>')).split(`ltype__tag">${label}`).length - 1;
         assert.equal(labels, renders.length, page);
@@ -87,16 +85,4 @@ test("LED screens carry FineLED's screen types as five ranges, every type with i
   const types = subCategories['led-screens'].flatMap((sub) => ranges[`led-screens/${sub}`].types);
   assert.equal(types.length, 12);
   for (const ty of types) assert.ok(rangePhotos[`led-screens/${ty.slug}`], `${ty.slug} has a photo`);
-});
-
-test('customised gifts are a service of their own, on one page, that never says they are made in Muscat', { skip: !fs.existsSync('out/services/custom-gifts') && 'no build' }, () => {
-  for (const slug of [...ONE_PAGE, ...MADE_TO_ORDER]) assert.ok(subCategories[slug], `${slug} is a service`);
-  for (const [dir, workshop] of [['out/services', /We make it in Muscat|our own workshop|in Muscat\./], ['out/ar/services', /نصنعه في مسقط|في مسقط\./]] as const) {
-    const html = fs.readFileSync(`${dir}/custom-gifts/index.html`, 'utf8');
-    const body = html.slice(html.indexOf('<main'), html.indexOf('</main>'));
-    const types = subCategories['custom-gifts'].flatMap((r) => ranges[`custom-gifts/${r}`].types);
-    for (const ty of types) assert.ok(body.includes(rangePhotos[`custom-gifts/${ty.slug}`].src), ty.slug);
-    assert.doesNotMatch(body, workshop);
-    assert.ok(!fs.existsSync(`${dir}/custom-gifts/keychains`), 'no separate range pages');
-  }
 });

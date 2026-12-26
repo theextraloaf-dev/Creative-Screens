@@ -3135,12 +3135,16 @@
     "slug": "custom-gifts",
     "visible": true,
     "name": {
-      "en": "ID Cards, Badges & Custom Gifts",
-      "ar": "بطاقات التعريف والشارات والهدايا الخاصة"
+      "en": "Custom-Made Gifts & ID Cards",
+      "ar": "هدايا مخصصة وبطاقات تعريف"
     },
     "line": {
-      "en": "ID cards, badges, medallions, keychains and magnets made from scratch around your logo or idea, in the shape, metal and finish you choose.",
-      "ar": "بطاقات تعريف وشارات وميداليات وسلاسل مفاتيح ومغناطيسات تُصنع من الصفر حول شعارك أو فكرتك، بالشكل والمعدن والتشطيب الذي تختاره."
+      "en": "Bags, bottles, caps, medals, ID cards and more, designed around your brand and manufactured to order.",
+      "ar": "حقائب وقوارير وقبعات وميداليات وبطاقات تعريف وغيرها، تُصمَّم حول علامتك وتُصنَّع حسب الطلب."
+    },
+    "about": {
+      "en": "When a ready-made gift with a logo is not enough, we have the whole piece made for you. You choose the shape, material, colours and finish. It is manufactured to order, checked, and brought to you in Oman.",
+      "ar": "عندما لا تكفي هدية جاهزة عليها شعار، نصنع لك القطعة كاملة. أنت تختار الشكل والمادة والألوان والتشطيب، ثم تُصنَّع حسب الطلب وتُفحص وتصل إليك في عُمان."
     },
     "photo": {
       "src": "/services/cover-badges-set.webp",
@@ -3149,32 +3153,33 @@
     },
     "gallery": [
       {
-        "src": "/subcategories/custom-gifts/keychains-set.webp"
+        "src": "/subcategories/custom-gifts/printed-umbrellas.webp"
       },
       {
-        "src": "/subcategories/custom-gifts/metal-badges.webp"
+        "src": "/subcategories/custom-gifts/jute-totes.webp"
       },
       {
-        "src": "/subcategories/custom-gifts/figure-keychains.webp"
+        "src": "/subcategories/custom-gifts/printed-beach-towels.webp"
       }
     ],
     "ranges": [
       {
-        "slug": "id-cards",
+        "slug": "id-cards-lanyards",
         "name": {
-          "en": "ID cards",
-          "ar": "بطاقات التعريف"
+          "en": "ID cards & lanyards",
+          "ar": "بطاقات تعريف وشرائط تعليق"
         },
         "intro": {
-          "en": "Staff, visitor and event cards in your brand, ready to wear.",
-          "ar": "بطاقات للموظفين والزوار والفعاليات بهويتك، جاهزة للارتداء."
+          "en": "Staff, visitor and event cards, with the straps, reels and wristbands that go with them.",
+          "ar": "بطاقات للموظفين والزوار والفعاليات، مع الشرائط والبكرات والأساور التي ترافقها."
         },
+        "cover": "/subcategories/custom-gifts/sets/id-cards-lanyards.webp",
         "types": [
           {
             "slug": "id-cards-lanyards",
             "name": {
-              "en": "ID cards & lanyards",
-              "ar": "بطاقات تعريف وشرائط تعليق"
+              "en": "Printed ID cards",
+              "ar": "بطاقات تعريف مطبوعة"
             },
             "line": {
               "en": "Printed cards with your logo, name and photo, in a clear holder on a lanyard.",
@@ -3197,6 +3202,34 @@
             },
             "photo": {
               "src": "/subcategories/custom-gifts/lanyards.webp"
+            }
+          },
+          {
+            "slug": "full-colour-lanyards",
+            "name": {
+              "en": "Full-colour lanyards",
+              "ar": "شرائط بطباعة كاملة"
+            },
+            "line": {
+              "en": "Your pattern and logo printed from edge to edge, on one side or both.",
+              "ar": "نقشك وشعارك مطبوعان على كامل الشريط، على وجه واحد أو على الوجهين."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/full-colour-lanyards.webp"
+            }
+          },
+          {
+            "slug": "event-wristbands",
+            "name": {
+              "en": "Event wristbands",
+              "ar": "أساور الفعاليات"
+            },
+            "line": {
+              "en": "Fabric, paper-like or silicone bands, with a one-way lock where entry matters.",
+              "ar": "أساور قماشية أو شبه ورقية أو سيليكون، بقفل لا يُعاد فتحه عند تنظيم الدخول."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/event-wristbands.webp"
             }
           },
           {
@@ -3231,16 +3264,73 @@
         "products": []
       },
       {
-        "slug": "badges-medallions",
+        "slug": "pins-badges",
         "name": {
-          "en": "Badges & medallions",
-          "ar": "شارات وميداليات"
+          "en": "Pins & badges",
+          "ar": "دبابيس وشارات"
         },
         "intro": {
-          "en": "Raised, cut or boxed metal pieces for your team, guests and milestones.",
-          "ar": "قطع معدنية بارزة أو مفرّغة أو معلّبة لفريقك وضيوفك ومناسباتك."
+          "en": "Your logo or crest as a small metal piece for a jacket, a bag or a lanyard.",
+          "ar": "شعارك في قطعة معدنية صغيرة تُثبّت على السترة أو الحقيبة أو شريط التعليق."
         },
+        "cover": "/subcategories/custom-gifts/sets/pins-badges.webp",
         "types": [
+          {
+            "slug": "enamel-pins",
+            "name": {
+              "en": "Enamel pins",
+              "ar": "دبابيس مينا"
+            },
+            "line": {
+              "en": "Cut to the shape of your logo and filled with your brand colours.",
+              "ar": "تُقص على شكل شعارك وتُملأ بألوان علامتك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/enamel-pins.webp"
+            }
+          },
+          {
+            "slug": "domed-badges",
+            "name": {
+              "en": "Domed badges",
+              "ar": "شارات بقبة شفافة"
+            },
+            "line": {
+              "en": "A full-colour print under a clear, rounded dome.",
+              "ar": "طباعة بالألوان الكاملة تحت طبقة شفافة مقوّسة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/domed-badges.webp"
+            }
+          },
+          {
+            "slug": "antique-badges",
+            "name": {
+              "en": "Antique metal badges",
+              "ar": "شارات معدنية عتيقة"
+            },
+            "line": {
+              "en": "Raised detail with an aged silver, copper or brass look.",
+              "ar": "تفاصيل بارزة بمظهر عتيق من الفضة أو النحاس."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/antique-badges.webp"
+            }
+          },
+          {
+            "slug": "shaped-badges",
+            "name": {
+              "en": "Raised crest badges",
+              "ar": "شارات بارزة بأشكال خاصة"
+            },
+            "line": {
+              "en": "Any outline, from a leaf to a crest, formed in relief.",
+              "ar": "أي شكل تريده، من ورقة شجر إلى شعار نادٍ، بنقش بارز."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/shaped-badges.webp"
+            }
+          },
           {
             "slug": "metal-badges",
             "name": {
@@ -3253,20 +3343,6 @@
             },
             "photo": {
               "src": "/subcategories/custom-gifts/metal-badges.webp"
-            }
-          },
-          {
-            "slug": "medallions",
-            "name": {
-              "en": "Medallions in gift boxes",
-              "ar": "ميداليات في علب هدايا"
-            },
-            "line": {
-              "en": "Medallions with a raised design, in a velvet-style box with your logo inside the lid.",
-              "ar": "ميداليات بنقش بارز في علبة مخملية الملمس، وشعارك داخل الغطاء."
-            },
-            "photo": {
-              "src": "/subcategories/custom-gifts/medallions.webp"
             }
           },
           {
@@ -3315,16 +3391,73 @@
         "products": []
       },
       {
-        "slug": "keychains",
+        "slug": "keychains-magnets",
         "name": {
-          "en": "Keychains",
-          "ar": "سلاسل مفاتيح"
+          "en": "Keychains & magnets",
+          "ar": "سلاسل مفاتيح ومغناطيسات"
         },
         "intro": {
-          "en": "Metal, soft-touch or character keychains, in the shape of your idea.",
-          "ar": "سلاسل مفاتيح معدنية أو مرنة أو بشخصيات، على شكل فكرتك."
+          "en": "Small pieces in the shape of your idea, carried every day or kept on the fridge.",
+          "ar": "قطع صغيرة على شكل فكرتك، تُحمل كل يوم أو تبقى على الثلاجة."
         },
+        "cover": "/subcategories/custom-gifts/sets/keychains-magnets.webp",
         "types": [
+          {
+            "slug": "rubber-keychains",
+            "name": {
+              "en": "Rubber keychains",
+              "ar": "سلاسل مفاتيح مطاطية"
+            },
+            "line": {
+              "en": "Soft, bendy shapes in your colours, with raised words and lines.",
+              "ar": "أشكال مرنة وناعمة بألوانك، بكلمات وخطوط بارزة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/rubber-keychains.webp"
+            }
+          },
+          {
+            "slug": "mascot-keychains",
+            "name": {
+              "en": "Mascot keychains",
+              "ar": "سلاسل مفاتيح بالتميمة"
+            },
+            "line": {
+              "en": "Your mascot built up in layers of soft rubber.",
+              "ar": "تميمتك مشكّلة بطبقات من المطاط الناعم."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/mascot-keychains.webp"
+            }
+          },
+          {
+            "slug": "rubber-magnets",
+            "name": {
+              "en": "Shaped magnets",
+              "ar": "مغناطيسات بأشكال خاصة"
+            },
+            "line": {
+              "en": "A raised scene or animal with a strong magnet on the back.",
+              "ar": "مشهد أو حيوان بارز خلفه مغناطيس قوي."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/rubber-magnets.webp"
+            }
+          },
+          {
+            "slug": "logo-magnets",
+            "name": {
+              "en": "Logo magnets",
+              "ar": "مغناطيسات بالشعار"
+            },
+            "line": {
+              "en": "Your logo as a layered rubber piece for the fridge or the office.",
+              "ar": "شعارك في قطعة مطاطية متعددة الطبقات للثلاجة أو المكتب."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/logo-magnets.webp"
+            }
+          },
           {
             "slug": "metal-keychains",
             "name": {
@@ -3380,21 +3513,7 @@
             "photo": {
               "src": "/subcategories/custom-gifts/wood-keychains.webp"
             }
-          }
-        ],
-        "products": []
-      },
-      {
-        "slug": "magnets",
-        "name": {
-          "en": "Fridge magnets",
-          "ar": "مغناطيسات الثلاجة"
-        },
-        "intro": {
-          "en": "Your product or logo as a magnet people keep in sight every day.",
-          "ar": "منتجك أو شعارك على مغناطيس يراه الناس كل يوم."
-        },
-        "types": [
+          },
           {
             "slug": "fridge-magnets",
             "name": {
@@ -3407,6 +3526,1888 @@
             },
             "photo": {
               "src": "/subcategories/custom-gifts/fridge-magnets.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "medals",
+        "name": {
+          "en": "Medals",
+          "ar": "ميداليات تكريم"
+        },
+        "intro": {
+          "en": "For races, tournaments and awards, with your own shape, finish and ribbon.",
+          "ar": "للسباقات والبطولات والتكريم، بشكلك وتشطيبك وشريطك الخاص."
+        },
+        "cover": "/subcategories/custom-gifts/sets/medals.webp",
+        "types": [
+          {
+            "slug": "finisher-medals",
+            "name": {
+              "en": "Race medals",
+              "ar": "ميداليات السباقات"
+            },
+            "line": {
+              "en": "A bright printed centre in a metal rim, on a ribbon in your colours.",
+              "ar": "وسط مطبوع بألوان زاهية داخل إطار معدني، مع شريط بألوانك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/finisher-medals.webp"
+            }
+          },
+          {
+            "slug": "raised-medals",
+            "name": {
+              "en": "Raised metal medals",
+              "ar": "ميداليات بنقش بارز"
+            },
+            "line": {
+              "en": "A crest or figure in deep relief, with an aged finish.",
+              "ar": "شعار أو مجسم بنقش عميق وتشطيب عتيق."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/raised-medals.webp"
+            }
+          },
+          {
+            "slug": "enamel-medals",
+            "name": {
+              "en": "Enamel medals",
+              "ar": "ميداليات بالمينا"
+            },
+            "line": {
+              "en": "Shiny metal with parts filled in colour.",
+              "ar": "معدن لامع تُملأ أجزاؤه بالألوان."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/enamel-medals.webp"
+            }
+          },
+          {
+            "slug": "shaped-medals",
+            "name": {
+              "en": "Shaped medals",
+              "ar": "ميداليات بأشكال خاصة"
+            },
+            "line": {
+              "en": "A star, a shield or an outline of your own instead of a circle.",
+              "ar": "نجمة أو درع أو شكل من تصميمك بدلاً من الدائرة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/shaped-medals.webp"
+            }
+          },
+          {
+            "slug": "clear-medals",
+            "name": {
+              "en": "Clear-centre medals",
+              "ar": "ميداليات بوسط شفاف"
+            },
+            "line": {
+              "en": "An engraved clear centre held in a metal frame.",
+              "ar": "وسط شفاف محفور داخل إطار معدني."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/clear-medals.webp"
+            }
+          },
+          {
+            "slug": "medallions",
+            "name": {
+              "en": "Medallions in gift boxes",
+              "ar": "ميداليات في علب هدايا"
+            },
+            "line": {
+              "en": "Medallions with a raised design, in a velvet-style box with your logo inside the lid.",
+              "ar": "ميداليات بنقش بارز في علبة مخملية الملمس، وشعارك داخل الغطاء."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/medallions.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "water-bottles",
+        "name": {
+          "en": "Water bottles",
+          "ar": "قوارير الماء"
+        },
+        "intro": {
+          "en": "Steel, aluminium and glass bottles in the colour, lid and print you choose.",
+          "ar": "قوارير من الستيل والألمنيوم والزجاج، باللون والغطاء والطباعة التي تختارها."
+        },
+        "cover": "/subcategories/custom-gifts/sets/water-bottles.webp",
+        "types": [
+          {
+            "slug": "aluminium-bottles",
+            "name": {
+              "en": "Aluminium bottles",
+              "ar": "قوارير ألمنيوم"
+            },
+            "line": {
+              "en": "Light, with a clip on the lid and your design all around.",
+              "ar": "خفيفة، بمشبك على الغطاء وتصميمك على كامل المحيط."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/aluminium-bottles.webp"
+            }
+          },
+          {
+            "slug": "loop-lid-bottles",
+            "name": {
+              "en": "Loop-lid bottles",
+              "ar": "قوارير بغطاء ذي حلقة"
+            },
+            "line": {
+              "en": "A bamboo-topped lid with a loop to carry it by.",
+              "ar": "غطاء بلمسة خيزران وحلقة للحمل."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/loop-lid-bottles.webp"
+            }
+          },
+          {
+            "slug": "full-wrap-bottles",
+            "name": {
+              "en": "Full-wrap bottles",
+              "ar": "قوارير بطباعة كاملة"
+            },
+            "line": {
+              "en": "Artwork that runs right around a brushed steel body.",
+              "ar": "رسم يلتف حول جسم من الستيل المصقول."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/full-wrap-bottles.webp"
+            }
+          },
+          {
+            "slug": "strap-bottles",
+            "name": {
+              "en": "Strap bottles",
+              "ar": "قوارير بحزام"
+            },
+            "line": {
+              "en": "A steel bottle with a soft strap on the lid.",
+              "ar": "قارورة ستيل بحزام ناعم على الغطاء."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/strap-bottles.webp"
+            }
+          },
+          {
+            "slug": "sleeved-glass-bottles",
+            "name": {
+              "en": "Sleeved glass bottles",
+              "ar": "قوارير زجاج بغلاف"
+            },
+            "line": {
+              "en": "Glass in a soft grip sleeve, with your logo on the sleeve.",
+              "ar": "زجاج داخل غلاف ناعم الملمس، وشعارك على الغلاف."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/sleeved-glass-bottles.webp"
+            }
+          },
+          {
+            "slug": "bamboo-glass-bottles",
+            "name": {
+              "en": "Glass & bamboo bottles",
+              "ar": "قوارير زجاج وخيزران"
+            },
+            "line": {
+              "en": "Clear glass between a bamboo lid and base.",
+              "ar": "زجاج شفاف بين غطاء وقاعدة من الخيزران."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/bamboo-glass-bottles.webp"
+            }
+          },
+          {
+            "slug": "matte-steel-bottles",
+            "name": {
+              "en": "Matt steel bottles",
+              "ar": "قوارير ستيل مطفية"
+            },
+            "line": {
+              "en": "A curved body in a soft matt colour, engraved with your mark.",
+              "ar": "جسم منحنٍ بلون مطفي ناعم، محفور عليه شعارك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/matte-steel-bottles.webp"
+            }
+          },
+          {
+            "slug": "slim-bottles",
+            "name": {
+              "en": "Slim bottles",
+              "ar": "قوارير نحيفة"
+            },
+            "line": {
+              "en": "A narrow bottle with a clip, easy to hang on a bag.",
+              "ar": "قارورة نحيفة بمشبك يسهل تعليقه على الحقيبة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/slim-bottles.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "mugs",
+        "name": {
+          "en": "Mugs",
+          "ar": "أكواب"
+        },
+        "intro": {
+          "en": "Ceramic and steel mugs, with the shape, colour and handle made to your order.",
+          "ar": "أكواب سيراميك وستيل، بالشكل واللون والمقبض الذي تطلبه."
+        },
+        "cover": "/subcategories/custom-gifts/sets/mugs.webp",
+        "types": [
+          {
+            "slug": "coloured-inside-mugs",
+            "name": {
+              "en": "Colour-inside mugs",
+              "ar": "أكواب ملوّنة من الداخل"
+            },
+            "line": {
+              "en": "White outside for your print, with your colour inside and on the rim.",
+              "ar": "أبيض من الخارج لطباعتك، وبلونك من الداخل وعلى الحافة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/coloured-inside-mugs.webp"
+            }
+          },
+          {
+            "slug": "two-tone-mugs",
+            "name": {
+              "en": "Colour-base mugs",
+              "ar": "أكواب بقاعدة ملوّنة"
+            },
+            "line": {
+              "en": "A band of colour at the base to match the inside.",
+              "ar": "شريط لوني عند القاعدة يطابق لون الداخل."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/two-tone-mugs.webp"
+            }
+          },
+          {
+            "slug": "gloss-mugs",
+            "name": {
+              "en": "Gloss mugs",
+              "ar": "أكواب لامعة"
+            },
+            "line": {
+              "en": "A rounded body with a bright, shiny glaze.",
+              "ar": "جسم مستدير بطبقة لامعة زاهية."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/gloss-mugs.webp"
+            }
+          },
+          {
+            "slug": "ribbed-mugs",
+            "name": {
+              "en": "Ribbed mugs",
+              "ar": "أكواب مضلّعة"
+            },
+            "line": {
+              "en": "A ribbed lower half with a smooth band for your logo.",
+              "ar": "نصف سفلي مضلّع وجزء أملس لشعارك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/ribbed-mugs.webp"
+            }
+          },
+          {
+            "slug": "clay-base-mugs",
+            "name": {
+              "en": "Clay-base mugs",
+              "ar": "أكواب بقاعدة طينية"
+            },
+            "line": {
+              "en": "Matt colour above, bare clay below.",
+              "ar": "لون مطفي في الأعلى وطين طبيعي في الأسفل."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/clay-base-mugs.webp"
+            }
+          },
+          {
+            "slug": "camp-mugs",
+            "name": {
+              "en": "Camp-style mugs",
+              "ar": "أكواب بطراز التخييم"
+            },
+            "line": {
+              "en": "A low, wide mug with a dark rim.",
+              "ar": "كوب منخفض وعريض بحافة داكنة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/camp-mugs.webp"
+            }
+          },
+          {
+            "slug": "steel-base-mugs",
+            "name": {
+              "en": "Steel-base mugs",
+              "ar": "أكواب بقاعدة ستيل"
+            },
+            "line": {
+              "en": "A tall matt mug that ends in brushed steel.",
+              "ar": "كوب طويل مطفي ينتهي بستيل مصقول."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/steel-base-mugs.webp"
+            }
+          },
+          {
+            "slug": "insulated-mugs",
+            "name": {
+              "en": "Insulated steel mugs",
+              "ar": "أكواب ستيل عازلة"
+            },
+            "line": {
+              "en": "A steel mug with a handle that keeps drinks warm for longer.",
+              "ar": "كوب ستيل بمقبض يحفظ حرارة المشروب مدة أطول."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/insulated-mugs.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "tumblers",
+        "name": {
+          "en": "Tumblers",
+          "ar": "كؤوس حرارية"
+        },
+        "intro": {
+          "en": "Cups with lids for the desk and the car, in your colours.",
+          "ar": "كؤوس بأغطية للمكتب والسيارة، بألوانك."
+        },
+        "cover": "/subcategories/custom-gifts/sets/tumblers.webp",
+        "types": [
+          {
+            "slug": "straw-tumblers",
+            "name": {
+              "en": "Straw tumblers",
+              "ar": "كؤوس بشفاطة"
+            },
+            "line": {
+              "en": "A tall cup with a clear lid and a straw to match.",
+              "ar": "كأس طويل بغطاء شفاف وشفاطة بلون مطابق."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/straw-tumblers.webp"
+            }
+          },
+          {
+            "slug": "steel-base-tumblers",
+            "name": {
+              "en": "Steel-base tumblers",
+              "ar": "كؤوس بقاعدة ستيل"
+            },
+            "line": {
+              "en": "A plain body for your print above a steel base.",
+              "ar": "جسم سادة لطباعتك فوق قاعدة من الستيل."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/steel-base-tumblers.webp"
+            }
+          },
+          {
+            "slug": "flip-lid-tumblers",
+            "name": {
+              "en": "Flip-lid tumblers",
+              "ar": "كؤوس بغطاء قلّاب"
+            },
+            "line": {
+              "en": "The lid flips open for one hand, with a strap to carry it.",
+              "ar": "غطاء يُفتح بيد واحدة، مع حزام للحمل."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/flip-lid-tumblers.webp"
+            }
+          },
+          {
+            "slug": "coffee-cups",
+            "name": {
+              "en": "To-go coffee cups",
+              "ar": "أكواب قهوة للطريق"
+            },
+            "line": {
+              "en": "The shape of a café cup, made to be used again.",
+              "ar": "بشكل كوب المقهى، لكنه مصنوع ليُستخدم مراراً."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/coffee-cups.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "backpacks",
+        "name": {
+          "en": "Backpacks",
+          "ar": "حقائب ظهر"
+        },
+        "intro": {
+          "en": "Backpacks built to your drawing, down to the pockets, lining and zip pulls.",
+          "ar": "حقائب ظهر تُصنع حسب رسمك، حتى الجيوب والبطانة وسحّابات الإغلاق."
+        },
+        "cover": "/subcategories/custom-gifts/sets/backpacks.webp",
+        "types": [
+          {
+            "slug": "laptop-backpacks",
+            "name": {
+              "en": "Laptop backpacks",
+              "ar": "حقائب للحاسوب المحمول"
+            },
+            "line": {
+              "en": "A padded laptop section and plenty of pockets.",
+              "ar": "قسم مبطّن للحاسوب المحمول وجيوب كثيرة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/laptop-backpacks.webp"
+            }
+          },
+          {
+            "slug": "flap-backpacks",
+            "name": {
+              "en": "Flap backpacks",
+              "ar": "حقائب بغطاء أمامي"
+            },
+            "line": {
+              "en": "A front flap that gives your logo a wide, clear space.",
+              "ar": "غطاء أمامي يمنح شعارك مساحة واسعة وواضحة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/flap-backpacks.webp"
+            }
+          },
+          {
+            "slug": "everyday-backpacks",
+            "name": {
+              "en": "Everyday backpacks",
+              "ar": "حقائب يومية"
+            },
+            "line": {
+              "en": "A simple, roomy bag in one strong colour.",
+              "ar": "حقيبة بسيطة وواسعة بلون واحد قوي."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/everyday-backpacks.webp"
+            }
+          },
+          {
+            "slug": "outdoor-backpacks",
+            "name": {
+              "en": "Outdoor backpacks",
+              "ar": "حقائب للرحلات"
+            },
+            "line": {
+              "en": "Extra straps and pockets for trips and field work.",
+              "ar": "أحزمة وجيوب إضافية للرحلات والعمل الميداني."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/outdoor-backpacks.webp"
+            }
+          },
+          {
+            "slug": "slim-backpacks",
+            "name": {
+              "en": "Slim backpacks",
+              "ar": "حقائب نحيفة"
+            },
+            "line": {
+              "en": "A close-fitting shape with a bright zip and edges.",
+              "ar": "شكل قريب من الظهر بسحّاب وأطراف زاهية."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/slim-backpacks.webp"
+            }
+          },
+          {
+            "slug": "school-backpacks",
+            "name": {
+              "en": "Children’s backpacks",
+              "ar": "حقائب للأطفال"
+            },
+            "line": {
+              "en": "Small sizes with a full-colour picture on the front.",
+              "ar": "مقاسات صغيرة وصورة ملوّنة على الواجهة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/school-backpacks.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "jute-cotton-bags",
+        "name": {
+          "en": "Jute & cotton bags",
+          "ar": "حقائب جوت وقطن"
+        },
+        "intro": {
+          "en": "Natural bags people use again and again, in the size and handle you pick.",
+          "ar": "حقائب طبيعية تُستخدم مرة بعد مرة، بالمقاس والمقبض الذي تختاره."
+        },
+        "cover": "/subcategories/custom-gifts/sets/jute-cotton-bags.webp",
+        "types": [
+          {
+            "slug": "jute-totes",
+            "name": {
+              "en": "Jute totes",
+              "ar": "حقائب جوت"
+            },
+            "line": {
+              "en": "A sturdy bag with soft handles and a one-colour print.",
+              "ar": "حقيبة متينة بمقابض ناعمة وطباعة بلون واحد."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/jute-totes.webp"
+            }
+          },
+          {
+            "slug": "two-tone-jute-bags",
+            "name": {
+              "en": "Two-tone jute bags",
+              "ar": "حقائب جوت بلونين"
+            },
+            "line": {
+              "en": "A coloured base and sides to match your brand.",
+              "ar": "قاعدة وجوانب ملوّنة تناسب علامتك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/two-tone-jute-bags.webp"
+            }
+          },
+          {
+            "slug": "jute-backpacks",
+            "name": {
+              "en": "Jute backpacks",
+              "ar": "حقائب ظهر من الجوت"
+            },
+            "line": {
+              "en": "A full backpack in natural jute, with a front pocket.",
+              "ar": "حقيبة ظهر كاملة من الجوت الطبيعي بجيب أمامي."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/jute-backpacks.webp"
+            }
+          },
+          {
+            "slug": "jute-duffels",
+            "name": {
+              "en": "Jute duffels",
+              "ar": "حقائب سفر من الجوت"
+            },
+            "line": {
+              "en": "A weekend bag with dark trim and a long strap.",
+              "ar": "حقيبة لعطلة نهاية الأسبوع بتفاصيل داكنة وحزام طويل."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/jute-duffels.webp"
+            }
+          },
+          {
+            "slug": "jute-pouches",
+            "name": {
+              "en": "Jute pouches",
+              "ar": "محافظ جوت صغيرة"
+            },
+            "line": {
+              "en": "A zip pouch with a wrist strap for small things.",
+              "ar": "محفظة بسحّاب وحزام للمعصم للأغراض الصغيرة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/jute-pouches.webp"
+            }
+          },
+          {
+            "slug": "cotton-totes",
+            "name": {
+              "en": "Cotton totes",
+              "ar": "حقائب قطن"
+            },
+            "line": {
+              "en": "A light bag with coloured handles and your picture.",
+              "ar": "حقيبة خفيفة بمقابض ملوّنة وصورتك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/cotton-totes.webp"
+            }
+          },
+          {
+            "slug": "printed-cotton-bags",
+            "name": {
+              "en": "All-over print bags",
+              "ar": "حقائب بنقش كامل"
+            },
+            "line": {
+              "en": "Your pattern across the whole bag.",
+              "ar": "نقشك على كامل الحقيبة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/printed-cotton-bags.webp"
+            }
+          },
+          {
+            "slug": "beach-bags",
+            "name": {
+              "en": "Beach bags",
+              "ar": "حقائب الشاطئ"
+            },
+            "line": {
+              "en": "Extra wide, with rope handles and a printed scene.",
+              "ar": "عريضة جداً، بمقابض حبلية ومشهد مطبوع."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/beach-bags.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "shopping-bags",
+        "name": {
+          "en": "Shopping bags",
+          "ar": "حقائب التسوق"
+        },
+        "intro": {
+          "en": "Paper, woven and folding bags, finished to match your shop.",
+          "ar": "حقائب ورقية ومنسوجة وقابلة للطي، بتشطيب يليق بمتجرك."
+        },
+        "cover": "/subcategories/custom-gifts/sets/shopping-bags.webp",
+        "types": [
+          {
+            "slug": "twisted-handle-bags",
+            "name": {
+              "en": "Twisted-handle bags",
+              "ar": "أكياس بمقبض ورقي ملفوف"
+            },
+            "line": {
+              "en": "The classic paper bag, in your colour.",
+              "ar": "الكيس الورقي المعروف، بلونك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/twisted-handle-bags.webp"
+            }
+          },
+          {
+            "slug": "rope-handle-bags",
+            "name": {
+              "en": "Rope-handle bags",
+              "ar": "أكياس بمقبض حبل"
+            },
+            "line": {
+              "en": "Thick paper with rope handles and full-colour print.",
+              "ar": "ورق سميك بمقابض حبل وطباعة كاملة الألوان."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/rope-handle-bags.webp"
+            }
+          },
+          {
+            "slug": "gloss-bags",
+            "name": {
+              "en": "Gloss bags",
+              "ar": "أكياس لامعة"
+            },
+            "line": {
+              "en": "A shiny coating that makes one strong colour stand out.",
+              "ar": "طبقة لامعة تُبرز اللون الواحد القوي."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/gloss-bags.webp"
+            }
+          },
+          {
+            "slug": "foil-bags",
+            "name": {
+              "en": "Foil-print bags",
+              "ar": "أكياس بطباعة معدنية"
+            },
+            "line": {
+              "en": "Gold or silver foil over a detailed pattern.",
+              "ar": "طباعة ذهبية أو فضية لامعة فوق نقش دقيق."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/foil-bags.webp"
+            }
+          },
+          {
+            "slug": "embossed-bags",
+            "name": {
+              "en": "Raised-logo bags",
+              "ar": "أكياس بشعار بارز"
+            },
+            "line": {
+              "en": "Your logo lifted off the paper so people can feel it.",
+              "ar": "شعارك بارز عن سطح الورق يُحس باللمس."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/embossed-bags.webp"
+            }
+          },
+          {
+            "slug": "non-woven-bags",
+            "name": {
+              "en": "Non-woven bags",
+              "ar": "حقائب غير منسوجة"
+            },
+            "line": {
+              "en": "Light fabric bags in bright print, easy to give out.",
+              "ar": "حقائب قماشية خفيفة بطباعة زاهية، سهلة التوزيع."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/non-woven-bags.webp"
+            }
+          },
+          {
+            "slug": "woven-bags",
+            "name": {
+              "en": "Woven bags",
+              "ar": "حقائب منسوجة متينة"
+            },
+            "line": {
+              "en": "Tough supermarket bags with coloured sides.",
+              "ar": "حقائب سوبرماركت متينة بجوانب ملوّنة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/woven-bags.webp"
+            }
+          },
+          {
+            "slug": "folding-shoppers",
+            "name": {
+              "en": "Folding shoppers",
+              "ar": "حقائب قابلة للطي"
+            },
+            "line": {
+              "en": "A full-size bag that packs into its own small pouch.",
+              "ar": "حقيبة كاملة تُطوى داخل كيسها الصغير."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/folding-shoppers.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "drawstring-bags",
+        "name": {
+          "en": "Drawstring bags",
+          "ar": "حقائب بحبل سحب"
+        },
+        "intro": {
+          "en": "Light bags for sports days, schools and event packs, printed all over.",
+          "ar": "حقائب خفيفة للأيام الرياضية والمدارس والفعاليات، بطباعة كاملة."
+        },
+        "cover": "/subcategories/custom-gifts/sets/drawstring-bags.webp",
+        "types": [
+          {
+            "slug": "printed-drawstring-bags",
+            "name": {
+              "en": "All-over print bags",
+              "ar": "حقائب بنقش كامل"
+            },
+            "line": {
+              "en": "Your pattern across the whole bag, front and back.",
+              "ar": "نقشك على كامل الحقيبة من الأمام والخلف."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/printed-drawstring-bags.webp"
+            }
+          },
+          {
+            "slug": "mesh-drawstring-bags",
+            "name": {
+              "en": "Mesh-panel bags",
+              "ar": "حقائب بجزء شبكي"
+            },
+            "line": {
+              "en": "Two fabrics together, with a panel that lets air in.",
+              "ar": "قماشان معاً، مع جزء يسمح بمرور الهواء."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/mesh-drawstring-bags.webp"
+            }
+          },
+          {
+            "slug": "corner-drawstring-bags",
+            "name": {
+              "en": "Strong-corner bags",
+              "ar": "حقائب بزوايا مقوّاة"
+            },
+            "line": {
+              "en": "Extra corners where the cord pulls hardest.",
+              "ar": "زوايا إضافية حيث يشد الحبل أكثر."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/corner-drawstring-bags.webp"
+            }
+          },
+          {
+            "slug": "shirt-drawstring-bags",
+            "name": {
+              "en": "Shirt-shaped bags",
+              "ar": "حقائب بشكل قميص"
+            },
+            "line": {
+              "en": "A bag cut like a team shirt, with your number on it.",
+              "ar": "حقيبة بشكل قميص الفريق وعليها رقمك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/shirt-drawstring-bags.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "caps",
+        "name": {
+          "en": "Caps",
+          "ar": "قبعات"
+        },
+        "intro": {
+          "en": "Caps made from the panel up: your fabric, your colours, your closure.",
+          "ar": "قبعات تُصنع من البداية: قماشك وألوانك وطريقة إغلاقها."
+        },
+        "cover": "/subcategories/custom-gifts/sets/caps.webp",
+        "types": [
+          {
+            "slug": "classic-caps",
+            "name": {
+              "en": "Classic caps",
+              "ar": "قبعات كلاسيكية"
+            },
+            "line": {
+              "en": "The soft, curved cap that suits everyone.",
+              "ar": "القبعة الناعمة بحافة منحنية تناسب الجميع."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/classic-caps.webp"
+            }
+          },
+          {
+            "slug": "melange-caps",
+            "name": {
+              "en": "Melange caps",
+              "ar": "قبعات بنسيج مموّج"
+            },
+            "line": {
+              "en": "A soft, mixed-tone fabric with an embroidered logo.",
+              "ar": "قماش ناعم متدرج اللون بشعار مطرّز."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/melange-caps.webp"
+            }
+          },
+          {
+            "slug": "trucker-caps",
+            "name": {
+              "en": "Trucker caps",
+              "ar": "قبعات بخلفية شبكية"
+            },
+            "line": {
+              "en": "A firm front for your logo and a cool mesh back.",
+              "ar": "واجهة ثابتة لشعارك وخلفية شبكية باردة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/trucker-caps.webp"
+            }
+          },
+          {
+            "slug": "mesh-caps",
+            "name": {
+              "en": "One-colour mesh caps",
+              "ar": "قبعات شبكية بلون واحد"
+            },
+            "line": {
+              "en": "Front, peak and mesh in the same shade.",
+              "ar": "الواجهة والحافة والشبك باللون نفسه."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/mesh-caps.webp"
+            }
+          },
+          {
+            "slug": "five-panel-caps",
+            "name": {
+              "en": "Five-panel caps",
+              "ar": "قبعات بخمس قطع"
+            },
+            "line": {
+              "en": "A flat front with no seam through the logo.",
+              "ar": "واجهة مستوية لا تمر خياطتها وسط الشعار."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/five-panel-caps.webp"
+            }
+          },
+          {
+            "slug": "colour-block-caps",
+            "name": {
+              "en": "Colour-block caps",
+              "ar": "قبعات بألوان متعددة"
+            },
+            "line": {
+              "en": "Each part of the cap in a different brand colour.",
+              "ar": "كل جزء من القبعة بلون من ألوان علامتك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/colour-block-caps.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "scarves",
+        "name": {
+          "en": "Scarves",
+          "ar": "أوشحة"
+        },
+        "intro": {
+          "en": "Match scarves, silk-feel scarves and children’s scarves in your own pattern.",
+          "ar": "أوشحة للمشجعين وأوشحة بملمس الحرير وأوشحة للأطفال، بنقشك الخاص."
+        },
+        "cover": "/subcategories/custom-gifts/sets/scarves.webp",
+        "types": [
+          {
+            "slug": "woven-scarves",
+            "name": {
+              "en": "Woven scarves",
+              "ar": "أوشحة منسوجة"
+            },
+            "line": {
+              "en": "Your words and pattern woven into the cloth, with a fringe.",
+              "ar": "كلماتك ونقشك منسوجة في القماش، مع أهداب."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/woven-scarves.webp"
+            }
+          },
+          {
+            "slug": "knitted-scarves",
+            "name": {
+              "en": "Knitted fan scarves",
+              "ar": "أوشحة محبوكة للمشجعين"
+            },
+            "line": {
+              "en": "Thick and warm, with a big slogan along the length.",
+              "ar": "سميكة ودافئة، بشعار كبير على امتدادها."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/knitted-scarves.webp"
+            }
+          },
+          {
+            "slug": "printed-scarves",
+            "name": {
+              "en": "Printed scarves",
+              "ar": "أوشحة مطبوعة"
+            },
+            "line": {
+              "en": "Any artwork in full colour, end to end.",
+              "ar": "أي رسم بالألوان الكاملة من الطرف إلى الطرف."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/printed-scarves.webp"
+            }
+          },
+          {
+            "slug": "kids-scarves",
+            "name": {
+              "en": "Children’s scarves",
+              "ar": "أوشحة للأطفال"
+            },
+            "line": {
+              "en": "Bright characters in a smaller size.",
+              "ar": "شخصيات زاهية بمقاس أصغر."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/kids-scarves.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "slippers",
+        "name": {
+          "en": "Slippers",
+          "ar": "نعال"
+        },
+        "intro": {
+          "en": "Beach and pool slippers with your print on the sole and your logo on the strap.",
+          "ar": "نعال للشاطئ والمسبح، بطباعتك على النعل وشعارك على الحزام."
+        },
+        "cover": "/subcategories/custom-gifts/sets/slippers.webp",
+        "types": [
+          {
+            "slug": "logo-slippers",
+            "name": {
+              "en": "Logo slippers",
+              "ar": "نعال بالشعار"
+            },
+            "line": {
+              "en": "One calm colour with your logo on each sole.",
+              "ar": "لون هادئ واحد وشعارك على كل نعل."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/logo-slippers.webp"
+            }
+          },
+          {
+            "slug": "printed-slippers",
+            "name": {
+              "en": "Printed slippers",
+              "ar": "نعال مطبوعة"
+            },
+            "line": {
+              "en": "A full-colour pattern over the whole sole.",
+              "ar": "نقش بالألوان الكاملة على كامل النعل."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/printed-slippers.webp"
+            }
+          },
+          {
+            "slug": "one-colour-slippers",
+            "name": {
+              "en": "One-colour slippers",
+              "ar": "نعال بلون واحد"
+            },
+            "line": {
+              "en": "Sole and strap in the same shade.",
+              "ar": "النعل والحزام باللون نفسه."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/one-colour-slippers.webp"
+            }
+          },
+          {
+            "slug": "kids-slippers",
+            "name": {
+              "en": "Children’s slippers",
+              "ar": "نعال للأطفال"
+            },
+            "line": {
+              "en": "Small sizes with playful prints.",
+              "ar": "مقاسات صغيرة بطباعة مرحة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/kids-slippers.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "towels",
+        "name": {
+          "en": "Towels",
+          "ar": "مناشف"
+        },
+        "intro": {
+          "en": "Gym, beach, spa and golf towels in your size, border and colours.",
+          "ar": "مناشف للنادي والشاطئ والسبا والغولف، بمقاسك وحوافك وألوانك."
+        },
+        "cover": "/subcategories/custom-gifts/sets/towels.webp",
+        "types": [
+          {
+            "slug": "hand-towels",
+            "name": {
+              "en": "Hand & face towels",
+              "ar": "مناشف اليد والوجه"
+            },
+            "line": {
+              "en": "Soft towels with an embroidered or printed logo.",
+              "ar": "مناشف ناعمة بشعار مطرّز أو مطبوع."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/hand-towels.webp"
+            }
+          },
+          {
+            "slug": "beach-towels",
+            "name": {
+              "en": "Striped beach towels",
+              "ar": "مناشف شاطئ مخططة"
+            },
+            "line": {
+              "en": "Woven stripes in your colours, with your logo at one end.",
+              "ar": "خطوط منسوجة بألوانك وشعارك عند الطرف."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/beach-towels.webp"
+            }
+          },
+          {
+            "slug": "printed-beach-towels",
+            "name": {
+              "en": "Printed beach towels",
+              "ar": "مناشف شاطئ مطبوعة"
+            },
+            "line": {
+              "en": "A big picture or pattern, corner to corner.",
+              "ar": "صورة أو نقش كبير من الزاوية إلى الزاوية."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/printed-beach-towels.webp"
+            }
+          },
+          {
+            "slug": "hammam-towels",
+            "name": {
+              "en": "Hammam towels",
+              "ar": "مناشف حمّام مخططة"
+            },
+            "line": {
+              "en": "Flat-woven and light, with tassels at the ends.",
+              "ar": "نسيج مسطح وخفيف بأهداب عند الأطراف."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/hammam-towels.webp"
+            }
+          },
+          {
+            "slug": "sports-towels",
+            "name": {
+              "en": "Sports towels",
+              "ar": "مناشف رياضية"
+            },
+            "line": {
+              "en": "Thin, quick-drying towels with photo-quality print.",
+              "ar": "مناشف رقيقة سريعة الجفاف بطباعة واضحة كالصور."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/sports-towels.webp"
+            }
+          },
+          {
+            "slug": "yoga-towels",
+            "name": {
+              "en": "Yoga towels",
+              "ar": "مناشف يوغا"
+            },
+            "line": {
+              "en": "Long and narrow, to cover the whole mat.",
+              "ar": "طويلة وضيقة لتغطي السجادة كاملة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/yoga-towels.webp"
+            }
+          },
+          {
+            "slug": "banded-towels",
+            "name": {
+              "en": "Rolled towels with a band",
+              "ar": "مناشف ملفوفة بشريط"
+            },
+            "line": {
+              "en": "Rolled up in a printed band, ready to hand over.",
+              "ar": "ملفوفة بشريط مطبوع وجاهزة للتقديم."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/banded-towels.webp"
+            }
+          },
+          {
+            "slug": "clip-towels",
+            "name": {
+              "en": "Clip-on towels",
+              "ar": "مناشف بمشبك"
+            },
+            "line": {
+              "en": "A small towel that clips to a bag or belt.",
+              "ar": "منشفة صغيرة تُعلّق على الحقيبة أو الحزام."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/clip-towels.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "notebooks",
+        "name": {
+          "en": "Notebooks",
+          "ar": "دفاتر"
+        },
+        "intro": {
+          "en": "Notebooks with your cover, your page layout and even your own printed pages.",
+          "ar": "دفاتر بغلافك وتخطيط صفحاتك، وحتى بصفحات مطبوعة خاصة بك."
+        },
+        "cover": "/subcategories/custom-gifts/sets/notebooks.webp",
+        "types": [
+          {
+            "slug": "debossed-notebooks",
+            "name": {
+              "en": "Pressed-logo notebooks",
+              "ar": "دفاتر بشعار غائر"
+            },
+            "line": {
+              "en": "Your logo pressed into a leather-look cover, no ink at all.",
+              "ar": "شعارك مضغوط في غلاف بملمس جلدي، دون أي حبر."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/debossed-notebooks.webp"
+            }
+          },
+          {
+            "slug": "banded-notebooks",
+            "name": {
+              "en": "Notebooks with a band",
+              "ar": "دفاتر بحزام ورقي"
+            },
+            "line": {
+              "en": "A printed paper band around the cover, for launches and gifts.",
+              "ar": "حزام ورقي مطبوع حول الغلاف، لحفلات الإطلاق والهدايا."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/banded-notebooks.webp"
+            }
+          },
+          {
+            "slug": "printed-notebooks",
+            "name": {
+              "en": "Full-colour notebooks",
+              "ar": "دفاتر بغلاف ملوّن"
+            },
+            "line": {
+              "en": "Artwork over the whole cover, with a matching elastic.",
+              "ar": "رسم على كامل الغلاف ورباط مطاطي بلون مطابق."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/printed-notebooks.webp"
+            }
+          },
+          {
+            "slug": "cloth-notebooks",
+            "name": {
+              "en": "Cloth notebooks",
+              "ar": "دفاتر بغلاف قماشي"
+            },
+            "line": {
+              "en": "A linen-feel cover with a printed drawing and a pen loop.",
+              "ar": "غلاف بملمس الكتان، برسم مطبوع وحلقة للقلم."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/cloth-notebooks.webp"
+            }
+          },
+          {
+            "slug": "kraft-notebooks",
+            "name": {
+              "en": "Kraft notebooks",
+              "ar": "دفاتر كرافت"
+            },
+            "line": {
+              "en": "A brown card cover and a wire spine, with a pen to match.",
+              "ar": "غلاف من الورق البني وسلك جانبي، مع قلم مناسب."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/kraft-notebooks.webp"
+            }
+          },
+          {
+            "slug": "kids-notebooks",
+            "name": {
+              "en": "Children’s notebooks",
+              "ar": "دفاتر للأطفال"
+            },
+            "line": {
+              "en": "Cheerful covers for schools and children’s events.",
+              "ar": "أغلفة مرحة للمدارس وفعاليات الأطفال."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/kids-notebooks.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "sticky-notes",
+        "name": {
+          "en": "Sticky notes",
+          "ar": "أوراق لاصقة"
+        },
+        "intro": {
+          "en": "Sticky pads and page markers with your logo, in shapes and sets of your own.",
+          "ar": "دفاتر لاصقة وعلامات صفحات بشعارك، بأشكال وأطقم خاصة بك."
+        },
+        "cover": "/subcategories/custom-gifts/sets/sticky-notes.webp",
+        "types": [
+          {
+            "slug": "sticky-note-sets",
+            "name": {
+              "en": "Sticky note sets",
+              "ar": "أطقم أوراق لاصقة"
+            },
+            "line": {
+              "en": "Several sizes and page markers on one card.",
+              "ar": "عدة مقاسات وعلامات للصفحات على بطاقة واحدة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/sticky-note-sets.webp"
+            }
+          },
+          {
+            "slug": "sticky-note-books",
+            "name": {
+              "en": "Notes in a cover",
+              "ar": "أوراق لاصقة بغلاف"
+            },
+            "line": {
+              "en": "A lined pad and markers inside a small cover.",
+              "ar": "دفتر مسطّر وعلامات داخل غلاف صغير."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/sticky-note-books.webp"
+            }
+          },
+          {
+            "slug": "shaped-sticky-notes",
+            "name": {
+              "en": "Shaped sticky notes",
+              "ar": "أوراق لاصقة بأشكال"
+            },
+            "line": {
+              "en": "Circles, segments or the outline of your logo.",
+              "ar": "دوائر أو أجزاء أو شكل شعارك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/shaped-sticky-notes.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "mouse-pads",
+        "name": {
+          "en": "Mouse pads",
+          "ar": "وسائد الفأرة"
+        },
+        "intro": {
+          "en": "A large space for your brand, in front of people all day.",
+          "ar": "مساحة كبيرة لعلامتك أمام الناس طوال اليوم."
+        },
+        "cover": "/subcategories/custom-gifts/sets/mouse-pads.webp",
+        "types": [
+          {
+            "slug": "printed-mouse-pads",
+            "name": {
+              "en": "Full-colour mouse pads",
+              "ar": "وسائد فأرة ملوّنة"
+            },
+            "line": {
+              "en": "Your picture or pattern over the whole pad.",
+              "ar": "صورتك أو نقشك على كامل الوسادة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/printed-mouse-pads.webp"
+            }
+          },
+          {
+            "slug": "stitched-mouse-pads",
+            "name": {
+              "en": "Stitched-edge pads",
+              "ar": "وسائد بحواف مخيطة"
+            },
+            "line": {
+              "en": "Sewn edges that keep the cloth from lifting.",
+              "ar": "حواف مخيطة تمنع القماش من التقشّر."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/stitched-mouse-pads.webp"
+            }
+          },
+          {
+            "slug": "leather-mouse-pads",
+            "name": {
+              "en": "Leather-look pads",
+              "ar": "وسائد بملمس جلدي"
+            },
+            "line": {
+              "en": "A smart desk pad with a fine line pattern.",
+              "ar": "وسادة مكتب أنيقة بنقش خطوط رفيعة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/leather-mouse-pads.webp"
+            }
+          },
+          {
+            "slug": "round-mouse-pads",
+            "name": {
+              "en": "Round mouse pads",
+              "ar": "وسائد فأرة دائرية"
+            },
+            "line": {
+              "en": "A round pad for artwork that wants to stand out.",
+              "ar": "وسادة دائرية لرسم يلفت النظر."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/round-mouse-pads.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "usb-drives",
+        "name": {
+          "en": "USB drives",
+          "ar": "ذاكرة USB"
+        },
+        "intro": {
+          "en": "USB drives in metal, bamboo, crystal or your own moulded shape.",
+          "ar": "ذاكرة USB من المعدن أو الخيزران أو الكريستال أو بشكل خاص بك."
+        },
+        "cover": "/subcategories/custom-gifts/sets/usb-drives.webp",
+        "types": [
+          {
+            "slug": "metal-usb-drives",
+            "name": {
+              "en": "Metal USB drives",
+              "ar": "ذاكرة USB معدنية"
+            },
+            "line": {
+              "en": "A slim steel-look body with an engraved logo and a key ring.",
+              "ar": "جسم نحيف بمظهر الستيل، بشعار محفور وحلقة مفاتيح."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/metal-usb-drives.webp"
+            }
+          },
+          {
+            "slug": "crystal-usb-drives",
+            "name": {
+              "en": "Crystal USB drives",
+              "ar": "ذاكرة USB شفافة"
+            },
+            "line": {
+              "en": "A clear centre between metal ends.",
+              "ar": "وسط شفاف بين طرفين معدنيين."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/crystal-usb-drives.webp"
+            }
+          },
+          {
+            "slug": "bamboo-usb-drives",
+            "name": {
+              "en": "Bamboo USB drives",
+              "ar": "ذاكرة USB من الخيزران"
+            },
+            "line": {
+              "en": "A warm, natural case with your logo burned or printed on.",
+              "ar": "غلاف طبيعي دافئ وشعارك محفور أو مطبوع عليه."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/bamboo-usb-drives.webp"
+            }
+          },
+          {
+            "slug": "shaped-usb-drives",
+            "name": {
+              "en": "Shaped USB drives",
+              "ar": "ذاكرة USB بأشكال خاصة"
+            },
+            "line": {
+              "en": "Your logo or product as the drive itself.",
+              "ar": "الذاكرة نفسها على شكل شعارك أو منتجك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/shaped-usb-drives.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "umbrellas",
+        "name": {
+          "en": "Umbrellas",
+          "ar": "مظلات"
+        },
+        "intro": {
+          "en": "Umbrellas for sun and rain, with your colours on every panel.",
+          "ar": "مظلات للشمس والمطر، بألوانك على كل جزء منها."
+        },
+        "cover": "/subcategories/custom-gifts/sets/umbrellas.webp",
+        "types": [
+          {
+            "slug": "piped-umbrellas",
+            "name": {
+              "en": "Piped umbrellas",
+              "ar": "مظلات بحافة بارزة"
+            },
+            "line": {
+              "en": "One colour with a fine contrasting line around it.",
+              "ar": "لون واحد يحيط به خط رفيع مغاير."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/piped-umbrellas.webp"
+            }
+          },
+          {
+            "slug": "two-colour-umbrellas",
+            "name": {
+              "en": "Two-colour umbrellas",
+              "ar": "مظلات بلونين"
+            },
+            "line": {
+              "en": "Panels in two of your colours, turn and turn about.",
+              "ar": "أجزاء بلونين من ألوانك بالتناوب."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/two-colour-umbrellas.webp"
+            }
+          },
+          {
+            "slug": "panel-umbrellas",
+            "name": {
+              "en": "Logo-panel umbrellas",
+              "ar": "مظلات بشعار متكرر"
+            },
+            "line": {
+              "en": "Your logo on every other panel, seen from all sides.",
+              "ar": "شعارك على جزء بعد جزء ليُرى من كل جهة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/panel-umbrellas.webp"
+            }
+          },
+          {
+            "slug": "fade-umbrellas",
+            "name": {
+              "en": "Colour-fade umbrellas",
+              "ar": "مظلات متدرجة اللون"
+            },
+            "line": {
+              "en": "One colour melting into another across the canopy.",
+              "ar": "لون يذوب في آخر على امتداد القماش."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/fade-umbrellas.webp"
+            }
+          },
+          {
+            "slug": "printed-umbrellas",
+            "name": {
+              "en": "All-over print umbrellas",
+              "ar": "مظلات بطباعة كاملة"
+            },
+            "line": {
+              "en": "A full pattern, inside or outside.",
+              "ar": "نقش كامل من الداخل أو الخارج."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/printed-umbrellas.webp"
+            }
+          },
+          {
+            "slug": "kids-umbrellas",
+            "name": {
+              "en": "Children’s umbrellas",
+              "ar": "مظلات للأطفال"
+            },
+            "line": {
+              "en": "Smaller, brighter, with your character on a panel.",
+              "ar": "أصغر وأزهى، وشخصيتك على أحد الأجزاء."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/kids-umbrellas.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "hand-fans",
+        "name": {
+          "en": "Hand fans",
+          "ar": "مراوح يدوية"
+        },
+        "intro": {
+          "en": "Folding and pop-open fans for warm evenings, weddings and outdoor events.",
+          "ar": "مراوح قابلة للطي للأمسيات الدافئة وحفلات الزفاف والفعاليات الخارجية."
+        },
+        "cover": "/subcategories/custom-gifts/sets/hand-fans.webp",
+        "types": [
+          {
+            "slug": "wooden-fans",
+            "name": {
+              "en": "Dark wood fans",
+              "ar": "مراوح خشب داكن"
+            },
+            "line": {
+              "en": "Cut-out wooden ribs and a rich printed cloth.",
+              "ar": "أضلاع خشبية مفرّغة وقماش مطبوع أنيق."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/wooden-fans.webp"
+            }
+          },
+          {
+            "slug": "occasion-fans",
+            "name": {
+              "en": "Wedding & occasion fans",
+              "ar": "مراوح للزفاف والمناسبات"
+            },
+            "line": {
+              "en": "Names and a date among flowers, with a tassel.",
+              "ar": "الأسماء والتاريخ بين الزهور، مع شرّابة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/occasion-fans.webp"
+            }
+          },
+          {
+            "slug": "kids-fans",
+            "name": {
+              "en": "Children’s party fans",
+              "ar": "مراوح لحفلات الأطفال"
+            },
+            "line": {
+              "en": "Friendly drawings and a child’s name.",
+              "ar": "رسومات لطيفة واسم الطفل."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/kids-fans.webp"
+            }
+          },
+          {
+            "slug": "bamboo-fans",
+            "name": {
+              "en": "Bamboo fans",
+              "ar": "مراوح خيزران"
+            },
+            "line": {
+              "en": "Light natural ribs with any picture you like.",
+              "ar": "أضلاع طبيعية خفيفة وأي صورة تختارها."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/bamboo-fans.webp"
+            }
+          },
+          {
+            "slug": "plastic-fans",
+            "name": {
+              "en": "Plastic-rib fans",
+              "ar": "مراوح بأضلاع بلاستيكية"
+            },
+            "line": {
+              "en": "A tougher fan for big crowds, with coloured ribs.",
+              "ar": "مروحة أمتن للحشود الكبيرة، بأضلاع ملوّنة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/plastic-fans.webp"
+            }
+          },
+          {
+            "slug": "pop-open-fans",
+            "name": {
+              "en": "Pop-open fans",
+              "ar": "مراوح تنفتح دائرياً"
+            },
+            "line": {
+              "en": "Opens into a full circle and closes into its handle.",
+              "ar": "تنفتح دائرة كاملة وتُغلق داخل مقبضها."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/pop-open-fans.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "car-travel",
+        "name": {
+          "en": "Car & travel",
+          "ar": "للسيارة والسفر"
+        },
+        "intro": {
+          "en": "Sun shades, air fresheners, luggage tags and straps that travel with your name.",
+          "ar": "واقيات شمس ومعطرات جو وبطاقات وأحزمة أمتعة تسافر باسمك."
+        },
+        "cover": "/subcategories/custom-gifts/sets/car-travel.webp",
+        "types": [
+          {
+            "slug": "windscreen-shades",
+            "name": {
+              "en": "Windscreen shades",
+              "ar": "واقيات شمس أمامية"
+            },
+            "line": {
+              "en": "A folding shade with your picture across the whole width.",
+              "ar": "واقٍ قابل للطي بصورتك على كامل العرض."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/windscreen-shades.webp"
+            }
+          },
+          {
+            "slug": "side-window-shades",
+            "name": {
+              "en": "Side window shades",
+              "ar": "واقيات نوافذ جانبية"
+            },
+            "line": {
+              "en": "A pair of light shades that spring open and fold flat.",
+              "ar": "زوج من الواقيات الخفيفة ينفتح بسهولة ويُطوى مسطحاً."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/side-window-shades.webp"
+            }
+          },
+          {
+            "slug": "air-fresheners",
+            "name": {
+              "en": "Air fresheners",
+              "ar": "معطرات جو للسيارة"
+            },
+            "line": {
+              "en": "A scented card in any shape, printed on both sides.",
+              "ar": "بطاقة معطّرة بأي شكل، مطبوعة على الوجهين."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/air-fresheners.webp"
+            }
+          },
+          {
+            "slug": "luggage-tags",
+            "name": {
+              "en": "Luggage tags",
+              "ar": "بطاقات أمتعة"
+            },
+            "line": {
+              "en": "A coloured frame with a card for the owner’s details.",
+              "ar": "إطار ملوّن مع بطاقة لبيانات المالك."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/luggage-tags.webp"
+            }
+          },
+          {
+            "slug": "rubber-luggage-tags",
+            "name": {
+              "en": "Rubber luggage tags",
+              "ar": "بطاقات أمتعة مطاطية"
+            },
+            "line": {
+              "en": "Raised shapes in soft rubber, easy to spot on the belt.",
+              "ar": "أشكال بارزة من المطاط الناعم، سهلة التمييز على سير الأمتعة."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/rubber-luggage-tags.webp"
+            }
+          },
+          {
+            "slug": "luggage-straps",
+            "name": {
+              "en": "Luggage straps",
+              "ar": "أحزمة أمتعة"
+            },
+            "line": {
+              "en": "A bright strap with a buckle, printed along its length.",
+              "ar": "حزام زاهٍ بمشبك، مطبوع على امتداده."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/luggage-straps.webp"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "packaging-boxes",
+        "name": {
+          "en": "Packaging boxes",
+          "ar": "علب التغليف"
+        },
+        "intro": {
+          "en": "Boxes shaped and printed for your product, from a mailer to a gift box.",
+          "ar": "علب تُشكّل وتُطبع لمنتجك، من علب الشحن إلى علب الهدايا."
+        },
+        "cover": "/subcategories/custom-gifts/sets/packaging-boxes.webp",
+        "types": [
+          {
+            "slug": "mailer-boxes",
+            "name": {
+              "en": "Mailer boxes",
+              "ar": "علب شحن"
+            },
+            "line": {
+              "en": "A strong folding box, printed inside and out.",
+              "ar": "علبة متينة قابلة للطي، مطبوعة من الداخل والخارج."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/mailer-boxes.webp"
+            }
+          },
+          {
+            "slug": "kraft-boxes",
+            "name": {
+              "en": "Kraft boxes",
+              "ar": "علب كرافت"
+            },
+            "line": {
+              "en": "Natural brown board with one or two ink colours.",
+              "ar": "كرتون بني طبيعي بلون حبر أو لونين."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/kraft-boxes.webp"
+            }
+          },
+          {
+            "slug": "lift-lid-boxes",
+            "name": {
+              "en": "Lift-lid boxes",
+              "ar": "علب بغطاء علوي"
+            },
+            "line": {
+              "en": "A lid that opens like a chest and closes with a tab.",
+              "ar": "غطاء يُفتح كالصندوق ويُغلق بلسان."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/lift-lid-boxes.webp"
+            }
+          },
+          {
+            "slug": "shaped-boxes",
+            "name": {
+              "en": "Shaped boxes",
+              "ar": "علب بأشكال خاصة"
+            },
+            "line": {
+              "en": "An unusual shape that people keep after it is empty.",
+              "ar": "شكل غير مألوف يحتفظ به الناس بعد أن يفرغ."
+            },
+            "photo": {
+              "src": "/subcategories/custom-gifts/shaped-boxes.webp"
             }
           }
         ],
@@ -3812,586 +5813,6 @@
             "video": "/video/svc/vehicle-ladder.mp4"
           }
         ]
-      }
-    ]
-  },
-  {
-    "slug": "print-stationery",
-    "visible": true,
-    "name": {
-      "en": "Corporate Collateral Printing",
-      "ar": "مطبوعات الشركات"
-    },
-    "line": {
-      "en": "Business cards, brochures, stickers, invoice books and boxes, printed in-house and matched to your brand.",
-      "ar": "بطاقات عمل وبروشورات واستكرات ودفاتر فواتير وبوكسات، نطبعها بأنفسنا ومتناسقة مع هويتك."
-    },
-    "photo": {
-      "src": "/services/cover-press-sheets.webp",
-      "look": "photo",
-      "render": true
-    },
-    "gallery": [
-      {
-        "src": "/video/svc/print-stationery.webp",
-        "video": "/video/svc/print-stationery.mp4"
-      }
-    ],
-    "ranges": [
-      {
-        "slug": "stationery",
-        "name": {
-          "en": "Business stationery",
-          "ar": "القرطاسية التجارية"
-        },
-        "intro": {
-          "en": "Business cards, letterheads, envelopes and folders with your name on them, printed on good paper and matched across the whole set.",
-          "ar": "بطاقات عمل (بزنس كارد) وأوراق رسمية وأظرف وملفات باسمك، مطبوعة على ورق جيد ومتناسقة في المجموعة كلها."
-        },
-        "about": {
-          "en": "Order the whole set together and the colour and paper will match from card to envelope. A heavier card feels more solid in the hand, while a letterhead should stay light enough to go through an office printer. Send your logo as a vector file (PDF, AI or SVG) if you have one, and check every phone number before you approve the proof.",
-          "ar": "اطلب المجموعة كاملة معاً ليتطابق اللون والورق من البطاقة إلى الظرف. البطاقة السميكة تبدو أمتن في اليد، أما الورق الرسمي فيجب أن يبقى خفيفاً ليمر في طابعة المكتب. أرسل شعارك بصيغة مفتوحة (PDF أو AI أو SVG) إن توفرت، وراجع كل رقم هاتف قبل اعتماد البروفة."
-        },
-        "types": [
-          {
-            "slug": "business-cards",
-            "name": {
-              "en": "Business cards",
-              "ar": "بطاقات العمل"
-            },
-            "line": {
-              "en": "Matt, gloss or soft-touch, with foil, spot UV or rounded corners if you want them.",
-              "ar": "مطفأة أو لامعة أو بملمس ناعم، مع طباعة ذهبية أو ورنيش بارز أو زوايا مستديرة عند الطلب."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/business-cards.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/close-up-photo-of-blank-cards-9878725/"
-            }
-          },
-          {
-            "slug": "letterheads",
-            "name": {
-              "en": "Letterheads",
-              "ar": "الأوراق الرسمية"
-            },
-            "line": {
-              "en": "Your letterhead on 100–120 gsm paper that runs through an office printer.",
-              "ar": "ورق رسمي بشعارك بسماكة 100–120 غرام يصلح لطابعات المكتب."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/letterheads.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/flat-lay-photography-of-white-printer-papers-S0qh0ONK-AE"
-            }
-          },
-          {
-            "slug": "envelopes",
-            "name": {
-              "en": "Envelopes",
-              "ar": "الأظرف"
-            },
-            "line": {
-              "en": "DL, C5 and C4 envelopes printed with your logo and return address.",
-              "ar": "أظرف بمقاسات DL وC5 وC4 مطبوعة بشعارك وعنوانك."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/envelopes.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/envelope-paper-lot-uGcDWKN91Fs"
-            }
-          },
-          {
-            "slug": "folders",
-            "name": {
-              "en": "Presentation folders",
-              "ar": "ملفات العروض"
-            },
-            "line": {
-              "en": "Pocket folders that hold proposals, with a slot for your business card.",
-              "ar": "ملفات بجيب لحفظ العروض، مع فتحة لبطاقة العمل."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/folders.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/close-up-shot-of-a-brown-cardboard-folder-near-glass-window-8947694/"
-            }
-          },
-          {
-            "slug": "notepads",
-            "name": {
-              "en": "Notepads",
-              "ar": "المفكرات"
-            },
-            "line": {
-              "en": "Glued pads in A4, A5 and A6 for desks, meetings and hotel rooms.",
-              "ar": "مفكرات ملصوقة بمقاسات A4 وA5 وA6 للمكاتب والاجتماعات وغرف الفنادق."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/notepads.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/notepads-beside-sharpened-pencils-7718898/"
-            }
-          },
-          {
-            "slug": "certificates",
-            "name": {
-              "en": "Certificates",
-              "ar": "الشهادات"
-            },
-            "line": {
-              "en": "Certificates on heavy card, with gold foil or an embossed seal.",
-              "ar": "شهادات على ورق مقوّى، مع طباعة ذهبية أو ختم بارز."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/certificates.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/rolled-white-paper-and-a-certificate-on-a-pink-surface-8177922/"
-            }
-          },
-          {
-            "slug": "calendars",
-            "name": {
-              "en": "Calendars",
-              "ar": "التقاويم"
-            },
-            "line": {
-              "en": "Wall and desk calendars with your photos and dates through the year.",
-              "ar": "تقاويم حائط ومكتب بصورك ومناسباتك طوال العام."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/calendars.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/a-desk-calendar-sitting-on-top-of-a-wooden-table-1RAcSEKpVRw"
-            }
-          },
-          {
-            "slug": "hang-tags",
-            "name": {
-              "en": "Hang tags",
-              "ar": "بطاقات التعليق"
-            },
-            "line": {
-              "en": "Swing tags for clothing and products, punched and strung.",
-              "ar": "بطاقات تعليق للملابس والمنتجات، مثقوبة ومع خيط."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/hang-tags.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/a-red-sweatshirt-with-a-white-tag-attached-to-it-GzMZ86vsVjk"
-            }
-          }
-        ],
-        "products": []
-      },
-      {
-        "slug": "brochures",
-        "name": {
-          "en": "Brochures & catalogues",
-          "ar": "المطويات والكتالوجات"
-        },
-        "intro": {
-          "en": "Brochures, flyers, catalogues and menus that tell people what you sell: folded, stapled or bound, from fifty copies to thousands.",
-          "ar": "بروشورات وفلايرات وكتالوجات وقوائم طعام تعرّف الناس بما تبيعه: مطوية أو مدبّسة أو مجلّدة، من خمسين نسخة إلى الآلاف."
-        },
-        "about": {
-          "en": "A flyer says one thing, a folded brochure tells a short story, and a catalogue lets people browse. Stapled books need a page count that divides by four; thicker ones are glued on the spine. For menus, ask about a laminated or wipe-clean finish. Tell us the finished size, the number of pages and how many copies you need.",
-          "ar": "المنشور يقول شيئاً واحداً، والمطوية تروي قصة قصيرة، والكتالوج يدعو الناس إلى التصفح. الكتيبات المدبّسة تحتاج إلى عدد صفحات يقبل القسمة على أربعة، والأسمك منها تُلصق من الكعب. للقوائم، اسأل عن تغليف يسهل مسحه. أخبرنا بالمقاس النهائي وعدد الصفحات وعدد النسخ."
-        },
-        "types": [
-          {
-            "slug": "brochures",
-            "name": {
-              "en": "Brochures",
-              "ar": "المطويات"
-            },
-            "line": {
-              "en": "Bi-fold and tri-fold brochures on gloss or matt art paper.",
-              "ar": "مطويات بطيّتين أو ثلاث على ورق لامع أو مطفأ."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/brochures.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/a-person-holding-a-paper-with-printed-texts-7648305/"
-            }
-          },
-          {
-            "slug": "flyers",
-            "name": {
-              "en": "Flyers",
-              "ar": "النشرات الإعلانية"
-            },
-            "line": {
-              "en": "Single sheets, one or two sides, for handouts, mailers and counters.",
-              "ar": "أوراق مفردة بوجه أو وجهين للتوزيع والبريد والكاونترات."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/flyers.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/hands-holding-red-brochure-6565757/"
-            }
-          },
-          {
-            "slug": "catalogues",
-            "name": {
-              "en": "Booklets & catalogues",
-              "ar": "الكتيّبات والكتالوجات"
-            },
-            "line": {
-              "en": "Stapled or perfect-bound catalogues, company profiles and reports.",
-              "ar": "كتالوجات وملفات تعريف وتقارير بتدبيس أو تجليد حراري."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/catalogues.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/magazine-on-wooden-table-6580009/"
-            }
-          },
-          {
-            "slug": "menus",
-            "name": {
-              "en": "Menu cards",
-              "ar": "قوائم الطعام"
-            },
-            "line": {
-              "en": "Restaurant menus, laminated or on heavy card, that stand up to daily use.",
-              "ar": "قوائم مطاعم مغلّفة أو على ورق مقوّى تتحمّل الاستخدام اليومي."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/menus.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/a-white-plate-topped-with-a-piece-of-paper-next-to-a-fork-and-knife-IVj7aVIi0zM"
-            }
-          }
-        ],
-        "products": []
-      },
-      {
-        "slug": "stickers-labels",
-        "name": {
-          "en": "Stickers & labels",
-          "ar": "الملصقات"
-        },
-        "intro": {
-          "en": "Stickers cut to any shape, on paper, vinyl or clear film, as singles or on rolls for your packing line.",
-          "ar": "استكرات وملصقات بأي شكل، على ورق أو فينيل أو فيلم شفاف، مفردة أو على لفات لخط التعبئة لديك."
-        },
-        "about": {
-          "en": "Paper labels are fine for dry boxes. Bottles, jars and anything that meets water, oil or a fridge need vinyl or clear film. Rolls suit a packing line or a label gun, sheets suit packing by hand, and domed stickers have a raised, glossy top. Tell us what the label sticks to, its size, and which way it should come off the roll.",
-          "ar": "الملصقات الورقية تكفي للعلب الجافة، أما الزجاجات والبرطمانات وكل ما يلامس الماء أو الزيت أو الثلاجة فيحتاج إلى فينيل أو فيلم شفاف. اللفات تناسب خطوط التعبئة، والأفرخ تناسب التعبئة اليدوية، والملصقات المقببة لها سطح بارز لامع. أخبرنا على ماذا سيُلصق، ومقاسه، واتجاه خروجه من اللفة."
-        },
-        "types": [
-          {
-            "slug": "die-cut-stickers",
-            "name": {
-              "en": "Die-cut stickers",
-              "ar": "ملصقات مقصوصة بالشكل"
-            },
-            "line": {
-              "en": "Cut around your logo or any shape, on white or clear vinyl.",
-              "ar": "مقصوصة حول شعارك أو أي شكل، على فينيل أبيض أو شفاف."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/die-cut-stickers.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/pink-and-white-heart-shaped-decors-viS6AqOt7M0"
-            }
-          },
-          {
-            "slug": "clear-stickers",
-            "name": {
-              "en": "Clear stickers",
-              "ar": "ملصقات شفافة"
-            },
-            "line": {
-              "en": "Printed on clear film for glass, bottles and packaging.",
-              "ar": "مطبوعة على فيلم شفاف للزجاج والعبوات والتغليف."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/clear-stickers.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/sticker-letters-on-a-glass-12525493/"
-            }
-          },
-          {
-            "slug": "roll-labels",
-            "name": {
-              "en": "Roll labels",
-              "ar": "ملصقات على لفات"
-            },
-            "line": {
-              "en": "Product labels on rolls, ready for hand or machine application.",
-              "ar": "ملصقات منتجات على لفات جاهزة للّصق اليدوي أو الآلي."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/roll-labels.webp",
-              "site": "Pixabay",
-              "source": "https://pixabay.com/photos/print-label-thermal-label-label-8001411/"
-            }
-          },
-          {
-            "slug": "foil-hologram",
-            "name": {
-              "en": "Foil & hologram stickers",
-              "ar": "ملصقات ذهبية وهولوغرام"
-            },
-            "line": {
-              "en": "Gold, silver and holographic stickers for seals and premium packs.",
-              "ar": "ملصقات ذهبية وفضية وهولوغرامية للأختام والعبوات الفاخرة."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/foil-hologram.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/a-holographic-ghost-sticker-on-dark-gravel-yxRd-_rm6fg"
-            }
-          },
-          {
-            "slug": "epoxy-stickers",
-            "name": {
-              "en": "Domed epoxy stickers",
-              "ar": "ملصقات إيبوكسي بارزة"
-            },
-            "line": {
-              "en": "Raised, glossy resin stickers for products, keys and equipment.",
-              "ar": "ملصقات بارزة لامعة بطبقة راتنج للمنتجات والمفاتيح والأجهزة."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/epoxy-stickers.webp",
-              "site": "Pixabay",
-              "source": "https://pixabay.com/photos/smilies-fun-happy-smile-2495082/"
-            }
-          }
-        ],
-        "products": []
-      },
-      {
-        "slug": "business-books",
-        "name": {
-          "en": "Invoice books & stamps",
-          "ar": "الدفاتر والأختام"
-        },
-        "intro": {
-          "en": "Invoice books, receipt books and vouchers, numbered in duplicate or triplicate, and the stamps to go with them.",
-          "ar": "دفاتر فواتير وإيصالات وسندات مرقّمة بنسختين أو ثلاث، والأختام التي ترافقها."
-        },
-        "about": {
-          "en": "Duplicate books give you and the customer a copy each; triplicate adds one for the accounts file. Think about what has to be on every page: company name, CR and VAT numbers, contact details and the first serial number to print. Self-inking stamps are quick for daily use, while embossing and wax suit certificates and invitations.",
-          "ar": "الدفاتر المزدوجة تمنحك وتمنح العميل نسخة لكل منكما، والثلاثية تضيف نسخة لملف الحسابات. فكّر فيما يجب أن يظهر في كل صفحة: اسم الشركة والسجل التجاري والرقم الضريبي وبيانات التواصل وأول رقم تسلسلي. الأختام ذاتية الحبر سريعة للاستخدام اليومي، والختم البارز والشمع يناسبان الشهادات والدعوات."
-        },
-        "types": [
-          {
-            "slug": "invoice-books",
-            "name": {
-              "en": "Invoice & receipt books",
-              "ar": "دفاتر الفواتير والإيصالات"
-            },
-            "line": {
-              "en": "Numbered, carbonless books in duplicate or triplicate.",
-              "ar": "دفاتر مرقّمة بنسخ كربونية مزدوجة أو ثلاثية."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/invoice-books.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/white-papers-in-brown-folder-8872400/"
-            }
-          },
-          {
-            "slug": "vouchers",
-            "name": {
-              "en": "Payment & delivery vouchers",
-              "ar": "سندات الصرف والتسليم"
-            },
-            "line": {
-              "en": "Payment, petty-cash, LPO and delivery-order books in your layout.",
-              "ar": "دفاتر سندات صرف وعهدة وأوامر شراء وتسليم بتصميمك."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/vouchers.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/document-on-top-of-a-box-6169580/"
-            }
-          },
-          {
-            "slug": "stamps",
-            "name": {
-              "en": "Self-inking stamps",
-              "ar": "الأختام ذاتية الحبر"
-            },
-            "line": {
-              "en": "Company stamps with your name, logo and number.",
-              "ar": "أختام الشركة باسمك وشعارك ورقمك."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/stamps.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/rubber-stamp-on-legal-document-7PMGUqYQpYc"
-            }
-          },
-          {
-            "slug": "seals",
-            "name": {
-              "en": "Embossing & wax seals",
-              "ar": "الأختام البارزة والشمعية"
-            },
-            "line": {
-              "en": "Embossers for certificates and wax seals for invitations.",
-              "ar": "أختام بارزة للشهادات وأختام شمع للدعوات."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/seals.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/a-white-envelope-with-a-wax-stamp-and-a-wax-seal-Fcd6LJ4HDNk"
-            }
-          }
-        ],
-        "products": []
-      },
-      {
-        "slug": "promotional-print",
-        "name": {
-          "en": "Promotional print",
-          "ar": "المطبوعات الترويجية"
-        },
-        "intro": {
-          "en": "Small printed pieces that bring customers through your door: coupons, cards and tags for doors, tables and counters.",
-          "ar": "مطبوعات صغيرة تجلب العملاء إلى بابك: قسائم وبطاقات ومعلّقات للأبواب والطاولات والكاونترات."
-        },
-        "about": {
-          "en": "Small print works when it asks for one action: bring this card, scan this code, come before this date. Numbered tickets are easy to check at the door, table tents sit at eye level while people wait, and door hangers reach a whole street. Leave a clear space around a QR code and test it on your own phone before printing.",
-          "ar": "تنجح المطبوعات الصغيرة حين تطلب شيئاً واحداً: أحضر هذه البطاقة، امسح هذا الرمز، تعال قبل هذا التاريخ. التذاكر المرقّمة يسهل التحقق منها عند الباب، وبطاقات الطاولات تبقى أمام أعين المنتظرين، ومعلّقات الأبواب تصل إلى حي كامل. اترك مساحة فارغة حول رمز QR وجرّبه بهاتفك قبل الطباعة."
-        },
-        "types": [
-          {
-            "slug": "coupons",
-            "name": {
-              "en": "Tickets & coupons",
-              "ar": "التذاكر والقسائم"
-            },
-            "line": {
-              "en": "Numbered, perforated tickets and coupons for events and offers.",
-              "ar": "تذاكر وقسائم مرقّمة ومثقّبة للفعاليات والعروض."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/coupons.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/a-bowl-full-of-tickets-sitting-on-top-of-a-table-PyO1DiAFPPQ"
-            }
-          },
-          {
-            "slug": "scratch-cards",
-            "name": {
-              "en": "Scratch cards",
-              "ar": "بطاقات الخدش"
-            },
-            "line": {
-              "en": "Scratch-and-win cards for promotions and draws.",
-              "ar": "بطاقات اخدش واربح للعروض والسحوبات."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/scratch-cards.webp",
-              "site": "Pexels",
-              "source": "https://www.pexels.com/photo/close-up-of-hands-scratching-lottery-tickets-30427909/"
-            }
-          },
-          {
-            "slug": "door-hangers",
-            "name": {
-              "en": "Door hangers",
-              "ar": "معلّقات الأبواب"
-            },
-            "line": {
-              "en": "Die-cut hangers for hotels, offers and deliveries.",
-              "ar": "معلّقات مقصوصة للأبواب للفنادق والعروض والتوصيل."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/door-hangers.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/a-dark-do-not-disturb-sign-hangs-on-a-wall-BCHls2qz-wI"
-            }
-          },
-          {
-            "slug": "tent-cards",
-            "name": {
-              "en": "Table tent cards",
-              "ar": "بطاقات الطاولات"
-            },
-            "line": {
-              "en": "Folded cards that stand on tables, counters and reception desks.",
-              "ar": "بطاقات مطوية تقف على الطاولات والكاونترات ومكاتب الاستقبال."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/tent-cards.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/reservation-sign-with-pink-orchid-BtJKV303MIY"
-            }
-          }
-        ],
-        "products": []
-      },
-      {
-        "slug": "packaging",
-        "name": {
-          "en": "Packaging",
-          "ar": "التغليف"
-        },
-        "intro": {
-          "en": "Printed boxes, paper bags and sleeves in your brand, so what you sell looks its best.",
-          "ar": "بوكسات وعلب وأكياس ورقية وأغلفة مطبوعة بهويتك، تُظهر منتجاتك في أجمل صورة."
-        },
-        "about": {
-          "en": "Start from the product: its length, width, height and weight decide the board and the shape of the box. Kraft paper gives a natural look and takes dark ink well, white board shows full-colour photos, and a printed sleeve is a simple way to brand a plain box you already use. A sample of the product helps us get the fit right.",
-          "ar": "ابدأ من المنتج: طوله وعرضه وارتفاعه ووزنه تحدد نوع الكرتون وشكل العلبة. ورق الكرافت يعطي مظهراً طبيعياً ويناسب الأحبار الداكنة، والكرتون الأبيض يُظهر الصور الملونة، والغلاف المطبوع طريقة سهلة لإضافة علامتك إلى علبة عادية تستخدمها. وجود عينة من المنتج يساعدنا على ضبط المقاس."
-        },
-        "types": [
-          {
-            "slug": "paper-bags",
-            "name": {
-              "en": "Paper & kraft bags",
-              "ar": "أكياس ورقية وكرافت"
-            },
-            "line": {
-              "en": "Paper and kraft bags with your logo and rope or twisted handles.",
-              "ar": "أكياس ورقية وكرافت بشعارك، بمقابض حبل أو ملفوفة."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/logo-bags.webp",
-              "render": true
-            }
-          },
-          {
-            "slug": "product-boxes",
-            "name": {
-              "en": "Product boxes",
-              "ar": "علب المنتجات"
-            },
-            "line": {
-              "en": "Folding boxes for products, gifts and food, printed and die-cut.",
-              "ar": "علب قابلة للطي للمنتجات والهدايا والأطعمة، مطبوعة ومقصوصة."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/product-boxes.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/brown-cardboard-box-on-white-table-fMveBTz2qWw"
-            }
-          },
-          {
-            "slug": "sleeves-wraps",
-            "name": {
-              "en": "Sleeves & wraps",
-              "ar": "الأغلفة والأحزمة"
-            },
-            "line": {
-              "en": "Printed sleeves and wraps that dress a plain box or tray.",
-              "ar": "أغلفة وأحزمة مطبوعة تكسو العلب والصواني السادة."
-            },
-            "photo": {
-              "src": "/subcategories/print-stationery/sleeves-wraps.webp",
-              "site": "Unsplash",
-              "source": "https://unsplash.com/photos/brown-cardboard-box-on-white-table-7KKy7-TeeVs"
-            }
-          }
-        ],
-        "products": []
       }
     ]
   },
@@ -6918,6 +8339,586 @@
             }
           }
         ]
+      }
+    ]
+  },
+  {
+    "slug": "print-stationery",
+    "visible": true,
+    "name": {
+      "en": "Corporate Collateral Printing",
+      "ar": "مطبوعات الشركات"
+    },
+    "line": {
+      "en": "Business cards, brochures, stickers, invoice books and boxes, printed in-house and matched to your brand.",
+      "ar": "بطاقات عمل وبروشورات واستكرات ودفاتر فواتير وبوكسات، نطبعها بأنفسنا ومتناسقة مع هويتك."
+    },
+    "photo": {
+      "src": "/services/cover-press-sheets.webp",
+      "look": "photo",
+      "render": true
+    },
+    "gallery": [
+      {
+        "src": "/video/svc/print-stationery.webp",
+        "video": "/video/svc/print-stationery.mp4"
+      }
+    ],
+    "ranges": [
+      {
+        "slug": "stationery",
+        "name": {
+          "en": "Business stationery",
+          "ar": "القرطاسية التجارية"
+        },
+        "intro": {
+          "en": "Business cards, letterheads, envelopes and folders with your name on them, printed on good paper and matched across the whole set.",
+          "ar": "بطاقات عمل (بزنس كارد) وأوراق رسمية وأظرف وملفات باسمك، مطبوعة على ورق جيد ومتناسقة في المجموعة كلها."
+        },
+        "about": {
+          "en": "Order the whole set together and the colour and paper will match from card to envelope. A heavier card feels more solid in the hand, while a letterhead should stay light enough to go through an office printer. Send your logo as a vector file (PDF, AI or SVG) if you have one, and check every phone number before you approve the proof.",
+          "ar": "اطلب المجموعة كاملة معاً ليتطابق اللون والورق من البطاقة إلى الظرف. البطاقة السميكة تبدو أمتن في اليد، أما الورق الرسمي فيجب أن يبقى خفيفاً ليمر في طابعة المكتب. أرسل شعارك بصيغة مفتوحة (PDF أو AI أو SVG) إن توفرت، وراجع كل رقم هاتف قبل اعتماد البروفة."
+        },
+        "types": [
+          {
+            "slug": "business-cards",
+            "name": {
+              "en": "Business cards",
+              "ar": "بطاقات العمل"
+            },
+            "line": {
+              "en": "Matt, gloss or soft-touch, with foil, spot UV or rounded corners if you want them.",
+              "ar": "مطفأة أو لامعة أو بملمس ناعم، مع طباعة ذهبية أو ورنيش بارز أو زوايا مستديرة عند الطلب."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/business-cards.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/close-up-photo-of-blank-cards-9878725/"
+            }
+          },
+          {
+            "slug": "letterheads",
+            "name": {
+              "en": "Letterheads",
+              "ar": "الأوراق الرسمية"
+            },
+            "line": {
+              "en": "Your letterhead on 100–120 gsm paper that runs through an office printer.",
+              "ar": "ورق رسمي بشعارك بسماكة 100–120 غرام يصلح لطابعات المكتب."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/letterheads.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/flat-lay-photography-of-white-printer-papers-S0qh0ONK-AE"
+            }
+          },
+          {
+            "slug": "envelopes",
+            "name": {
+              "en": "Envelopes",
+              "ar": "الأظرف"
+            },
+            "line": {
+              "en": "DL, C5 and C4 envelopes printed with your logo and return address.",
+              "ar": "أظرف بمقاسات DL وC5 وC4 مطبوعة بشعارك وعنوانك."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/envelopes.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/envelope-paper-lot-uGcDWKN91Fs"
+            }
+          },
+          {
+            "slug": "folders",
+            "name": {
+              "en": "Presentation folders",
+              "ar": "ملفات العروض"
+            },
+            "line": {
+              "en": "Pocket folders that hold proposals, with a slot for your business card.",
+              "ar": "ملفات بجيب لحفظ العروض، مع فتحة لبطاقة العمل."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/folders.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/close-up-shot-of-a-brown-cardboard-folder-near-glass-window-8947694/"
+            }
+          },
+          {
+            "slug": "notepads",
+            "name": {
+              "en": "Notepads",
+              "ar": "المفكرات"
+            },
+            "line": {
+              "en": "Glued pads in A4, A5 and A6 for desks, meetings and hotel rooms.",
+              "ar": "مفكرات ملصوقة بمقاسات A4 وA5 وA6 للمكاتب والاجتماعات وغرف الفنادق."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/notepads.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/notepads-beside-sharpened-pencils-7718898/"
+            }
+          },
+          {
+            "slug": "certificates",
+            "name": {
+              "en": "Certificates",
+              "ar": "الشهادات"
+            },
+            "line": {
+              "en": "Certificates on heavy card, with gold foil or an embossed seal.",
+              "ar": "شهادات على ورق مقوّى، مع طباعة ذهبية أو ختم بارز."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/certificates.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/rolled-white-paper-and-a-certificate-on-a-pink-surface-8177922/"
+            }
+          },
+          {
+            "slug": "calendars",
+            "name": {
+              "en": "Calendars",
+              "ar": "التقاويم"
+            },
+            "line": {
+              "en": "Wall and desk calendars with your photos and dates through the year.",
+              "ar": "تقاويم حائط ومكتب بصورك ومناسباتك طوال العام."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/calendars.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-desk-calendar-sitting-on-top-of-a-wooden-table-1RAcSEKpVRw"
+            }
+          },
+          {
+            "slug": "hang-tags",
+            "name": {
+              "en": "Hang tags",
+              "ar": "بطاقات التعليق"
+            },
+            "line": {
+              "en": "Swing tags for clothing and products, punched and strung.",
+              "ar": "بطاقات تعليق للملابس والمنتجات، مثقوبة ومع خيط."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/hang-tags.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-red-sweatshirt-with-a-white-tag-attached-to-it-GzMZ86vsVjk"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "brochures",
+        "name": {
+          "en": "Brochures & catalogues",
+          "ar": "المطويات والكتالوجات"
+        },
+        "intro": {
+          "en": "Brochures, flyers, catalogues and menus that tell people what you sell: folded, stapled or bound, from fifty copies to thousands.",
+          "ar": "بروشورات وفلايرات وكتالوجات وقوائم طعام تعرّف الناس بما تبيعه: مطوية أو مدبّسة أو مجلّدة، من خمسين نسخة إلى الآلاف."
+        },
+        "about": {
+          "en": "A flyer says one thing, a folded brochure tells a short story, and a catalogue lets people browse. Stapled books need a page count that divides by four; thicker ones are glued on the spine. For menus, ask about a laminated or wipe-clean finish. Tell us the finished size, the number of pages and how many copies you need.",
+          "ar": "المنشور يقول شيئاً واحداً، والمطوية تروي قصة قصيرة، والكتالوج يدعو الناس إلى التصفح. الكتيبات المدبّسة تحتاج إلى عدد صفحات يقبل القسمة على أربعة، والأسمك منها تُلصق من الكعب. للقوائم، اسأل عن تغليف يسهل مسحه. أخبرنا بالمقاس النهائي وعدد الصفحات وعدد النسخ."
+        },
+        "types": [
+          {
+            "slug": "brochures",
+            "name": {
+              "en": "Brochures",
+              "ar": "المطويات"
+            },
+            "line": {
+              "en": "Bi-fold and tri-fold brochures on gloss or matt art paper.",
+              "ar": "مطويات بطيّتين أو ثلاث على ورق لامع أو مطفأ."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/brochures.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/a-person-holding-a-paper-with-printed-texts-7648305/"
+            }
+          },
+          {
+            "slug": "flyers",
+            "name": {
+              "en": "Flyers",
+              "ar": "النشرات الإعلانية"
+            },
+            "line": {
+              "en": "Single sheets, one or two sides, for handouts, mailers and counters.",
+              "ar": "أوراق مفردة بوجه أو وجهين للتوزيع والبريد والكاونترات."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/flyers.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/hands-holding-red-brochure-6565757/"
+            }
+          },
+          {
+            "slug": "catalogues",
+            "name": {
+              "en": "Booklets & catalogues",
+              "ar": "الكتيّبات والكتالوجات"
+            },
+            "line": {
+              "en": "Stapled or perfect-bound catalogues, company profiles and reports.",
+              "ar": "كتالوجات وملفات تعريف وتقارير بتدبيس أو تجليد حراري."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/catalogues.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/magazine-on-wooden-table-6580009/"
+            }
+          },
+          {
+            "slug": "menus",
+            "name": {
+              "en": "Menu cards",
+              "ar": "قوائم الطعام"
+            },
+            "line": {
+              "en": "Restaurant menus, laminated or on heavy card, that stand up to daily use.",
+              "ar": "قوائم مطاعم مغلّفة أو على ورق مقوّى تتحمّل الاستخدام اليومي."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/menus.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-white-plate-topped-with-a-piece-of-paper-next-to-a-fork-and-knife-IVj7aVIi0zM"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "stickers-labels",
+        "name": {
+          "en": "Stickers & labels",
+          "ar": "الملصقات"
+        },
+        "intro": {
+          "en": "Stickers cut to any shape, on paper, vinyl or clear film, as singles or on rolls for your packing line.",
+          "ar": "استكرات وملصقات بأي شكل، على ورق أو فينيل أو فيلم شفاف، مفردة أو على لفات لخط التعبئة لديك."
+        },
+        "about": {
+          "en": "Paper labels are fine for dry boxes. Bottles, jars and anything that meets water, oil or a fridge need vinyl or clear film. Rolls suit a packing line or a label gun, sheets suit packing by hand, and domed stickers have a raised, glossy top. Tell us what the label sticks to, its size, and which way it should come off the roll.",
+          "ar": "الملصقات الورقية تكفي للعلب الجافة، أما الزجاجات والبرطمانات وكل ما يلامس الماء أو الزيت أو الثلاجة فيحتاج إلى فينيل أو فيلم شفاف. اللفات تناسب خطوط التعبئة، والأفرخ تناسب التعبئة اليدوية، والملصقات المقببة لها سطح بارز لامع. أخبرنا على ماذا سيُلصق، ومقاسه، واتجاه خروجه من اللفة."
+        },
+        "types": [
+          {
+            "slug": "die-cut-stickers",
+            "name": {
+              "en": "Die-cut stickers",
+              "ar": "ملصقات مقصوصة بالشكل"
+            },
+            "line": {
+              "en": "Cut around your logo or any shape, on white or clear vinyl.",
+              "ar": "مقصوصة حول شعارك أو أي شكل، على فينيل أبيض أو شفاف."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/die-cut-stickers.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/pink-and-white-heart-shaped-decors-viS6AqOt7M0"
+            }
+          },
+          {
+            "slug": "clear-stickers",
+            "name": {
+              "en": "Clear stickers",
+              "ar": "ملصقات شفافة"
+            },
+            "line": {
+              "en": "Printed on clear film for glass, bottles and packaging.",
+              "ar": "مطبوعة على فيلم شفاف للزجاج والعبوات والتغليف."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/clear-stickers.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/sticker-letters-on-a-glass-12525493/"
+            }
+          },
+          {
+            "slug": "roll-labels",
+            "name": {
+              "en": "Roll labels",
+              "ar": "ملصقات على لفات"
+            },
+            "line": {
+              "en": "Product labels on rolls, ready for hand or machine application.",
+              "ar": "ملصقات منتجات على لفات جاهزة للّصق اليدوي أو الآلي."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/roll-labels.webp",
+              "site": "Pixabay",
+              "source": "https://pixabay.com/photos/print-label-thermal-label-label-8001411/"
+            }
+          },
+          {
+            "slug": "foil-hologram",
+            "name": {
+              "en": "Foil & hologram stickers",
+              "ar": "ملصقات ذهبية وهولوغرام"
+            },
+            "line": {
+              "en": "Gold, silver and holographic stickers for seals and premium packs.",
+              "ar": "ملصقات ذهبية وفضية وهولوغرامية للأختام والعبوات الفاخرة."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/foil-hologram.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-holographic-ghost-sticker-on-dark-gravel-yxRd-_rm6fg"
+            }
+          },
+          {
+            "slug": "epoxy-stickers",
+            "name": {
+              "en": "Domed epoxy stickers",
+              "ar": "ملصقات إيبوكسي بارزة"
+            },
+            "line": {
+              "en": "Raised, glossy resin stickers for products, keys and equipment.",
+              "ar": "ملصقات بارزة لامعة بطبقة راتنج للمنتجات والمفاتيح والأجهزة."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/epoxy-stickers.webp",
+              "site": "Pixabay",
+              "source": "https://pixabay.com/photos/smilies-fun-happy-smile-2495082/"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "business-books",
+        "name": {
+          "en": "Invoice books & stamps",
+          "ar": "الدفاتر والأختام"
+        },
+        "intro": {
+          "en": "Invoice books, receipt books and vouchers, numbered in duplicate or triplicate, and the stamps to go with them.",
+          "ar": "دفاتر فواتير وإيصالات وسندات مرقّمة بنسختين أو ثلاث، والأختام التي ترافقها."
+        },
+        "about": {
+          "en": "Duplicate books give you and the customer a copy each; triplicate adds one for the accounts file. Think about what has to be on every page: company name, CR and VAT numbers, contact details and the first serial number to print. Self-inking stamps are quick for daily use, while embossing and wax suit certificates and invitations.",
+          "ar": "الدفاتر المزدوجة تمنحك وتمنح العميل نسخة لكل منكما، والثلاثية تضيف نسخة لملف الحسابات. فكّر فيما يجب أن يظهر في كل صفحة: اسم الشركة والسجل التجاري والرقم الضريبي وبيانات التواصل وأول رقم تسلسلي. الأختام ذاتية الحبر سريعة للاستخدام اليومي، والختم البارز والشمع يناسبان الشهادات والدعوات."
+        },
+        "types": [
+          {
+            "slug": "invoice-books",
+            "name": {
+              "en": "Invoice & receipt books",
+              "ar": "دفاتر الفواتير والإيصالات"
+            },
+            "line": {
+              "en": "Numbered, carbonless books in duplicate or triplicate.",
+              "ar": "دفاتر مرقّمة بنسخ كربونية مزدوجة أو ثلاثية."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/invoice-books.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/white-papers-in-brown-folder-8872400/"
+            }
+          },
+          {
+            "slug": "vouchers",
+            "name": {
+              "en": "Payment & delivery vouchers",
+              "ar": "سندات الصرف والتسليم"
+            },
+            "line": {
+              "en": "Payment, petty-cash, LPO and delivery-order books in your layout.",
+              "ar": "دفاتر سندات صرف وعهدة وأوامر شراء وتسليم بتصميمك."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/vouchers.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/document-on-top-of-a-box-6169580/"
+            }
+          },
+          {
+            "slug": "stamps",
+            "name": {
+              "en": "Self-inking stamps",
+              "ar": "الأختام ذاتية الحبر"
+            },
+            "line": {
+              "en": "Company stamps with your name, logo and number.",
+              "ar": "أختام الشركة باسمك وشعارك ورقمك."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/stamps.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/rubber-stamp-on-legal-document-7PMGUqYQpYc"
+            }
+          },
+          {
+            "slug": "seals",
+            "name": {
+              "en": "Embossing & wax seals",
+              "ar": "الأختام البارزة والشمعية"
+            },
+            "line": {
+              "en": "Embossers for certificates and wax seals for invitations.",
+              "ar": "أختام بارزة للشهادات وأختام شمع للدعوات."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/seals.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-white-envelope-with-a-wax-stamp-and-a-wax-seal-Fcd6LJ4HDNk"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "promotional-print",
+        "name": {
+          "en": "Promotional print",
+          "ar": "المطبوعات الترويجية"
+        },
+        "intro": {
+          "en": "Small printed pieces that bring customers through your door: coupons, cards and tags for doors, tables and counters.",
+          "ar": "مطبوعات صغيرة تجلب العملاء إلى بابك: قسائم وبطاقات ومعلّقات للأبواب والطاولات والكاونترات."
+        },
+        "about": {
+          "en": "Small print works when it asks for one action: bring this card, scan this code, come before this date. Numbered tickets are easy to check at the door, table tents sit at eye level while people wait, and door hangers reach a whole street. Leave a clear space around a QR code and test it on your own phone before printing.",
+          "ar": "تنجح المطبوعات الصغيرة حين تطلب شيئاً واحداً: أحضر هذه البطاقة، امسح هذا الرمز، تعال قبل هذا التاريخ. التذاكر المرقّمة يسهل التحقق منها عند الباب، وبطاقات الطاولات تبقى أمام أعين المنتظرين، ومعلّقات الأبواب تصل إلى حي كامل. اترك مساحة فارغة حول رمز QR وجرّبه بهاتفك قبل الطباعة."
+        },
+        "types": [
+          {
+            "slug": "coupons",
+            "name": {
+              "en": "Tickets & coupons",
+              "ar": "التذاكر والقسائم"
+            },
+            "line": {
+              "en": "Numbered, perforated tickets and coupons for events and offers.",
+              "ar": "تذاكر وقسائم مرقّمة ومثقّبة للفعاليات والعروض."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/coupons.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-bowl-full-of-tickets-sitting-on-top-of-a-table-PyO1DiAFPPQ"
+            }
+          },
+          {
+            "slug": "scratch-cards",
+            "name": {
+              "en": "Scratch cards",
+              "ar": "بطاقات الخدش"
+            },
+            "line": {
+              "en": "Scratch-and-win cards for promotions and draws.",
+              "ar": "بطاقات اخدش واربح للعروض والسحوبات."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/scratch-cards.webp",
+              "site": "Pexels",
+              "source": "https://www.pexels.com/photo/close-up-of-hands-scratching-lottery-tickets-30427909/"
+            }
+          },
+          {
+            "slug": "door-hangers",
+            "name": {
+              "en": "Door hangers",
+              "ar": "معلّقات الأبواب"
+            },
+            "line": {
+              "en": "Die-cut hangers for hotels, offers and deliveries.",
+              "ar": "معلّقات مقصوصة للأبواب للفنادق والعروض والتوصيل."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/door-hangers.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/a-dark-do-not-disturb-sign-hangs-on-a-wall-BCHls2qz-wI"
+            }
+          },
+          {
+            "slug": "tent-cards",
+            "name": {
+              "en": "Table tent cards",
+              "ar": "بطاقات الطاولات"
+            },
+            "line": {
+              "en": "Folded cards that stand on tables, counters and reception desks.",
+              "ar": "بطاقات مطوية تقف على الطاولات والكاونترات ومكاتب الاستقبال."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/tent-cards.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/reservation-sign-with-pink-orchid-BtJKV303MIY"
+            }
+          }
+        ],
+        "products": []
+      },
+      {
+        "slug": "packaging",
+        "name": {
+          "en": "Packaging",
+          "ar": "التغليف"
+        },
+        "intro": {
+          "en": "Printed boxes, paper bags and sleeves in your brand, so what you sell looks its best.",
+          "ar": "بوكسات وعلب وأكياس ورقية وأغلفة مطبوعة بهويتك، تُظهر منتجاتك في أجمل صورة."
+        },
+        "about": {
+          "en": "Start from the product: its length, width, height and weight decide the board and the shape of the box. Kraft paper gives a natural look and takes dark ink well, white board shows full-colour photos, and a printed sleeve is a simple way to brand a plain box you already use. A sample of the product helps us get the fit right.",
+          "ar": "ابدأ من المنتج: طوله وعرضه وارتفاعه ووزنه تحدد نوع الكرتون وشكل العلبة. ورق الكرافت يعطي مظهراً طبيعياً ويناسب الأحبار الداكنة، والكرتون الأبيض يُظهر الصور الملونة، والغلاف المطبوع طريقة سهلة لإضافة علامتك إلى علبة عادية تستخدمها. وجود عينة من المنتج يساعدنا على ضبط المقاس."
+        },
+        "types": [
+          {
+            "slug": "paper-bags",
+            "name": {
+              "en": "Paper & kraft bags",
+              "ar": "أكياس ورقية وكرافت"
+            },
+            "line": {
+              "en": "Paper and kraft bags with your logo and rope or twisted handles.",
+              "ar": "أكياس ورقية وكرافت بشعارك، بمقابض حبل أو ملفوفة."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/logo-bags.webp",
+              "render": true
+            }
+          },
+          {
+            "slug": "product-boxes",
+            "name": {
+              "en": "Product boxes",
+              "ar": "علب المنتجات"
+            },
+            "line": {
+              "en": "Folding boxes for products, gifts and food, printed and die-cut.",
+              "ar": "علب قابلة للطي للمنتجات والهدايا والأطعمة، مطبوعة ومقصوصة."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/product-boxes.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/brown-cardboard-box-on-white-table-fMveBTz2qWw"
+            }
+          },
+          {
+            "slug": "sleeves-wraps",
+            "name": {
+              "en": "Sleeves & wraps",
+              "ar": "الأغلفة والأحزمة"
+            },
+            "line": {
+              "en": "Printed sleeves and wraps that dress a plain box or tray.",
+              "ar": "أغلفة وأحزمة مطبوعة تكسو العلب والصواني السادة."
+            },
+            "photo": {
+              "src": "/subcategories/print-stationery/sleeves-wraps.webp",
+              "site": "Unsplash",
+              "source": "https://unsplash.com/photos/brown-cardboard-box-on-white-table-7KKy7-TeeVs"
+            }
+          }
+        ],
+        "products": []
       }
     ]
   }
