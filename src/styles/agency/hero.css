@@ -18,7 +18,7 @@
 .ag-hero__scene--fly { --giant: #edf2f5; background: linear-gradient(#cfdce4, #e6edf0 62%, #eef2f3); }
 .ag-hero__scene--build { --giant: #cbd1d5; background: #dadee1; }
 .ag-hero__scene--shine { --giant: #141b27; background: var(--ink); color: #f5f6f2; }
-.ag-hero__sheet, .ag-hero__nav, .ag-hero__live { display: none; }
+.ag-hero__sheet, .ag-hero__nav, .ag-hero__feel, .ag-hero__live { display: none; }
 
 /* the pictures: phones and upright tablets first */
 .ag-hero__shot {
@@ -212,6 +212,44 @@ html[dir='rtl'] .ag-hero__mark i { background-position: 100% 0; }
   .ag-hero__mark { flex: none; width: clamp(5.5rem, 7.6vw, 8.5rem); }
   .ag-hero__mark span { position: static; display: block; width: auto; height: auto; margin-block-start: 0.55rem; clip-path: none; opacity: 0.72; transition: opacity 0.3s; }
   .ag-hero__mark:is([aria-current], :hover) span { opacity: 1; }
+}
+
+/* phones that can vibrate: a tap lets the hand feel the sheet rip, another stops it. Once on, only its icon stays. It keeps
+   clear of the floating buttons at the end side (back to top, WhatsApp): at the start on an upright phone; on its side,
+   where the words are at the start, further in. The same query is HERO_PHONE in src/data/hero-frames.ts. */
+@media (pointer: coarse) and (max-width: 767px), (pointer: coarse) and (max-height: 500px) {
+  .is-live .ag-hero__feel:not([hidden]) {
+    position: absolute;
+    z-index: 3;
+    inset-block-end: calc(max(0.6rem, env(safe-area-inset-bottom)) + 3.25rem);
+    inset-inline-start: calc(var(--ag-pad, 1.25rem) - 0.5rem);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    padding-block: 0;
+    padding-inline: 0.8rem 1rem;
+    border: 1px solid rgb(245 246 242 / 0.28);
+    border-radius: 1.4rem;
+    background: rgb(11 15 23 / 0.9);
+    color: #f5f6f2;
+    font: 600 0.85rem/1.2 var(--font-body);
+    cursor: pointer;
+  }
+}
+.ag-hero__feel svg { flex: none; width: 1.25rem; height: 1.25rem; color: var(--lime); }
+@media (max-height: 500px) and (orientation: landscape) {
+  .is-live .ag-hero__feel:not([hidden]) { inset-inline: auto 6.5rem; }
+}
+.is-live .ag-hero__feel[aria-pressed='true'] { justify-content: center; padding-inline: 0; }
+.ag-hero__feel:focus-visible { outline-color: var(--lime); outline-offset: -5px; } /* on the button itself: the place behind it is light and dark by turns */
+.ag-hero__feel[aria-pressed='true'] span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.ag-hero__feel[aria-pressed='false'] svg { animation: ag-buzz 2.4s linear 3s 3; }
+@keyframes ag-buzz {
+  0%, 24%, 100% { rotate: 0deg; }
+  3%, 9%, 15%, 21% { rotate: 14deg; }
+  6%, 12%, 18% { rotate: -14deg; }
 }
 
 /* glitch: two copies of each half of the headline (data-text), one lime and one pink, sliced and thrown sideways in the

@@ -5,6 +5,7 @@ import crops from '../../data/hero-crops.json';
 import { BEYOND, COUNT, FIRST, HERO_SIZE, HERO_WIDE, REST, lastOf } from '../../data/hero-frames.ts';
 import { REACH, SCENE_AT, backdrop, driveOn, heroAt, wave } from '../../lib/hero-scroll.ts';
 import { onChange } from '../../lib/on-change.ts';
+import { heroFeel } from './hero-feel.js';
 import { fetchInTurn, fetchPictures, holdNothingBack } from './hero-pictures.js';
 import { reel } from './hero-reel.js';
 
@@ -109,7 +110,7 @@ function painter(canvas, stage, kind) {
   };
 }
 
-function play(root, kind, { gsap, ScrollTrigger, lenis }, giveUp) {
+function play(root, kind, { gsap, ScrollTrigger, lenis }, hand, giveUp) {
   const page = setting(root);
   const stage = root.querySelector('.ag-hero__stage');
   const paint = painter(root.querySelector('[data-hero-canvas]'), stage, kind);
@@ -132,11 +133,21 @@ function play(root, kind, { gsap, ScrollTrigger, lenis }, giveUp) {
     if (next.frame !== frame || !seconds) { frame = next.frame; frames.aim(frame, phase === null ? [] : LOOP); }
     draw();
   };
-  const show = (progress) => { state = heroAt(progress); page.show(progress, state); aim(0); };
-  const tick = (_time, delta) => { if (phase !== null && st.isActive) aim(Math.min(delta, 100) / 1000); };
+  const show = (progress) => {
+    const before = state.frame;
+    state = heroAt(progress);
+    hand.passed(before, state.frame);
+    page.show(progress, state);
+    aim(0);
+  };
+  const tick = (time, delta) => {
+    if (phase !== null && st.isActive) aim(Math.min(delta, 100) / 1000);
+    hand.beat(time * 1000);
+  };
 
   root.classList.add('is-live');
-  const st = ScrollTrigger.create({ trigger: root, start: () => `top ${stuckAt()}`, end: 'bottom bottom', invalidateOnRefresh: true, onUpdate: (t) => show(t.progress), onRefresh: () => { paint.fit(); draw(); } });
+  const st = ScrollTrigger.create({ trigger: root, start: () => `top ${stuckAt()}`, end: 'bottom bottom', invalidateOnRefresh: true, onUpdate: (t) => show(t.progress), onRefresh: () => { hand.still(); paint.fit(); draw(); } });
+  hand.still();
   paint.fit();
   show(st.progress);
   gsap.ticker.add(tick);
@@ -184,7 +195,8 @@ export function hero({ gsap, ScrollTrigger, lenis }) {
   }
   fetchInTurn([...root.querySelectorAll('[data-hero-scene]')]);
   const mm = gsap.matchMedia();
-  const giveUp = () => { mm.revert(); holdNothingBack(root); ScrollTrigger.refresh(); }; // the page has just lost several screens of height
-  mm.add({ wide: HERO_WIDE, tall: `not all and ${HERO_WIDE}` }, ({ conditions }) => play(root, conditions.wide ? 'wide' : 'tall', { gsap, ScrollTrigger, lenis }, giveUp));
-  return () => mm.revert();
+  const hand = heroFeel(root);
+  const giveUp = () => { mm.revert(); hand.stop(); holdNothingBack(root); ScrollTrigger.refresh(); }; // the page has just lost several screens of height
+  mm.add({ wide: HERO_WIDE, tall: `not all and ${HERO_WIDE}` }, ({ conditions }) => play(root, conditions.wide ? 'wide' : 'tall', { gsap, ScrollTrigger, lenis }, hand, giveUp));
+  return () => { mm.revert(); hand.stop(); };
 }

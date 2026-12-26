@@ -47,6 +47,12 @@ for (const [page, locale] of [['out/index.html', 'en'], ['out/ar/index.html', 'a
     assert.match(html, /class="ag-hero__skip" href="#services"/);
     assert.equal(html.match(/id="services"/g)?.length, 1, 'one place to land');
   });
+
+  test(`${page}: the button to feel the story waits, hidden and off, for a phone that can vibrate`, { skip: !fs.existsSync(page) && 'no build' }, () => {
+    const [button] = fs.readFileSync(page, 'utf8').match(/<button[^>]*data-hero-feel[^>]*>/) ?? [''];
+    assert.match(button, / hidden/);
+    assert.match(button, /aria-pressed="false"/);
+  });
 }
 
 const builtPages = (dir = 'out'): string[] => fs.existsSync(dir)

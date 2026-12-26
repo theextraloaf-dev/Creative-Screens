@@ -88,6 +88,13 @@ export function Hero({ locale }: { locale: Locale }) {
           ))}
           <a className="ag-hero__skip" href="#services">{H.skip}</a>
         </nav>
+        {/* only shown on phones that can vibrate: src/scripts/agency/hero-feel.js */}
+        <button type="button" className="ag-hero__feel" data-hero-feel aria-pressed="false" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="square" aria-hidden="true">
+            <path d="M8 4h8v16H8zM4.5 8.5v7M19.5 8.5v7M1.5 10.5v3M22.5 10.5v3" />
+          </svg>
+          <span>{H.feel}</span>
+        </button>
         <Scene kind="print" word={H.print} pictures={<>
           <Picture name="printer" first />
           <Picture name={REST.print} className={STILL} first />

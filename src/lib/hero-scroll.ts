@@ -47,7 +47,8 @@ export function driveOn(frame: number, edge: number, rear: number): number {
   return Math.max(0, edge - rear) * clamp01((frame - FIRST.drive + 1) / COUNT.drive) ** 1.3;
 }
 
-const FLIGHTS = ['fall', 'fly', 'go', 'raise', 'down'] as const;
+/** The sheet in the air, from one place to the next. */
+export const FLIGHTS = ['fall', 'fly', 'go', 'raise', 'down'] as const;
 /** The frame each scene's words come up at. */
 const SAYS = [0, FIRST.wrap + 11, FIRST.catch + 5, FIRST.build + 12, FIRST.drop - 4, FIRST.box + 9];
 

@@ -36,6 +36,9 @@ export const HERO_SIZE: Record<HeroKind, { width: number; height: number }> = {
 export const SHARP = 1.5;
 /** Screens that get the wide set and the side-by-side layout; the same query is in src/styles/agency/hero.css. */
 export const HERO_WIDE = '(min-aspect-ratio: 8/5)';
+/** Phones, upright or on their side: the story can be felt there, and hero.css has the same query for the button that
+    turns it off. Not by `hover`: some phones claim to have it. */
+export const HERO_PHONE = '(pointer: coarse) and (max-width: 767px), (pointer: coarse) and (max-height: 500px)';
 /** How wide the picture lies on the page, for picking a size; from .ag-hero__shot in hero.css. */
 export const HERO_SIZES: Record<HeroKind, string> = { wide: 'max(100vw, 165vh)', tall: '57vh' };
 
