@@ -38,7 +38,14 @@ for (const [page, locale] of [['out/index.html', 'en'], ['out/ar/index.html', 'a
     const links = [...hero.matchAll(/href="([^"#]+)/g)].map((m) => m[1]);
     assert.ok(links.length >= 10, String(links.length));
     for (const href of links) assert.ok(fs.existsSync(`out${href}index.html`), href);
-    assert.ok(html.includes('id="ag-about-t"'), 'the skip link has somewhere to go');
+  });
+  test(`${page}: what we make comes straight after the story, before anything about us, and the skip link leads there`, { skip: !fs.existsSync(page) && 'no build' }, () => {
+    const html = fs.readFileSync(page, 'utf8');
+    const sections = [...html.matchAll(/<section class="(ag-[a-z]+)[^"]*"[^>]*>/g)].map((m) => m[1]);
+    assert.deepEqual(sections.slice(0, 2), ['ag-hero', 'ag-services']);
+    assert.ok(sections.includes('ag-about') && sections.includes('ag-vm'));
+    assert.match(html, /class="ag-hero__skip" href="#services"/);
+    assert.equal(html.match(/id="services"/g)?.length, 1, 'one place to land');
   });
 }
 

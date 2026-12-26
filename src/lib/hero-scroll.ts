@@ -12,11 +12,11 @@ export interface HeroState {
 
 /** The scroll in order, in screens: a part of the story to play, or a rest on the frame it ended with. */
 const SCROLL: readonly (readonly [StoryPart | 'rest', number])[] = [
-  ['feed', 0.8], ['fall', 0.55], ['wrap', 0.8], ['rest', 0.35],
-  ['drive', 1], ['fly', 0.5], ['catch', 0.4], ['wave', 0.5],
-  ['go', 0.5], ['build', 0.85], ['rest', 0.3],
-  ['peel', 0.25], ['raise', 0.5], ['rest', 0.55], ['drop', 0.5], ['rest', 0.35], // the first rest: the board, still dark
-  ['down', 0.55], ['box', 0.65], ['open', 0.8], ['rest', 0.35],
+  ['feed', 0.55], ['fall', 0.4], ['wrap', 0.55], ['rest', 0.25],
+  ['drive', 0.85], ['fly', 0.4], ['catch', 0.3], ['wave', 0.35],
+  ['go', 0.35], ['build', 0.6], ['rest', 0.2],
+  ['peel', 0.25], ['raise', 0.45], ['rest', 0.55], ['drop', 0.5], ['rest', 0.35], // the first rest: the board, still dark
+  ['down', 0.4], ['box', 0.45], ['open', 0.55], ['rest', 0.2],
 ];
 /** How many screens of scrolling the story takes. */
 export const STORY = SCROLL.reduce((n, [, screens]) => n + screens, 0);

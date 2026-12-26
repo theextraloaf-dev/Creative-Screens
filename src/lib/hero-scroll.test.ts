@@ -61,10 +61,10 @@ test('the scroll holds on the dark board before the sheet comes off it, and the 
 
 test('once past the flag, scrolling moves the sheet on at once', () => {
   const still = steps(4000).filter((p) => { const { frame } = heroAt(p); return frame >= FIRST.wave && frame < FIRST.go; });
-  assert.ok((still[still.length - 1] - still[0]) * STORY < 0.56, 'the wave takes its half screen and no more');
+  assert.ok((still[still.length - 1] - still[0]) * STORY < 0.4, 'the wave takes its third of a screen and no more');
 });
 
-test('the story is about eleven screens long', () => assert.ok(STORY < 11.2 && STORY > 7, String(STORY)));
+test('the story is over in about eight and a half screens, so what we make is never far', () => assert.ok(STORY < 8.6 && STORY > 7, String(STORY)));
 
 test('the van drives off before the page pans to the flag, a good part of a screen of scrolling after its words', () => {
   const driving = steps(4000).filter((p) => { const { frame } = heroAt(p); return frame >= FIRST.drive && frame <= lastOf('drive'); });

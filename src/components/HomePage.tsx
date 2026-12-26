@@ -38,15 +38,16 @@ export function HomePage({ locale }: { locale: Locale }) {
         </div>
       </div>
       <AgencyPage locale={locale}>
+        {/* what we make comes first, then the proof, how it is made and ordered, who we are, and why us */}
         <Hero locale={locale} />
-        <AboutNumbers locale={locale} />
-        <VisionMission locale={locale} />
         <ServiceCards locale={locale} />
-        <Film locale={locale} />
         <Brands locale={locale} />
         <WorkPanels locale={locale} />
-        <Coverage locale={locale} />
+        <Film locale={locale} />
         <Process locale={locale} />
+        <AboutNumbers locale={locale} />
+        <VisionMission locale={locale} />
+        <Coverage locale={locale} />
         <Ticker locale={locale} />
         <Compare locale={locale} />
         <TrustedBy locale={locale} />

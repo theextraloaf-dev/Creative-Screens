@@ -86,7 +86,7 @@ export function Hero({ locale }: { locale: Locale }) {
           {words.map((word, i) => (
             <button key={word} type="button" className="ag-hero__mark" data-hero-go={i}><i /><span>0{i + 1} {word}</span></button>
           ))}
-          <a className="ag-hero__skip" href="#ag-about-t">{H.skip}</a>
+          <a className="ag-hero__skip" href="#services">{H.skip}</a>
         </nav>
         <Scene kind="print" word={H.print} pictures={<>
           <Picture name="printer" first />
