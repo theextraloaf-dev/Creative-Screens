@@ -4,9 +4,9 @@ import { FIRST, lastOf, type StoryPart } from '../data/hero-frames.ts';
 import { FLIGHTS } from './hero-scroll.ts';
 
 /** One rip, a pulse for each frame it takes, in milliseconds: a hard snag, uneven threads, the last one letting go.
-    Phones only know on and off, so a longer pulse is what feels stronger. */
-export const RIP: readonly number[] = [34, 12, 20, 10, 24, 14, 18, 40];
-const TAP = 14;
+    Phones only know on and off, so a longer pulse is what feels stronger: below some 25 the motor hardly gets going. */
+export const RIP: readonly number[] = [60, 30, 45, 25, 50, 30, 40, 90];
+const TAP = 35;
 
 /** Where the sheet comes off something: the printer, the flagpole, the booth, the LED board. */
 const RIPS: readonly StoryPart[] = ['fall', 'go', 'peel', 'drop'];
@@ -27,9 +27,10 @@ export function teeth(from: number, to: number): number[] {
 }
 
 /** Still for this long between two pulses, or they run into one buzz. */
-const GAP = 14;
-/** The most pulses at once: after a fast flick the phone must not go on ripping when the sheet is long gone. */
-const MOST = 6;
+const GAP = 25;
+/** The most pulses at once: after a fast flick the phone must not go on ripping when the sheet is long gone. With the gaps
+    that makes nine steps; browsers may drop what comes after the tenth. */
+const MOST = 5;
 
 /** Pulses as the browser wants them: on, off, on... Too many keep the first, which is the snag, and the last ones. */
 export function pattern(pulses: readonly number[]): number[] {
@@ -41,16 +42,24 @@ export function pattern(pulses: readonly number[]): number[] {
 export function feeler(vibrate: (pulses: number[]) => void) {
   let waiting: readonly number[] = [];
   let busyUntil = 0;
+  let clock = 0;
   return {
     passed(from: number, to: number): void { waiting = [...waiting, ...teeth(from, to)]; },
     /** Call it for every frame the browser draws; `now` in milliseconds. */
     beat(now: number): void {
+      clock = now;
       if (!waiting.length || now < busyUntil) return;
       const next = pattern(waiting);
       waiting = [];
       busyUntil = now + next.reduce((a, b) => a + b, GAP);
       vibrate(next);
     },
-    still(): void { waiting = []; },
+    /** Forgets what is waiting, and stops the phone if it is in the middle of something. */
+    still(): void {
+      waiting = [];
+      if (clock >= busyUntil) return;
+      busyUntil = 0;
+      vibrate([0]);
+    },
   };
 }

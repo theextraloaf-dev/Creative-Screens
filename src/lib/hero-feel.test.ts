@@ -26,6 +26,11 @@ test('a rip starts with a snag and ends with the last thread letting go, uneven 
   assert.ok(threads.every((ms, i) => i === 0 || ms !== threads[i - 1]), 'no two alike side by side');
 });
 
+test('every pulse lasts long enough for the motor to get going, or it is hardly felt', () => {
+  const taps = [...FLIGHTS.map(lastOf), FIRST.open].flatMap((at) => teeth(at - 1, at));
+  assert.ok([...RIP, ...taps].every((ms) => ms >= 25), String([...RIP, ...taps]));
+});
+
 test('where the sheet lands, and when the lid comes off, there is one tap, softer than a rip', () => {
   for (const at of [...FLIGHTS.map(lastOf), FIRST.open]) {
     const felt = teeth(at - 1, at);
@@ -51,14 +56,37 @@ test('a pattern starts and ends on a pulse, with a pause between two that can be
   assert.deepEqual(pattern([20]), [20]);
   const three = pattern([20, 10, 30]);
   assert.deepEqual([three[0], three[2], three[4], three.length], [20, 10, 30, 5]);
-  assert.ok(three[1] >= 10 && three[1] === three[3]);
+  assert.ok(three[1] >= 20 && three[1] === three[3], 'long enough for the motor to come to rest');
 });
 
 test('a flick through a whole rip keeps its snag and its end, and is over soon after the finger', () => {
   const felt = pattern([...RIP, ...RIP]);
   assert.equal(felt[0], RIP[0]);
   assert.equal(felt[felt.length - 1], RIP[RIP.length - 1]);
-  assert.ok(felt.reduce((a, b) => a + b, 0) <= 250, String(felt));
+  assert.ok(felt.reduce((a, b) => a + b, 0) <= 400, String(felt));
+  assert.ok(felt.length <= 10, 'the standard lets a browser drop the rest: https://www.w3.org/TR/vibration/');
+});
+
+test('at any speed the phone keeps up: the rip is over soon after the finger passes it', () => {
+  const late = (each: number, screen: number): number => { // each: how long the finger takes over a frame; both in milliseconds
+    let now = 0;
+    let end = 0;
+    let at = FIRST.fall - 1;
+    const hand = feeler((p) => { end = now + p.reduce((a, b) => a + b, 0); });
+    for (; now < 4000; now += screen) {
+      const to = FIRST.fall - 1 + Math.min(Math.floor(now / each), RIP.length);
+      hand.passed(at, to);
+      at = to;
+      hand.beat(now);
+    }
+    return end - RIP.length * each;
+  };
+  for (const screen of [1000 / 60, 1000 / 120]) {
+    for (const each of [2, 3, 4, 8, 16, 25, 33, 50, 80, 120, 200]) {
+      const ms = late(each, screen);
+      assert.ok(ms > 0 && ms <= (each < 50 ? 600 : 300), `${each} ms a frame on a ${Math.round(1000 / screen)} Hz screen: ${ms} ms late`);
+    }
+  }
 });
 
 /** A phone that writes down what it was told to do. */
@@ -87,5 +115,22 @@ test('told to be still, it forgets what was waiting', () => {
   hand.passed(FIRST.go - 1, FIRST.go + 2);
   hand.still();
   hand.beat(1000);
-  assert.deepEqual(played, []);
+  assert.deepEqual(played, [], 'and leaves alone a phone that was not vibrating: Chrome complains before the first tap');
+});
+
+test('told to be still in the middle of a rip, it stops at once, and is ready for the next', () => {
+  const { played, hand } = phone();
+  hand.passed(FIRST.go - 1, FIRST.go + 4);
+  hand.beat(1000);
+  hand.beat(1016);
+  hand.still();
+  assert.deepEqual(played.splice(0).at(-1), [0]);
+  hand.still();
+  assert.deepEqual(played, [], 'once is enough');
+  hand.passed(FIRST.peel - 1, FIRST.peel);
+  hand.beat(1032);
+  assert.deepEqual(played.splice(0), [[RIP[0]]]);
+  hand.beat(1032 + RIP[0] + 100);
+  hand.still();
+  assert.deepEqual(played, [], 'it had already ended by itself');
 });
